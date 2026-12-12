@@ -1,0 +1,34 @@
+{
+  "physical_key": "A/F1/+16mm/W0/51",
+  "used": 1,
+  "reserved": [
+    {
+      "event": "reserve",
+      "monotonic_ns": 172272378022400,
+      "id": "f29b7cbd5c174a54b0a629154f866d2f",
+      "run": "d1f6519a0d83448cb9ffa9380e182288",
+      "key": "C-P",
+      "physical_key": "A/F1/+16mm/W0/51",
+      "matrix_sha256": "6992D66F6C98CAB91630B81E3AC8073C63B1B10A83264BA8F56F883D9CDAE915",
+      "method": "highs-ds",
+      "maxiter": 500,
+      "solver_time_limit_s": 21.2790242,
+      "deadline_ns": 172296257026000,
+      "nominal_right_normal_cap_N": 1.0
+    }
+  ],
+  "solver_status": 1,
+  "solver_iterations": 500,
+  "has_raw_vector": false,
+  "arithmetic_attempts": 0,
+  "right_accepted_lower_N": null,
+  "candidate_diagnostic_lower_N": null,
+  "strict_positive_pass": false,
+  "at_least_1_N": false,
+  "total": 12528,
+  "remaining": 11472,
+  "sealed": [
+    "D-P"
+  ],
+  "C_Z_and_D_Z_preserved": true
+}

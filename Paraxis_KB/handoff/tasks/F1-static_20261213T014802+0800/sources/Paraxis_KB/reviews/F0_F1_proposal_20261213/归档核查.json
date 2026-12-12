@@ -1,0 +1,821 @@
+{
+  "method": "E:/Paraxis 读档与普通算术。SHA256SUMS 自身除外。historical_hits 仅为文本摘要命中，非独立签批。KB 取更新前版本。",
+  "proposal": {
+    "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7-N16_F0至F1连续运动学与准静态承载接续_正式研究提案_v1.0_待三方联合审核.md",
+    "bytes": 35974,
+    "sha256": "206041F101745FDC88BC786E652BCFE933C1AB7D5D5AB0CAF082D4A652F955B4"
+  },
+  "index": {
+    "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7-N16_F0至F1连续运动学与准静态承载接续_提案附件_v1.0/提案输入与指纹.csv",
+    "bytes": 40565,
+    "sha256": "ECB98322C9538C0592BDA71F241AC4AE0238210AD26FBE90D715BC8D6E9B6658"
+  },
+  "axes": {
+    "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7-N16_F0至F1连续运动学与准静态承载接续_提案附件_v1.0/两端十二轴归档对照.csv",
+    "bytes": 2928,
+    "sha256": "272D59B3CD1D3075F35FC73F66FBE6202E11F0489CDE232BD14DBBA572105698"
+  },
+  "zip": {
+    "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7-N16_F0至F1连续运动学与准静态承载接续_提案附件_v1.0/Paraxis_F0-F1_连续运动与承载接续_正式提案v1.0_独立审核包.zip",
+    "bytes": 1106933,
+    "sha256": "3A4C1B553CA6B1D534C655DB50559EA70D07AF1DF50CFBAED211DA9F1EBAA0DD"
+  },
+  "zip_checks": 113,
+  "source_matches": 105,
+  "offline_missing": [
+    "B-B共同E0接口缓存"
+  ],
+  "position_only": [
+    "B-list",
+    "D0-list",
+    "guarded_adapter",
+    "bottom_meter",
+    "import_fence",
+    "df0-review",
+    "KB-CURRENT_STATE",
+    "KB-BASELINE",
+    "KB-WORKFLOW"
+  ],
+  "historical_hits": {
+    "path-plan": [
+      "evidence.jsonl"
+    ],
+    "path-51-note": [
+      "evidence.jsonl"
+    ],
+    "dual-final": [
+      "evidence.jsonl"
+    ],
+    "dual-bcd-a1": [
+      "evidence.jsonl",
+      "JP_F1双后端正式结项裁定_20261213.md"
+    ],
+    "dual-bcd-a2": [
+      "evidence.jsonl",
+      "JP_F1双后端正式结项裁定_20261213.md",
+      "分析Agent1_F1同姿双后端_BCD独立审核意见_v1.0.md"
+    ],
+    "dual-bcd-joint": [
+      "evidence.jsonl",
+      "D包交付指纹.json",
+      "JP_F1双后端正式结项裁定_20261213.md"
+    ],
+    "dual-book": [
+      "evidence.jsonl",
+      "JP_F1双后端正式结项裁定_20261213.md",
+      "分析Agent1_F1同姿双后端_BCD独立审核意见_v1.0.md"
+    ],
+    "dual-deps": [
+      "evidence.jsonl"
+    ],
+    "dual-B-delivery": [
+      "evidence.jsonl",
+      "JP_F1双后端正式结项裁定_20261213.md"
+    ],
+    "dual-C-delivery": [
+      "evidence.jsonl",
+      "JP_F1双后端正式结项裁定_20261213.md"
+    ],
+    "dual-D-delivery": [
+      "evidence.jsonl",
+      "JP_F1双后端正式结项裁定_20261213.md"
+    ],
+    "angle-task": [
+      "evidence.jsonl",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "direct": [
+      "evidence.jsonl",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "freeze": [
+      "evidence.jsonl"
+    ],
+    "b-review": [
+      "evidence.jsonl"
+    ],
+    "df-review": [
+      "evidence.jsonl",
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "path-B-F0": [
+      "evidence.jsonl",
+      "交付指纹.json"
+    ],
+    "path-B-F1": [
+      "evidence.jsonl",
+      "交付指纹.json"
+    ],
+    "path-D-F0": [
+      "evidence.jsonl",
+      "交付指纹.json"
+    ],
+    "path-D-F1": [
+      "evidence.jsonl",
+      "交付指纹.json",
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "path-D-angles-F0": [
+      "evidence.jsonl",
+      "交付指纹.json"
+    ],
+    "path-D-angles-F1": [
+      "evidence.jsonl",
+      "交付指纹.json"
+    ],
+    "cz-acceptance": [
+      "evidence.jsonl",
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "dz-acceptance": [
+      "evidence.jsonl",
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "S01": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S02": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S03": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S04": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S05": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S06": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S07": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S08": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S09": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S10": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S11": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S12": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S13": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S14": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S15": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S16": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S17": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S18": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S19": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S20": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S21": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "S22": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T01": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T02": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T03": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T04": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T05": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T06": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T07": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T08": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T09": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T10": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T11": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T12": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T13": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T14": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T15": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T16": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T17": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T18": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T19": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "T20": [
+      "Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "A_冻结直接原件.json",
+      "冻结输入终检.json",
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "B-list": [],
+    "B-REST双侧冻结基准": [
+      "交付指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "B-entry": [
+      "交付指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "B-closed_error": [
+      "交付指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "B-recovery_gate": [
+      "交付指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "B-recovery_runtime": [
+      "交付指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "B-正式入口空验与导入放行": [
+      "交付指纹.json"
+    ],
+    "B-联合审核报告": [
+      "交付指纹.json"
+    ],
+    "B-B共同E0接口缓存": [
+      "交付指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "D0-list": [],
+    "D0-D-F0_独核裁定": [
+      "交付指纹.json",
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "D0-independent_geometry": [
+      "交付指纹.json",
+      "交付指纹.json"
+    ],
+    "D0-联合审核报告": [
+      "交付指纹.json"
+    ],
+    "D1-list": [
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "D1-D-F1_独核裁定": [
+      "交付指纹.json",
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "D1-independent_geometry": [
+      "交付指纹.json",
+      "交付指纹.json"
+    ],
+    "D1-联合审核报告": [
+      "evidence.jsonl",
+      "交付指纹.json"
+    ],
+    "analytic_state": [
+      "F1双后端格力交接_依赖指纹.json",
+      "正式入口空验与导入放行.json"
+    ],
+    "guarded_adapter": [
+      "正式入口空验与导入放行.json"
+    ],
+    "bottom_meter": [
+      "正式入口空验与导入放行.json"
+    ],
+    "import_fence": [
+      "正式入口空验与导入放行.json"
+    ],
+    "df0-review": [],
+    "CZ-band": [
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "CZ-matrix": [
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "ZC-C_Z_验收": [
+      "B包交付指纹.json"
+    ],
+    "ZC-C_完整参数线段": [
+      "B包交付指纹.json"
+    ],
+    "ZC-ports": [
+      "B包交付指纹.json",
+      "C包交付指纹.json"
+    ],
+    "ZC-run_B_C": [
+      "B包交付指纹.json",
+      "分析Agent1_F1同姿双后端_BCD独立审核意见_v1.0.md"
+    ],
+    "ZC-B包验收报告": [
+      "B包交付指纹.json",
+      "分析Agent1_F1同姿双后端_BCD独立审核意见_v1.0.md"
+    ],
+    "DZ-band": [
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "DZ-matrix": [
+      "F1双后端格力交接_依赖指纹.json"
+    ],
+    "ZD-D_Z_验收": [
+      "C包交付指纹.json"
+    ],
+    "ZD-D_完整参数线段": [
+      "C包交付指纹.json"
+    ],
+    "ZD-ports": [
+      "B包交付指纹.json",
+      "C包交付指纹.json"
+    ],
+    "ZD-run_C_D": [
+      "C包交付指纹.json"
+    ],
+    "ZD-C包验收报告": [
+      "C包交付指纹.json"
+    ],
+    "KB-CURRENT_STATE": [],
+    "KB-BASELINE": [],
+    "KB-WORKFLOW": []
+  },
+  "REST": [
+    144,
+    "2DC8EE86E2E501429E3F28F2B209756819853491F31C7AC69C6316E6B0043E5E"
+  ],
+  "F0": {
+    "max_B_D_deg": 1.0658141036401503e-13,
+    "margins": {
+      "49": [
+        0.5508980359589399,
+        0.5511421655291402
+      ],
+      "51": [
+        2.55089803595894,
+        2.55114216552914
+      ]
+    },
+    "B_gap_mm": 133.39092841660062,
+    "D_gap_mm": 133.39092841660164,
+    "foot": [
+      [
+        0.0,
+        -0.125,
+        0.05
+      ],
+      [
+        0.0,
+        0.125,
+        0.055
+      ]
+    ],
+    "D_raw_flag": false,
+    "D_verdict": true
+  },
+  "F1": {
+    "max_B_D_deg": 1.0658141036401503e-13,
+    "margins": {
+      "49": [
+        -1.479164113631743,
+        -1.4791072818017277
+      ],
+      "51": [
+        0.5208358863682571,
+        0.5208927181982722
+      ]
+    },
+    "B_gap_mm": 133.17615617988844,
+    "D_gap_mm": 133.17615617988943,
+    "foot": [
+      [
+        0.0,
+        -0.125,
+        0.05
+      ],
+      [
+        0.016,
+        0.125,
+        0.05
+      ]
+    ],
+    "D_raw_flag": false,
+    "D_verdict": true
+  },
+  "E4_minus_E3_m": [
+    [
+      0.0,
+      1.2524279988102016e-08,
+      2.3179007532792006e-09
+    ],
+    [
+      0.0,
+      1.1722894099897019e-08,
+      2.1647029377347415e-09
+    ]
+  ],
+  "F0_grid": {
+    "shape": [
+      1440,
+      3
+    ],
+    "xyz": [
+      720,
+      3
+    ],
+    "left_active": 142,
+    "right_max": 0.0,
+    "tangent_max": 0.0,
+    "normal_N": 147.1499999999998,
+    "min_margin_Nm": 0.1346789902610599,
+    "argmin": 9,
+    "peak_kPa": 42.19066555263688
+  },
+  "CZ": {
+    "Z": [
+      4321
+    ],
+    "area_diff_mm2": 1.8118839761882555e-13,
+    "local_diff_m": 2.7755575615628914e-17,
+    "world_diff_L_m": 2.7755575615628914e-17,
+    "right_max": 0.0,
+    "tangent_max": 0.0,
+    "tangent_cells": 0,
+    "sum_tangent_N": [
+      0.0,
+      0.0
+    ]
+  },
+  "DZ": {
+    "Z": [
+      4321
+    ],
+    "area_diff_mm2": 1.1013412404281553e-13,
+    "local_diff_m": 2.42861286636753e-17,
+    "world_diff_L_m": 2.42861286636753e-17,
+    "right_max": 0.0,
+    "tangent_max": 0.05652293442977917,
+    "tangent_cells": 696,
+    "sum_tangent_N": [
+      -5.2475385148298415e-17,
+      5.91500047726623e-17
+    ]
+  },
+  "recovery": {
+    "F0": [
+      "89e985de2c76491693f7783f83d15ea1",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "F1": [
+      "7ff1d3fa1c55449995aa21005b384c91",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "49-0": [
+      "e8ee4f59cbbb4b8d905778b1a9f6bb4d",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "49-1": [
+      "1b6900ea59df43f2991d92232e1dcffd",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "49-2": [
+      "b6b380e6269d4ef28d387a4428714481",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "49-3": [
+      "6838f10705d74677bc2faa30cd267deb",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "49-4": [
+      "2b10f9100909442fb94164170a900b45",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "49-5": [
+      "ef5ef758c04d47ca80ad6f54afe390fd",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "49-6": [
+      "1e1d4cf2c8254ca88a69425bb3b8e6d4",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "49-7": [
+      "4569b9ea7ff24eaeb2834e2e1c788533",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ],
+    "49-8": [
+      "dc12158c03b74d82a98f0f9f6c94c53c",
+      {
+        "planar_inverse": 8,
+        "lower_closed": 8,
+        "proxy_from_points": 8,
+        "analytic_state": 1,
+        "n16_inverse": 2,
+        "n16_proxy": 2
+      }
+    ]
+  },
+  "extra": [
+    {
+      "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/F1同姿质量与支承接口原量.json",
+      "bytes": 66565,
+      "sha256": "A61B87F9869AC4AC976957A81A06039C28B1A9FC29BD51D0835969F571C21231"
+    },
+    {
+      "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/mechanics.py",
+      "bytes": 13277,
+      "sha256": "0B371A27E1AC907AD8A380BD370B48DFB8FDC42E304F9CF06D0EBF58C310762F"
+    },
+    {
+      "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/解析雅可比与底层计量补正_待三方审核/B包受监督恢复/B包受监督恢复持久流水.jsonl",
+      "bytes": 1645538,
+      "sha256": "F186C54B46667C319CE987F53CBBC5EE4D263EC492E4467DE7F5025B7CAEE77C"
+    }
+  ],
+  "provenance": {
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "head": "d5e72bde90af2a77fa74a7c4e497e79d9ca90d8a",
+    "tape_lines": 3265,
+    "title": "A1 2026-12-13，非研究输出。只读比对，未执行姿态、LP、回验、区间计算或 E0 加载。"
+  }
+}

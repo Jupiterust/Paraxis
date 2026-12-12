@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\C-Z法向化简单次替代LP\entry.py", line 197, in <module>
+    solve()
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\C-Z法向化简单次替代LP\entry.py", line 183, in solve
+    raise ValueError("original certificate rejected: " + "; ".join(verdict["issues"]))
+ValueError: original certificate rejected: conservative original solved bound or inequality exceeds the signed numerical tolerance

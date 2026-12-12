@@ -1,0 +1,60 @@
+{
+  "pass_A_identity": true,
+  "approved_groups_run_certified": 0,
+  "recommendation": 0,
+  "diagnostic_only": true,
+  "route_B_nominal": 11,
+  "B_approved_limit": 12,
+  "D_geom": 0,
+  "C_LP": 0,
+  "D_LP": 0,
+  "nonlinear": 0,
+  "CAD": 0,
+  "inner_unreserved_source_inference": 88,
+  "method": "11个已完成主回放 × 历史四列正负各1次；具体未逐次记录",
+  "path_chain": [
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2有界分级筛选\\r62_detailed.py",
+      "line": 96,
+      "source": "C797CE8F5AE32D8A57C3CDA466731D630C30CF91F5A9EA72B66CE9B8B9A1304A",
+      "reason": "每个已完成主几何进入历史状态构造",
+      "snippet": [
+        "        st=m.geo.state(design,g,sc)",
+        "        E=st[\"xyz\"][:,3]"
+      ]
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_stage_b_geometry.py",
+      "line": 76,
+      "source": "3BDA0D2732AA02A558E481E0C1C8B8B07852F90384729DFE1EAAD0A01FFAA15C",
+      "reason": "历史包装转交 static_state",
+      "snippet": [
+        "        return support.static_state(g,scenario)",
+        ""
+      ]
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_round4_support.py",
+      "line": 27,
+      "source": "8CCF41998D832D95FD40B62AC4F09418FA5B737A1204FB9F91862571A8A7762C",
+      "reason": "四列每列正负两次下部腿级 leg_geometry；不涵盖整个新足印或新接触事件",
+      "snippet": [
+        "    for i in range(4):",
+        "        now=q.copy(); prev=q.copy()",
+        "        now[:,i//2,i%2]+=stp",
+        "        prev[:,i//2,i%2]-=stp",
+        "        ps,an,_=s.m.leg_geometry(l.D,now)",
+        "        ms,nn,_=s.m.leg_geometry(l.D,prev)",
+        "        J[...,i]=(ps-ms)@R.T/(2*stp)",
+        "        dn=(an-nn)@R.T/(2*stp)",
+        "        X=(xyz[:,3]-xyz[:,0])/l.D.lengths[2]"
+      ]
+    }
+  ],
+  "prefix": 12523,
+  "suffix": 12523,
+  "remaining": 11477,
+  "old_cert": 1,
+  "promoted": 0,
+  "fix_required": "独立语义注册的解析闭环雅可比；监测腿级子调用并阻止历史差分路径；待原三方裁定已用显式槽及是否准许复跑。"
+}

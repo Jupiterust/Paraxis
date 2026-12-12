@@ -1,0 +1,440 @@
+{
+  "book": {
+    "bytes": 17341,
+    "sha256": "3BA0BD59855FB6FA89B84DA19E0E0AE0ADB0D87C172CBCF57056C18F8092C48C"
+  },
+  "packages": {
+    "A": {
+      "entries": 7,
+      "manifest": "CA2C4088B181CCAA9AB01F315F600762DD24596A9EB429F20C70B54A68BBC172",
+      "zip": {
+        "bytes": 36382,
+        "sha256": "A4D63202B03CE49F96A1B564183D8E12DD890165DDF9ABB90380C90A51EB7C0D"
+      },
+      "tape": 9,
+      "span_s": 3.8584868,
+      "ops": [
+        "package_A_started",
+        "authorization_binding",
+        "synthetic_no_case_data",
+        "synthetic_no_case_data",
+        "read_only_frozen_binding",
+        "backend_binding_finished",
+        "backend_binding_finished",
+        "read_only_frozen_binding",
+        "A_package_close"
+      ],
+      "zip_entries": 8
+    },
+    "B": {
+      "entries": 24,
+      "manifest": "F4D5ACF60B5025F6B548C54A41370970D93BCC38ECCEDC0D337653A1670805CD",
+      "zip": {
+        "bytes": 843347,
+        "sha256": "44CD5AD3919B02A3A31427CEDA722EE5F8153DD1CCC5B4F06ABDD193E17BC3EC"
+      },
+      "tape": 11,
+      "span_s": 3.344,
+      "ops": [
+        "binding",
+        "bound",
+        "reserve_segment",
+        "segment_saved",
+        "reserve_snapshot",
+        "snapshot_saved",
+        "reserve_review",
+        "review_component",
+        "review_component",
+        "review_component",
+        "review_end"
+      ],
+      "zip_entries": 47,
+      "inputs": 21,
+      "modules": 222,
+      "module_diffs": []
+    },
+    "C": {
+      "entries": 25,
+      "manifest": "C917C08C11858F0A780ADEB0F6930B14B39E2626D6C88CC43E4FEF9C49514DAB",
+      "zip": {
+        "bytes": 3967624,
+        "sha256": "C780B77C984BE9C681C5B143CB0C54EF279F192D8A6C075B2A3A2B5ADEA4E945"
+      },
+      "tape": 11,
+      "span_s": 4.734,
+      "ops": [
+        "binding",
+        "bound",
+        "reserve_segment",
+        "segment_saved",
+        "reserve_snapshot",
+        "snapshot_saved",
+        "reserve_review",
+        "review_component",
+        "review_component",
+        "review_component",
+        "review_end"
+      ],
+      "zip_entries": 126,
+      "inputs": 99,
+      "modules": 222,
+      "module_diffs": []
+    },
+    "D": {
+      "entries": 12,
+      "manifest": "1DE3BE217B99D330DACEC46242076721BEBD4D0302F0E6B004A53CBC818F542B",
+      "zip": {
+        "bytes": 11573204,
+        "sha256": "9C9837B236BC0B5DD7AD432061E93DC624FD747149093DD8E0999A2B00FE7209"
+      },
+      "tape": 7,
+      "span_s": 229.297,
+      "ops": [
+        "open",
+        "reserve_archive_audit",
+        "source_check",
+        "linked",
+        "linked",
+        "archive_audit_done",
+        "D_closed_for_review"
+      ],
+      "zip_entries": 437
+    }
+  },
+  "observations": {
+    "CZ": {
+      "11541": 2.918499556510213e-09,
+      "11552": -0.9999999799999858,
+      "14upper": 1.4210570498107703e-14,
+      "77upper": 1.4210570498107698e-14,
+      "4320lower": -0.023157925209521552,
+      "ports": [
+        {
+          "box_axis_diff_hi_Nm": 1.9257625546981775e-08,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 2.6645352591003757e-15,
+          "moment_residual_Nm": 9.492406860545088e-15,
+          "closure_force_N": 2.2648549702353193e-14,
+          "near1_hi_N": 1127.1322252358475
+        },
+        {
+          "box_axis_diff_hi_Nm": 4.965065712736472e-09,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 3.469446951953614e-18,
+          "moment_residual_Nm": 1.1102230246251565e-16,
+          "closure_force_N": 2.636779683484747e-16,
+          "near1_hi_N": 2.340619441157048
+        }
+      ],
+      "right": [
+        -0.0,
+        0.0
+      ],
+      "left": [
+        147.14999996541195,
+        147.15000003458806
+      ],
+      "peak": 79.99840000000114,
+      "max_balance": {
+        "CG": [
+          3.459158558662792e-08,
+          1.7751920499339107e-09
+        ],
+        "world": [
+          3.459158558662792e-08,
+          4.810392486634502e-09
+        ]
+      },
+      "axis": [
+        0.25844466947692535,
+        "L_M2"
+      ],
+      "crank": [
+        0.3912730733612156,
+        "L_N16_2"
+      ],
+      "max_interface": 2.2479883888296818e-08
+    },
+    "CP": {
+      "11541": -0.16329748006666453,
+      "11552": -0.5999999879999793,
+      "14upper": 9.156842441560967e-08,
+      "77upper": 5.494465567334834e-08,
+      "4320lower": -0.013894755125712905,
+      "ports": [
+        {
+          "box_axis_diff_hi_Nm": 5.3625903996872e-08,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 7.105427357601002e-15,
+          "moment_residual_Nm": 1.1879386363489175e-14,
+          "closure_force_N": 2.078337502098293e-13,
+          "near1_hi_N": 1122.2913609946972
+        },
+        {
+          "box_axis_diff_hi_Nm": 4.997493436526141e-09,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 9.540979117872439e-18,
+          "moment_residual_Nm": 1.1102230246251565e-16,
+          "closure_force_N": 1.3877787807814457e-16,
+          "near1_hi_N": 0.5893696928429293
+        }
+      ],
+      "right": [
+        0.3999999919999965,
+        0.3999999920000036
+      ],
+      "left": [
+        146.7499998041062,
+        146.7500002118938
+      ],
+      "peak": 79.99840366273756,
+      "max_balance": {
+        "CG": [
+          2.0389730873676633e-07,
+          9.626073992848058e-09
+        ],
+        "world": [
+          2.0389730873676633e-07,
+          3.136470197500579e-08
+        ]
+      },
+      "axis": [
+        0.3183651743267833,
+        "L_M2"
+      ],
+      "crank": [
+        0.3697971959086565,
+        "L_N16_2"
+      ],
+      "max_interface": 5.362590199571403e-08
+    },
+    "CH": {
+      "11541": -0.08164873857408246,
+      "11552": -0.7999999839999825,
+      "14upper": 4.578421931309008e-08,
+      "77upper": 2.7472334941959417e-08,
+      "4320lower": -0.018526340167617224,
+      "ports": [
+        {
+          "box_axis_diff_hi_Nm": 3.59631924285165e-08,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 3.552713678800501e-15,
+          "moment_residual_Nm": 4.3853809472693683e-14,
+          "closure_force_N": 1.2234657731369225e-13,
+          "near1_hi_N": 1124.7117931150703
+        },
+        {
+          "box_axis_diff_hi_Nm": 4.9812795749565675e-09,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 3.469446951953614e-18,
+          "moment_residual_Nm": 1.1102230246251565e-16,
+          "closure_force_N": 1.7763568394002505e-15,
+          "near1_hi_N": 1.4570412912138155
+        }
+      ],
+      "right": [
+        0.19999999599999824,
+        0.1999999960000018
+      ],
+      "left": [
+        146.94999988475908,
+        146.95000012324093
+      ],
+      "peak": 79.99840183136935,
+      "max_balance": {
+        "CG": [
+          1.1924445296261242e-07,
+          5.600597563518214e-09
+        ],
+        "world": [
+          1.1924445296261242e-07,
+          1.8087547910276637e-08
+        ]
+      },
+      "axis": [
+        0.2884049219018543,
+        "L_M2"
+      ],
+      "crank": [
+        0.38053513463493605,
+        "L_N16_2"
+      ],
+      "max_interface": 3.596319041889817e-08
+    },
+    "DZ": {
+      "11541": 9.815397598512948e-08,
+      "11552": -0.9999999799999929,
+      "14upper": -0.47429883696183994,
+      "77upper": -1.0063230242951096,
+      "4320lower": -0.023157925209519287,
+      "min_band_minus_exact_gain_N": 1.4136387421560532e-27,
+      "ports": [
+        {
+          "box_axis_diff_hi_Nm": 1.522709187171218e-07,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 7.105427357601002e-15,
+          "moment_residual_Nm": 7.716050021144838e-15,
+          "closure_force_N": 9.037215420448774e-14,
+          "near1_hi_N": 1127.1322315886293
+        },
+        {
+          "box_axis_diff_hi_Nm": 5.009567323466246e-09,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 6.938893903907228e-18,
+          "moment_residual_Nm": 1.1102230246251565e-16,
+          "closure_force_N": 2.636779683484747e-16,
+          "near1_hi_N": 2.340619441157048
+        }
+      ],
+      "right": [
+        -0.0,
+        0.0
+      ],
+      "left": [
+        147.1499994430123,
+        147.1500005569877
+      ],
+      "peak": 79.99249969920322,
+      "max_balance": {
+        "D_world": [
+          5.569912299127535e-07,
+          9.607999125663561e-08
+        ],
+        "world": [
+          5.569912299127535e-07,
+          9.607999125663561e-08
+        ]
+      },
+      "axis": [
+        0.2584445741967314,
+        "L_M2"
+      ],
+      "crank": [
+        0.39127300815262506,
+        "L_N16_2"
+      ],
+      "max_interface": 1.522709162052051e-07
+    },
+    "DP": {
+      "11541": -0.3889227301457356,
+      "11552": -4.497503715221206e-12,
+      "14upper": -0.13399245199235948,
+      "77upper": -0.2938664865377743,
+      "4320lower": 1.4210854715202003e-21,
+      "min_band_minus_exact_gain_N": 1.4136387421560532e-27,
+      "ports": [
+        {
+          "box_axis_diff_hi_Nm": 1.5112871322902444e-07,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 1.7763568394002505e-14,
+          "moment_residual_Nm": 4.7406523151494184e-14,
+          "closure_force_N": 9.170442183403793e-14,
+          "near1_hi_N": 1119.9775250591404
+        },
+        {
+          "box_axis_diff_hi_Nm": 5.0185395377832965e-09,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 2.3852447794681098e-18,
+          "moment_residual_Nm": 1.1102230246251565e-16,
+          "closure_force_N": 0.0,
+          "near1_hi_N": 0.2564067635982082
+        }
+      ],
+      "right": [
+        0.9999999799954812,
+        0.9999999799954955
+      ],
+      "left": [
+        146.14999946710378,
+        146.15000057290524
+      ],
+      "peak": 79.77174474618941,
+      "max_balance": {
+        "D_world": [
+          5.529042670015941e-07,
+          9.53749923263182e-08
+        ],
+        "world": [
+          5.529042670015941e-07,
+          9.53749923263182e-08
+        ]
+      },
+      "axis": [
+        0.3114198100485423,
+        "L_N16_2"
+      ],
+      "crank": [
+        0.3114198100485423,
+        "L_N16_2"
+      ],
+      "max_interface": 1.5112871072487344e-07
+    },
+    "DH": {
+      "11541": -0.19446131599587965,
+      "11552": -0.49999999000224515,
+      "14upper": -0.3041456444770997,
+      "77upper": -0.6500947554164419,
+      "4320lower": -0.011578962604759642,
+      "ports": [
+        {
+          "box_axis_diff_hi_Nm": 1.5169194810745484e-07,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 1.9539925233402755e-14,
+          "moment_residual_Nm": 9.936496070395151e-15,
+          "closure_force_N": 2.2648549702353193e-14,
+          "near1_hi_N": 1123.5548783233723
+        },
+        {
+          "box_axis_diff_hi_Nm": 5.007048754814033e-09,
+          "max_distance_to_box_mixed_units": 0.0,
+          "axis_delta_Nm": 5.204170427930421e-18,
+          "moment_residual_Nm": 2.220446049250313e-16,
+          "closure_force_N": 2.220446049250313e-16,
+          "near1_hi_N": 1.1038812242425708
+        }
+      ],
+      "right": [
+        0.4999999899977406,
+        0.49999998999774775
+      ],
+      "left": [
+        146.64999945505804,
+        146.65000056494648
+      ],
+      "peak": 79.88212222269632,
+      "max_balance": {
+        "D_world": [
+          5.549477500364227e-07,
+          9.57260912457923e-08
+        ],
+        "world": [
+          5.549477500364227e-07,
+          9.57260912457923e-08
+        ]
+      },
+      "axis": [
+        0.3236847656972506,
+        "L_M2"
+      ],
+      "crank": [
+        0.35134640910758813,
+        "L_N16_2"
+      ],
+      "max_interface": 1.51691945599421e-07
+    }
+  },
+  "C_Z_guard_comparison": {
+    "guard32": 2.9183135649101674e-09,
+    "guard64": 2.918500797851123e-09,
+    "actual": 2.918500797851123e-09,
+    "excess32": 2.918312323569258e-09,
+    "excess64": 2.918499556510213e-09
+  },
+  "D_Z_guard_comparison": {
+    "guard32": 9.815398160839521e-08,
+    "guard64": 9.815417179848041e-08,
+    "actual": 9.815398160839521e-08,
+    "excess32": 9.815397598512948e-08,
+    "excess64": 9.81541661752147e-08
+  }
+}
