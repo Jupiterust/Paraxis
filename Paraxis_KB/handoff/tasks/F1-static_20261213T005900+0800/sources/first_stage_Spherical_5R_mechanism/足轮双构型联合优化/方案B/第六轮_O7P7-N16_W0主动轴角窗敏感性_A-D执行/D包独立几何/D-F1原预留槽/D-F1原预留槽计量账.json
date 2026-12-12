@@ -1,0 +1,152 @@
+{
+  "authorization_sha256": "1E6D87CCEFBF20093271A4B0BC8043D488A6B34E4DE353C99E19D398BD84A356",
+  "shared_F0_verdict_sha256": "4FFE4426DF78E44C917AF9B31CC0ED4A259243DBE310CBAB69473547BB44EB12",
+  "F1_reserve": {
+    "event": "reserve",
+    "pack": "D",
+    "sub": "common",
+    "run": "df5c7a4650e24a96a24d1f325d900abb",
+    "at_ns": 127171422545700,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "id": "5427631ec9a3436e8182f0e38461583b",
+    "kind": "D_explicit",
+    "key": "D-F1",
+    "input_sha": "DE8732882925148CF0C390BD0237B8BC9B2E59310BC4FBBDFE912AA84D50F4AD",
+    "parent_id": "A/F1",
+    "stage": null,
+    "deadline_ns": 127290490148700,
+    "variant": "original_reserved_F1",
+    "authorization_sha256": "1E6D87CCEFBF20093271A4B0BC8043D488A6B34E4DE353C99E19D398BD84A356",
+    "target_key": "frozen original A/F1",
+    "shared_F0_verdict_sha256": "4FFE4426DF78E44C917AF9B31CC0ED4A259243DBE310CBAB69473547BB44EB12"
+  },
+  "F1_return": {
+    "event": "return",
+    "pack": "D",
+    "sub": "common",
+    "run": "df5c7a4650e24a96a24d1f325d900abb",
+    "at_ns": 127172635228200,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "id": "5427631ec9a3436e8182f0e38461583b",
+    "kind": "D_explicit",
+    "key": "D-F1",
+    "status": "success"
+  },
+  "slot_wall_s": 1.2126825,
+  "preceding_common_s": 38.0038591,
+  "common_after_geometry_s": 49.267344,
+  "common_cap_s": 900,
+  "slot_cap_s": 120,
+  "c_d_lp": 0,
+  "numerical_roots": 0,
+  "new_cad": 0,
+  "new_pose_keys": 0,
+  "new_budgets": 0,
+  "count_D_F1_original": 1,
+  "round_solve_total": 12523,
+  "remaining": 11477,
+  "raw_lock": {
+    "event": "D_raw_lock",
+    "pack": "D",
+    "sub": "common",
+    "run": "df5c7a4650e24a96a24d1f325d900abb",
+    "at_ns": 127172518236700,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "key": "D-F1",
+    "raw_file": "D-F1_独立原始几何.json",
+    "raw_sha256": "6E3A47004229FDD9A53F462660BF80E847B00F83B59FFDC160FC4475A062CB83",
+    "parent_id": "5427631ec9a3436e8182f0e38461583b"
+  },
+  "error_reserve": {
+    "event": "reserve",
+    "pack": "D",
+    "sub": "common",
+    "run": "df5c7a4650e24a96a24d1f325d900abb",
+    "at_ns": 127172565817200,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "id": "9cd4c87dca1f4f41a45b6e9349d1cd5c",
+    "kind": "closure_error",
+    "key": "D-F1",
+    "input_sha": "DE8732882925148CF0C390BD0237B8BC9B2E59310BC4FBBDFE912AA84D50F4AD",
+    "parent_id": "5427631ec9a3436e8182f0e38461583b",
+    "stage": "per-axis and tire supporting height upper envelopes",
+    "deadline_ns": 127290490148700
+  },
+  "error_return": {
+    "event": "return",
+    "pack": "D",
+    "sub": "common",
+    "run": "df5c7a4650e24a96a24d1f325d900abb",
+    "at_ns": 127172582899000,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "id": "9cd4c87dca1f4f41a45b6e9349d1cd5c",
+    "kind": "closure_error",
+    "key": "D-F1",
+    "status": "success"
+  },
+  "B_compare": {
+    "event": "D_f1_B_compared_after_raw",
+    "pack": "D",
+    "sub": "common",
+    "run": "df5c7a4650e24a96a24d1f325d900abb",
+    "at_ns": 127172599964500,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "key": "D-F1",
+    "parent_id": "5427631ec9a3436e8182f0e38461583b",
+    "raw_sha256": "6E3A47004229FDD9A53F462660BF80E847B00F83B59FFDC160FC4475A062CB83"
+  },
+  "final_pass": {
+    "event": "D-F1_pass",
+    "pack": "D",
+    "sub": "common",
+    "run": "df5c7a4650e24a96a24d1f325d900abb",
+    "at_ns": 127172619409000,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "key": "D-F1",
+    "evidence": "C76056C5326C082D4F455D1352F2319E0217EC1E55475AA52DAAC0BF1A8B5171",
+    "parent_id": "5427631ec9a3436e8182f0e38461583b"
+  },
+  "preflight": {
+    "event": "D_f1_inputs_pass",
+    "pack": "D",
+    "sub": "common",
+    "run": "7d45053ea89b488a8426c3dc781a7058",
+    "at_ns": 127166428378300,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "evidence": "DE8732882925148CF0C390BD0237B8BC9B2E59310BC4FBBDFE912AA84D50F4AD",
+    "source_count": 61,
+    "physical_key": "A/F1"
+  },
+  "raw_sha256": "6E3A47004229FDD9A53F462660BF80E847B00F83B59FFDC160FC4475A062CB83",
+  "verdicts": {
+    "49": {
+      "min_interval_deg": [
+        -1.479164113631743,
+        -1.4791072818017277
+      ],
+      "out_axes": [
+        "R_M1",
+        "R_M4"
+      ],
+      "indeterminate_axes": []
+    },
+    "50": {
+      "min_interval_deg": [
+        -0.479164113631743,
+        -0.47910728180172774
+      ],
+      "out_axes": [
+        "R_M1"
+      ],
+      "indeterminate_axes": []
+    },
+    "51": {
+      "min_interval_deg": [
+        0.5208358863682571,
+        0.5208927181982722
+      ],
+      "out_axes": [],
+      "indeterminate_axes": []
+    }
+  }
+}
