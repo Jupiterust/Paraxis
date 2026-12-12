@@ -1,0 +1,24 @@
+[
+  {
+    "combo": "D-DM4340V1.1-24V-40-PHS8A1",
+    "catalog_subtotal_per_foot_kg": 0.8959999999999999,
+    "known_change_vs_065_per_foot_kg": 0.24599999999999989,
+    "nominal_change_two_feet_before_unknowns_kg": 0.49199999999999977,
+    "actual_net_change": null,
+    "target_15kg_compensation": "2×(同组合新增件有证质量总和−0.650 kg)，在机身预算核对可移除部件",
+    "first_moment": "Σ m_i r_i(new)−Σ m_j r_j(removed)；两足各按实装姿态、同一机身原点",
+    "inertia": "Σ[R_i I_G R_i^T+m_i((r_i·r_i)I−r_i r_i^T)]，逐件按实际运动宿主；未知",
+    "incomplete": "目录标称小计，零件定制、连接、线缆、鞋座的实际质量未给"
+  },
+  {
+    "combo": "R-AK4536V3.0-24V-SSAG20x40-72-6202-PHS8A1",
+    "catalog_subtotal_per_foot_kg": 2.8916,
+    "known_change_vs_065_per_foot_kg": 2.2416,
+    "nominal_change_two_feet_before_unknowns_kg": 4.4832,
+    "actual_net_change": null,
+    "target_15kg_compensation": "2×(同组合新增件有证质量总和−0.650 kg)，在机身预算核对可移除部件",
+    "first_moment": "Σ m_i r_i(new)−Σ m_j r_j(removed)；两足各按实装姿态、同一机身原点",
+    "inertia": "Σ[R_i I_G R_i^T+m_i((r_i·r_i)I−r_i r_i^T)]，逐件按实际运动宿主；未知",
+    "incomplete": "目录标称小计，零件定制、连接、线缆、鞋座的实际质量未给"
+  }
+]

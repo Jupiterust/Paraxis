@@ -1,0 +1,82 @@
+[
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑X终点空间切向能力\\A_空间矩阵秩与平面回归.json",
+    "bytes": 419399,
+    "sha256": "0D17C35F3D8C85EF9B7AEF910AD9850402819EFD4E2117E2D1736C35E94BC62C",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑分阶段降足与调姿的净收益及多窗口代价_正式执行任务书_v1.0_待三方签批.md",
+    "uses": [
+      "X_End原空间速度矩阵"
+    ],
+    "after_sha256": "0D17C35F3D8C85EF9B7AEF910AD9850402819EFD4E2117E2D1736C35E94BC62C"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑X终点空间切向能力\\B_空间方向与效率证据.json",
+    "bytes": 45286,
+    "sha256": "BFB501624DC477563ECA61EEE9B630959C8B0BD25B4BFD0ECEE2B5FC8F189DE6",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑分阶段降足与调姿的净收益及多窗口代价_正式执行任务书_v1.0_待三方签批.md",
+    "uses": [
+      "X_End原段起始方向、足板并列点及其误差"
+    ],
+    "after_sha256": "BFB501624DC477563ECA61EEE9B630959C8B0BD25B4BFD0ECEE2B5FC8F189DE6"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑局部延拓与方向效率\\X_End_B几何.json",
+    "bytes": 35730,
+    "sha256": "3A621AA0CD35142FF86C02C910B5C7600F81B4EB78972BE4A1F94CD60426856A",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑局部延拓与方向效率\\交付_SHA256.json",
+    "uses": [
+      "首端世界坐标及三轮实际相位"
+    ],
+    "after_sha256": "3A621AA0CD35142FF86C02C910B5C7600F81B4EB78972BE4A1F94CD60426856A"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑X终点首个空间有限步\\B_唯一端点四项改善与滚动.json",
+    "bytes": 1934594,
+    "sha256": "195583F9CD1B3168EF1F339EECA12E892A6E03C7FA2D8BF85044FE72876E6A61",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑分阶段降足与调姿的净收益及多窗口代价_正式执行任务书_v1.0_待三方签批.md",
+    "uses": [
+      "Q1终端及唯一已验原运动段"
+    ],
+    "after_sha256": "195583F9CD1B3168EF1F339EECA12E892A6E03C7FA2D8BF85044FE72876E6A61"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑X终点首个空间有限步\\A_唯一目标与接触键.json",
+    "bytes": 251606,
+    "sha256": "FFAA5865966301C4011EE80BFA4DB1CCC1D369CD36241CD0E85D75AFB892794E",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑X终点首个空间有限步\\交付_SHA256.json",
+    "uses": [
+      "同一全精度固定物理输入"
+    ],
+    "after_sha256": "FFAA5865966301C4011EE80BFA4DB1CCC1D369CD36241CD0E85D75AFB892794E"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑空间协调降足与偏航窗口效率\\A_Q1同点核验.json",
+    "bytes": 94344,
+    "sha256": "EF3F8DDDBA46A3C6B072B05C04EFA42413EA0CA34A65A1A57C7276A9AF7A14D1",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑分阶段降足与调姿的净收益及多窗口代价_正式执行任务书_v1.0_待三方签批.md",
+    "uses": [
+      "Q1原终端切向及位置误差"
+    ],
+    "after_sha256": "EF3F8DDDBA46A3C6B072B05C04EFA42413EA0CA34A65A1A57C7276A9AF7A14D1"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑完整有界空间切向\\A_Q1速度和三域.json",
+    "bytes": 73277,
+    "sha256": "13E2DD9AED0EE752759B6D2770971DC31E6114AD74C6AAEFDF1009AA91F581C2",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑分阶段降足与调姿的净收益及多窗口代价_正式执行任务书_v1.0_待三方签批.md",
+    "uses": [
+      "Q1完整映射和协同归档误差"
+    ],
+    "after_sha256": "13E2DD9AED0EE752759B6D2770971DC31E6114AD74C6AAEFDF1009AA91F581C2"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑X终点空间切向能力\\B_逐窗有符号代价.csv",
+    "bytes": 46798,
+    "sha256": "109E856CEB65B199DC009EEEC3A6EB39C3294615B9D269181016A28FC21A96A5",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑X终点空间切向能力\\交付_SHA256.json",
+    "uses": [
+      "原参考旋转对数正侧窗口"
+    ],
+    "after_sha256": "109E856CEB65B199DC009EEEC3A6EB39C3294615B9D269181016A28FC21A96A5"
+  }
+]

@@ -1,0 +1,7 @@
+﻿name,unit,cap,stages_symbolic,signed_sum,abs_total,cancel,direct_nominal_signed,direct_nominal_abs,direct_cancel
+p,mm/mm,2.0,vi 分量,Σv_ij / A,Σ |v_ij| / A,Σ |v_ij| − |Σv_ij| ≥0（需净率时除 A）,-0.600000000051,0.600000000051,0
+z,mm/mm,2.0,vi 分量,Σv_ij / A,Σ |v_ij| / A,Σ |v_ij| − |Σv_ij| ≥0（需净率时除 A）,0.7649548311147419,0.7649548311147419,0
+gamma_prime,rad/mm,0.01,vi 分量,Σv_ij / A,Σ |v_ij| / A,Σ |v_ij| − |Σv_ij| ≥0（需净率时除 A）,0.0051628820027938525,0.0051628820027938525,0
+omega_X,rad/mm,0.002,vi 分量,Σv_ij / A,Σ |v_ij| / A,Σ |v_ij| − |Σv_ij| ≥0（需净率时除 A）,-0.000174139039488302,0.000174139039488302,0
+omega_Y,rad/mm,0.002,vi 分量,Σv_ij / A,Σ |v_ij| / A,Σ |v_ij| − |Σv_ij| ≥0（需净率时除 A）,-0.002,0.002,0
+omega_Z,rad/mm,0.05,vi 分量,Σv_ij / A,Σ |v_ij| / A,Σ |v_ij| − |Σv_ij| ≥0（需净率时除 A）,0.02470004951003159,0.02470004951003159,0

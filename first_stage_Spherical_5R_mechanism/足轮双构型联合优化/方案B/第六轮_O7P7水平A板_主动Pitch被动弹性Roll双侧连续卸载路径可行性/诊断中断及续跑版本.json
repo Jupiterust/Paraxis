@@ -1,0 +1,10 @@
+{
+  "retained_started": 10,
+  "retained_successful_infeasible_tests": 9,
+  "prior_D_result_without_primal_artifact": 10,
+  "rerun_policy": "仅补回第10次诊断的原始向量，九个B不可行状态原样复用",
+  "first_source_sha256": "29f9545a09d49f14c7837e225604c3d6b9e840fc076003efb6850979a575738c",
+  "revised_source_sha256": "e3f3a316c2e659e28eb231062e3751769ca77a2ee2bfdaa5b8dbecab9719e92c",
+  "fix": "用已导入模块的 m.dmax 计算对偶残差并在续跑时复用历史状态",
+  "timestamp": "2026-12-02T13:23:40.591+08:00"
+}

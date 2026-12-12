@@ -1,0 +1,28 @@
+part	L_bridge_archive
++	cyl	0	0	0	0	0	1	2	16.000000000000018
+part	L_N1_case_archive
++	cyl	0	0	0	0	0	1	10	16.0
+part	L_N1_near_archive
++	cyl	0	0	0	0	0	1	8	6.0
+part	L_N1_far_archive
++	cyl	0	0	0	0	0	1	8	6.0
+part	L_N2_case_archive
++	cyl	0	0	0	0	0	1	10	16.0
+part	L_N2_near_archive
++	cyl	0	0	0	0	0	1	8	6.0
+part	L_N2_far_archive
++	cyl	0	0	0	0	0	1	8	6.0
+part	R_bridge_archive
++	cyl	0	0	0	0	0	1	2	16.000000000000018
+part	R_N1_case_archive
++	cyl	0	0	0	0	0	1	10	16.0
+part	R_N1_near_archive
++	cyl	0	0	0	0	0	1	8	6.0
+part	R_N1_far_archive
++	cyl	0	0	0	0	0	1	8	6.0
+part	R_N2_case_archive
++	cyl	0	0	0	0	0	1	10	16.0
+part	R_N2_near_archive
++	cyl	0	0	0	0	0	1	8	6.0
+part	R_N2_far_archive
++	cyl	0	0	0	0	0	1	8	6.0

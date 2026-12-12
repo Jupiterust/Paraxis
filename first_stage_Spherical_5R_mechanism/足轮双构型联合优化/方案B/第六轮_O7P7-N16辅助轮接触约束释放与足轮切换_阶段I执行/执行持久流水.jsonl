@@ -1,0 +1,3 @@
+{"t_ns": 99220594155200, "utc": "2026-12-10T11:56:33.640089+00:00", "pkg": "A", "event": "package_start", "cap_s": 2700, "origin_ns": 99220594029100, "kernel": 0, "poses": 0, "physical": 0}
+{"t_ns": 99247060030800, "utc": "2026-12-10T11:57:00.111345+00:00", "pkg": "A", "event": "preflight_error_and_gate_closed", "attempted": "first nonphysical reserve", "detail": "TypeError: emit() got multiple values for argument kind. First reservation was not committed. No taskbook or project source had been read by execution. No module B/C or physical work opened.", "math": 0, "kernel": 0, "poses": 0}
+{"t_ns": 99247128059700, "utc": "2026-12-10T11:57:00.179271+00:00", "pkg": "A", "event": "package_end", "elapsed_s": 26.5339169}

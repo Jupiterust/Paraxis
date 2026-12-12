@@ -1,0 +1,41 @@
+{
+  "gate": "第一关 v1.0",
+  "status": "交付齐备，提交三方审核，下一关未启动",
+  "verification": "普通 CSV、JSON、SHA256 和直接代数，未调用求解器",
+  "signed_task_bytes": 8355,
+  "signed_task_sha256": "28075845ce8acaafba3449201701142ed4a90d376b40aa828c6d7d90bfe09856",
+  "pinned_input_files_unchanged": 283,
+  "manufacturer_manual": {
+    "path": "E:/Paraxis/LUMOS_关节模组产品手册20261022_1.pdf",
+    "sha256": "b3d2225694cb88d239fab9f1b587a8dc8f1b7d8c2500a161850c72955cfa158e",
+    "pages_used": [
+      3,
+      11
+    ]
+  },
+  "nodes": 130,
+  "physical_witness_rows": 260,
+  "critical_063_CI_rows": 4,
+  "adjacent_rates_per_archived_s": 256,
+  "physical_roll_deg_per_s_range": [
+    -11.156848520346005,
+    11.156848520346003
+  ],
+  "pitch_deg_per_s_range": [
+    -2.871187107677308,
+    4.555969364321427
+  ],
+  "pitch_positive_max_frame": "C-L-balanced-2/L/008",
+  "pitch_positive_max_side": "R",
+  "pitch_positive_max_Nm": 0.5957041937503087,
+  "same_node_two_pitch_sum_abs_max_Nm": 15.878139923653693,
+  "recommendations_for_later_CAD_review": 1,
+  "candidate": "LUMOS LM-P-6013-30 直装 Pitch + 共用被动 Roll",
+  "power_scope": "项目负责人指定 6S 转稳定 24 V 端电压，电源升压技术细节另议",
+  "continuous_holding_capacity_at_stable_24V": "待测",
+  "new_solves": 0,
+  "cumulative_solves": 11931,
+  "total_cap": 24000,
+  "archived_continuous_certificate": "1 项，左母000→001前半段",
+  "robot_promotions": 0
+}

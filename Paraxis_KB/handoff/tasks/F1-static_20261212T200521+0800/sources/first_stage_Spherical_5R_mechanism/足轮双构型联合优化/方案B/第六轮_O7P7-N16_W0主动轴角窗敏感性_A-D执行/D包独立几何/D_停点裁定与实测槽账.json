@@ -1,0 +1,148 @@
+{
+  "status": "D-F0 technical stop; one authorized slot consumed; D-F1 never opened",
+  "slot_reservation": {
+    "event": "reserve",
+    "pack": "D",
+    "sub": "common",
+    "run": "60e1903dbbdf4b87b895fd78b4a96887",
+    "at_ns": 124929167012100,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "id": "7198dff5ae804469ab73afbcbb0b0a70",
+    "kind": "D_explicit",
+    "key": "D-F0",
+    "input_sha": "CE1A2C4FBA6C6039B9B76956F079C75063D8A7CB72F73026AA37B16FED5F133A",
+    "parent_id": "A/F0",
+    "stage": null,
+    "deadline_ns": 125048254387700
+  },
+  "slot_return": {
+    "event": "return",
+    "pack": "D",
+    "sub": "common",
+    "run": "60e1903dbbdf4b87b895fd78b4a96887",
+    "at_ns": 124930252278600,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "id": "7198dff5ae804469ab73afbcbb0b0a70",
+    "kind": "D_explicit",
+    "key": "D-F0",
+    "status": "TypeError: list indices must be integers or slices, not tuple"
+  },
+  "subcalls": [
+    {
+      "kind": "circle_frame",
+      "stage": "1/neutral",
+      "status": "success",
+      "duration_s": 0.016918
+    },
+    {
+      "kind": "circle_frame",
+      "stage": "1/selected",
+      "status": "success",
+      "duration_s": 0.0170202
+    },
+    {
+      "kind": "circle_frame",
+      "stage": "2/neutral",
+      "status": "success",
+      "duration_s": 0.0161233
+    },
+    {
+      "kind": "circle_frame",
+      "stage": "2/selected",
+      "status": "success",
+      "duration_s": 0.0162947
+    },
+    {
+      "kind": "circle_frame",
+      "stage": "3/neutral",
+      "status": "success",
+      "duration_s": 0.0166242
+    },
+    {
+      "kind": "circle_frame",
+      "stage": "3/selected",
+      "status": "success",
+      "duration_s": 0.0154376
+    },
+    {
+      "kind": "circle_frame",
+      "stage": "4/neutral",
+      "status": "success",
+      "duration_s": 0.016397
+    },
+    {
+      "kind": "circle_frame",
+      "stage": "4/selected",
+      "status": "success",
+      "duration_s": 0.0164018
+    },
+    {
+      "kind": "spherical_closure",
+      "stage": "all eight fixed axes",
+      "status": "success",
+      "duration_s": 0.0168957
+    },
+    {
+      "kind": "wheel_material_geometry",
+      "stage": "four loaded-neither and two sole boundaries",
+      "status": "success",
+      "duration_s": 0.0171191
+    },
+    {
+      "kind": "lower_proxy",
+      "stage": "exact segment projection",
+      "status": "success",
+      "duration_s": 0.0162968
+    },
+    {
+      "kind": "crank_closure",
+      "stage": "L",
+      "status": "success",
+      "duration_s": 0.0164205
+    },
+    {
+      "kind": "crank_closure",
+      "stage": "R",
+      "status": "success",
+      "duration_s": 0.016182
+    },
+    {
+      "kind": "frozen_component_proxy",
+      "stage": "L",
+      "status": "success",
+      "duration_s": 0.0522624
+    },
+    {
+      "kind": "frozen_component_proxy",
+      "stage": "R",
+      "status": "success",
+      "duration_s": 0.0536471
+    },
+    {
+      "kind": "closure_error",
+      "stage": "per-axis and tire supporting height upper envelopes",
+      "status": "TypeError: list indices must be integers or slices, not tuple",
+      "duration_s": 0.016159
+    }
+  ],
+  "preflight_source_hash": "CE1A2C4FBA6C6039B9B76956F079C75063D8A7CB72F73026AA37B16FED5F133A",
+  "preflight_source_count": 61,
+  "stopped_empty_pids": [
+    11076,
+    28912
+  ],
+  "physical_raw_files": 0,
+  "physical_comparison_files": 0,
+  "initial_D_common_s": 0.4279841,
+  "D_common_s_before_report": 17.4960035,
+  "authorized_slot_s": 120,
+  "authorized_common_s": 900,
+  "original_B_signed_hash": "F186C54B46667C319CE987F53CBBC5EE4D263EC492E4467DE7F5025B7CAEE77C",
+  "stop_stderr": "235b1d035407404e9b0080fc92188a76.stdout.stderr.txt",
+  "stop_stderr_sha": "433355B1A3026990B4C390FA1EA8DE4311C5F5E24282FF0F4C64C16FEA2789CB",
+  "new_solve": 0,
+  "new_C_D_LP": 0,
+  "cumulative_solve": 12523,
+  "remain": 11477,
+  "independent_results": 0
+}

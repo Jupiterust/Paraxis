@@ -1,0 +1,16 @@
+{
+  "recommendation": "G08",
+  "sampled": {
+    "G08": 48,
+    "G13": 48
+  },
+  "conditional_I_proxy_interference": {
+    "G08": 0,
+    "G13": 0
+  },
+  "I_clearance_lower_by_seed_mm": {
+    "G08": 8.546143548237024,
+    "G13": 16.094249756382606
+  },
+  "rotor_tables_have_no_new_pose_or_root": true
+}

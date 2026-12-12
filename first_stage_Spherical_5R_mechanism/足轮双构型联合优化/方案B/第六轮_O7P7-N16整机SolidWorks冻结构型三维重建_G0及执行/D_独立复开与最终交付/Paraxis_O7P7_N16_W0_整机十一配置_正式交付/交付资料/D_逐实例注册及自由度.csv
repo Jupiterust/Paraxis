@@ -1,0 +1,114 @@
+﻿实例,物理侧,零件引用,类别,宿主或传力链,零位注册依据,机构自由度,CAD配合
+Body.hip_reference,Body,Parts\Body_hip_reference.SLDPRT,数学代理,世界／机身,归档机身刚体位姿、左右髋球心,整车浮动基座按配置定姿,定姿固定；仅所属定姿子装配启用
+L.L1,L,Parts\CP_FLB_Phi_BR_B_Flat_L1_output_flange.SLDPRT,正式设计零件,L侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+L.M3,L,Parts\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT,占用包络,机身髋安装座,历史同手安装变换、法兰面及有向驱动轴；历史电机参考外形,定子固定；驱动轴有符号主动转动,定姿固定；仅所属定姿子装配启用
+L.M2,L,Parts\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT,占用包络,机身髋安装座,历史同手安装变换、法兰面及有向驱动轴；历史电机参考外形,定子固定；驱动轴有符号主动转动,定姿固定；仅所属定姿子装配启用
+L.L2,L,Parts\CP_FLB_Phi_BR_L2_output2_direct.SLDPRT,正式设计零件,L侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+L.L4,L,Parts\CP_FLB_Phi_BR_B_Flat_L4_output_flange.SLDPRT,正式设计零件,L侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+L.M1,L,Parts\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT,占用包络,机身髋安装座,历史同手安装变换、法兰面及有向驱动轴；历史电机参考外形,定子固定；驱动轴有符号主动转动,定姿固定；仅所属定姿子装配启用
+L.M4,L,Parts\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT,占用包络,机身髋安装座,历史同手安装变换、法兰面及有向驱动轴；历史电机参考外形,定子固定；驱动轴有符号主动转动,定姿固定；仅所属定姿子装配启用
+L.L3,L,Parts\CP_FLB_Phi_BR_L3_output3_direct.SLDPRT,正式设计零件,L侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+L.G2_L2,L,Parts\CP_FL_G2_L2.SLDPRT,正式设计零件,L侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+L.G2_L1,L,Parts\CP_FL_G2_L1.SLDPRT,正式设计零件,L侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+L.G2_L4,L,Parts\CP_FL_G2_L4.SLDPRT,正式设计零件,L侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+L.G2_L3,L,Parts\CP_FL_G2_L3.SLDPRT,正式设计零件,L侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+L.footplate,L,Parts\AA2_sole_frozen.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+L.sole_pedestal,L,Parts\AA2_sole_pedestal.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+L.carrier,L,Parts\AA2_carrier.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+L.CPE_seat,L,Parts\AA2_upstream_seat.SLDPRT,简化功能实体,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+L.Roll_axis,L,Parts\AA2_roll_pin.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+L.Pitch_axis,L,Parts\AA2_pitch_pin.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+L.Roll_bearing_positive,L,Parts\AA2_roll_eye.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+L.Pitch_bearing_positive,L,Parts\AA2_pitch_eye.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+L.wheel,L,Parts\AA2_main_tire.SLDPRT,简化功能实体,同侧CPE轮架,本侧轮心、轮轴、轮宽及载入相位,轴线固定；轮子允许自转。无特征绝对相位以数学档为准,定姿固定；仅所属定姿子装配启用
+L.aux_wheel,L,Parts\AA2_aux_rotor.SLDPRT,简化功能实体,同侧CPE轮架,本侧轮心、轮轴、轮宽及载入相位,轴线固定；轮子允许自转。无特征绝对相位以数学档为准,定姿固定；仅所属定姿子装配启用
+L.aux_axle,L,Parts\AA2_aux_pin.SLDPRT,简化功能实体,同侧CPE轮架,本侧轮心、轮轴、轮宽及载入相位,轴线固定；轮子允许自转。无特征绝对相位以数学档为准,定姿固定；仅所属定姿子装配启用
+L.C,L,Parts\AA2_joint_C.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+L.CPE,L,Parts\AA2_CPE.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+L.DP,L,Parts\AA2_DP.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+L.OC,L,Parts\AA2_OC.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+L.OD,L,Parts\AA2_OD.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+L.clamp1,L,Parts\L_clamp1.SLDPRT,简化功能实体,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+L.clamp2,L,Parts\L_clamp2.SLDPRT,简化功能实体,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+L.bridge,L,Parts\L_bridge_archive.SLDPRT,数学代理,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+L.bridge_cross,L,Parts\L_bridge_cross.SLDPRT,占用包络,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+L.N1_case,L,Parts\L_N1_case_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+L.N1_shaft,L,Parts\L_N1_shaft.SLDPRT,简化功能实体,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+L.N1_crank,L,Parts\L_N1_crank.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+L.N1_rod,L,Parts\L_N1_rod.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+L.N1_Ueye,L,Parts\L_N1_Ueye.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+L.N1_Upin,L,Parts\L_N1_Upin.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+L.N1_Veye,L,Parts\L_N1_Veye.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+L.N1_Vpin,L,Parts\L_N1_Vpin.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+L.N2_case,L,Parts\L_N2_case_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+L.N2_shaft,L,Parts\L_N2_shaft.SLDPRT,简化功能实体,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+L.N2_crank,L,Parts\L_N2_crank.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+L.N2_rod,L,Parts\L_N2_rod.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+L.N2_Ueye,L,Parts\L_N2_Ueye.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+L.N2_Upin,L,Parts\L_N2_Upin.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+L.N2_Veye,L,Parts\L_N2_Veye.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+L.N2_Vpin,L,Parts\L_N2_Vpin.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+R.L1,R,Parts\CP_FLB_Phi_BR_B_Flat_L1_output_flange.SLDPRT,正式设计零件,R侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+R.M3,R,Parts\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT,占用包络,机身髋安装座,历史同手安装变换、法兰面及有向驱动轴；历史电机参考外形,定子固定；驱动轴有符号主动转动,定姿固定；仅所属定姿子装配启用
+R.M2,R,Parts\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT,占用包络,机身髋安装座,历史同手安装变换、法兰面及有向驱动轴；历史电机参考外形,定子固定；驱动轴有符号主动转动,定姿固定；仅所属定姿子装配启用
+R.L2,R,Parts\CP_FLB_Phi_BR_L2_output2_direct.SLDPRT,正式设计零件,R侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+R.L4,R,Parts\CP_FLB_Phi_BR_B_Flat_L4_output_flange.SLDPRT,正式设计零件,R侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+R.M1,R,Parts\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT,占用包络,机身髋安装座,历史同手安装变换、法兰面及有向驱动轴；历史电机参考外形,定子固定；驱动轴有符号主动转动,定姿固定；仅所属定姿子装配启用
+R.M4,R,Parts\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT,占用包络,机身髋安装座,历史同手安装变换、法兰面及有向驱动轴；历史电机参考外形,定子固定；驱动轴有符号主动转动,定姿固定；仅所属定姿子装配启用
+R.L3,R,Parts\CP_FLB_Phi_BR_L3_output3_direct.SLDPRT,正式设计零件,R侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+R.G2_L2,R,Parts\CP_FL_G2_L2.SLDPRT,正式设计零件,R侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+R.G2_L1,R,Parts\CP_FL_G2_L1.SLDPRT,正式设计零件,R侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+R.G2_L4,R,Parts\CP_FL_G2_L4.SLDPRT,正式设计零件,R侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+R.G2_L3,R,Parts\CP_FL_G2_L3.SLDPRT,正式设计零件,R侧球面5R,同侧球心、J2/J3/J4有向轴与原装配支,主动或闭链从动转动，取对应源键,定姿固定；仅所属定姿子装配启用
+R.footplate,R,Parts\AA2_sole_frozen.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+R.sole_pedestal,R,Parts\AA2_sole_pedestal.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+R.carrier,R,Parts\AA2_carrier.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+R.CPE_seat,R,Parts\AA2_upstream_seat.SLDPRT,简化功能实体,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+R.Roll_axis,R,Parts\AA2_roll_pin.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+R.Pitch_axis,R,Parts\AA2_pitch_pin.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+R.Roll_bearing_positive,R,Parts\AA2_roll_eye.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+R.Pitch_bearing_positive,R,Parts\AA2_pitch_eye.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+R.wheel,R,Parts\AA2_main_tire.SLDPRT,简化功能实体,同侧CPE轮架,本侧轮心、轮轴、轮宽及载入相位,轴线固定；轮子允许自转。无特征绝对相位以数学档为准,定姿固定；仅所属定姿子装配启用
+R.aux_wheel,R,Parts\AA2_aux_rotor.SLDPRT,简化功能实体,同侧CPE轮架,本侧轮心、轮轴、轮宽及载入相位,轴线固定；轮子允许自转。无特征绝对相位以数学档为准,定姿固定；仅所属定姿子装配启用
+R.aux_axle,R,Parts\AA2_aux_pin.SLDPRT,简化功能实体,同侧CPE轮架,本侧轮心、轮轴、轮宽及载入相位,轴线固定；轮子允许自转。无特征绝对相位以数学档为准,定姿固定；仅所属定姿子装配启用
+R.C,R,Parts\AA2_joint_C.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+R.CPE,R,Parts\AA2_CPE.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+R.DP,R,Parts\AA2_DP.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+R.OC,R,Parts\AA2_OC.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+R.OD,R,Parts\AA2_OD.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+R.clamp1,R,Parts\R_clamp1.SLDPRT,简化功能实体,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+R.clamp2,R,Parts\R_clamp2.SLDPRT,简化功能实体,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+R.bridge,R,Parts\R_bridge_archive.SLDPRT,数学代理,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+R.bridge_cross,R,Parts\R_bridge_cross.SLDPRT,占用包络,同侧CPE单杆,局部站位、E0夹持面及轴向基准,固定连接；桥与夹持形状为研究表示,定姿固定；仅所属定姿子装配启用
+R.N1_case,R,Parts\R_N1_case_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+R.N1_shaft,R,Parts\R_N1_shaft.SLDPRT,简化功能实体,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+R.N1_crank,R,Parts\R_N1_crank.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+R.N1_rod,R,Parts\R_N1_rod.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+R.N1_Ueye,R,Parts\R_N1_Ueye.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+R.N1_Upin,R,Parts\R_N1_Upin.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+R.N1_Veye,R,Parts\R_N1_Veye.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+R.N1_Vpin,R,Parts\R_N1_Vpin.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+R.N2_case,R,Parts\R_N2_case_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+R.N2_shaft,R,Parts\R_N2_shaft.SLDPRT,简化功能实体,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+R.N2_crank,R,Parts\R_N2_crank.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+R.N2_rod,R,Parts\R_N2_rod.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+R.N2_Ueye,R,Parts\R_N2_Ueye.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+R.N2_Upin,R,Parts\R_N2_Upin.SLDPRT,简化功能实体,同侧对应主动曲柄,输出中心至曲柄眼向量、曲柄半径及有向零位,曲柄转动；杆端球铰,定姿固定；仅所属定姿子装配启用
+R.N2_Veye,R,Parts\R_N2_Veye.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+R.N2_Vpin,R,Parts\R_N2_Vpin.SLDPRT,简化功能实体,两球铰眼心／足板挂点,同侧同杆U、V及销向；315.706431 mm眼距,定长杆、两端球铰；对称外廓绕杆自由，耳板待实体,定姿固定；仅所属定姿子装配启用
+L.N1_near,L,Parts\L_N1_near_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+L.N1_far,L,Parts\L_N1_far_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+L.N2_near,L,Parts\L_N2_near_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+L.N2_far,L,Parts\L_N2_far_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+L.hub,L,Parts\AA2_hub.SLDPRT,简化功能实体,同侧CPE轮架,本侧轮心、轮轴、轮宽及载入相位,轴线固定；轮子允许自转。无特征绝对相位以数学档为准,定姿固定；仅所属定姿子装配启用
+L.yaw_key,L,Parts\AA2_yaw_key.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+L.P,L,Parts\AA2_joint_P.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+R.N1_near,R,Parts\R_N1_near_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+R.N1_far,R,Parts\R_N1_far_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+R.N2_near,R,Parts\R_N2_near_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+R.N2_far,R,Parts\R_N2_far_archive.SLDPRT,占用包络,同侧CPE高位驱动,O1/O2、有向输出轴、12/30 mm参考支承站位,两驱动独立；无特征旋转件绝对相位可自由,定姿固定；仅所属定姿子装配启用
+R.hub,R,Parts\AA2_hub.SLDPRT,简化功能实体,同侧CPE轮架,本侧轮心、轮轴、轮宽及载入相位,轴线固定；轮子允许自转。无特征绝对相位以数学档为准,定姿固定；仅所属定姿子装配启用
+R.yaw_key,R,Parts\AA2_yaw_key.SLDPRT,简化功能实体,同侧CPE—Pitch—I—Roll—S,E、两有向正交轴、+14 mm偏置、板姿和基准点,Pitch/Roll两自由度；踝部相对Yaw锁定,定姿固定；仅所属定姿子装配启用
+R.P,R,Parts\AA2_joint_P.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+L.CPE_other,L,Parts\AA2_CPE_other.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用
+R.CPE_other,R,Parts\AA2_CPE_other.SLDPRT,简化功能实体,同侧O7P7下部闭链,O/C/D/P/E与轮轴方向；CPE_other为轮架第二杆,闭链决定构件位姿,定姿固定；仅所属定姿子装配启用

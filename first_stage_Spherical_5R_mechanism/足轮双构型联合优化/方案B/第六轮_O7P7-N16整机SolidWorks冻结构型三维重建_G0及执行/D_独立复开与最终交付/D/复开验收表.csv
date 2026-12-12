@@ -1,0 +1,12 @@
+﻿config,source_key,native_pose_read,instances,deliberately_suppressed,reopen_error,reopen_warning,save_error,save_warning,resolve_native,rebuild_native,before_save_after_explicit_full_rebuild,immediate_reopen_NeedsRebuild2,additional_cold_reopen_after_explicit_rebuild,additional_diagnostic_status,acceptance,feature_diagnostics,geometry_checks,geometry_pass,axis_count,queried_pairs,resolved_part_files,source_contact_label
+E0,I/A_C_000,E0,113,10,0,32,0,0,0,True,0,1,0,独立复开后已显式重建,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,E0，双足承载
+I_L_064,I/B_L_064_接续,I_L_064,113,10,0,32,0,0,0,True,0,1,,未进行该补充复测,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,L足承载，对侧零隙零载
+I_R_064,I/B_R_064_接续,I_R_064,113,10,0,32,0,0,0,True,0,1,,未进行该补充复测,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,R足承载，对侧零隙零载
+I_L_080,I/C_L_080,I_L_080,113,10,0,32,0,0,0,True,0,1,0,独立复开后已显式重建,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,L足承载，对侧全板离地5mm
+I_R_080,I/C_R_080,I_R_080,113,10,0,32,0,0,0,True,0,1,,未进行该补充复测,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,R足承载，对侧全板离地5mm
+II_L_064,II/C_L_064_反向_phix,II_L_064,113,10,0,32,0,0,0,True,0,1,,未进行该补充复测,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,L足承载，对侧零隙零载
+II_L_080,II/C_L_080_初筛_x,II_L_080,113,10,0,32,0,0,0,True,0,1,,未进行该补充复测,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,L足承载，对侧全板离地5mm
+II_R_064,II/C_R_064_反向_phix,II_R_064,113,10,0,32,0,0,0,True,0,1,,未进行该补充复测,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,R足承载，对侧零隙零载
+II_R_080,II/C_R_080_初筛_x,II_R_080,113,10,0,32,0,0,0,True,0,1,,未进行该补充复测,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,R足承载，对侧全板离地5mm
+Wheel_450,III/A_450端点原键重建,Wheel_450,113,10,0,32,0,0,0,True,0,1,0,独立复开后已显式重建,离散几何与错误码通过；独立打开自动标记待重建,0,217,217,12,8,78,双足离地，四轮正载
+Q1_K012,Q1/X_End_等收差净恢复_K012_lambda0.1,Q1_K012,113,10,0,32,0,0,0,True,0,1,0,独立复开后已显式重建,离散几何与错误码通过；独立打开自动标记待重建,0,218,218,12,8,78,WM-L、WM-R、WA-R三轮正载，两足与WA-L零载

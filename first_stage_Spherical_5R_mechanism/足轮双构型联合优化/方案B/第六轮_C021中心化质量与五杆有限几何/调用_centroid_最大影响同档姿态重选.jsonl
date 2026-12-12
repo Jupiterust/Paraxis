@@ -1,0 +1,11 @@
+{"call": 1, "package": "centroid", "variant": "C021", "method": "SLSQP_vertical_predictor_full_pressure_support", "status": 9, "iterations": 32, "key": "C021/body_x_pos/R/reselect", "timestamp": "2026-12-01T13:46:52+08:00"}
+{"call": 2, "package": "centroid", "variant": "C021", "method": "highs-ipm", "status": 0, "iterations": 30, "key": "C021/body_x_pos/remaining/R", "timestamp": "2026-12-01T13:46:52+08:00"}
+{"call": 3, "package": "centroid", "variant": "C021", "method": "SLSQP_vertical_predictor_full_pressure_support", "status": 9, "iterations": 32, "key": "C021/body_x_pos/L/reselect", "timestamp": "2026-12-01T13:46:59+08:00"}
+{"call": 4, "package": "centroid", "variant": "组合1", "method": "SLSQP_vertical_predictor_full_pressure_support", "status": 0, "iterations": 12, "key": "组合1/body_x_pos/R/reselect", "timestamp": "2026-12-01T13:47:06+08:00"}
+{"call": 5, "package": "centroid", "variant": "组合1", "method": "highs-ipm", "status": 0, "iterations": 42, "key": "组合1/body_x_pos/remaining/R", "timestamp": "2026-12-01T13:47:06+08:00"}
+{"call": 6, "package": "centroid", "variant": "组合1", "method": "SLSQP_vertical_predictor_full_pressure_support", "status": 9, "iterations": 32, "key": "组合1/body_x_pos/L/reselect", "timestamp": "2026-12-01T13:47:12+08:00"}
+{"call": 7, "package": "centroid", "variant": "组合1", "method": "highs-ipm", "status": 0, "iterations": 44, "key": "组合1/body_x_pos/remaining/L", "timestamp": "2026-12-01T13:47:14+08:00"}
+{"call": 8, "package": "centroid", "variant": "OC-", "method": "SLSQP_vertical_predictor_full_pressure_support", "status": 9, "iterations": 32, "key": "OC-/body_x_pos/R/reselect", "timestamp": "2026-12-01T13:47:23+08:00"}
+{"call": 9, "package": "centroid", "variant": "OC-", "method": "highs-ipm", "status": 0, "iterations": 36, "key": "OC-/body_x_pos/remaining/R", "timestamp": "2026-12-01T13:47:24+08:00"}
+{"call": 10, "package": "centroid", "variant": "OC-", "method": "SLSQP_vertical_predictor_full_pressure_support", "status": 9, "iterations": 32, "key": "OC-/body_x_pos/L/reselect", "timestamp": "2026-12-01T13:47:31+08:00"}
+{"call": 11, "package": "centroid", "variant": "OC-", "method": "highs-ipm", "status": 0, "iterations": 37, "key": "OC-/body_x_pos/remaining/L", "timestamp": "2026-12-01T13:47:32+08:00"}

@@ -1,0 +1,83 @@
+{
+  "threshold": [
+    0.57,
+    0.57,
+    null,
+    null
+  ],
+  "status": "最小值取到，数值外包",
+  "kappa_bounds": [
+    1.3470415779052136,
+    1.3470429738668008
+  ],
+  "feasible_upper_parameter": [
+    0.75,
+    0.03125
+  ],
+  "witness_tile": "whole",
+  "pieces": [
+    {
+      "kind": "outer",
+      "tile": "whole",
+      "dimension": "area",
+      "vertices": [
+        [
+          0.75,
+          0.0
+        ],
+        [
+          0.75,
+          0.03125
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.03125
+        ]
+      ],
+      "bound": 1.3470415779052138,
+      "minimizers": [
+        [
+          0.75,
+          0.03125
+        ]
+      ],
+      "minimizer_is_entire_segment": false
+    },
+    {
+      "kind": "inner",
+      "tile": "whole",
+      "dimension": "area",
+      "vertices": [
+        [
+          0.75,
+          0.0
+        ],
+        [
+          0.75,
+          0.03125
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.03125
+        ]
+      ],
+      "bound": 1.3470429738668006,
+      "minimizers": [
+        [
+          0.75,
+          0.03125
+        ]
+      ],
+      "minimizer_is_entire_segment": false
+    }
+  ],
+  "reason": "内域见证证明非空；紧致性保证真实最小值取到。两条界分别来自可能外域和确定内域。"
+}

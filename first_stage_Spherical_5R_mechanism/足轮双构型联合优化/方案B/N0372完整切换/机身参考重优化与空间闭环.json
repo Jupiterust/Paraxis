@@ -1,0 +1,174 @@
+{
+  "spatial": {
+    "parallel_rrrr": [
+      {
+        "axis_mismatch_deg": 0.0,
+        "rank": 3,
+        "infinitesimal_dof": 1,
+        "singular_values": [
+          2.038372443153595,
+          0.4323527481440745,
+          0.07942848459030634,
+          3.0708332752602625e-17
+        ]
+      },
+      {
+        "axis_mismatch_deg": 0.5,
+        "rank": 4,
+        "infinitesimal_dof": 0,
+        "singular_values": [
+          2.0383567457806127,
+          0.4323647442210635,
+          0.07958472278481432,
+          0.0044100014646898675
+        ]
+      },
+      {
+        "axis_mismatch_deg": 2.0,
+        "rank": 4,
+        "infinitesimal_dof": 0,
+        "singular_values": [
+          2.038121316276496,
+          0.4325453158663416,
+          0.08200017511891072,
+          0.01711196132338409
+        ]
+      },
+      {
+        "axis_mismatch_deg": 5.0,
+        "rank": 4,
+        "infinitesimal_dof": 0,
+        "singular_values": [
+          2.036803989613574,
+          0.43357870400535115,
+          0.09699363841149745,
+          0.03606555568636036
+        ]
+      }
+    ],
+    "ce_plane_samples": [
+      {
+        "plane_roll_deg": -8.0,
+        "ce_plane_lateral_mm": -31.798974364929762,
+        "ce_normal_mismatch_deg": 7.999999999999981,
+        "theta_nominal_error_deg": 4.692261299878268
+      },
+      {
+        "plane_roll_deg": -5.0,
+        "ce_plane_lateral_mm": -19.913785137146895,
+        "ce_normal_mismatch_deg": 4.999999999999919,
+        "theta_nominal_error_deg": 2.936482853055267
+      },
+      {
+        "plane_roll_deg": 0.0,
+        "ce_plane_lateral_mm": 5.551115123125783e-14,
+        "ce_normal_mismatch_deg": 0.0,
+        "theta_nominal_error_deg": 0.0
+      },
+      {
+        "plane_roll_deg": 5.0,
+        "ce_plane_lateral_mm": 19.91378513714695,
+        "ce_normal_mismatch_deg": 4.999999999999919,
+        "theta_nominal_error_deg": 2.936482853055253
+      },
+      {
+        "plane_roll_deg": 8.0,
+        "ce_plane_lateral_mm": 31.798974364929787,
+        "ce_normal_mismatch_deg": 7.999999999999981,
+        "theta_nominal_error_deg": 4.692261299878254
+      }
+    ]
+  },
+  "horizontal_body": {
+    "samples": 16384,
+    "geometry_pass": 3689,
+    "verified": 8,
+    "foot_profile": 450,
+    "spacing_mm": 306.7179002985358,
+    "performance": {
+      "samples": 102,
+      "max_motor_Nm": 8.969820688465932,
+      "peak_friction": 0.9744129762178317,
+      "min_CoP_mm": 2.999999999999975,
+      "min_foot_gap_mm": -5.134781488891349e-13
+    },
+    "touch_height_mm": 450.0
+  },
+  "reoptimized_elastic": {
+    "397": {
+      "CE": {
+        "geometries": 40,
+        "spring_refs": 26,
+        "endpoints_pass": 0,
+        "dense_pass": 0
+      },
+      "OC": {
+        "geometries": 40,
+        "spring_refs": 26,
+        "endpoints_pass": 50,
+        "dense_pass": 0
+      },
+      "CE_OC": {
+        "geometries": 40,
+        "spring_refs": 26,
+        "endpoints_pass": 5,
+        "dense_pass": 0
+      }
+    },
+    "450": {
+      "CE": {
+        "geometries": 40,
+        "spring_refs": 32,
+        "endpoints_pass": 0,
+        "dense_pass": 0
+      },
+      "OC": {
+        "geometries": 40,
+        "spring_refs": 32,
+        "endpoints_pass": 99,
+        "dense_pass": 1,
+        "law": {
+          "stiffness": 5.432909100316465,
+          "rest": -2.997088815376965,
+          "ce": 0.0,
+          "oc": -1.4553319588303566,
+          "body": 0.0,
+          "schedule_gain": 0.0,
+          "schedule_start": -0.2,
+          "schedule_width": 0.17,
+          "schedule_source": "CE",
+          "stow_gain": 0.0,
+          "stow_start": -0.21265,
+          "stow_width": 0.2027,
+          "trigger_world": true
+        },
+        "profile": [
+          11.707512946511633,
+          0.3106563899666071,
+          0.445,
+          0.07955737869730153,
+          -0.17453292519943295,
+          -0.00652406017866676,
+          -0.01833021640777588,
+          0.13537501357495785,
+          0.01689688116312027,
+          0.4548815153539181,
+          0.08073092341592354
+        ],
+        "performance": {
+          "samples": 102,
+          "max_motor_Nm": 10.530038029494492,
+          "peak_friction": 0.9999999999999999,
+          "min_CoP_mm": 3.9999999999999827,
+          "min_foot_gap_mm": -5.134781488891349e-13
+        }
+      },
+      "CE_OC": {
+        "geometries": 40,
+        "spring_refs": 32,
+        "endpoints_pass": 14,
+        "dense_pass": 0
+      }
+    }
+  }
+}

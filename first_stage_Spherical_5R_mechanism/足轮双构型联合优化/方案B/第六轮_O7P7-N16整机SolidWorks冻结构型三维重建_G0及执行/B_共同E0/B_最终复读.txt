@@ -1,0 +1,10 @@
+static void Run(){sw=Connect();Need(sw.GetProcessID()==20176,"不同会话");mu=(IMathUtility)sw.GetMathUtility();mod=(IModeler)sw.GetModeler();string f=Path.Combine(wd,"Native","Paraxis_O7P7_N16_W0.SLDASM");var d=(IModelDoc2)sw.GetOpenDocumentByName(f);var a=(IAssemblyDoc)d;
+ var docs=Arr(K("dependencies.resolved",()=>sw.GetDocumentDependencies2(f,true,false,false)));
+ var components=Arr(K("final native instances",()=>a.GetComponents(false))).Cast<IComponent2>().ToDictionary(c=>c.Name2);
+ var names=ser.Deserialize<Dictionary<string,Dictionary<string,object>>>(File.ReadAllText(Path.Combine(wd,"B_实例原生读回.json")));
+ var table=new Dictionary<string,object>();foreach(var p in names){var c=components[p.Value["component"].ToString()];var tr=K("final native transform "+p.Key,()=>(double[])c.Transform2.ArrayData);
+ table[p.Key]=new{tf=tr,path=c.GetPathName(),suppression=c.GetSuppression(),fixed_pose=c.IsFixed()};}
+ var additional=new List<object>();
+ foreach(var side in new[]{"L.","R."}){foreach(var bb in new[]{"CPE","CPE_other"}){var x=components[names[side+"clamp2"]["component"].ToString()];var e=components[names[side+bb]["component"].ToString()];object p=null,q=null;double dist=K("final "+side+"clamp2--"+bb,()=>d.ClosestDistance(x,e,out p,out q),true);
+ additional.Add(new{a=side+"clamp2",b=side+bb,distance_mm=dist*1000,p_m=p,q_m=q});}}
+ File.WriteAllText(Path.Combine(wd,"B_同版定姿与原生引用终检.json"),ser.Serialize(new{file=f,config=d.ConfigurationManager.ActiveConfiguration.Name,dependencies=docs,components=table,additional=additional}));}

@@ -1,0 +1,51 @@
+{
+  "used": 156,
+  "prior": 11747,
+  "cumulative": 11903,
+  "limit": 24000,
+  "pack_counts": {
+    "A": 0,
+    "B": 116,
+    "C": 4,
+    "D": 36
+  },
+  "per_pack_limits": {
+    "A": 0,
+    "B": 116,
+    "C": 8,
+    "D": 36
+  },
+  "solver_status": {
+    "0": 156
+  },
+  "node_status": {
+    "通过": 130
+  },
+  "first_unresolved": {
+    "L": {
+      "node_prefix_end": 64,
+      "first_nonpassing_node": null,
+      "first_unresolved_interval": [
+        0,
+        1
+      ]
+    },
+    "R": {
+      "node_prefix_end": 64,
+      "first_nonpassing_node": null,
+      "first_unresolved_interval": [
+        0,
+        1
+      ]
+    }
+  },
+  "interval_evidence": {
+    "未决": 122,
+    "区间有限采样通过": 6
+  },
+  "probed_samples": 36,
+  "accepted_samples": 36,
+  "proven_continuous_intervals": 0,
+  "robot_promoted": 0,
+  "stop": "提交三方联合审核"
+}

@@ -1,0 +1,78 @@
+{
+  "start_time": "2026-12-02T13:23:03.559+08:00",
+  "task_sha": "d66c2ee507c9fa86315ad0b7d38bbc29de967c58bd4385f2ce761f1431afccc0",
+  "approval_sha": "103bbab5d613a8b68880a2f92841ea0fadf8d57d63c11171f48e14fbe9214769",
+  "start": 11702,
+  "budgets": {
+    "A": 12,
+    "B": 32,
+    "C": 152,
+    "D": 44
+  },
+  "dependencies": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7水平A板主动Pitch与被动弹性Roll双侧连续卸载路径可行性_正式执行任务书_v1.0_待三方签批.md": "d66c2ee507c9fa86315ad0b7d38bbc29de967c58bd4385f2ce761f1431afccc0",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7水平A板主动Pitch与被动弹性Roll双侧连续卸载路径可行性_v1.0_三方签批记录.md": "103bbab5d613a8b68880a2f92841ea0fadf8d57d63c11171f48e14fbe9214769",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-L-balanced-2_路径与节点.json": "0e64852599e6e75495452bca6aa9b43494966fcb00edb6b2b85be3fb521b02ac",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\实体_路径变换同帧扳手和轮式定姿.json": "649904da03a07d69927e78d752daf6633adaf676f7f9908aaf7ed6ba4f194a32",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_左右064镜像差异归因与共用Roll弹性复核\\B_两组严格镜像独立接触与弹性证书.json": "8fd51abccb1a831bb4a0a50456c35c429492cb0e559698373874c9e06544cede",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_左右064镜像差异归因与共用Roll弹性复核\\专项交付_SHA256.json": "2ed21a98d6814afe8550fddaea510b5cf0e32a22038fdf13d4df2dd316e8984c",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\结项文件_SHA256.json": "1b67f00a975ede8270b3b935060655e1d082399925b829d002013a8065d60760",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\阶段交付_SHA256.json": "3b94529c5fb68e91906c7f9f0d7bd7bf074f8239ee813e6bb47f1064e6f735d5",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_左右064镜像差异归因与共用Roll弹性复核\\mirror_064.py": "8cb3afc74b6530eaaad03c4067b895a430dd08d4a2664cdcb8d6ac0d4c36a5e8",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_主动Pitch被动Roll与轻量化AA2\\roll_gate.py": "c184131e5742993793a51799fe1a9eebbd995e7324e182bcaad973494ed03c6d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\hp_load.py": "ad725a1cd75f282237cc4d590002716870bc1c09706c67ad1f312d7b38359237",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_主动Pitch被动弹性Roll双侧连续卸载路径可行性\\unload_path_gate.py": "29f9545a09d49f14c7837e225604c3d6b9e840fc076003efb6850979a575738c",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_材料边界与镜像扫掠投影.geojson": "db6143ab409b65ca39ba1abd604fedd8ac83a048fe9a04933c9a0f8f3afb1d17",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_板件变化与质量对照.csv": "783ca41430ebee806bbede5b2d713b101c7a3b1c7b1a6b5edcc676b7b861a29b",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\数学第一阶段只读复核\\HP_正逆覆盖与阻断.csv": "aac5781739050d3f41ff164a497aaabaeab72872afa913be85b0ff15d05a5c03"
+  },
+  "register_sha_counts": [
+    22,
+    44,
+    61
+  ],
+  "b_Nm": -1.5476713930766144,
+  "k_Nm_per_rad": 8.476756881183793,
+  "q_units": "rad",
+  "roll_tolerance_Nm": 1e-07,
+  "max_force_N": 1e-05,
+  "max_moment_Nm": 1e-06,
+  "raw_indices": "000..064 only",
+  "parity": "world Y=0; polar S and axial -S; hardware Roll and Yaw sign corrected on R; eight-axis map checked",
+  "selected_screen": [
+    {
+      "i": 16,
+      "Fz_unloading_N": 55.18125000183278,
+      "normalized_progress": 0.2499999999750897,
+      "source": "C-L-balanced-2/L/016"
+    },
+    {
+      "i": 32,
+      "Fz_unloading_N": 36.787500001221716,
+      "normalized_progress": 0.49999999998339495,
+      "source": "C-L-balanced-2/L/032"
+    },
+    {
+      "i": 48,
+      "Fz_unloading_N": 18.393750000610872,
+      "normalized_progress": 0.7499999999916973,
+      "source": "C-L-balanced-2/L/048"
+    },
+    {
+      "i": 63,
+      "Fz_unloading_N": 2.0053512804165825,
+      "normalized_progress": 0.9727441212311712,
+      "source": "C-L-balanced-2/L/063"
+    }
+  ],
+  "solve_plan": "A archive replay; B four two-sided exact nodes then order from 001 to first failure; D minimax and independent rows for failures, analytic necessary lower bounds; C only after all B screen passes",
+  "retries": "per solve at most one alternate basis for numerical or timeout status, no retry on infeasible",
+  "solver": {
+    "primal_tolerance": 1e-09,
+    "dual_tolerance": 1e-09,
+    "seconds_per_trial": 16
+  },
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "numpy": "2.2.6",
+  "scipy": "1.16.3"
+}

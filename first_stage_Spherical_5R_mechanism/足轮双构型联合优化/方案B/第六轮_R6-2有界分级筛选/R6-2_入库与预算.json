@@ -1,0 +1,60 @@
+{
+  "seed": 6201,
+  "history_records": 10449,
+  "strata": {
+    "R1_restored": 1358,
+    "R3_variable": 2065,
+    "R3_fixed": 1877,
+    "R1_pass": 595,
+    "other": 705,
+    "wide": 3849
+  },
+  "wide_disjoint": {
+    "40": 302,
+    "45": 418,
+    "50": 711,
+    "60": 2418
+  },
+  "wide_disjoint_450": {
+    "40": 21,
+    "45": 40,
+    "50": 61,
+    "60": 235
+  },
+  "controls": [
+    "N0372",
+    "H4008-control",
+    "H2624-control"
+  ],
+  "unique_proposed": 512,
+  "compact_tracks": {
+    "0.2": 4,
+    "0.25": 12,
+    "0.3": 12,
+    "0.35": 4
+  },
+  "budget": {
+    "light_first": 2000,
+    "light": 8000,
+    "detailed_first_per_configuration": 256,
+    "detailed": 14000,
+    "review": 2000,
+    "total": 24000,
+    "detailed_historical": 24,
+    "detailed_new": 12,
+    "promotion": 3
+  },
+  "solver_calls": 0,
+  "source_sha256": {
+    "第六轮_R6-1基线回归/history/历史候选三级索引.csv": "1a302448ffcd6f0d23ffd20100fbd4d99332fe765972bac2cffc8a0b6f4dd734",
+    "第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+    "第二轮/几何与快速力矩筛选.json": "81fb7d716979ca4020f4144d4f945fcce99ca5b0432b22006c8663805aa067f7",
+    "第三轮/第三轮_轮径局部复筛.json": "ba0c77243bbc994d7829b2026c3b19e267a9b6b7f30452d49b481a7820e722d8",
+    "全局候选.npy": "2cc678d0b1fe160aca64ff48490af0dd79a79692b6c6377ab1fd06f1bfe0be1a",
+    "全局直连路径标记.npy": "51fbce67c41ff104a791ab9f7609565bf74451785f2799e41dbbd9205b2636c7",
+    "第六轮_任务书待联合审核/Paraxis_R6-2_正式执行任务书_v1.1_待最终签批.md": "fb8c31bea1b0b90ef67b920bcfaffe91bf2be5f9a0f4c0aaf3d4521ef93c60e6",
+    "第六轮_R6-1基线回归/R6-1_统一验收配置.json": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+    "第六轮_R6-1基线回归/verification/独立检查汇总及N0372配置.json": "efce079dfc0d52deaf143b6408395b69cfebd57682675685ebd3188b88d7a262"
+  },
+  "notes": "Catalog rows retain historical identity and branch evidence. Physical configuration deduplication occurs before numerical light screening. Generated slots listed ahead of actual attempts."
+}

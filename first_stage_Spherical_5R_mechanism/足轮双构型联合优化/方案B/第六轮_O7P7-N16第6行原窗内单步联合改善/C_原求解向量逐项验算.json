@@ -1,0 +1,16 @@
+[
+  {
+    "call": 1,
+    "method": "highs-ipm",
+    "matrix_balance_residual": 1.7763568394002505e-15,
+    "one_sided_violation": 0.0,
+    "torque_readback_max_error_Nm": 0.0
+  },
+  {
+    "call": 2,
+    "method": "highs-ds",
+    "matrix_balance_residual": 1.7763568394002505e-15,
+    "one_sided_violation": 0.0,
+    "torque_readback_max_error_Nm": 0.0
+  }
+]

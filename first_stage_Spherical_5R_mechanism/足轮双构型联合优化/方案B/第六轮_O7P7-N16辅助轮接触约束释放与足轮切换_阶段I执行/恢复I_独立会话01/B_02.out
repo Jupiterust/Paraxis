@@ -1,0 +1,2 @@
+window header ['domain', 'query', 'row', 'unit', 'margin_lower', 'signed_margin_rate_bounds', 'status'] {'domain': 'D0', 'query': 'B01', 'row': '机身平移/X+', 'unit': 'mm', 'margin_lower': '3.6968032538073974', 'signed_margin_rate_bounds': '[0.5997000047371039, 0.6003023442053437]', 'status': '有号余量率'}
+windows 413 branches 8 certs ['Z0', 'ZI', 'Z1', 'Z2', 'Z3', 'F0', 'FI', 'F1', 'F2', 'F3', 'U', 'G']

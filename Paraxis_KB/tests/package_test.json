@@ -1,0 +1,34 @@
+{
+  "time": "2026-12-12T20:10:50+08:00",
+  "manifest_sha256": "312EE2A739925D04935546A4E08E5DF701FD8F134A3D2133327842589EFC2DF4",
+  "bytes": 79124484,
+  "live": {
+    "package": "E:\\Paraxis\\Paraxis_KB\\handoff\\tasks\\F1-static_20261212T200910+0800",
+    "files": 925,
+    "errors": [],
+    "passed": true
+  },
+  "fixture_ok": {
+    "package": "C:\\Users\\TX\\AppData\\Local\\Temp\\pkg-check-62fz6scz",
+    "files": 1,
+    "errors": [],
+    "passed": true
+  },
+  "mutated": {
+    "package": "C:\\Users\\TX\\AppData\\Local\\Temp\\pkg-check-62fz6scz",
+    "files": 1,
+    "errors": [
+      "identity: sources/sample"
+    ],
+    "passed": false
+  },
+  "missing": {
+    "package": "C:\\Users\\TX\\AppData\\Local\\Temp\\pkg-check-62fz6scz",
+    "files": 0,
+    "errors": [
+      "missing/duplicate/path: sources/sample",
+      "inventory"
+    ],
+    "passed": false
+  }
+}

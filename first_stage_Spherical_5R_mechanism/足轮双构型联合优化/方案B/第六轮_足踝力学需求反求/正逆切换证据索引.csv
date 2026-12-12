@@ -1,0 +1,81 @@
+﻿direction,branch,frame,topology,contact_mode,event,evidence
+forward_archive,450_ideal,0,common_C2,"[""E"", ""E""]",archived_214,sampled source archive
+forward_archive,450_ideal,0,offset14_C2,"[""E"", ""E""]",archived_214,sampled source archive
+forward_archive,450_ideal,100,common_C2,"[""EW"", ""E""]",archived_214,sampled source archive
+forward_archive,450_ideal,100,offset14_C2,"[""EW"", ""E""]",archived_214,sampled source archive
+forward_archive,450_ideal,213,common_C2,"[""EW"", ""E""]",archived_214,sampled source archive
+forward_archive,450_ideal,213,offset14_C2,"[""EW"", ""E""]",archived_214,sampled source archive
+forward_archive,450_ideal,233,common_C2,"[""W"", ""E""]",left_air_to_A,sampled source archive
+forward_archive,450_ideal,233,offset14_C2,"[""W"", ""E""]",left_air_to_A,sampled source archive
+forward_archive,450_ideal,254,common_C2,"[""WA"", ""E""]",left_air_to_A,sampled source archive
+forward_archive,450_ideal,254,offset14_C2,"[""WA"", ""E""]",left_air_to_A,sampled source archive
+forward_archive,450_ideal,255,common_C2,"[""WA"", ""E""]",right_W_touch,sampled source archive
+forward_archive,450_ideal,255,offset14_C2,"[""WA"", ""E""]",right_W_touch,sampled source archive
+forward_archive,450_ideal,256,common_C2,"[""WA"", ""E""]",right_W_touch,sampled source archive
+forward_archive,450_ideal,256,offset14_C2,"[""WA"", ""E""]",right_W_touch,sampled source archive
+forward_archive,450_ideal,264,common_C2,"[""WA"", ""E""]",right_W_touch,sampled source archive
+forward_archive,450_ideal,264,offset14_C2,"[""WA"", ""E""]",right_W_touch,sampled source archive
+forward_archive,450_ideal,296,common_C2,"[""WA"", ""EW""]",right_E_unload,sampled source archive
+forward_archive,450_ideal,296,offset14_C2,"[""WA"", ""EW""]",right_E_unload,sampled source archive
+forward_archive,450_ideal,337,common_C2,"[""WA"", ""W""]",roll_to_four_contacts,sampled source archive
+forward_archive,450_ideal,337,offset14_C2,"[""WA"", ""W""]",roll_to_four_contacts,sampled source archive
+forward_archive,450_ideal,356,common_C2,"[""WA"", ""W""]",roll_to_four_contacts,sampled source archive
+forward_archive,450_ideal,356,offset14_C2,"[""WA"", ""W""]",roll_to_four_contacts,sampled source archive
+forward_archive,450_ideal,377,common_C2,"[""WA"", ""WA""]",roll_to_four_contacts,sampled source archive
+forward_archive,450_ideal,377,offset14_C2,"[""WA"", ""WA""]",roll_to_four_contacts,sampled source archive
+forward_archive,450_ideal,378,common_C2,"[""WA"", ""WA""]",right_aux_ramp,sampled source archive
+forward_archive,450_ideal,378,offset14_C2,"[""WA"", ""WA""]",right_aux_ramp,sampled source archive
+forward_archive,450_ideal,393,common_C2,"[""WA"", ""WA""]",right_aux_ramp,sampled source archive
+forward_archive,450_ideal,393,offset14_C2,"[""WA"", ""WA""]",right_aux_ramp,sampled source archive
+forward_archive,394_legacy_C2,0,common_C2,"[""E"", ""E""]",approach,sampled source archive
+forward_archive,394_legacy_C2,0,offset14_C2,"[""E"", ""E""]",approach,sampled source archive
+forward_archive,394_legacy_C2,159,common_C2,"[""EW"", ""E""]",approach,sampled source archive
+forward_archive,394_legacy_C2,159,offset14_C2,"[""EW"", ""E""]",approach,sampled source archive
+forward_archive,394_legacy_C2,438,common_C2,"[""W"", ""E""]",lift_L,sampled source archive
+forward_archive,394_legacy_C2,438,offset14_C2,"[""W"", ""E""]",lift_L,sampled source archive
+forward_archive,394_legacy_C2,793,common_C2,"[""WA"", ""EW""]",unload_R,sampled source archive
+forward_archive,394_legacy_C2,793,offset14_C2,"[""WA"", ""EW""]",unload_R,sampled source archive
+forward_archive,394_legacy_C2,794,common_C2,"[""WA"", ""W""]",roll,sampled source archive
+forward_archive,394_legacy_C2,794,offset14_C2,"[""WA"", ""W""]",roll,sampled source archive
+forward_archive,394_legacy_C2,1089,common_C2,"[""WA"", ""WA""]",right_aux_ramp,sampled source archive
+forward_archive,394_legacy_C2,1089,offset14_C2,"[""WA"", ""WA""]",right_aux_ramp,sampled source archive
+reverse_reference_order,394_legacy_C2,1089,offset14_C2,"[""WA"", ""WA""]",right_aux_ramp,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,1089,common_C2,"[""WA"", ""WA""]",right_aux_ramp,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,794,offset14_C2,"[""WA"", ""W""]",roll,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,794,common_C2,"[""WA"", ""W""]",roll,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,793,offset14_C2,"[""WA"", ""EW""]",unload_R,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,793,common_C2,"[""WA"", ""EW""]",unload_R,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,438,offset14_C2,"[""W"", ""E""]",lift_L,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,438,common_C2,"[""W"", ""E""]",lift_L,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,159,offset14_C2,"[""EW"", ""E""]",approach,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,159,common_C2,"[""EW"", ""E""]",approach,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,0,offset14_C2,"[""E"", ""E""]",approach,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,394_legacy_C2,0,common_C2,"[""E"", ""E""]",approach,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,393,offset14_C2,"[""WA"", ""WA""]",right_aux_ramp,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,393,common_C2,"[""WA"", ""WA""]",right_aux_ramp,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,378,offset14_C2,"[""WA"", ""WA""]",right_aux_ramp,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,378,common_C2,"[""WA"", ""WA""]",right_aux_ramp,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,377,offset14_C2,"[""WA"", ""WA""]",roll_to_four_contacts,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,377,common_C2,"[""WA"", ""WA""]",roll_to_four_contacts,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,356,offset14_C2,"[""WA"", ""W""]",roll_to_four_contacts,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,356,common_C2,"[""WA"", ""W""]",roll_to_four_contacts,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,337,offset14_C2,"[""WA"", ""W""]",roll_to_four_contacts,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,337,common_C2,"[""WA"", ""W""]",roll_to_four_contacts,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,296,offset14_C2,"[""WA"", ""EW""]",right_E_unload,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,296,common_C2,"[""WA"", ""EW""]",right_E_unload,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,264,offset14_C2,"[""WA"", ""E""]",right_W_touch,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,264,common_C2,"[""WA"", ""E""]",right_W_touch,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,256,offset14_C2,"[""WA"", ""E""]",right_W_touch,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,256,common_C2,"[""WA"", ""E""]",right_W_touch,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,255,offset14_C2,"[""WA"", ""E""]",right_W_touch,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,255,common_C2,"[""WA"", ""E""]",right_W_touch,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,254,offset14_C2,"[""WA"", ""E""]",left_air_to_A,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,254,common_C2,"[""WA"", ""E""]",left_air_to_A,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,233,offset14_C2,"[""W"", ""E""]",left_air_to_A,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,233,common_C2,"[""W"", ""E""]",left_air_to_A,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,213,offset14_C2,"[""EW"", ""E""]",archived_214,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,213,common_C2,"[""EW"", ""E""]",archived_214,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,100,offset14_C2,"[""EW"", ""E""]",archived_214,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,100,common_C2,"[""EW"", ""E""]",archived_214,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,0,offset14_C2,"[""E"", ""E""]",archived_214,"archive event order only, no independent reverse dynamics or reacquisition"
+reverse_reference_order,450_ideal,0,common_C2,"[""E"", ""E""]",archived_214,"archive event order only, no independent reverse dynamics or reacquisition"

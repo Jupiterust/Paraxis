@@ -1,0 +1,21 @@
+{
+  "recorded": "2026-12-02T14:21:37.1964772+08:00",
+  "scripts": {
+    "analytic_full.py": {
+      "sha256": "981a54c6b24ada829acc7d57cd6bf53c8c5d59318ebb45fba72c6a1dfea8b19c",
+      "modified": "2026-12-02T14:17:33.0572156+08:00"
+    },
+    "static_and_cop.py": {
+      "sha256": "b96cca081d7b2a4c9c63e24fcd3c171121b7a38788e120e72cae4563018c1f44",
+      "modified": "2026-12-02T14:19:14.1105396+08:00"
+    },
+    "continuation.py": {
+      "sha256": "74201f013f15be57792d34a7a39124b64b7e89813bf8aafe748f4668393252fe",
+      "modified": "2026-12-02T14:22:06.3300449+08:00"
+    }
+  },
+  "highs_primal_feasibility": 1E-09,
+  "highs_dual_feasibility": 1E-09,
+  "max_seconds": 16,
+  "deterministic": true
+}

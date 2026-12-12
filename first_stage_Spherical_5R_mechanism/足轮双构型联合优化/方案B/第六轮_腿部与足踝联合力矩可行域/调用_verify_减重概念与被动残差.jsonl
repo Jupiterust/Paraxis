@@ -1,0 +1,12 @@
+{"call": 1, "package": "verify", "key": "15/refined_ground/AA2", "solver": "highs-ds", "status": 0, "iterations": 14, "timestamp": "2026-12-01T12:45:56+08:00"}
+{"call": 2, "package": "verify", "key": "15/air/AA2", "solver": "highs-ds", "status": 0, "iterations": 30, "timestamp": "2026-12-01T12:45:56+08:00"}
+{"call": 3, "package": "verify", "key": "13/mass_refined/AA2", "solver": "highs-ds", "status": 0, "iterations": 14, "timestamp": "2026-12-01T12:45:57+08:00"}
+{"call": 4, "package": "verify", "key": "13/ground/AA2", "solver": "highs-ds", "status": 0, "iterations": 23, "timestamp": "2026-12-01T12:45:57+08:00"}
+{"call": 5, "package": "verify", "key": "13/refined_ground/AA2", "solver": "highs-ds", "status": 0, "iterations": 18, "timestamp": "2026-12-01T12:45:57+08:00"}
+{"call": 6, "package": "verify", "key": "13/air/AA2", "solver": "highs-ds", "status": 0, "iterations": 37, "timestamp": "2026-12-01T12:45:57+08:00"}
+{"call": 7, "package": "verify", "key": "P1/same_pose_ideal_axes", "solver": "highs-ds", "status": 0, "iterations": 19, "timestamp": "2026-12-01T12:45:57+08:00"}
+{"call": 8, "package": "verify", "key": "P2/same_pose_ideal_axes", "solver": "highs-ds", "status": 0, "iterations": 20, "timestamp": "2026-12-01T12:45:57+08:00"}
+{"call": 9, "package": "verify", "key": "AP1/same_pose_ideal_axes", "solver": "highs-ds", "status": 0, "iterations": 18, "timestamp": "2026-12-01T12:45:57+08:00"}
+{"call": 10, "package": "verify", "key": "AP2/same_pose_ideal_axes", "solver": "highs-ds", "status": 0, "iterations": 17, "timestamp": "2026-12-01T12:45:57+08:00"}
+{"call": 11, "package": "verify", "key": "AR1/same_pose_ideal_axes", "solver": "highs-ds", "status": 0, "iterations": 16, "timestamp": "2026-12-01T12:45:57+08:00"}
+{"call": 12, "package": "verify", "key": "AR2/same_pose_ideal_axes", "solver": "highs-ds", "status": 0, "iterations": 19, "timestamp": "2026-12-01T12:45:58+08:00"}

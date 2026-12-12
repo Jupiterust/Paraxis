@@ -1,0 +1,52 @@
+{
+  "station": "X_End",
+  "s": 0.0166015625,
+  "full_family_rank": 3,
+  "quotient_rank": 2,
+  "m_B_m_L_m_R_mm": [
+    3.614439154734356,
+    0.8430843501996783,
+    2.5375060207164353
+  ],
+  "S_mm": 4.457523504934024,
+  "questions": [
+    {
+      "query": "g↓、d↓、ηS<ηX",
+      "status": "有",
+      "exact": "z_X<z<z_0，等价 0<ρ<ρ_X",
+      "conservative_inner": [
+        -12.906437059258863,
+        -6.966186065528266
+      ],
+      "conservative_outer": [
+        -12.906437227275802,
+        -6.966183678821435
+      ]
+    },
+    {
+      "query": "同时ρ≥ρ_X",
+      "status": "严格改善空集",
+      "exact": "ρ≥ρ_X ⇒ z≤z_X；且 ηS下调 ⇒ z>z_X。z=z_X 时两指标相等。"
+    },
+    {
+      "query": "S′≥0且降足收差",
+      "status": "空集",
+      "exact": "z≥−(f/A)/kL>0，但严格降足收差要求 z<z0<0；η_S>η_min>0。"
+    }
+  ],
+  "ratio_X": 24.53993099961816,
+  "rho_X": 2.7200732992471477,
+  "eta_min": 14.713450927952877,
+  "recommendation": [],
+  "conditional_witness": "半收差示例用于解释取舍，待联合审核设定最低可接受收差率后再决定是否送签。",
+  "used": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "new_poses": 0,
+  "solver_count": 0,
+  "cumulative": 12375,
+  "certificate": 1,
+  "whole_machine_promotion": 0
+}

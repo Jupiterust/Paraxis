@@ -1,0 +1,166 @@
+{
+  "T04": {
+    "section": "T04",
+    "diameter_mm": 15,
+    "wall_mm": 1.5,
+    "inside_d_mm": 12.0,
+    "area_mm2": 63.61725123519331,
+    "inertia_mm4": 1467.1728566116458,
+    "insertion_d_mm": 11.8,
+    "stack": {
+      "bearing": "THK PHS 8 名义尺寸／α2 比较用隔套假设",
+      "eye_outer_d_mm": 22,
+      "eye_head_thickness_mm": 9,
+      "ball_width_mm": 12,
+      "pin_d_mm": 8,
+      "neck_d_mm": 12.5,
+      "collar_d_mm": 16,
+      "adapter_d_mm": 18,
+      "stack_width_mm": 20,
+      "ear_thickness_mm": 4,
+      "ear_rim_d_mm": 14,
+      "spacer_each_mm": 4,
+      "spacer_outer_d_mm": 10,
+      "pin_head_d_mm": 12,
+      "pin_head_thickness_mm": 3,
+      "tool_proxy_d_mm": 16,
+      "tool_insertion_mm": 12,
+      "thread_nominal_mm": 8,
+      "thread_pitch_mm": 1.25,
+      "thread_engagement_mm": 12,
+      "bond_overlap_mm": 25,
+      "bond_radial_gap_mm": 0.1,
+      "body_from_end_mm": 48,
+      "crank_radius_mm": 24,
+      "crank_hub_axial_offset_mm": 0,
+      "other_crank_body_proxy_r_mm": 5,
+      "shaft_d_mm": 12,
+      "stations_outward_mm": [
+        22,
+        42
+      ],
+      "station_radial_envelope_OD_mm": 24,
+      "station_width_mm": 6,
+      "location": "近站双向定位，远站仅径向（假设，轴向留置及承载待图）"
+    },
+    "fixed_axes": "曲柄销沿冻结曲柄轴，足板销沿S+Y；绕销基准为E0杆向投影",
+    "assumption": {
+      "name": "REF-40GPa-PAIR-01",
+      "E_eff_GPa": 40,
+      "density_kg_m3": 1600,
+      "run_allowance_mm": 1,
+      "assembly_offset_reference_mm": 0.25,
+      "load_eccentricity_reference_mm": 0.25,
+      "initial_bow_reference_mm": 0.25,
+      "design_allowables": null
+    },
+    "thickened_intervals_from_eye_mm": [
+      [
+        36.5,
+        43,
+        16
+      ],
+      [
+        43,
+        48,
+        18
+      ]
+    ],
+    "neck_proxy_from_eye_mm": [
+      11,
+      36.5,
+      12.5
+    ],
+    "intratube_bond_from_eye_mm": [
+      48,
+      73
+    ],
+    "eye_span_mm": [
+      375.45399894397144,
+      375.45399894397144
+    ],
+    "housing": "两站外置名义圆柱。到 CPE 的实体承力桥、轴肩、卡环和工具待图。"
+  },
+  "T05": {
+    "section": "T05",
+    "diameter_mm": 18,
+    "wall_mm": 1,
+    "inside_d_mm": 16,
+    "area_mm2": 53.40707511102649,
+    "inertia_mm4": 1936.0064727747101,
+    "insertion_d_mm": 15.8,
+    "stack": {
+      "bearing": "THK PHS 8 名义尺寸／α2 比较用隔套假设",
+      "eye_outer_d_mm": 22,
+      "eye_head_thickness_mm": 9,
+      "ball_width_mm": 12,
+      "pin_d_mm": 8,
+      "neck_d_mm": 12.5,
+      "collar_d_mm": 16,
+      "adapter_d_mm": 18,
+      "stack_width_mm": 20,
+      "ear_thickness_mm": 4,
+      "ear_rim_d_mm": 14,
+      "spacer_each_mm": 4,
+      "spacer_outer_d_mm": 10,
+      "pin_head_d_mm": 12,
+      "pin_head_thickness_mm": 3,
+      "tool_proxy_d_mm": 16,
+      "tool_insertion_mm": 12,
+      "thread_nominal_mm": 8,
+      "thread_pitch_mm": 1.25,
+      "thread_engagement_mm": 12,
+      "bond_overlap_mm": 25,
+      "bond_radial_gap_mm": 0.1,
+      "body_from_end_mm": 48,
+      "crank_radius_mm": 24,
+      "crank_hub_axial_offset_mm": 0,
+      "other_crank_body_proxy_r_mm": 5,
+      "shaft_d_mm": 12,
+      "stations_outward_mm": [
+        22,
+        42
+      ],
+      "station_radial_envelope_OD_mm": 24,
+      "station_width_mm": 6,
+      "location": "近站双向定位，远站仅径向（假设，轴向留置及承载待图）"
+    },
+    "fixed_axes": "曲柄销沿冻结曲柄轴，足板销沿S+Y；绕销基准为E0杆向投影",
+    "assumption": {
+      "name": "REF-40GPa-PAIR-01",
+      "E_eff_GPa": 40,
+      "density_kg_m3": 1600,
+      "run_allowance_mm": 1,
+      "assembly_offset_reference_mm": 0.25,
+      "load_eccentricity_reference_mm": 0.25,
+      "initial_bow_reference_mm": 0.25,
+      "design_allowables": null
+    },
+    "thickened_intervals_from_eye_mm": [
+      [
+        36.5,
+        43,
+        16
+      ],
+      [
+        43,
+        48,
+        18
+      ]
+    ],
+    "neck_proxy_from_eye_mm": [
+      11,
+      36.5,
+      12.5
+    ],
+    "intratube_bond_from_eye_mm": [
+      48,
+      73
+    ],
+    "eye_span_mm": [
+      375.45399894397144,
+      375.45399894397144
+    ],
+    "housing": "两站外置名义圆柱。到 CPE 的实体承力桥、轴肩、卡环和工具待图。"
+  }
+}

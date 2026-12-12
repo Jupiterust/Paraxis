@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "proved_parameter_interval": [
+    0.0,
+    0.5
+  ],
+  "geometry_unique_root_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7左母起步首分段_闭环装配分支与传力区间证书\\关口一闭环证书及公共端点.json",
+  "endpoint_checked": [
+    0.0,
+    0.5
+  ],
+  "closed_internal_joins": [
+    0.0625,
+    0.125,
+    0.1875,
+    0.25,
+    0.3125,
+    0.375,
+    0.4375
+  ],
+  "evals": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "geometric_branch_and_original_F_shared_at_joins": true,
+  "right_load_strictly_decreasing": true,
+  "notes": "对固定算子及真实格力和使用独立有理行及未压缩推导，对 C 的八个叶盒作独立精度复评，两端另用原差商验收"
+}

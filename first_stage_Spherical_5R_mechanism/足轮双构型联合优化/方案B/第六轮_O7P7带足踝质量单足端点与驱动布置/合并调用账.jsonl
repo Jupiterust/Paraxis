@@ -1,0 +1,116 @@
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 1, "part": "A", "kind": "highs-ipm", "label": "AA2/R/E0/ideal", "timestamp": "2026-12-01T20:54:45+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 2, "part": "A", "kind": "highs-ipm", "label": "AA2/R/E0/mass", "timestamp": "2026-12-01T20:54:45+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 3, "part": "A", "kind": "highs-ipm", "label": "AA2/R/E0/actual", "timestamp": "2026-12-01T20:54:47+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 4, "part": "A", "kind": "highs-ipm", "label": "AA2/R/B15/ideal", "timestamp": "2026-12-01T20:54:48+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 5, "part": "A", "kind": "highs-ipm", "label": "AA2/R/B15/mass", "timestamp": "2026-12-01T20:54:49+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 6, "part": "A", "kind": "highs-ipm", "label": "AA2/R/B15/actual", "timestamp": "2026-12-01T20:54:51+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 7, "part": "A", "kind": "highs-ipm", "label": "AA2/R/E1/ideal", "timestamp": "2026-12-01T20:54:53+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 8, "part": "A", "kind": "highs-ipm", "label": "AA2/R/E1/mass", "timestamp": "2026-12-01T20:54:53+08:00", "status": 2}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 9, "part": "A", "kind": "highs-ipm", "label": "AA2/R/E1/actual", "timestamp": "2026-12-01T20:54:54+08:00", "status": 2}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 10, "part": "A", "kind": "highs-ipm", "label": "AA2/L/E0/ideal", "timestamp": "2026-12-01T20:54:54+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 11, "part": "A", "kind": "highs-ipm", "label": "AA2/L/E0/mass", "timestamp": "2026-12-01T20:54:55+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 12, "part": "A", "kind": "highs-ipm", "label": "AA2/L/E0/actual", "timestamp": "2026-12-01T20:54:56+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 13, "part": "A", "kind": "highs-ipm", "label": "AA2/L/B15/ideal", "timestamp": "2026-12-01T20:54:58+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 14, "part": "A", "kind": "highs-ipm", "label": "AA2/L/B15/mass", "timestamp": "2026-12-01T20:54:59+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 15, "part": "A", "kind": "highs-ipm", "label": "AA2/L/B15/actual", "timestamp": "2026-12-01T20:55:00+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 16, "part": "A", "kind": "highs-ipm", "label": "AA2/L/E1/ideal", "timestamp": "2026-12-01T20:55:02+08:00", "status": 0}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 17, "part": "A", "kind": "highs-ipm", "label": "AA2/L/E1/mass", "timestamp": "2026-12-01T20:55:03+08:00", "status": 2}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 18, "part": "A", "kind": "highs-ipm", "label": "AA2/L/E1/actual", "timestamp": "2026-12-01T20:55:03+08:00", "status": 2}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 19, "part": "A", "kind": "highs-ipm", "label": "AP2-CAM/R/E1/mass", "timestamp": "2026-12-01T20:55:04+08:00", "status": 2}
+{"file": "调用_A_原姿态与质量层.jsonl", "number": 20, "part": "A", "kind": "highs-ipm", "label": "AP2-CAM/L/E1/mass", "timestamp": "2026-12-01T20:55:04+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 1, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/shared/E0", "timestamp": "2026-12-01T20:55:24+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 2, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/ground/fixed_archive", "timestamp": "2026-12-01T20:55:25+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 3, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/ground/nearby_previous", "timestamp": "2026-12-01T20:55:33+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 4, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/ground/mirrored_endpoint", "timestamp": "2026-12-01T20:55:38+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 5, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/ground/archived_ideal_endpoint", "timestamp": "2026-12-01T20:55:46+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 6, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/ground/from_centered_average", "timestamp": "2026-12-01T20:55:53+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 7, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/ground/nearby_inside_domain", "timestamp": "2026-12-01T20:56:01+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 8, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/ground/complementary_inside_domain", "timestamp": "2026-12-01T20:56:09+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 9, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/ground/LP/0", "timestamp": "2026-12-01T20:56:13+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 10, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/ground/LP/2", "timestamp": "2026-12-01T20:56:13+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 11, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/ground/LP/5", "timestamp": "2026-12-01T20:56:14+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 12, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/ground/LP/6", "timestamp": "2026-12-01T20:56:14+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 13, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/ground/LP/12", "timestamp": "2026-12-01T20:56:14+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 14, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/air/fixed_archive", "timestamp": "2026-12-01T20:56:15+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 15, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/air/nearby_previous", "timestamp": "2026-12-01T20:56:22+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 16, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/air/mirrored_endpoint", "timestamp": "2026-12-01T20:56:29+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 17, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/air/archived_ideal_endpoint", "timestamp": "2026-12-01T20:56:35+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 18, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/air/from_centered_average", "timestamp": "2026-12-01T20:56:43+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 19, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/air/nearby_inside_domain", "timestamp": "2026-12-01T20:56:48+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 20, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/R/air/complementary_inside_domain", "timestamp": "2026-12-01T20:56:55+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 21, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/0", "timestamp": "2026-12-01T20:57:01+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 22, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/1", "timestamp": "2026-12-01T20:57:01+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 23, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/2", "timestamp": "2026-12-01T20:57:01+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 24, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/3", "timestamp": "2026-12-01T20:57:02+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 25, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/4", "timestamp": "2026-12-01T20:57:02+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 26, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/5", "timestamp": "2026-12-01T20:57:02+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 27, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/6", "timestamp": "2026-12-01T20:57:03+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 28, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/7", "timestamp": "2026-12-01T20:57:03+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 29, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/8", "timestamp": "2026-12-01T20:57:03+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 30, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/R/air/LP/9", "timestamp": "2026-12-01T20:57:04+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 31, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/ground/fixed_archive", "timestamp": "2026-12-01T20:57:05+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 32, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/ground/nearby_previous", "timestamp": "2026-12-01T20:57:08+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 33, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/ground/mirrored_endpoint", "timestamp": "2026-12-01T20:57:13+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 34, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/ground/archived_ideal_endpoint", "timestamp": "2026-12-01T20:57:16+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 35, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/ground/from_centered_average", "timestamp": "2026-12-01T20:57:20+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 36, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/ground/nearby_inside_domain", "timestamp": "2026-12-01T20:57:27+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 37, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/ground/complementary_inside_domain", "timestamp": "2026-12-01T20:57:34+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 38, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/ground/LP/0", "timestamp": "2026-12-01T20:57:42+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 39, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/ground/LP/2", "timestamp": "2026-12-01T20:57:42+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 40, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/ground/LP/10", "timestamp": "2026-12-01T20:57:42+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 41, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/ground/LP/11", "timestamp": "2026-12-01T20:57:43+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 42, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/ground/LP/12", "timestamp": "2026-12-01T20:57:43+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 43, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/air/fixed_archive", "timestamp": "2026-12-01T20:57:44+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 44, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/air/nearby_previous", "timestamp": "2026-12-01T20:57:50+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 45, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/air/mirrored_endpoint", "timestamp": "2026-12-01T20:57:58+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 46, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/air/archived_ideal_endpoint", "timestamp": "2026-12-01T20:58:04+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 47, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/air/from_centered_average", "timestamp": "2026-12-01T20:58:11+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 48, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/air/nearby_inside_domain", "timestamp": "2026-12-01T20:58:14+08:00", "status": 9}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 49, "part": "B", "kind": "SLSQP_minimize_peak_with_signed_capacity", "label": "B_本地AA2/L/air/complementary_inside_domain", "timestamp": "2026-12-01T20:58:22+08:00", "status": 8}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 50, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/0", "timestamp": "2026-12-01T20:58:31+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 51, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/1", "timestamp": "2026-12-01T20:58:31+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 52, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/2", "timestamp": "2026-12-01T20:58:32+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 53, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/3", "timestamp": "2026-12-01T20:58:32+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 54, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/4", "timestamp": "2026-12-01T20:58:33+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 55, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/5", "timestamp": "2026-12-01T20:58:33+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 56, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/6", "timestamp": "2026-12-01T20:58:34+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 57, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/7", "timestamp": "2026-12-01T20:58:34+08:00", "status": 2}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 58, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/8", "timestamp": "2026-12-01T20:58:34+08:00", "status": 0}
+{"file": "调用_B_B_本地AA2.jsonl", "number": 59, "part": "B", "kind": "highs-ipm", "label": "B_本地AA2/L/air/LP/9", "timestamp": "2026-12-01T20:58:35+08:00", "status": 0}
+{"file": "调用_I_B_本地AA2.jsonl", "number": 1, "part": "I", "kind": "highs-ds", "label": "B_本地AA2/shared/E0/DS", "timestamp": "2026-12-01T20:55:25+08:00", "status": 0}
+{"file": "调用_I_B_本地AA2.jsonl", "number": 2, "part": "I", "kind": "highs-ds", "label": "B_本地AA2/R/ground/selected/DS/0", "timestamp": "2026-12-01T20:56:15+08:00", "status": 0}
+{"file": "调用_I_B_本地AA2.jsonl", "number": 3, "part": "I", "kind": "highs-ds", "label": "B_本地AA2/R/air/selected/DS/0", "timestamp": "2026-12-01T20:57:04+08:00", "status": 0}
+{"file": "调用_I_B_本地AA2.jsonl", "number": 4, "part": "I", "kind": "highs-ds", "label": "B_本地AA2/R/air/selected/DS/1", "timestamp": "2026-12-01T20:57:04+08:00", "status": 0}
+{"file": "调用_I_B_本地AA2.jsonl", "number": 5, "part": "I", "kind": "highs-ds", "label": "B_本地AA2/R/air/selected/DS/2", "timestamp": "2026-12-01T20:57:04+08:00", "status": 0}
+{"file": "调用_I_B_本地AA2.jsonl", "number": 6, "part": "I", "kind": "highs-ds", "label": "B_本地AA2/L/ground/selected/DS/0", "timestamp": "2026-12-01T20:57:43+08:00", "status": 0}
+{"file": "调用_I_B_本地AA2.jsonl", "number": 7, "part": "I", "kind": "highs-ds", "label": "B_本地AA2/L/air/selected/DS/0", "timestamp": "2026-12-01T20:58:35+08:00", "status": 0}
+{"file": "调用_I_B_本地AA2.jsonl", "number": 8, "part": "I", "kind": "highs-ds", "label": "B_本地AA2/L/air/selected/DS/1", "timestamp": "2026-12-01T20:58:35+08:00", "status": 0}
+{"file": "调用_I_B_本地AA2.jsonl", "number": 9, "part": "I", "kind": "highs-ds", "label": "B_本地AA2/L/air/selected/DS/2", "timestamp": "2026-12-01T20:58:35+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 1, "part": "I", "kind": "SLSQP_guarded_independent_boundary", "label": "R/0.000/guards", "timestamp": "2026-12-01T21:01:50+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 2, "part": "I", "kind": "highs-ipm", "label": "R/ground/inward IPM", "timestamp": "2026-12-01T21:01:50+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 3, "part": "I", "kind": "highs-ds", "label": "R/ground/inward DS", "timestamp": "2026-12-01T21:01:51+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 4, "part": "I", "kind": "SLSQP_guarded_independent_boundary", "label": "R/0.005/guards", "timestamp": "2026-12-01T21:01:51+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 5, "part": "I", "kind": "highs-ipm", "label": "R/air/inward IPM", "timestamp": "2026-12-01T21:01:51+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 6, "part": "I", "kind": "highs-ds", "label": "R/air/inward DS", "timestamp": "2026-12-01T21:01:52+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 7, "part": "I", "kind": "SLSQP_guarded_independent_boundary", "label": "L/0.000/guards", "timestamp": "2026-12-01T21:01:52+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 8, "part": "I", "kind": "highs-ipm", "label": "L/ground/inward IPM", "timestamp": "2026-12-01T21:01:52+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 9, "part": "I", "kind": "highs-ds", "label": "L/ground/inward DS", "timestamp": "2026-12-01T21:01:53+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 10, "part": "I", "kind": "SLSQP_guarded_independent_boundary", "label": "L/0.005/guards", "timestamp": "2026-12-01T21:01:53+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 11, "part": "I", "kind": "highs-ipm", "label": "L/air/inward IPM", "timestamp": "2026-12-01T21:01:53+08:00", "status": 0}
+{"file": "调用_I_临界内缩及必要扳手.jsonl", "number": 12, "part": "I", "kind": "highs-ds", "label": "L/air/inward DS", "timestamp": "2026-12-01T21:01:54+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 1, "part": "I", "kind": "highs-ipm", "label": "E0/same current pose/ideal", "timestamp": "2026-12-01T21:00:11+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 2, "part": "I", "kind": "highs-ipm", "label": "E0/same current pose/mass", "timestamp": "2026-12-01T21:00:11+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 3, "part": "I", "kind": "highs-ipm", "label": "R/ground/lower peak candidate/fixed_archive/IPM", "timestamp": "2026-12-01T21:00:13+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 4, "part": "I", "kind": "highs-ds", "label": "R/ground/lower peak candidate/fixed_archive/DS", "timestamp": "2026-12-01T21:00:13+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 5, "part": "I", "kind": "highs-ipm", "label": "R/ground/same current pose/ideal", "timestamp": "2026-12-01T21:00:13+08:00", "status": 4}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 6, "part": "I", "kind": "highs-ipm", "label": "R/ground/same current pose/mass", "timestamp": "2026-12-01T21:00:14+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 7, "part": "I", "kind": "highs-ipm", "label": "R/air/lower peak candidate/complementary_inside_domain/IPM", "timestamp": "2026-12-01T21:00:14+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 8, "part": "I", "kind": "highs-ds", "label": "R/air/lower peak candidate/complementary_inside_domain/DS", "timestamp": "2026-12-01T21:00:14+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 9, "part": "I", "kind": "highs-ipm", "label": "R/air/same current pose/ideal", "timestamp": "2026-12-01T21:00:14+08:00", "status": 4}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 10, "part": "I", "kind": "highs-ipm", "label": "R/air/same current pose/mass", "timestamp": "2026-12-01T21:00:15+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 11, "part": "I", "kind": "highs-ipm", "label": "L/ground/same current pose/ideal", "timestamp": "2026-12-01T21:00:15+08:00", "status": 4}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 12, "part": "I", "kind": "highs-ipm", "label": "L/ground/same current pose/mass", "timestamp": "2026-12-01T21:00:15+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 13, "part": "I", "kind": "highs-ipm", "label": "L/air/lower peak candidate/fixed_archive/IPM", "timestamp": "2026-12-01T21:00:15+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 14, "part": "I", "kind": "highs-ds", "label": "L/air/lower peak candidate/fixed_archive/DS", "timestamp": "2026-12-01T21:00:16+08:00", "status": 0}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 15, "part": "I", "kind": "highs-ipm", "label": "L/air/same current pose/ideal", "timestamp": "2026-12-01T21:00:16+08:00", "status": 4}
+{"file": "调用_I_同姿态三层差值.jsonl", "number": 16, "part": "I", "kind": "highs-ipm", "label": "L/air/same current pose/mass", "timestamp": "2026-12-01T21:00:16+08:00", "status": 0}

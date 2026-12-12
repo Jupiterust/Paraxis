@@ -1,0 +1,34 @@
+{
+  "R": {
+    "side": "R",
+    "pass33": true,
+    "extra_pass": true,
+    "last_verified_lift_mm": 5.0,
+    "lift_pass": true,
+    "n33": 33,
+    "n65_extra": 32,
+    "path": "R_archive_warp",
+    "dense_first_failure": null,
+    "extra_first_failure": null,
+    "lift_id": "R_archive_warp_lift_linear",
+    "lift_issue": null,
+    "lift_sampled": 9,
+    "extra_lift_sampled": 8
+  },
+  "L": {
+    "side": "L",
+    "pass33": true,
+    "extra_pass": true,
+    "last_verified_lift_mm": 5.0,
+    "lift_pass": true,
+    "n33": 33,
+    "n65_extra": 32,
+    "path": "L_archive_warp",
+    "dense_first_failure": null,
+    "extra_first_failure": null,
+    "lift_id": "L_archive_warp_lift_linear",
+    "lift_issue": null,
+    "lift_sampled": 9,
+    "extra_lift_sampled": 8
+  }
+}

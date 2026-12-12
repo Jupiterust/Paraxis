@@ -1,0 +1,284 @@
+{
+  "ideal": {
+    "endpoint": {
+      "archived_passing_endpoint": true,
+      "expected_peak_Nm": 18.86433437966245,
+      "recomputed_peak_Nm": 18.86433437966245,
+      "roll_pitch_balance_Nm": null,
+      "minimum_geometry_margin_normalized": -9.387162014373729e-08,
+      "closed_at_sole_residual_mm": 2.7755575615628914e-13,
+      "axis_torques_Nm": [
+        -1.7597307558162498,
+        -0.09706720201102763,
+        0.2979179410766697,
+        2.0841075116129293,
+        18.86433437966245,
+        9.329360528514911,
+        -9.327132813566257,
+        -18.86429163603175
+      ]
+    },
+    "old": {
+      "topology": "ideal",
+      "window": 50,
+      "theta_half": 10,
+      "pointwise": 81,
+      "coupled_short_reference": true,
+      "continuous_reference": false,
+      "pointwise_peak_Nm": 18.864334386345647,
+      "coupled_peak_Nm": 18.864334386345647,
+      "failure_counts": {
+        "force_pass": 81
+      },
+      "last_pass_frame": 80,
+      "first_fail_frame": null,
+      "mu": 0.5,
+      "applied_limit_Nm": 30.47,
+      "seed_id": "ideal_w50_t10_trial0",
+      "cop_inset_mm": 5.0,
+      "terminal_point_peak_Nm": 18.864334386345647,
+      "terminal_status": "force_pass",
+      "contiguous_pass_prefix_frames": 81
+    },
+    "unified_short": {
+      "topology": "ideal",
+      "window": 50,
+      "theta_half": 10,
+      "pointwise": 81,
+      "coupled_short_reference": true,
+      "continuous_reference": false,
+      "pointwise_peak_Nm": 18.864334386345647,
+      "coupled_peak_Nm": 18.864334386345647,
+      "failure_counts": {
+        "force_pass": 81
+      },
+      "last_pass_frame": 80,
+      "first_fail_frame": null,
+      "mu": 0.45,
+      "applied_limit_Nm": 30.47,
+      "seed_id": "ideal_w50_t10_trial0",
+      "cop_inset_mm": 5.0,
+      "terminal_point_peak_Nm": 18.864334386345647,
+      "terminal_status": "force_pass",
+      "contiguous_pass_prefix_frames": 81
+    },
+    "unified_hold": {
+      "topology": "ideal",
+      "window": 50,
+      "theta_half": 10,
+      "pointwise": 45,
+      "coupled_short_reference": false,
+      "continuous_reference": false,
+      "pointwise_peak_Nm": 11.114945516972456,
+      "coupled_peak_Nm": null,
+      "failure_counts": {
+        "force_pass": 45,
+        "force_fail": 36
+      },
+      "last_pass_frame": 44,
+      "first_fail_frame": 45,
+      "mu": 0.45,
+      "applied_limit_Nm": 11.16,
+      "seed_id": "ideal_w50_t10_trial0",
+      "cop_inset_mm": 5.0,
+      "terminal_point_peak_Nm": null,
+      "terminal_status": "force_fail",
+      "contiguous_pass_prefix_frames": 45
+    }
+  },
+  "common_free_C2": {
+    "endpoint": {
+      "archived_passing_endpoint": true,
+      "expected_peak_Nm": 19.29862423899447,
+      "recomputed_peak_Nm": 19.29862423899447,
+      "roll_pitch_balance_Nm": [
+        [
+          0.0,
+          0.02000031817741367
+        ],
+        [
+          -0.020000042146840636,
+          0.01999558468306928
+        ]
+      ],
+      "minimum_geometry_margin_normalized": -1.328635507169551e-11,
+      "closed_at_sole_residual_mm": 4.354155924701786e-13,
+      "axis_torques_Nm": [
+        -2.4731875564190724,
+        -0.47365939923163536,
+        0.6856364560994127,
+        1.1667552706142823,
+        19.294269775105445,
+        8.41228051845486,
+        -11.373392635844525,
+        -19.29862423899447
+      ]
+    },
+    "old": {
+      "topology": "common_free_C2",
+      "window": 50,
+      "theta_half": 10,
+      "pointwise": 42,
+      "coupled_short_reference": false,
+      "continuous_reference": false,
+      "pointwise_peak_Nm": 18.99177982923586,
+      "coupled_peak_Nm": null,
+      "failure_counts": {
+        "force_fail": 39,
+        "force_pass": 42
+      },
+      "last_pass_frame": 79,
+      "first_fail_frame": 0,
+      "mu": 0.5,
+      "applied_limit_Nm": 30.47,
+      "seed_id": "common_free_C2_w50_t10_trial0",
+      "cop_inset_mm": 5.0,
+      "terminal_point_peak_Nm": null,
+      "terminal_status": "force_fail",
+      "contiguous_pass_prefix_frames": 0
+    },
+    "unified_short": {
+      "topology": "common_free_C2",
+      "window": 50,
+      "theta_half": 10,
+      "pointwise": 39,
+      "coupled_short_reference": false,
+      "continuous_reference": false,
+      "pointwise_peak_Nm": 18.99902445631326,
+      "coupled_peak_Nm": null,
+      "failure_counts": {
+        "force_fail": 42,
+        "force_pass": 39
+      },
+      "last_pass_frame": 79,
+      "first_fail_frame": 0,
+      "mu": 0.45,
+      "applied_limit_Nm": 30.47,
+      "seed_id": "common_free_C2_w50_t10_trial0",
+      "cop_inset_mm": 5.0,
+      "terminal_point_peak_Nm": null,
+      "terminal_status": "force_fail",
+      "contiguous_pass_prefix_frames": 0
+    },
+    "unified_hold": {
+      "topology": "common_free_C2",
+      "window": 50,
+      "theta_half": 10,
+      "pointwise": 0,
+      "coupled_short_reference": false,
+      "continuous_reference": false,
+      "pointwise_peak_Nm": null,
+      "coupled_peak_Nm": null,
+      "failure_counts": {
+        "force_fail": 81
+      },
+      "last_pass_frame": null,
+      "first_fail_frame": 0,
+      "mu": 0.45,
+      "applied_limit_Nm": 11.16,
+      "seed_id": "common_free_C2_w50_t10_trial0",
+      "cop_inset_mm": 5.0,
+      "terminal_point_peak_Nm": null,
+      "terminal_status": "force_fail",
+      "contiguous_pass_prefix_frames": 0
+    }
+  },
+  "offset14_elastic_CE": {
+    "endpoint": {
+      "archived_passing_endpoint": false,
+      "expected_peak_Nm": 24.12637853790084,
+      "recomputed_peak_Nm": 24.12637853790084,
+      "roll_pitch_balance_Nm": [
+        [
+          -2.6275354944672147,
+          -0.6239580943003225
+        ],
+        [
+          -2.916838706823974,
+          -4.814624241923818
+        ]
+      ],
+      "minimum_geometry_margin_normalized": -0.11433764366851898,
+      "closed_at_sole_residual_mm": 5.484407927802692e-07,
+      "axis_torques_Nm": [
+        -3.027476350026373,
+        -1.0002737947191516,
+        0.06104747442619034,
+        1.2480170363320715,
+        23.532265537671165,
+        12.486119724365551,
+        -9.375044850637162,
+        -24.12637853790084
+      ]
+    },
+    "old": {
+      "topology": "offset14_elastic_CE",
+      "window": 50,
+      "theta_half": 5,
+      "pointwise": 0,
+      "coupled_short_reference": false,
+      "continuous_reference": false,
+      "pointwise_peak_Nm": null,
+      "coupled_peak_Nm": null,
+      "failure_counts": {
+        "force_fail": 1,
+        "angle_or_ankle_geometry": 80
+      },
+      "last_pass_frame": null,
+      "first_fail_frame": 0,
+      "mu": 0.5,
+      "applied_limit_Nm": 30.47,
+      "seed_id": "archived_closest_failing_endpoint",
+      "cop_inset_mm": 5.0,
+      "terminal_point_peak_Nm": null,
+      "terminal_status": "angle_or_ankle_geometry",
+      "contiguous_pass_prefix_frames": 0
+    },
+    "unified_short": {
+      "topology": "offset14_elastic_CE",
+      "window": 50,
+      "theta_half": 5,
+      "pointwise": 0,
+      "coupled_short_reference": false,
+      "continuous_reference": false,
+      "pointwise_peak_Nm": null,
+      "coupled_peak_Nm": null,
+      "failure_counts": {
+        "force_fail": 1,
+        "angle_or_ankle_geometry": 80
+      },
+      "last_pass_frame": null,
+      "first_fail_frame": 0,
+      "mu": 0.45,
+      "applied_limit_Nm": 30.47,
+      "seed_id": "archived_closest_failing_endpoint",
+      "cop_inset_mm": 5.0,
+      "terminal_point_peak_Nm": null,
+      "terminal_status": "angle_or_ankle_geometry",
+      "contiguous_pass_prefix_frames": 0
+    },
+    "unified_hold": {
+      "topology": "offset14_elastic_CE",
+      "window": 50,
+      "theta_half": 5,
+      "pointwise": 0,
+      "coupled_short_reference": false,
+      "continuous_reference": false,
+      "pointwise_peak_Nm": null,
+      "coupled_peak_Nm": null,
+      "failure_counts": {
+        "force_fail": 1,
+        "angle_or_ankle_geometry": 80
+      },
+      "last_pass_frame": null,
+      "first_fail_frame": 0,
+      "mu": 0.45,
+      "applied_limit_Nm": 11.16,
+      "seed_id": "archived_closest_failing_endpoint",
+      "cop_inset_mm": 5.0,
+      "terminal_point_peak_Nm": null,
+      "terminal_status": "angle_or_ankle_geometry",
+      "contiguous_pass_prefix_frames": 0
+    }
+  }
+}

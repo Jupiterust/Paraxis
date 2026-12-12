@@ -1,0 +1,212 @@
+{
+  "schema": "paraxis.r61.archive-version-map.v1",
+  "status": "accepted_archived",
+  "approved_in_current_conversation": true,
+  "recorded_at": "2026-12-01T05:21:02+08:00",
+  "timezone": "Asia/Shanghai",
+  "all_original_manifests_preserved": true,
+  "solver_reran": false,
+  "provenance": "Original runs have no embedded timestamp field. File mtime reports save time and is used only as proxy.",
+  "release_items": [
+    {
+      "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_第六轮有界机构联合优化_正式任务书.md",
+      "sha256": "9a44a1e24e6401ffbdb500e4570edd7c91c498d768ea437009df7e9f257e4e74",
+      "bytes": 13895,
+      "mtime_local": "2026-12-01T04:53:18+08:00"
+    },
+    {
+      "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_R6-1_独立签批单及联合复核补充.md",
+      "sha256": "e8d241e5bdd514419819d7e7a2cabd702137010c2269826a56badc7ab28b6841",
+      "bytes": 7161,
+      "mtime_local": "2026-12-01T05:01:42+08:00"
+    },
+    {
+      "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_旧模型原样回归报告.md",
+      "sha256": "b62f1577c64d5b2c8d5bd65650e6991438898158a3ddb1189a16bedebf98da8d",
+      "bytes": 7531,
+      "mtime_local": "2026-12-01T05:11:10+08:00"
+    },
+    {
+      "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_固定N0372对照与统一验收.md",
+      "sha256": "17d3c6ca39641ca4ecd0040ee93e95f0694ea929fef297ac8f48a51187b0fecf",
+      "bytes": 7858,
+      "mtime_local": "2026-12-01T05:10:47+08:00"
+    },
+    {
+      "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json",
+      "sha256": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+      "bytes": 6298,
+      "mtime_local": "2026-12-01T05:05:53+08:00"
+    },
+    {
+      "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归.zip",
+      "sha256": "589894979a27bf2fbd7997af44cd453c90d06afbc76625560ec2825378281915",
+      "bytes": 3937643,
+      "mtime_local": "2026-12-01T05:13:00+08:00"
+    }
+  ],
+  "runs": [
+    {
+      "run": "history",
+      "status": "succeeded",
+      "manifest": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/history/运行环境与输入指纹.json",
+        "sha256": "a3b131bbb81d4b94de13a3683a223857f21e1585ff8639fd3dddedadcbaa3041",
+        "bytes": 9320,
+        "mtime_local": "2026-12-01T05:06:00+08:00"
+      },
+      "original_invocation": [
+        "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61.py",
+        "--section",
+        "history",
+        "--output",
+        "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/history"
+      ],
+      "runtime": {
+        "python": "3.12.6",
+        "numpy": "2.2.6",
+        "scipy": "1.16.3",
+        "scipy_solver": "HiGHS, no optimization starts"
+      },
+      "mapped_script": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61_initial.py",
+        "sha256": "7fa3904268e7a63a45f1c4f98a38f179469555f19d42060a745600a621f64d75",
+        "bytes": 16466,
+        "mtime_local": "2026-12-01T05:05:14+08:00"
+      },
+      "result": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/history/复算汇总.json",
+        "sha256": "8c7737b783a4537fa1ecf5e6263e4fd8992a63663a66e914997119d4a042fad4",
+        "bytes": 532,
+        "mtime_local": "2026-12-01T05:06:02+08:00"
+      },
+      "timestamp_basis": "original manifest mtime as start proxy, result mtime as completion proxy",
+      "run_time_proxy_local": "2026-12-01T05:06:00+08:00",
+      "output_time_proxy_local": "2026-12-01T05:06:02+08:00"
+    },
+    {
+      "run": "paths",
+      "status": "succeeded",
+      "manifest": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paths/运行环境与输入指纹.json",
+        "sha256": "07b911ebe6483b0c53236d765dc05cf8cfffb8c203b0328c29273e3a59a328be",
+        "bytes": 9314,
+        "mtime_local": "2026-12-01T05:06:00+08:00"
+      },
+      "original_invocation": [
+        "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61.py",
+        "--section",
+        "paths",
+        "--output",
+        "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paths"
+      ],
+      "runtime": {
+        "python": "3.12.6",
+        "numpy": "2.2.6",
+        "scipy": "1.16.3",
+        "scipy_solver": "HiGHS, no optimization starts"
+      },
+      "mapped_script": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61_initial.py",
+        "sha256": "7fa3904268e7a63a45f1c4f98a38f179469555f19d42060a745600a621f64d75",
+        "bytes": 16466,
+        "mtime_local": "2026-12-01T05:05:14+08:00"
+      },
+      "result": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paths/复算汇总.json",
+        "sha256": "3f5c5b7b941ca208b3819bde808199ac51a09e7d6b80f550c11a0be843e71220",
+        "bytes": 35176,
+        "mtime_local": "2026-12-01T05:06:53+08:00"
+      },
+      "timestamp_basis": "original manifest mtime as start proxy, result mtime as completion proxy",
+      "run_time_proxy_local": "2026-12-01T05:06:00+08:00",
+      "output_time_proxy_local": "2026-12-01T05:06:53+08:00"
+    },
+    {
+      "run": "spatial",
+      "status": "initial_failure_missing_best_endpoint",
+      "manifest": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/spatial/运行环境与输入指纹.json",
+        "sha256": "e0bcec4bb903b1da35b817c230f9923e927f7531133a2146a21cdf0bbf95cc64",
+        "bytes": 9320,
+        "mtime_local": "2026-12-01T05:06:00+08:00"
+      },
+      "original_invocation": [
+        "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61.py",
+        "--section",
+        "spatial",
+        "--output",
+        "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/spatial"
+      ],
+      "runtime": {
+        "python": "3.12.6",
+        "numpy": "2.2.6",
+        "scipy": "1.16.3",
+        "scipy_solver": "HiGHS, no optimization starts"
+      },
+      "mapped_script": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61_initial.py",
+        "sha256": "7fa3904268e7a63a45f1c4f98a38f179469555f19d42060a745600a621f64d75",
+        "bytes": 16466,
+        "mtime_local": "2026-12-01T05:05:14+08:00"
+      },
+      "result": null,
+      "timestamp_basis": "original manifest mtime as start proxy, result mtime as completion proxy",
+      "run_time_proxy_local": "2026-12-01T05:06:00+08:00",
+      "output_time_proxy_local": null
+    },
+    {
+      "run": "spatial_verified",
+      "status": "succeeded",
+      "manifest": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/spatial_verified/运行环境与输入指纹.json",
+        "sha256": "d180f438365240a58d990458d2e8dc04d53eadb2ba730b97ae30f989d25eaee8",
+        "bytes": 9568,
+        "mtime_local": "2026-12-01T05:07:47+08:00"
+      },
+      "original_invocation": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-1基线回归\\paraxis_round6_r61.py",
+        "--section",
+        "spatial",
+        "--output",
+        "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/spatial_verified"
+      ],
+      "runtime": {
+        "python": "3.12.6",
+        "numpy": "2.2.6",
+        "scipy": "1.16.3",
+        "scipy_solver": "HiGHS, no optimization starts"
+      },
+      "mapped_script": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61.py",
+        "sha256": "2b05b0b6043823dfb5bf1f6b4007a566cf5011ac6798616b43c36b3a403cc049",
+        "bytes": 17805,
+        "mtime_local": "2026-12-01T05:07:45+08:00"
+      },
+      "result": {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/spatial_verified/复算汇总.json",
+        "sha256": "cf97ad9b7b9ee16ac338f27e6456e92574823738630578eea4850267d15c33a9",
+        "bytes": 8469,
+        "mtime_local": "2026-12-01T05:07:58+08:00"
+      },
+      "timestamp_basis": "original manifest mtime as start proxy, result mtime as completion proxy",
+      "run_time_proxy_local": "2026-12-01T05:07:47+08:00",
+      "output_time_proxy_local": "2026-12-01T05:07:58+08:00"
+    }
+  ],
+  "verification": {
+    "script": {
+      "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/verify_round6_r61.py",
+      "sha256": "d3fed01264d07819801eac45ec09ab04d52a21b5e24645e182ab5cce69bf30fa",
+      "bytes": 6563,
+      "mtime_local": "2026-12-01T05:09:02+08:00"
+    },
+    "result": {
+      "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/verification/独立检查汇总及N0372配置.json",
+      "sha256": "efce079dfc0d52deaf143b6408395b69cfebd57682675685ebd3188b88d7a262",
+      "bytes": 3542,
+      "mtime_local": "2026-12-01T05:09:10+08:00"
+    },
+    "timestamp_basis": "file save mtime"
+  }
+}

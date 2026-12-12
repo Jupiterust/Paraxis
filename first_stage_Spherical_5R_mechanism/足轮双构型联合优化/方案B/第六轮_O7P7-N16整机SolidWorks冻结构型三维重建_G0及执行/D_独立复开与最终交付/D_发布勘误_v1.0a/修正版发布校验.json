@@ -1,0 +1,20 @@
+{
+  "first_release": "Paraxis_O7P7_N16_W0_整机十一配置_正式交付.zip",
+  "first_bytes": 10426987,
+  "first_sha256": "C1F09BC8DDC451DDD80E5C3EC7EDDA22C3BC74CAF79DFA841ED40898C81C5D15",
+  "corrected_release": "Paraxis_O7P7_N16_W0_整机十一配置_正式交付_v1.0a_复开警告勘误.zip",
+  "corrected_bytes": 10462208,
+  "corrected_sha256": "2005D74C5E2C28FC8B998F3BB770E8A3250A359AC9E006F8FDA31C2A66524008",
+  "zip_entries": 255,
+  "native_bytes_identical": 90,
+  "original_entries_unchanged": 246,
+  "amended_previous_entries": [
+    "D/交付文件指纹.json",
+    "D/执行依据/D_发布.py",
+    "D/最终验收报告.md",
+    "D/终检摘要.json"
+  ],
+  "cad_reopen_warning_code": 32,
+  "extra_kernel_calls": 0,
+  "original_ledger_sha256": "8A4568D41A09A5BD40F41A252DC7C6926576471D409DA4E2806AE0B15B799B26"
+}

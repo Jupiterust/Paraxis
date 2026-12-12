@@ -1,0 +1,573 @@
+{
+  "approval": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_OC与PE有限扩展网格及足踝联合裕量专项_v1.0_三方签批记录.md",
+  "task": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_OC与PE有限扩展网格及足踝联合裕量专项_正式任务书_v1.0_待三方签批.md",
+  "prior_total": 9341,
+  "limits": {
+    "replay": 40,
+    "screen": 200,
+    "diag": 320,
+    "compat": 100,
+    "verify": 140
+  },
+  "point_screen_limit": 22,
+  "date": "2026-12-01T14:27:23+08:00",
+  "input_sha": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_OC与PE有限扩展网格及足踝联合裕量专项_正式任务书_v1.0_待三方签批.md": "3f169129278be6b0a9e4f37f1d68045df457246638417c53b2a3fb5b51ecc8ca",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_OC与PE有限扩展网格及足踝联合裕量专项_v1.0_三方签批记录.md": "4c6c07feb4e1b88e1999c6d146c639b1bc113fe2cf4552532d0bb27e5bdbcdbf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/结项文件_SHA256.json": "73920b27f2059f08a6889ddbc0c91441dd73ee03e5862bff36625777f5ad8c4e",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/验收与追溯.json": "5836c0bb1dcaeae056c7d16ca6bbd599da4421328ec84335a02de5dd4f45b1c6",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/合并调用账.jsonl": "48172b5761c27e3e10cbe3607858aba9fea2d77475e7551325eaab3f5a1e1069",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/独立双侧验收与汇总.json": "e62c8a950cfe2564f3263c66acd29011b65f57cd1f9a7c657df20d6c24833d39",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/代表点诊断逐案.jsonl": "0a937101429b17b97b6b43fde0e4e2e9bfe0b5b2f1a69b3438aa2502d92c8b10",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/450轮式收纳与四轮见证.jsonl": "b6f0c24d18bf287e9fb7b1deb6b7265742fc44bff7ef3b8ab6f0180222a47deb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/轮式Pitch等步距扫描.jsonl": "1a680099a17cf54b831208ec508f811cc55092a73ee59d73f373529183bf32fb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_腿部与足踝联合力矩可行域/典型踝轴上限联合前沿独立复核.json": "ad2421d11defdaf2623b788a6b3c06e524ae42fdfdec0cc924a9663415d35c1d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/CAD电机中心映射.json": "c23fa0757e6c31901e1fed32145804c586e3cfb4b79e76c56b89ba3db0bd5fde",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_core.py": "b031b095ca1d08b1a55276fe484df1d2517fad8aa304ea82a9b5515ab635e52a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_search.py": "44d268195c7df12a8bbde2178d20b335d4445470ba71316852819215f066ae2d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_replay.py": "2609aa3ec4cacc0241f4a5eb28981b32df762dbf22f052c56690a3c07fbb7b93",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_wheel.py": "7c9d7afa872b9791c4a715890dd4d83d5d301f9f7ea96c75ca8f87e74ef48885",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/grid_diag.py": "fc0fdac7e3f32b74c29824e43f8ccca917f450b8f4967aa13c28f1bef5d8d75b",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_verify.py": "fcba6395b6a37be909084a1bc70a6d5d457c6ce83e4000dea997cd2c5ad380f8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2"
+  },
+  "archive_files": 46,
+  "configurations": [
+    {
+      "id": "O4P4",
+      "modifications": {
+        "OC": -0.04,
+        "PE": -0.04
+      },
+      "independent_mm": {
+        "OC": 393.5952776255607,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 344.0600944675195
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          393.5952776255607,
+          150.0,
+          544.609644851963,
+          418.5042041589329,
+          0.36824458082992156,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O4P5",
+      "modifications": {
+        "OC": -0.04,
+        "PE": -0.05
+      },
+      "independent_mm": {
+        "OC": 393.5952776255607,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 340.4761351501495
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          393.5952776255607,
+          150.0,
+          541.0256855345931,
+          418.5042041589329,
+          0.3706839725849217,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O4P6",
+      "modifications": {
+        "OC": -0.04,
+        "PE": -0.06
+      },
+      "independent_mm": {
+        "OC": 393.5952776255607,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 336.8921758327795
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          393.5952776255607,
+          150.0,
+          537.441726217223,
+          418.5042041589329,
+          0.373155898772522,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O5P4",
+      "modifications": {
+        "OC": -0.05,
+        "PE": -0.04
+      },
+      "independent_mm": {
+        "OC": 389.49532681696115,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 344.0600944675195
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          389.49532681696115,
+          150.0,
+          544.609644851963,
+          418.5042041589329,
+          0.36824458082992156,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O5P5",
+      "modifications": {
+        "OC": -0.05,
+        "PE": -0.05
+      },
+      "independent_mm": {
+        "OC": 389.49532681696115,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 340.4761351501495
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          389.49532681696115,
+          150.0,
+          541.0256855345931,
+          418.5042041589329,
+          0.3706839725849217,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O5P6",
+      "modifications": {
+        "OC": -0.05,
+        "PE": -0.06
+      },
+      "independent_mm": {
+        "OC": 389.49532681696115,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 336.8921758327795
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          389.49532681696115,
+          150.0,
+          537.441726217223,
+          418.5042041589329,
+          0.373155898772522,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O6P4",
+      "modifications": {
+        "OC": -0.06,
+        "PE": -0.04
+      },
+      "independent_mm": {
+        "OC": 385.39537600836155,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 344.0600944675195
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          385.39537600836155,
+          150.0,
+          544.609644851963,
+          418.5042041589329,
+          0.36824458082992156,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O6P5",
+      "modifications": {
+        "OC": -0.06,
+        "PE": -0.05
+      },
+      "independent_mm": {
+        "OC": 385.39537600836155,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 340.4761351501495
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          385.39537600836155,
+          150.0,
+          541.0256855345931,
+          418.5042041589329,
+          0.3706839725849217,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O6P6",
+      "modifications": {
+        "OC": -0.06,
+        "PE": -0.06
+      },
+      "independent_mm": {
+        "OC": 385.39537600836155,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 336.8921758327795
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          385.39537600836155,
+          150.0,
+          537.441726217223,
+          418.5042041589329,
+          0.373155898772522,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    }
+  ],
+  "foil": {
+    "id": "O4P3",
+    "modifications": {
+      "OC": -0.04,
+      "PE": -0.03
+    },
+    "independent_mm": {
+      "OC": 393.5952776255607,
+      "OD": 150.0,
+      "DP": 418.5042041589329,
+      "CP": 200.54955038444356,
+      "PE": 347.6440537848895
+    },
+    "source_record": {
+      "id": "C021",
+      "params": [
+        393.5952776255607,
+        150.0,
+        548.1936041693331,
+        418.5042041589329,
+        0.3658370854003894,
+        83.50718781016766,
+        0.634776673335582,
+        -32.292219968885185,
+        64.16565212421119,
+        -41.74367609363725
+      ],
+      "track": 0.25,
+      "stratum": "compact",
+      "compact": true,
+      "anchor_id": "N0006"
+    }
+  },
+  "stand_seed": {
+    "pose": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.8
+    ],
+    "lift": 0.0,
+    "source": "审计后关口记录"
+  },
+  "ground_and_lift_anchors": "250 mm separation; same sole pose and fixed Yaw branch",
+  "screen_seeds": {
+    "ground": [
+      -0.1380096621104375,
+      0.1501760091663553,
+      -0.06897844296712369,
+      0.1796009612258562,
+      -0.11999992122188427,
+      0.8599999810289014
+    ],
+    "air": [
+      -0.1371442723936565,
+      0.15505194996323396,
+      -0.07351277353942538,
+      0.19698992600584112,
+      -0.1199999999131058,
+      0.8599999999999798
+    ]
+  },
+  "remaining_seed": [
+    -0.13800056895735127,
+    0.15004712858851224,
+    -0.06882010202161479,
+    0.17979450992111695,
+    -0.11999999999999968,
+    0.86
+  ],
+  "joint21_seeds": {
+    "ground": [
+      -0.1342123383793562,
+      0.1393763046575289,
+      -0.05911752570436204,
+      0.17747740412424212,
+      -0.11999999999999998,
+      0.86
+    ],
+    "air": [
+      -0.13517543944779198,
+      0.1515932588148377,
+      -0.07168839208422169,
+      0.18438528331127593,
+      -0.11999999999999988,
+      0.8599999999999999
+    ]
+  },
+  "joint16_alternate_seed": {
+    "ground": [
+      -0.0970220475241919,
+      0.16546181714167615,
+      -0.14895545212182204,
+      0.1087180459329084,
+      -0.11999999999999954,
+      0.86
+    ],
+    "air": [
+      -0.09600760220261871,
+      0.16526014112844883,
+      -0.14698656178603373,
+      0.13476580427475943,
+      -0.11999999982807023,
+      0.8599964159401821
+    ]
+  },
+  "schedule": [
+    "replay O4P4 and O4P3",
+    "E0 and fair nine-point screen",
+    "independent formal pressure",
+    "all eligible fixed 16",
+    "all remaining eligible 16 bounded reselect",
+    "conditional gated 12 then 8",
+    "wheel and closure"
+  ],
+  "per_call_outer_max": {
+    "screen_zero": 48,
+    "screen_partial": 44,
+    "diag_zero": 42,
+    "diag_partial": 42
+  },
+  "accumulated_limits": {
+    "screen_side": 140,
+    "diagnostic_pose_event_side": 210
+  },
+  "pressure_note": "physical kPa from original effective area",
+  "numeric": {
+    "force_N": 1e-05,
+    "moment_Nm": 1e-06,
+    "closure_m": 5e-05
+  },
+  "model": "15 kg, centered mass, CPE transfer once, no CAD adjustment, 9 geometric samples",
+  "wheel_grid": [
+    -100,
+    -98,
+    -96,
+    -94,
+    -92,
+    -90,
+    -88,
+    -86,
+    -84,
+    -82,
+    -80,
+    -78,
+    -76,
+    -74,
+    -72,
+    -70,
+    -68,
+    -66,
+    -64,
+    -62,
+    -60,
+    -58,
+    -56,
+    -54,
+    -52,
+    -50,
+    -48,
+    -46,
+    -44,
+    -42,
+    -40,
+    -38,
+    -36,
+    -34,
+    -32,
+    -30,
+    -28,
+    -26,
+    -24,
+    -22,
+    -20,
+    -18,
+    -16,
+    -14,
+    -12,
+    -10,
+    -8,
+    -6,
+    -4,
+    -2,
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    84,
+    86,
+    88,
+    90,
+    92,
+    94,
+    96,
+    98,
+    100
+  ],
+  "data_policy": "quarter-turn angles in degree exchange; source hashes preserved"
+}

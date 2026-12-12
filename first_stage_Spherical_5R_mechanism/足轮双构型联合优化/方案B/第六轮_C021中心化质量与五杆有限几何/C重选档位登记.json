@@ -1,0 +1,20 @@
+{
+  "criterion": "largest absolute same-pose remaining unloading change across valid representatives",
+  "chosen": "body_x_pos",
+  "shifts_mm": [
+    0.0,
+    0.0,
+    0.0,
+    20.0,
+    0.0,
+    0.0
+  ],
+  "previous_effect_N": 0.9224834907180759,
+  "rounds": 1,
+  "event": "remaining",
+  "affected_geometries": [
+    "C021",
+    "组合1",
+    "OC-"
+  ]
+}

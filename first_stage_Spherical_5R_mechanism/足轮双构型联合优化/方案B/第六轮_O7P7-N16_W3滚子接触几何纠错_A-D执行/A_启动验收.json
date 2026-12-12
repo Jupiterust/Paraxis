@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "model_sources_read": 0,
+  "LP": 0,
+  "descendant": 32856,
+  "code": 1,
+  "timeout": true,
+  "seconds": 25.4561614,
+  "pid": 46532,
+  "action": "SUCCESS: The process with PID 7032 (child process of PID 46532) has been terminated.\r\nSUCCESS: The process with PID 32856 (child process of PID 46532) has been terminated.\r\nSUCCESS: The process with PID 46532 (child process of PID 46072) has been terminated.\r\n"
+}

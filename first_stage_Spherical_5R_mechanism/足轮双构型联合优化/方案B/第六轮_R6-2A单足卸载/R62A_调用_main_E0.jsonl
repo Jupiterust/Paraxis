@@ -1,0 +1,10 @@
+{"call": 1, "stage": "main", "config": "C021_250_250/common_C2/E0", "method": "LP_HiGHS_IPM", "status": 2, "iterations": 6}
+{"call": 2, "stage": "main", "config": "C021_250_250/offset14_C2/E0", "method": "LP_HiGHS_IPM", "status": 2, "iterations": 6}
+{"call": 3, "stage": "main", "config": "C022_300_300/common_C2/E0", "method": "LP_HiGHS_IPM", "status": 2, "iterations": 6}
+{"call": 4, "stage": "main", "config": "C022_300_300/offset14_C2/E0", "method": "LP_HiGHS_IPM", "status": 2, "iterations": 6}
+{"call": 5, "stage": "main", "config": "N0372_400_400/common_C2/E0", "method": "LP_HiGHS_IPM", "status": 2, "iterations": 12}
+{"call": 6, "stage": "main", "config": "N0372_400_400/offset14_C2/E0", "method": "LP_HiGHS_IPM", "status": 2, "iterations": 7}
+{"call": 7, "stage": "main", "config": "H4008_400_400/common_C2/E0", "method": "LP_HiGHS_IPM", "status": 2, "iterations": 7}
+{"call": 8, "stage": "main", "config": "H4008_400_400/offset14_C2/E0", "method": "LP_HiGHS_IPM", "status": 2, "iterations": 7}
+{"call": 9, "stage": "main", "config": "C021_250_400/common_C2/E0", "method": "LP_HiGHS_IPM", "status": 0, "iterations": 16}
+{"call": 10, "stage": "main", "config": "C021_250_400/offset14_C2/E0", "method": "LP_HiGHS_IPM", "status": 0, "iterations": 18}

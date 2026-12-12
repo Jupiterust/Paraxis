@@ -1,0 +1,185 @@
+# 辅助轮参数化机构联合优化 A～G 三方签批与 JP 原始执行授权关联
+
+执行对象为同目录 23,612 字节的 A～G 正式执行任务书 v1.0，SHA-256 为 `0A844519393117510507602F3B052A058A0FD73D42AADE1A3FA978F1E757EBA1`。
+
+- JP 在本项目会话中紧随该指纹送签稿确认“我同意签批《Paraxis O7P7–N16 辅助轮参数化机构联合优化研究》A～G 正式执行任务书 v1.0。”同一消息附原项目分析 Agent 2 同版签批与任务书全指纹。本记录关联该条原话作为执行授权。
+- 原项目分析 Agent 2 在该消
+static.py ['def lp_problem(st,feet,z,ctx):', 'def call(pack,method,sys_):', 'def evidence(c,x,sys_,z,edge,ctx,geo):', 'def solve_C_D(sys_,z,edge,ctx,geo,ind):']
+geometry.py ['def start_readback(X,A,plan,k,a0,d0,C,proof,dphase):', 'def assess(r,plan,X,A,B,k,ap,old,g0):']
+model.py ['def skew(v):', 'def bodyrot(x):return Rotation.from_euler("xyz",ar(x)[2:5]*[1.,-1.,1.])', 'def connect(r,X,k,ap):', 'def make_state(C,roots,proof,X,k,ctx,z,plan):', 'def proxy_rows(z,st,ctx,X):', 'def analytical_arc(X,st,roots,k,proof,fc,ctx,phase):']
+audit_domains.py ['def sha(b):', 'def j(p):', 'def enc(x):', 'def out(n,x):', 'def tab(n,rows):', 'def printed(m):', 'def load():']
+E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16三轮支撑空间协调降足与偏航窗口效率 ['a_check.py', 'margins.py', 'run.py', 'tangent.py']
+E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16三轮支撑空间多目标效率边界与杆轴代理 ['a_family.py', 'b_boundary.py', 'c_error.py', 'c_proxy.py', 'h_table.py', 'query_thresholds.py', 'run_study.py']
+"""C IPM and D DS at fixed geometry, with an append-only physical call ledger."""
+from geometry import *
+from scipy import sparse
+from scipy.optimize import linprog
+from datetime import datetime,timezone,timedelta
+from types import SimpleNamespace
+
+def lp_problem(st,feet,z,ctx):
+    m=z.m
+    prev=m.hp.n.m.foot.reference
+    def unused(chart,law):
+        assert law is None
+        return np.zeros(2),np.zeros((2,4))
+    try:
+        m.hp.n.m.foot.reference=unused
+        p=m.prepare(st,ctx,feet,("W","WA"))
+    finally:m.hp.n.m.foot.reference=prev
+    U=p["ub"];u=p["u"];A=p["eq"];b=p["b"];n=len(p["obj"])
+    box=list(p["bounds"]);per=np.zeros((4,n))
+    ledger=[]
+    for i,(side,role,band,point,_) in enumerate(p["system"]["points"]):
+        wheel=2*side+role-1
+        assert wheel in KEEP and role in (1,2) and abs(point[2])<=1e-7
+        box[3*i:3*i+3]=[(0.,0.),(0.,0.),(0.,z.TOTAL)];per[wheel,3*i+2]=1.
+        ledger.append(dict(wheel=RNAMES[wheel],side="LR"[side],band=band,world_point=point))
+    assert [q["wheel"] for q in ledger]==["WM-L","WM-R"]+["WA-R"]*4
+    U=sparse.vstack((sparse.hstack((U,sparse.csr_matrix((U.shape[0],1)))),
+                   sparse.csr_matrix(np.c_[-per[list(KEEP)],np.ones(3)])),format="csr")
+    u=np.r_[u,np.zeros(3)];A=np.c_[A,np.zeros(len(A))];c=np.r_[np.zeros(n),-1.]
+    box=box+[(0.,z.TOTAL)]
+    mats=dict(A=A,b=b,U=U.toarray(),u=u,c=c,box=ar(box),motor=p["matrix"],gravity=p["gravity1"])
+    path=OUT/"CD_同点力学矩阵.npz"
+    if path.is_file():
+        with np.load(path) as past:
+            assert all(np.array_equal(past[q],vv) for q,vv in mats.items())
+    else:np.savez_compressed(path,**mats)
+    out("C_轮带力变量索引.json",ledger)
+    return p,A,b,U,u,c,box
+
+def call(pack,method,sys_):
+    p,A,b,U,u,c,box=sys_
+    log=lines("求解调用.jsonl");ret=lines("求解返回.jsonl")
+    assert len(log)==len(ret)
+    matches=[x for x in ret if x["pack"]==pack]
+    if matches:
+        it=matches[0]
+        assert len(matches)==1 and it["method"]==method and it["point_key"]==KEY
+        assert it["geometry_sha"]==h((OUT/"B_唯一端点四项改善与滚动.json").read_bytes()) and it["input_matrix_sha"]==h((OUT/"CD_同点力学矩阵.npz").read_bytes())
+        ans=SimpleNamespace(success=it["status"]==0,
+            x=np.load(OUT/it["raw"])["x"] if it["raw"] is not None else None,message=it["message"])
+        return it,ans
+    assert not log if pack=="C" else read("C_唯一端点主配载.json")["pass_"]
+    n=len(log)+1
+    f=OUT/"CD_同点力学矩阵.npz"
+    call0=dict(call=n,pack=pack,point_key=KEY,parent=None if not log else log[0]["call"],contact_mode="K012",
+           geometry_sha=h((OUT/"B_唯一端点四项改善与滚动.json").read_bytes()),input_matrix_sha=h(f.read_bytes()),
+           method=method,physical_limit=2 if pack=="C" else 1,
+           leading_available=2 if pack=="C" else 1,maxiter=500,time_limit_s=25.,timestamp_Beijing=datetime.now(timezone(timedelta(hours=8))).isoformat())
+    append("求解调用.jsonl",call0)
+    ans=None
+    try:
+        ans=linprog(c,A_eq=A,b_eq=b,A_ub=U,b_ub=u,bounds=box,method=method,
+                     options=dict(maxiter=500,time_limit=25.,primal_feasibility_tolerance=1e-9,dual_feasibility_tolerance=1e-9))
+    finally:
+        raw=None
+        if ans is not None and ans.x is not None:
+            raw=f"{pack}_同点原始向量.npz";np.savez_compressed(OUT/raw,x=ans.x)
+        it=dict(**call0,status=None if ans is None else int(ans.status),iterations=None if ans is None else int(ans.nit),
+                 raw=raw,message="调用中止" if ans is None else ans.message,
+                 maximum_eq_residual=None if raw is None else mx(A@ans.x-b))
+        append("求解返回.jsonl",it)
+    return it,ans
+
+def evidence(c,x,sys_,z,edge,ctx,geo):
+    p,A,b,U,u,cc,box=sys_
+    j=x[:-1]
+    w=edge.verify_solution(ctx,p,j)
+    ww=w["all_wheels"];F=ar([x["resultant_N"] for x in ww])
+    normal_grid=np.asarray(w["metrics"]["slot_contact_force"])
+    assert normal_grid.shape==(1440,3) and mx(normal_grid)==0
+    w["full_contact"]=z.a2.contact_checks(dict(cell=np.arange(1440)),np.r_[normal_grid.ravel(),0.])
+    assert mx(w["full_contact"]["grid"])==0
+    assert mx(F[:,:2])==0 and mx(F[1])==0
+    assert mx(np.concatenate([ar(v["forces_N"]).ravel() for v in ww])-j[:-1])<1e-12
+    for i in KEEP:
+        assert mx(ar(ww[i]["force_points_m"])-geo["end_wheels"][i]["contact_xyz_m"])<1e-12
+    effective=[]
+    for i in KEEP:
+        q=ww[i]; fz=ar(q["forces_N"])[:,2]
+        effective.append(fz@ar(q["force_points_m"])/sum(fz))
+    s=np.linalg.svd(np.r_[np.ones((1,3)),ar(effective)[:,:2].T/.1],compute_uv=False)[-1]
+    err=np.sqrt(3)*(1e-5+2*1e-6/.1+4*z.TOTAL*1e-7/.1)/s
+    lo=F[list(KEEP),2]-err
+    limits=w["metrics"]["limits"];metrics=w["metrics"]["checks"]
+    tau=ar(w["metrics"]["torque"]);angles=np.r_[w["angle_deg"],w["curve_deg"]]
+    rsv=np.r_[[11.16]*8,[10.]*4]-abs(tau)
+    eye=mx(-(p["matrix"]@j+p["gravity1"])-tau)
+    eq=mx(A@x-b);ine=np.max(U@x-u,initial=0.)
+    bnd=np.max(np.r_[ar(box)[:,0]-x,x-ar(box)[:,1]],initial=0.)
+    ps=bool(w["pass_"] and all(metrics[q]<=limits[q] for q in metrics) and min(lo)>0 and min(rsv)>=0 and
+             eye<=1e-6 and eq<=1e-5 and max(ine,bnd)<=1e-7 and w["independent_joint_error"]<=1e-6 and
+             all(abs(q["axis_torque_Nm"])<=1e-6 for q in ww))
+    ports=[]
+    for s,n in zip("LR",w["corrected_interfaces"]):
+        R=ar(n["R_comp_to_world"]);E=ar(n["E_world_m"])
+        for tag,q,v,act in (("O1",n["O_comp_m"][0],n["O_on_support"][0],"曲柄和有质量杆作用在输出轴支承"),
+          ("O2",n["O_comp_m"][1],n["O_on_support"][1],"曲柄和有质量杆作用在输出轴支承"),
+          ("F",n["F_comp_m"],n["F_on_CPE"],"安装与支承对 CPE"),("E",np.zeros(3),n["E_on_CPE"],"中间架对CPE")):
+            f,m=ar(v).reshape(2,3)
+            ports.append(dict(side=s,port=tag,action=act,point_world_m=E+R@q,force_world_N=R@f,moment_at_point_world_Nm=R@m))
+    axes=[dict(axis=name,theta_deg=x1,tau_Nm=x2,margin_Nm=x3) for name,x1,x2,x3 in zip(NAMES,angles,tau,rsv)]
+    return dict(pass_=ps,call=c,three_wheel_lower_N=lo,wheel_f_N=F,wheel_lower_guard_N=err,
+         zero_sole_load_shape=[2,720,3],WA_L_each_zero=True,legs_axes=axes,ports=ports,raw_model_witness=w,
+         float_and_part_residual=metrics,eq=eq,ineq=ine,numeric_bound_violation=bnd,independent_force_to_motor_error_Nm=eye,
+         model_total_mass_and_CG=p["mass"][1],leg_strict=min(axes[:8],key=lambda v:v["margin_Nm"]),
+         crank_strict=min(axes[8:],key=lambda v:v["margin_Nm"]))
+
+def solve_C_D(sys_,z,edge,ctx,geo,ind):
+    C,x=call("C","highs-ipm",sys_)
+    cene=evidence(C,x.x,sys_,z,edge,ctx,geo) if x.success else 
+        twice[2*g:2*g+2]=M[6+4*i+2*g]+np.outer(gain,M[7+4*i+2*g])
+        rate.append(twice)
+        phase.append(nmap[i]['gain'][:,None]*M[15+3*i])
+        # Angular velocity is constrained to world Z for each sole.
+        # Therefore its Z-rate equals the corresponding origin Z-rate
+        # for every material point, including a nonzero plate thickness.
+        material.append(dict(side='LR'[i],sole_world_linear_coeff=o['S']@M,
+           sole_heading_rate_coeff=M[16+3*i],sole_pitch_roll_world_rate='0,0',
+           min_max_reference_vertical_rate_same=True))
+    motor=np.concatenate(rate+phase)
+    C=np.array(p0['u_coeff'])
+    family_inputs=[C@np.array([1,a,b]) for a,b in ((.75,0),(.75,1/32),(1,0))]
+    u0=np.asarray(plan['fixed_full_input'][:6]);u0=u0/(Q[0]@u0)
+    cases=[u0,*family_inputs]
+    source=getcsv(P/'A_四项归档回归.csv')
+    check=[]
+    for uc,oldrow in zip(cases,source):
+        before=np.array(json.loads(oldrow['input']))
+        a0,b,rb,rl,ka=Q@uc
+        assert np.max(abs(before-uc))<1e-12 and max(abs(a0-1),abs(b-float(oldrow['rho'])),abs(rb-float(oldrow['rB'])),abs(rl-float(oldrow['rL'])),abs(ka-float(oldrow['kappa'])))<2e-12
+        check.append(dict(case=oldrow['case'],u=uc,a=a0,b=b,r_B=rb,r_L=rl,kappa=ka,
+                          twelve_axis_rad_per_mm=motor@uc,rate24=M@uc,delta_u=uc-before,
+                          delta_output=[b-float(oldrow['rho']),rb-float(oldrow['rB']),rl-float(oldrow['rL']),ka-float(oldrow['kappa'])]))
+    scalar_cols=[mg.scalars(p,k,q,[mg.I(i==j) for i in range(6)]) for j in range(6)]
+    ai=list(zip(*[z[0] for z in scalar_cols]))
+    roll=list(zip(*[z[3] for z in scalar_cols]))[0]
+    names=['a','b','rB','rL','k','roll']
+    Ki=dict(zip(names,[*ai,roll]))
+    Kn=dict(zip(names,[*Q,np.rad2deg(old.jlog(p[-1])[0])@np.eye(6)[3:]]))
+    # Original rho is a same-point ratio from the source unnormalized direction.
+    ui=list(map(mg.I,plan['fixed_full_input'][:6]))
+    rho=mg.dot(Ki['b'],ui)/mg.dot(Ki['a'],ui)
+    assert printed(rho)[0]<float(Q[1]@u0)<printed(rho)[1]
+    out('A_原件与八行勘误.json',dict(task_sha256=SHA,lock=q['key'],changes=dif,original_corrected_H_mm=cH,
+          items=r.finish()))
+    out('A_Q1速度和三域.json',dict(key=q['key'],signatures=SHA,reference_progress=17/1024,Q1=q['body'],headings=p[3],
+         phases=q['nominal_phases'],branches=q['old_leg_root_key'],wheels=wk,Q1_static=wr,original_endpoint_derivative=derivative,
+         row_keys=rows,closed_basis=M,inverse_map=U,forward_basis_with_air_free_rotor=B,rank=back,
+         input_caps=CAP,zero_descent_boundary='a=0 不参与归一化；例如零构型速度与空中转子支路',
+         rank_argument='主轮双缘钉住两侧倾角，K012右主辅轮纵向悬臂分开决定CPE朝向/俯仰，左悬臂非零决定转向，闭环固定根。独立输入加空中转子恢复全部24列。',
+         null_argument='只有第21号空中转子在指定六输入全零后的核内。轮胎/轮毂轴对称，无接触力且没有实体相位代理。',
+         coordinate_convention='世界m/rad；第一至三列机身线速，4-6列世界角速，随后八输出极方位、左右三踝/足姿、四轴相位；归档秩使用0.1m特征尺度。',
+         material=material,actuator_coeff_rad=motor,
+         metric_coeff=Kn,metric_coeff_enclosure={p:[printed(v) for v in rr] for p,rr in Ki.items()},
+         b_fixed=list(printed(rho)),D0_box=RECT,D0_coeff=C,
+         inclusion='D0 逐列满足 a=1、b=rho、rB=rL，且六输入全域界内；D1 等分为 D2 同一底层多胞体的超平面截面；D1 施回 α、β 构造及固定 b 恢复 D0。',
+         max_matrix_closure=np.max(abs(G@M)),max_inverse_roundtrip=np.max(abs(U@B-I)),fixed_angular_sign='物理外向N16两端以杆长导数回读；上腿轴按原B分支 dq/dθ',
+         algebra_budget='四历史方向、六独立列加仿射常数；显式分解/秩/逆映射保守计45次'))
+    tab('A_四项历史回归.csv',check)
+    return dict(r=r,old=old,tang=tang,mg=mg,q=q,p=p,k=k,reference=ref,ap=ap,nmap=nmap,obj=obj,rows=rows,M=M,
+           motor=motor,Ki=Ki,Kn=Kn,rho=rho,rho0=float(Q[1]@u0),D0=p0,case=check,prev=prev,prev_new=new,
+           A_wall_s=time.perf_counter()-t)
+

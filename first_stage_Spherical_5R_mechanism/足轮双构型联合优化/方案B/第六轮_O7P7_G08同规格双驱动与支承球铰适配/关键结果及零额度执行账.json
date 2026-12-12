@@ -1,0 +1,982 @@
+{
+  "input_pins": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7_G08同规格双驱动持续保持与支承及球铰安装角域适配_正式执行任务书_v1.0_待三方签批.md": "8736648c1e0c5701fa0832e361733490f40e43a0e664c36ce7c53485328d102d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7_G08同规格双驱动持续保持与支承及球铰安装角域适配_正式研究提案_v1.0_待联合审核.md": "2c5a15270bbe0262834eef397a280fcbd7c697b446516044f73d70559d4180bc",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\专项交付_SHA256.json": "aadeb9f972966f329f207891352e409c2631ede690bc42b55f03f56da6342f01",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv": "00e0b0251b33c5af7d765ea81dbd003fbbdbcc6b37c0efcfacd9479346dd731b",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_复合足式角域9x9.csv": "ccc90fa8e4935eede5ee40d306af598faa61224f61422924baead64c376ba886",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_450mm_17点内部角连通.csv": "9cf85c2fb6867c01001f191a5c0f1f9b2d09591b1cb4c4e8a1bcd5e0745bd2ac",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv": "fa5051e9bc0a2d7cc8a7636b4d05edb012ac27c859ff7e564dcd9cb1d6c7dd80",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_逐段曲柄力矩和路径速度.csv": "aa955cb6caf359511e41f10104edcdb10564f9acdaa6464b2a3a1af337750932",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\C_I研究包络与安装反查.csv": "23c06aadc71318350efaef3947db86708cb2c5297d2ff016930843741690d601",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_拆装质量和运动刚体需求账.csv": "2f66813067da25e8dadec2ee935aad60f339455c0f4a6813100e74812fe75e24",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\A_种子及坐标字典.json": "1afa362eac161526284a62bf10f1c6cc06a933cb308b0a9b01c69d46c03df86d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\BC_候选结论与未覆盖域.json": "f861fd85d3a177208e96398f115752a68eb61ed0a2eb63e1dbbf9992591cd034",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\三本调用总账与停点.json": "992ec6ea2dba3876e04d83c62e4f8a22c7d72158c991b2d82411fd0b543a7877",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\C_三方决策与复现入口.md": "d7aa8d1be101b7695f9768dfd5d521bdfa60f14243da9a7ccda781061f7f81c3"
+  },
+  "counts": {
+    "main": 260,
+    "grid": 162,
+    "stow": 34,
+    "priority": 24,
+    "speed": 256,
+    "mount": 48,
+    "mass": 28
+  },
+  "global_before": 11961,
+  "global_after": 11961,
+  "max_total": 24000,
+  "old_certificates": 1,
+  "full_robot_promotions": 0,
+  "zero": {
+    "root": 0,
+    "explicit_transmission": 0,
+    "boxes": 0,
+    "poses": 0,
+    "LP": 0,
+    "mass_backsub": 0,
+    "CAD": 0,
+    "procurement": 0,
+    "manufacture": 0,
+    "bench": 0
+  },
+  "extrema": [
+    {
+      "frame": "C-L-balanced-2/L/000",
+      "side": "L",
+      "direction": "L",
+      "node": "0",
+      "version": "归档起步节点_v1.0",
+      "force_key": "000_L_A_replay",
+      "eval_id": "B-explicit-389",
+      "channel": 1,
+      "criterion": "min",
+      "same_frame_tau_Nm": [
+        2.3329899405380767,
+        1.3032736559486113
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        2.3329899405376446,
+        1.3032736559481695
+      ],
+      "force_on_rods_N": [
+        123.46681409429577,
+        68.97202743869875
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/064",
+      "side": "L",
+      "direction": "L",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_L_A_replay",
+      "eval_id": "B-explicit-385",
+      "channel": 1,
+      "criterion": "max",
+      "same_frame_tau_Nm": [
+        11.59096391792841,
+        10.699619933904094
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        -0.02869248235963584,
+        -0.025670470629920075
+      ],
+      "force_on_rods_N": [
+        837.152114274508,
+        479.7052052277042
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/000",
+      "side": "L",
+      "direction": "L",
+      "node": "0",
+      "version": "归档起步节点_v1.0",
+      "force_key": "000_L_A_replay",
+      "eval_id": "B-explicit-389",
+      "channel": 2,
+      "criterion": "min",
+      "same_frame_tau_Nm": [
+        2.3329899405380767,
+        1.3032736559486113
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        2.3329899405376446,
+        1.3032736559481695
+      ],
+      "force_on_rods_N": [
+        123.46681409429577,
+        68.97202743869875
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/064",
+      "side": "L",
+      "direction": "L",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_L_A_replay",
+      "eval_id": "B-explicit-385",
+      "channel": 2,
+      "criterion": "max",
+      "same_frame_tau_Nm": [
+        11.59096391792841,
+        10.699619933904094
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        -0.02869248235963584,
+        -0.025670470629920075
+      ],
+      "force_on_rods_N": [
+        837.152114274508,
+        479.7052052277042
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/064/strict_reflect",
+      "side": "L",
+      "direction": "R",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_R_A_replay",
+      "eval_id": "B-explicit-387",
+      "channel": 1,
+      "criterion": "min",
+      "same_frame_tau_Nm": [
+        -0.028692482359635767,
+        -0.025670470629920027
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        11.59096391792846,
+        10.699619933904067
+      ],
+      "force_on_rods_N": [
+        -1.2894839260588875,
+        -1.8860903597976655
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/000/strict_reflect",
+      "side": "L",
+      "direction": "R",
+      "node": "0",
+      "version": "归档起步节点_v1.0",
+      "force_key": "000_R_A_replay",
+      "eval_id": "B-explicit-391",
+      "channel": 1,
+      "criterion": "max",
+      "same_frame_tau_Nm": [
+        2.3329899405380767,
+        1.3032736559486113
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        2.3329899405376446,
+        1.3032736559481695
+      ],
+      "force_on_rods_N": [
+        123.46681409429577,
+        68.97202743869875
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/008/strict_reflect",
+      "side": "L",
+      "direction": "R",
+      "node": "8",
+      "version": "归档起步节点_v1.0",
+      "force_key": "008_R_B",
+      "eval_id": "B-explicit-423",
+      "channel": 2,
+      "criterion": "min",
+      "same_frame_tau_Nm": [
+        -0.02782596341410106,
+        -0.9211308523145184
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        5.67995505795269,
+        4.558272051583327
+      ],
+      "force_on_rods_N": [
+        -1.4264572562023914,
+        -50.078047223589
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/000/strict_reflect",
+      "side": "L",
+      "direction": "R",
+      "node": "0",
+      "version": "归档起步节点_v1.0",
+      "force_key": "000_R_A_replay",
+      "eval_id": "B-explicit-391",
+      "channel": 2,
+      "criterion": "max",
+      "same_frame_tau_Nm": [
+        2.3329899405380767,
+        1.3032736559486113
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        2.3329899405376446,
+        1.3032736559481695
+      ],
+      "force_on_rods_N": [
+        123.46681409429577,
+        68.97202743869875
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/064",
+      "side": "R",
+      "direction": "L",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_L_A_replay",
+      "eval_id": "B-explicit-386",
+      "channel": 1,
+      "criterion": "min",
+      "same_frame_tau_Nm": [
+        -0.02869248235963584,
+        -0.025670470629920075
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        11.59096391792841,
+        10.699619933904094
+      ],
+      "force_on_rods_N": [
+        -1.2894839260588922,
+        -1.88609035979766
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/000",
+      "side": "R",
+      "direction": "L",
+      "node": "0",
+      "version": "归档起步节点_v1.0",
+      "force_key": "000_L_A_replay",
+      "eval_id": "B-explicit-390",
+      "channel": 1,
+      "criterion": "max",
+      "same_frame_tau_Nm": [
+        2.3329899405376446,
+        1.3032736559481695
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        2.3329899405380767,
+        1.3032736559486113
+      ],
+      "force_on_rods_N": [
+        123.4668140942729,
+        68.97202743867537
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/008",
+      "side": "R",
+      "direction": "L",
+      "node": "8",
+      "version": "归档起步节点_v1.0",
+      "force_key": "008_L_B",
+      "eval_id": "B-explicit-422",
+      "channel": 2,
+      "criterion": "min",
+      "same_frame_tau_Nm": [
+        -0.027825963997416832,
+        -0.9211308528926178
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        5.67995505850293,
+        4.558272052138731
+      ],
+      "force_on_rods_N": [
+        -1.42645728610522,
+        -50.07804725501786
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/000",
+      "side": "R",
+      "direction": "L",
+      "node": "0",
+      "version": "归档起步节点_v1.0",
+      "force_key": "000_L_A_replay",
+      "eval_id": "B-explicit-390",
+      "channel": 2,
+      "criterion": "max",
+      "same_frame_tau_Nm": [
+        2.3329899405376446,
+        1.3032736559481695
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        2.3329899405380767,
+        1.3032736559486113
+      ],
+      "force_on_rods_N": [
+        123.4668140942729,
+        68.97202743867537
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/000/strict_reflect",
+      "side": "R",
+      "direction": "R",
+      "node": "0",
+      "version": "归档起步节点_v1.0",
+      "force_key": "000_R_A_replay",
+      "eval_id": "B-explicit-392",
+      "channel": 1,
+      "criterion": "min",
+      "same_frame_tau_Nm": [
+        2.3329899405376446,
+        1.3032736559481695
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        2.3329899405380767,
+        1.3032736559486113
+      ],
+      "force_on_rods_N": [
+        123.4668140942729,
+        68.97202743867537
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/064/strict_reflect",
+      "side": "R",
+      "direction": "R",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_R_A_replay",
+      "eval_id": "B-explicit-388",
+      "channel": 1,
+      "criterion": "max",
+      "same_frame_tau_Nm": [
+        11.59096391792846,
+        10.699619933904067
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        -0.028692482359635767,
+        -0.025670470629920027
+      ],
+      "force_on_rods_N": [
+        837.1521142745106,
+        479.705205227703
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/000/strict_reflect",
+      "side": "R",
+      "direction": "R",
+      "node": "0",
+      "version": "归档起步节点_v1.0",
+      "force_key": "000_R_A_replay",
+      "eval_id": "B-explicit-392",
+      "channel": 2,
+      "criterion": "min",
+      "same_frame_tau_Nm": [
+        2.3329899405376446,
+        1.3032736559481695
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        2.3329899405380767,
+        1.3032736559486113
+      ],
+      "force_on_rods_N": [
+        123.4668140942729,
+        68.97202743867537
+      ]
+    },
+    {
+      "frame": "C-L-balanced-2/L/064/strict_reflect",
+      "side": "R",
+      "direction": "R",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_R_A_replay",
+      "eval_id": "B-explicit-388",
+      "channel": 2,
+      "criterion": "max",
+      "same_frame_tau_Nm": [
+        11.59096391792846,
+        10.699619933904067
+      ],
+      "same_frame_other_foot_tau_Nm": [
+        -0.028692482359635767,
+        -0.025670470629920027
+      ],
+      "force_on_rods_N": [
+        837.1521142745106,
+        479.705205227703
+      ]
+    }
+  ],
+  "max_speed_rpm_per_dsdt": 3.4924502504267707,
+  "ball_all": [
+    {
+      "side": "L",
+      "rod": 1,
+      "end": "曲柄",
+      "source": "all",
+      "n": 240,
+      "n_with_load": 142,
+      "min_signed_tilt_deg": -3.753583858013185,
+      "max_signed_tilt_deg": 2.0470809229329006,
+      "min_free_sweep_deg": -17.621833912671587,
+      "max_free_sweep_deg": 60.75391341475993,
+      "worst_tilt_margin_deg": 4.246416141986815,
+      "tilt_frame": "C-L-balanced-2/L/064",
+      "tilt_source": "main",
+      "tilt_eval": "B-explicit-385",
+      "tilt_q": [
+        -0.019811541391559384,
+        0.18299681866933812
+      ],
+      "pair_direction_farthest_deg": 78.35422763794226,
+      "lower_if_true_circular_cone_deg": 39.17711381897113,
+      "peak_axial_N": 54.80461965985929,
+      "peak_axial_frame": "C-L-balanced-2/L/064",
+      "peak_radial_N": 835.3562809353965,
+      "peak_radial_frame": "C-L-balanced-2/L/064"
+    },
+    {
+      "side": "L",
+      "rod": 1,
+      "end": "足板",
+      "source": "all",
+      "n": 240,
+      "n_with_load": 142,
+      "min_signed_tilt_deg": -5.902643241933009,
+      "max_signed_tilt_deg": 8.01466323312922,
+      "min_free_sweep_deg": -49.67837636065913,
+      "max_free_sweep_deg": 0.2184887060209106,
+      "worst_tilt_margin_deg": -0.014663233129219577,
+      "tilt_frame": "R/lift/8/5mm短段末",
+      "tilt_source": "priority",
+      "tilt_eval": "B-explicit-214",
+      "tilt_q": [
+        -0.011330458206800564,
+        -0.1890317552142845
+      ],
+      "pair_direction_farthest_deg": 50.161111829793214,
+      "lower_if_true_circular_cone_deg": 25.080555914896607,
+      "peak_axial_N": 85.55442489422498,
+      "peak_axial_frame": "C-L-balanced-2/L/064",
+      "peak_radial_N": 832.7689372300682,
+      "peak_radial_frame": "C-L-balanced-2/L/064"
+    },
+    {
+      "side": "L",
+      "rod": 2,
+      "end": "曲柄",
+      "source": "all",
+      "n": 240,
+      "n_with_load": 142,
+      "min_signed_tilt_deg": -1.9658326373338568,
+      "max_signed_tilt_deg": 3.858919264568691,
+      "min_free_sweep_deg": -17.90035326824808,
+      "max_free_sweep_deg": 60.753913414759914,
+      "worst_tilt_margin_deg": 4.141080735431309,
+      "tilt_frame": "R/lift/8/5mm短段末",
+      "tilt_source": "priority",
+      "tilt_eval": "B-explicit-214",
+      "tilt_q": [
+        -0.011330458206800564,
+        -0.1890317552142845
+      ],
+      "pair_direction_farthest_deg": 78.63221668921328,
+      "lower_if_true_circular_cone_deg": 39.31610834460664,
+      "peak_axial_N": 16.455577498423153,
+      "peak_axial_frame": "C-L-balanced-2/L/064",
+      "peak_radial_N": 479.4228800252937,
+      "peak_radial_frame": "C-L-balanced-2/L/064"
+    },
+    {
+      "side": "L",
+      "rod": 2,
+      "end": "足板",
+      "source": "all",
+      "n": 240,
+      "n_with_load": 142,
+      "min_signed_tilt_deg": -7.790323513842761,
+      "max_signed_tilt_deg": 6.098211298012802,
+      "min_free_sweep_deg": -49.67837636065914,
+      "max_free_sweep_deg": 0.2184887060209106,
+      "worst_tilt_margin_deg": 0.20967648615723888,
+      "tilt_frame": "L/9x9/8/8",
+      "tilt_source": "grid",
+      "tilt_eval": "B-explicit-648",
+      "tilt_q": [
+        -0.006588996987705987,
+        0.18299681866933812
+      ],
+      "pair_direction_farthest_deg": 50.161111829793214,
+      "lower_if_true_circular_cone_deg": 25.080555914896607,
+      "peak_axial_N": 64.66384059322402,
+      "peak_axial_frame": "C-L-balanced-2/L/064",
+      "peak_radial_N": 475.32691028626596,
+      "peak_radial_frame": "C-L-balanced-2/L/064"
+    },
+    {
+      "side": "R",
+      "rod": 1,
+      "end": "曲柄",
+      "source": "all",
+      "n": 240,
+      "n_with_load": 142,
+      "min_signed_tilt_deg": -2.0448027342334307,
+      "max_signed_tilt_deg": 3.7535838580132252,
+      "min_free_sweep_deg": -17.621833912671487,
+      "max_free_sweep_deg": 60.753913414759914,
+      "worst_tilt_margin_deg": 4.246416141986774,
+      "tilt_frame": "C-L-balanced-2/L/064/strict_reflect",
+      "tilt_source": "main",
+      "tilt_eval": "B-explicit-388",
+      "tilt_q": [
+        -0.019811541391559384,
+        0.18299681866933823
+      ],
+      "pair_direction_farthest_deg": 78.35422763794215,
+      "lower_if_true_circular_cone_deg": 39.17711381897107,
+      "peak_axial_N": 54.80461965986006,
+      "peak_axial_frame": "C-L-balanced-2/L/064/strict_reflect",
+      "peak_radial_N": 835.3562809353991,
+      "peak_radial_frame": "C-L-balanced-2/L/064/strict_reflect"
+    },
+    {
+      "side": "R",
+      "rod": 1,
+      "end": "足板",
+      "source": "all",
+      "n": 240,
+      "n_with_load": 142,
+      "min_signed_tilt_deg": -8.007564383820128,
+      "max_signed_tilt_deg": 5.902643241932974,
+      "min_free_sweep_deg": -49.67837636065914,
+      "max_free_sweep_deg": 0.2184887060209106,
+      "worst_tilt_margin_deg": -0.007564383820128029,
+      "tilt_frame": "L/lift/8/5mm短段末",
+      "tilt_source": "priority",
+      "tilt_eval": "B-explicit-211",
+      "tilt_q": [
+        -0.01143458586582491,
+        -0.18886204347604557
+      ],
+      "pair_direction_farthest_deg": 50.161111829793214,
+      "lower_if_true_circular_cone_deg": 25.080555914896607,
+      "peak_axial_N": 85.55442489422472,
+      "peak_axial_frame": "C-L-balanced-2/L/064/strict_reflect",
+      "peak_radial_N": 832.7689372300708,
+      "peak_radial_frame": "C-L-balanced-2/L/064/strict_reflect"
+    },
+    {
+      "side": "R",
+      "rod": 2,
+      "end": "曲柄",
+      "source": "all",
+      "n": 240,
+      "n_with_load": 142,
+      "min_signed_tilt_deg": -3.855953100919325,
+      "max_signed_tilt_deg": 1.9658326373338986,
+      "min_free_sweep_deg": -17.874287223053386,
+      "max_free_sweep_deg": 60.75391341475993,
+      "worst_tilt_margin_deg": 4.144046899080675,
+      "tilt_frame": "L/lift/8/5mm短段末",
+      "tilt_source": "priority",
+      "tilt_eval": "B-explicit-211",
+      "tilt_q": [
+        -0.01143458586582491,
+        -0.18886204347604557
+      ],
+      "pair_direction_farthest_deg": 78.60620723376189,
+      "lower_if_true_circular_cone_deg": 39.303103616880946,
+      "peak_axial_N": 16.45557749842346,
+      "peak_axial_frame": "C-L-balanced-2/L/064/strict_reflect",
+      "peak_radial_N": 479.4228800252925,
+      "peak_radial_frame": "C-L-balanced-2/L/064/strict_reflect"
+    },
+    {
+      "side": "R",
+      "rod": 2,
+      "end": "足板",
+      "source": "all",
+      "n": 240,
+      "n_with_load": 142,
+      "min_signed_tilt_deg": -6.092053007779946,
+      "max_signed_tilt_deg": 7.790323513842725,
+      "min_free_sweep_deg": -49.67837636065913,
+      "max_free_sweep_deg": 0.2184887060209106,
+      "worst_tilt_margin_deg": 0.2096764861572753,
+      "tilt_frame": "R/9x9/8/8",
+      "tilt_source": "grid",
+      "tilt_eval": "B-explicit-746",
+      "tilt_q": [
+        -0.006588996987705987,
+        0.18299681866933823
+      ],
+      "pair_direction_farthest_deg": 50.161111829793214,
+      "lower_if_true_circular_cone_deg": 25.080555914896607,
+      "peak_axial_N": 64.66384059322357,
+      "peak_axial_frame": "C-L-balanced-2/L/064/strict_reflect",
+      "peak_radial_N": 475.3269102862648,
+      "peak_radial_frame": "C-L-balanced-2/L/064/strict_reflect"
+    }
+  ],
+  "support_extrema": {
+    "radial": {
+      "value": 835.3562809353991,
+      "complete_same_frame": {
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "eval_id": "B-explicit-388",
+        "crank": 1,
+        "tau_Nm": 11.59096391792846,
+        "rod_compression_positive_N": 837.1521142745106,
+        "force_radial_N": 835.3562809353991,
+        "force_axial_signed_N": -54.80461965986008,
+        "overturn_at_G08_output_origin_Nm": 1.3153108718366475,
+        "total_moment_Nm": 11.665354141057659,
+        "E_F_world_N": [
+          0.0,
+          0.0,
+          136.91228399999997
+        ],
+        "E_M_world_Nm": [
+          -2.7357120833370043,
+          16.13825951646103,
+          0.0
+        ],
+        "E_rebuild_F_error_N": 2.842170943040401e-14,
+        "E_rebuild_M_error_Nm": 1.0658141036401503e-14,
+        "Roll_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1058.3325264861971
+        ],
+        "Roll_M_at_Roll_Nm": [
+          -1.1102230246251565e-14,
+          6.455847973096793,
+          -4.572306842260206
+        ],
+        "Pitch_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1061.4864414861972
+        ],
+        "Pitch_M_at_Pitch_Nm": [
+          0.6315738601731673,
+          -0.604372556088018,
+          -3.265691035097177
+        ],
+        "Yaw_lock_Nm": 3.3330048863215334,
+        "axis_world": [
+          2.557557339653468e-17,
+          0.9833027565146942,
+          -0.18197716623412957
+        ],
+        "output_load_F_world_N": [
+          -332.63756224814597,
+          85.55442489422471,
+          763.4502963500064
+        ],
+        "output_load_M_world_Nm": [
+          -0.6816461501073829,
+          -11.602132982975487,
+          1.003172969974345
+        ],
+        "reaction_b_formula": "更一般：RB=(a × M_O+xA*F_perp)/d, RA=-F_perp-RB；d=xB-xA，xA/B从G08曲柄轴原点沿a取值"
+      }
+    },
+    "axial": {
+      "value": 54.80461965986008,
+      "complete_same_frame": {
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "eval_id": "B-explicit-388",
+        "crank": 1,
+        "tau_Nm": 11.59096391792846,
+        "rod_compression_positive_N": 837.1521142745106,
+        "force_radial_N": 835.3562809353991,
+        "force_axial_signed_N": -54.80461965986008,
+        "overturn_at_G08_output_origin_Nm": 1.3153108718366475,
+        "total_moment_Nm": 11.665354141057659,
+        "E_F_world_N": [
+          0.0,
+          0.0,
+          136.91228399999997
+        ],
+        "E_M_world_Nm": [
+          -2.7357120833370043,
+          16.13825951646103,
+          0.0
+        ],
+        "E_rebuild_F_error_N": 2.842170943040401e-14,
+        "E_rebuild_M_error_Nm": 1.0658141036401503e-14,
+        "Roll_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1058.3325264861971
+        ],
+        "Roll_M_at_Roll_Nm": [
+          -1.1102230246251565e-14,
+          6.455847973096793,
+          -4.572306842260206
+        ],
+        "Pitch_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1061.4864414861972
+        ],
+        "Pitch_M_at_Pitch_Nm": [
+          0.6315738601731673,
+          -0.604372556088018,
+          -3.265691035097177
+        ],
+        "Yaw_lock_Nm": 3.3330048863215334,
+        "axis_world": [
+          2.557557339653468e-17,
+          0.9833027565146942,
+          -0.18197716623412957
+        ],
+        "output_load_F_world_N": [
+          -332.63756224814597,
+          85.55442489422471,
+          763.4502963500064
+        ],
+        "output_load_M_world_Nm": [
+          -0.6816461501073829,
+          -11.602132982975487,
+          1.003172969974345
+        ],
+        "reaction_b_formula": "更一般：RB=(a × M_O+xA*F_perp)/d, RA=-F_perp-RB；d=xB-xA，xA/B从G08曲柄轴原点沿a取值"
+      }
+    },
+    "overturn": {
+      "value": 1.3153108718366475,
+      "complete_same_frame": {
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "eval_id": "B-explicit-388",
+        "crank": 1,
+        "tau_Nm": 11.59096391792846,
+        "rod_compression_positive_N": 837.1521142745106,
+        "force_radial_N": 835.3562809353991,
+        "force_axial_signed_N": -54.80461965986008,
+        "overturn_at_G08_output_origin_Nm": 1.3153108718366475,
+        "total_moment_Nm": 11.665354141057659,
+        "E_F_world_N": [
+          0.0,
+          0.0,
+          136.91228399999997
+        ],
+        "E_M_world_Nm": [
+          -2.7357120833370043,
+          16.13825951646103,
+          0.0
+        ],
+        "E_rebuild_F_error_N": 2.842170943040401e-14,
+        "E_rebuild_M_error_Nm": 1.0658141036401503e-14,
+        "Roll_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1058.3325264861971
+        ],
+        "Roll_M_at_Roll_Nm": [
+          -1.1102230246251565e-14,
+          6.455847973096793,
+          -4.572306842260206
+        ],
+        "Pitch_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1061.4864414861972
+        ],
+        "Pitch_M_at_Pitch_Nm": [
+          0.6315738601731673,
+          -0.604372556088018,
+          -3.265691035097177
+        ],
+        "Yaw_lock_Nm": 3.3330048863215334,
+        "axis_world": [
+          2.557557339653468e-17,
+          0.9833027565146942,
+          -0.18197716623412957
+        ],
+        "output_load_F_world_N": [
+          -332.63756224814597,
+          85.55442489422471,
+          763.4502963500064
+        ],
+        "output_load_M_world_Nm": [
+          -0.6816461501073829,
+          -11.602132982975487,
+          1.003172969974345
+        ],
+        "reaction_b_formula": "更一般：RB=(a × M_O+xA*F_perp)/d, RA=-F_perp-RB；d=xB-xA，xA/B从G08曲柄轴原点沿a取值"
+      }
+    },
+    "roll": {
+      "value": 1185.606876618716,
+      "complete_same_frame": {
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "eval_id": "B-explicit-388",
+        "crank": 1,
+        "tau_Nm": 11.59096391792846,
+        "rod_compression_positive_N": 837.1521142745106,
+        "force_radial_N": 835.3562809353991,
+        "force_axial_signed_N": -54.80461965986008,
+        "overturn_at_G08_output_origin_Nm": 1.3153108718366475,
+        "total_moment_Nm": 11.665354141057659,
+        "E_F_world_N": [
+          0.0,
+          0.0,
+          136.91228399999997
+        ],
+        "E_M_world_Nm": [
+          -2.7357120833370043,
+          16.13825951646103,
+          0.0
+        ],
+        "E_rebuild_F_error_N": 2.842170943040401e-14,
+        "E_rebuild_M_error_Nm": 1.0658141036401503e-14,
+        "Roll_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1058.3325264861971
+        ],
+        "Roll_M_at_Roll_Nm": [
+          -1.1102230246251565e-14,
+          6.455847973096793,
+          -4.572306842260206
+        ],
+        "Pitch_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1061.4864414861972
+        ],
+        "Pitch_M_at_Pitch_Nm": [
+          0.6315738601731673,
+          -0.604372556088018,
+          -3.265691035097177
+        ],
+        "Yaw_lock_Nm": 3.3330048863215334,
+        "axis_world": [
+          2.557557339653468e-17,
+          0.9833027565146942,
+          -0.18197716623412957
+        ],
+        "output_load_F_world_N": [
+          -332.63756224814597,
+          85.55442489422471,
+          763.4502963500064
+        ],
+        "output_load_M_world_Nm": [
+          -0.6816461501073829,
+          -11.602132982975487,
+          1.003172969974345
+        ],
+        "reaction_b_formula": "更一般：RB=(a × M_O+xA*F_perp)/d, RA=-F_perp-RB；d=xB-xA，xA/B从G08曲柄轴原点沿a取值"
+      }
+    },
+    "pitch": {
+      "value": 1188.4230705964774,
+      "complete_same_frame": {
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "eval_id": "B-explicit-388",
+        "crank": 1,
+        "tau_Nm": 11.59096391792846,
+        "rod_compression_positive_N": 837.1521142745106,
+        "force_radial_N": 835.3562809353991,
+        "force_axial_signed_N": -54.80461965986008,
+        "overturn_at_G08_output_origin_Nm": 1.3153108718366475,
+        "total_moment_Nm": 11.665354141057659,
+        "E_F_world_N": [
+          0.0,
+          0.0,
+          136.91228399999997
+        ],
+        "E_M_world_Nm": [
+          -2.7357120833370043,
+          16.13825951646103,
+          0.0
+        ],
+        "E_rebuild_F_error_N": 2.842170943040401e-14,
+        "E_rebuild_M_error_Nm": 1.0658141036401503e-14,
+        "Roll_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1058.3325264861971
+        ],
+        "Roll_M_at_Roll_Nm": [
+          -1.1102230246251565e-14,
+          6.455847973096793,
+          -4.572306842260206
+        ],
+        "Pitch_F_N": [
+          -512.8648964209505,
+          150.21826548744826,
+          1061.4864414861972
+        ],
+        "Pitch_M_at_Pitch_Nm": [
+          0.6315738601731673,
+          -0.604372556088018,
+          -3.265691035097177
+        ],
+        "Yaw_lock_Nm": 3.3330048863215334,
+        "axis_world": [
+          2.557557339653468e-17,
+          0.9833027565146942,
+          -0.18197716623412957
+        ],
+        "output_load_F_world_N": [
+          -332.63756224814597,
+          85.55442489422471,
+          763.4502963500064
+        ],
+        "output_load_M_world_Nm": [
+          -0.6816461501073829,
+          -11.602132982975487,
+          1.003172969974345
+        ],
+        "reaction_b_formula": "更一般：RB=(a × M_O+xA*F_perp)/d, RA=-F_perp-RB；d=xB-xA，xA/B从G08曲柄轴原点沿a取值"
+      }
+    }
+  },
+  "strut_worst": {
+    "frame": "C-L-balanced-2/L/064/strict_reflect",
+    "side": "R",
+    "direction": "R",
+    "node": "64",
+    "version": "归档起步节点_v1.0",
+    "force_key": "064_R_A_replay",
+    "eval_id": "B-explicit-388",
+    "rod": 1,
+    "compression_N": 837.1521142745106,
+    "L_m": 0.1605105795841171,
+    "EI_Nm2_per_SF_and_Ke_squared": 2.185304494126309
+  },
+  "recommendation_count": 0,
+  "shaft_chosen": "档案固定轴及已公布部件，轴承座站位待证"
+}

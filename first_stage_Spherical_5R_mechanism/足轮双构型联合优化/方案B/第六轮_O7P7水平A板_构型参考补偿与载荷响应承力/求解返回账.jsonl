@@ -1,0 +1,7 @@
+{"id": 1, "pack": "B", "seq": 1, "label": "B_OC_shared_exact", "method": "highs-ipm", "retry": false, "time": "2026-12-02T11:54:33.473057+08:00", "status": 2, "end": "2026-12-02T11:54:33.680351+08:00"}
+{"id": 2, "pack": "B", "seq": 2, "label": "B_OC_shared_minimax", "method": "highs-ipm", "retry": false, "time": "2026-12-02T11:54:33.697227+08:00", "status": 0, "end": "2026-12-02T11:54:35.757823+08:00"}
+{"id": 3, "pack": "B", "seq": 3, "label": "B_OC_per_side_signed_minimax", "method": "highs-ipm", "retry": false, "time": "2026-12-02T11:54:35.782445+08:00", "status": 0, "end": "2026-12-02T11:54:37.303229+08:00"}
+{"id": 4, "pack": "B", "seq": 4, "label": "B_OC_shared_exact", "method": "highs-ipm", "retry": false, "time": "2026-12-02T11:54:37.392077+08:00", "status": 2, "end": "2026-12-02T11:54:37.601692+08:00"}
+{"id": 5, "pack": "B", "seq": 5, "label": "B_OC_shared_minimax", "method": "highs-ipm", "retry": false, "time": "2026-12-02T11:54:37.622998+08:00", "status": 0, "end": "2026-12-02T11:54:39.589807+08:00"}
+{"id": 6, "pack": "E", "seq": 1, "label": "B_OC_shared_exact", "method": "highs-ds", "retry": false, "time": "2026-12-02T11:54:39.642908+08:00", "status": 2, "end": "2026-12-02T11:54:39.849279+08:00"}
+{"id": 7, "pack": "E", "seq": 2, "label": "B_OC_shared_minimax", "method": "highs-ds", "retry": false, "time": "2026-12-02T11:54:39.871034+08:00", "status": 0, "end": "2026-12-02T11:54:40.287972+08:00"}

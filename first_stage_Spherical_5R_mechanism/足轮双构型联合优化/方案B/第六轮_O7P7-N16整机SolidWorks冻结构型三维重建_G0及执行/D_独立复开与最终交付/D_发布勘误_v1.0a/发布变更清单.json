@@ -1,0 +1,27 @@
+{
+  "first_release_sha256": "C1F09BC8DDC451DDD80E5C3EC7EDDA22C3BC74CAF79DFA841ED40898C81C5D15",
+  "corrected_existing": {
+    "D/最终验收报告.md": {
+      "before_sha256": "D5C68D9CF95972D53D43A62AE9513FB8AAC16FC79324CA17FAC2290DF6E02FB0",
+      "after_sha256": "DCC04B005B8415EEEF3C650C163E8F94E11B55E126409800C938FB47EB8F5200"
+    },
+    "D/执行依据/D_发布.py": {
+      "before_sha256": "9B92E5040FB17493A229145DBCDC258BACDA9BD12D014E1C1624246B3E7BD1B5",
+      "after_sha256": "3D6D54FE5FE76E01F326AE04650799F4987C012D08D0EC43B5DA6397896D606F"
+    },
+    "D/终检摘要.json": {
+      "before_sha256": "A0C279E65FC6121EF41CA17A191C69A9554E0851D9DA5D4F7D1A5B4F74BECC6B",
+      "after_sha256": "339ACBF4BF536527DBEBF6EBD1FBA5B924089F5D87C2F78DFAAAD204293F8E09"
+    }
+  },
+  "byte_identical_native_file_count": 90,
+  "byte_identical_original_source_claims": [
+    "复开验收表.csv",
+    "原生文件清单.json",
+    "十二轴两次读数.csv",
+    "实体及签批误差表.csv",
+    "白名单复测.csv"
+  ],
+  "event_count": 27,
+  "extra_kernel_calls": 0
+}

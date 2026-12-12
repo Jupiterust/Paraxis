@@ -1,0 +1,12 @@
+{"call": 1, "package": "track", "method": "SLSQP_exact_pressure_support", "label": "T0", "status": 0, "utc_offset_time": "2026-12-01T10:55:54+08:00"}
+{"call": 2, "package": "track", "method": "highs-ipm", "label": "T0/pressure_refined_zero", "status": 0, "utc_offset_time": "2026-12-01T10:55:54+08:00"}
+{"call": 3, "package": "track", "method": "highs-ipm", "label": "T0/refined_zero_pose_min_left", "status": 0, "utc_offset_time": "2026-12-01T10:55:55+08:00"}
+{"call": 4, "package": "track", "method": "SLSQP_exact_pressure_support", "label": "T1", "status": 9, "utc_offset_time": "2026-12-01T10:56:00+08:00"}
+{"call": 5, "package": "track", "method": "highs-ipm", "label": "T1/pressure_refined_zero", "status": 0, "utc_offset_time": "2026-12-01T10:56:00+08:00"}
+{"call": 6, "package": "track", "method": "highs-ipm", "label": "T1/refined_zero_pose_min_left", "status": 0, "utc_offset_time": "2026-12-01T10:56:01+08:00"}
+{"call": 7, "package": "track", "method": "SLSQP_exact_pressure_support", "label": "T2", "status": 0, "utc_offset_time": "2026-12-01T10:56:09+08:00"}
+{"call": 8, "package": "track", "method": "highs-ipm", "label": "T2/pressure_refined_zero", "status": 0, "utc_offset_time": "2026-12-01T10:56:09+08:00"}
+{"call": 9, "package": "track", "method": "highs-ipm", "label": "T2/refined_zero_pose_min_left", "status": 0, "utc_offset_time": "2026-12-01T10:56:10+08:00"}
+{"call": 10, "package": "track", "method": "SLSQP_pressure_limited_vertical_predictor", "label": "T0/finite_area_partial", "status": 9, "utc_offset_time": "2026-12-01T10:56:14+08:00"}
+{"call": 11, "package": "track", "method": "highs-ipm", "label": "T0/finite_area_partial_exact_LP", "status": 0, "utc_offset_time": "2026-12-01T10:56:14+08:00"}
+{"call": 12, "package": "track", "method": "SLSQP_pressure_limited_vertical_predictor", "label": "T2/finite_area_partial", "status": 9, "utc_offset_time": "2026-12-01T10:56:18+08:00"}

@@ -1,0 +1,4 @@
+{"n": 1, "pack": "E0", "key": "E0_R1", "method": "highs-ipm", "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "elapsed_s": 1.8591167999984464}
+{"n": 2, "pack": "independent", "key": "E0_R2", "method": "highs-ds", "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "elapsed_s": 3.781486699997913}
+{"n": 3, "pack": "mid", "key": "mid_R1", "method": "highs-ipm", "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "elapsed_s": 1.7547778000007384}
+{"n": 4, "pack": "independent", "key": "mid_R2", "method": "highs-ds", "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "elapsed_s": 3.502986299994518}

@@ -1,0 +1,23 @@
+{
+  "gates": {
+    "E0": "通过",
+    "mid": "通过",
+    "K": "两端极限通过",
+    "robot_promoted": 0
+  },
+  "prior_calls": 11927,
+  "cumulative": 11931,
+  "optimization_used": 4,
+  "interval_used": 15,
+  "optimization_by_pack": {
+    "E0": 1,
+    "independent": 2,
+    "mid": 1
+  },
+  "interval_by_pack": {
+    "E0": 11,
+    "mid": 3,
+    "K": 1
+  },
+  "phase_stop": "提交三方联合审核"
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "persistent_flush_and_fsync": true,
+  "reread_and_parent": true,
+  "reservation_before_callback": true,
+  "independent_clock": true,
+  "time_charges_ns": {
+    "A": 11034100
+  },
+  "no_physical_callback_invoked": true,
+  "zero_rejected": 10,
+  "zero_actual": 0,
+  "events": 23
+}

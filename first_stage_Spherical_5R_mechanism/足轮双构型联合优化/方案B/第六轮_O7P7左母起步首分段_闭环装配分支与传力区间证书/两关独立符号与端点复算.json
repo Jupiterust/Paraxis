@@ -1,0 +1,115 @@
+[
+  {
+    "id": 7,
+    "gate": 1,
+    "t": [
+      0.0,
+      0.5
+    ],
+    "depth": 0,
+    "precision_bit": 128,
+    "method": "独立检查全状态盒法向符号及Yaw导数／Roll两端异号",
+    "state_box": {
+      "r_L_r_R": [
+        -0.02,
+        0.02
+      ],
+      "psi_L_psi_R": [
+        -0.75,
+        0.75
+      ]
+    },
+    "results": [
+      {
+        "side": "L",
+        "body_normal_y_entire_statebox": [
+          -1.0013494936363945,
+          -0.7305284805487491
+        ],
+        "yaw_radian_slope_entire_statebox": [
+          0.7316876271422191,
+          1.000001183683365
+        ],
+        "hip_to_E_z_m": [
+          -0.7504682629618212,
+          -0.7499393184222712
+        ],
+        "roll_equation_left_face_m": [
+          -0.015849209810269486,
+          -0.01471779273304951
+        ],
+        "roll_equation_right_face_m": [
+          0.013597034640967905,
+          0.01472845171818788
+        ]
+      },
+      {
+        "side": "R",
+        "body_normal_y_entire_statebox": [
+          -1.0013502118433728,
+          -0.7305280048286533
+        ],
+        "yaw_radian_slope_entire_statebox": [
+          0.7316873686453892,
+          1.0000013662680147
+        ],
+        "hip_to_E_z_m": [
+          -0.7505261446328819,
+          -0.7499972000933319
+        ],
+        "roll_equation_left_face_m": [
+          -0.01585043576351312,
+          -0.014719018686293144
+        ],
+        "roll_equation_right_face_m": [
+          0.013598123800218664,
+          0.014729540877438638
+        ]
+      }
+    ],
+    "elapsed_s": 0.00433109999721637
+  },
+  {
+    "id": 8,
+    "gate": 2,
+    "t": [
+      0.5,
+      0.5
+    ],
+    "depth": 0,
+    "precision_bit": 128,
+    "method": "独立atan交错级数区间和精确二进制有理矩阵乘积",
+    "state_box": {
+      "roll_left_rad": [
+        0.0015222238083802036,
+        0.001522223808380204
+      ],
+      "psi_left_rad": [
+        0.0,
+        0.0
+      ]
+    },
+    "results": {
+      "atan_x_ratio_interval": [
+        0.0015222249841293674,
+        0.0015222249841293678
+      ],
+      "roll_interval_including_tail_rad": [
+        0.0015222238083802036,
+        0.001522223808380204
+      ],
+      "sign_resolved_left_H_delta_Nm": [
+        -1.563231772944415e-09,
+        -1.5632317729444145e-09
+      ],
+      "exact_memory_matrix_residual_as_ratio": [
+        63030643784229029415321755015,
+        1393796574908163946345982392040522594123776
+      ],
+      "exact_memory_matrix_residual_high": 4.52222691022053e-14,
+      "H7_required_not_stored": true,
+      "encoded_K_full_column_rank": true
+    },
+    "elapsed_s": 0.3591364999956568
+  }
+]

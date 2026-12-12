@@ -1,0 +1,1106 @@
+[
+ {
+  "side": "L",
+  "item": "L.clamp1.band_z",
+  "source": "L.clamp1.cyl[3] planes [0, 1]",
+  "target": [
+   224.0,
+   228.0
+  ],
+  "actual": [
+   223.9999999999999,
+   227.9999999999999
+  ],
+  "error": 1.6077746776921858e-13,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "夹具圆柱中心线与两端平面相交，对实际CPE轴投影"
+ },
+ {
+  "side": "L",
+  "item": "L.clamp1.coaxial",
+  "source": "L.clamp1.cyl[3] planes [0, 1] CPE face 7",
+  "target": 0,
+  "actual": 5.011801922188279e-14,
+  "error": 5.011801922188279e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "夹具内圆距CPE外圆中心线"
+ },
+ {
+  "side": "L",
+  "item": "L.clamp2.band_z",
+  "source": "L.clamp2.cyl[3] planes [0, 1]",
+  "target": [
+   230.0,
+   234.0
+  ],
+  "actual": [
+   229.99999999999994,
+   233.99999999999994
+  ],
+  "error": 8.038873388460929e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "夹具圆柱中心线与两端平面相交，对实际CPE轴投影"
+ },
+ {
+  "side": "L",
+  "item": "L.clamp2.coaxial",
+  "source": "L.clamp2.cyl[3] planes [0, 1] CPE face 7",
+  "target": 0,
+  "actual": 3.021860700106192e-14,
+  "error": 3.021860700106192e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "夹具内圆距CPE外圆中心线"
+ },
+ {
+  "side": "L",
+  "item": "两夹持段中心 F",
+  "source": "L.clamp1,2",
+  "target": [
+   -146.6006596042122,
+   -124.99999999999999,
+   317.2947897785797
+  ],
+  "actual": [
+   -146.6006596042122,
+   -124.99999999999999,
+   317.2947897785797
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "两个圆环实测中心的均值"
+ },
+ {
+  "side": "L",
+  "item": "L.N1_U",
+  "source": "L.N1_Ueye.cyl[2] planes [0, 1]",
+  "target": [
+   -144.6031256507015,
+   -64.99999999999999,
+   299.0349199494251
+  ],
+  "actual": [
+   -144.6031256507015,
+   -64.99999999999999,
+   299.0349199494251
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "L",
+  "item": "L.N1_V",
+  "source": "L.N1_Veye.cyl[2] planes [0, 1]",
+  "target": [
+   -3.746738553693436e-20,
+   -95.0,
+   20.000000000000004
+  ],
+  "actual": [
+   -3.746738553693436e-20,
+   -95.0,
+   20.000000000000004
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "L",
+  "item": "L.N1_O",
+  "source": "L.N1_shaft.cyl[2] planes [0, 1]",
+  "target": [
+   -167.64350532181297,
+   -64.99999999999999,
+   305.7536180830692
+  ],
+  "actual": [
+   -167.64350532181297,
+   -64.99999999999999,
+   305.7536180830692
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "L",
+  "item": "L.N1_outward_axis",
+  "source": "L.N1_shaft.cyl[2] planes [0, 1]",
+  "target": 0,
+  "actual": 1.1401069316598362e-16,
+  "error": 1.1401069316598362e-16,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "轴线由壳体内侧至曲柄外侧定向"
+ },
+ {
+  "side": "L",
+  "item": "L.N1_rod.eye.distance",
+  "source": "L.N1_Ueye.cyl[2] planes [0, 1]; L.N1_Veye.cyl[2] planes [0, 1]",
+  "target": 315.7064308802319,
+  "actual": 315.7064308802319,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两圈轴与两侧端面确定眼心"
+ },
+ {
+  "side": "L",
+  "item": "L.N1_crank.radius",
+  "source": "L.N1_Ueye.cyl[2] planes [0, 1]; L.N1_shaft.cyl[2] planes [0, 1]",
+  "target": 24,
+  "actual": 24.000000000000004,
+  "error": 3.552713678800501e-15,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "曲柄销眼心相对输出轴中心"
+ },
+ {
+  "side": "L",
+  "item": "L.N1_gamma0",
+  "source": "L.N1_Ueye.cyl[2] planes [0, 1]; L.N1_shaft.cyl[2] planes [0, 1]; CPE face 7",
+  "target": 135,
+  "actual": 134.99999999999991,
+  "error": 8.526512829121202e-14,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "对CPE轴与轮轴构成的归档初相平面读取有向角"
+ },
+ {
+  "side": "L",
+  "item": "L_N16_1",
+  "source": "L.N1_Ueye.cyl[2] planes [0, 1]; L.N1_shaft.cyl[2] planes [0, 1]",
+  "target": -5.088887490341627e-14,
+  "actual": -8.526512829121202e-14,
+  "error": 3.4376253387795754e-14,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "归档135°基准到曲柄眼有向角，转换到物理外向轴"
+ },
+ {
+  "side": "L",
+  "item": "L.N1_parallel_to_WM",
+  "source": "L.N1_shaft.cyl[2] planes [0, 1]; L.wheel",
+  "target": 0,
+  "actual": 4.528536333955617e-15,
+  "error": 4.528536333955617e-15,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "轴线平行性，物理外向另验"
+ },
+ {
+  "side": "L",
+  "item": "L.N2_U",
+  "source": "L.N2_Ueye.cyl[2] planes [0, 1]",
+  "target": [
+   -144.6031256507015,
+   -185.0,
+   299.0349199494251
+  ],
+  "actual": [
+   -144.6031256507015,
+   -185.0,
+   299.0349199494251
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "L",
+  "item": "L.N2_V",
+  "source": "L.N2_Veye.cyl[2] planes [0, 1]",
+  "target": [
+   -3.746738553693436e-20,
+   -155.0,
+   20.000000000000004
+  ],
+  "actual": [
+   -3.746738553693436e-20,
+   -155.0,
+   20.000000000000004
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "L",
+  "item": "L.N2_O",
+  "source": "L.N2_shaft.cyl[2] planes [0, 1]",
+  "target": [
+   -167.64350532181297,
+   -185.0,
+   305.7536180830692
+  ],
+  "actual": [
+   -167.64350532181297,
+   -185.0,
+   305.7536180830692
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "L",
+  "item": "L.N2_outward_axis",
+  "source": "L.N2_shaft.cyl[2] planes [0, 1]",
+  "target": 0,
+  "actual": 1.1401069316598362e-16,
+  "error": 1.1401069316598362e-16,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "轴线由壳体内侧至曲柄外侧定向"
+ },
+ {
+  "side": "L",
+  "item": "L.N2_rod.eye.distance",
+  "source": "L.N2_Ueye.cyl[2] planes [0, 1]; L.N2_Veye.cyl[2] planes [0, 1]",
+  "target": 315.7064308802319,
+  "actual": 315.7064308802319,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两圈轴与两侧端面确定眼心"
+ },
+ {
+  "side": "L",
+  "item": "L.N2_crank.radius",
+  "source": "L.N2_Ueye.cyl[2] planes [0, 1]; L.N2_shaft.cyl[2] planes [0, 1]",
+  "target": 24,
+  "actual": 24.000000000000004,
+  "error": 3.552713678800501e-15,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "曲柄销眼心相对输出轴中心"
+ },
+ {
+  "side": "L",
+  "item": "L.N2_gamma0",
+  "source": "L.N2_Ueye.cyl[2] planes [0, 1]; L.N2_shaft.cyl[2] planes [0, 1]; CPE face 7",
+  "target": 135,
+  "actual": 134.99999999999991,
+  "error": 8.526512829121202e-14,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "对CPE轴与轮轴构成的归档初相平面读取有向角"
+ },
+ {
+  "side": "L",
+  "item": "L_N16_2",
+  "source": "L.N2_Ueye.cyl[2] planes [0, 1]; L.N2_shaft.cyl[2] planes [0, 1]",
+  "target": 5.088887490341627e-14,
+  "actual": 8.526512829121202e-14,
+  "error": 3.4376253387795754e-14,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "归档135°基准到曲柄眼有向角，转换到物理外向轴"
+ },
+ {
+  "side": "L",
+  "item": "L.N2_parallel_to_WM",
+  "source": "L.N2_shaft.cyl[2] planes [0, 1]; L.wheel",
+  "target": 0,
+  "actual": 4.528536333955617e-15,
+  "error": 4.528536333955617e-15,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "轴线平行性，物理外向另验"
+ },
+ {
+  "side": "L",
+  "item": "输出中心距",
+  "source": "L.N1/2",
+  "target": 120,
+  "actual": 120.00000000000001,
+  "error": 1.4210854715202004e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两输出轴站位由对应眼心中面定位"
+ },
+ {
+  "side": "L",
+  "item": "输出站位法向偏置",
+  "source": "L.clamps / shafts",
+  "target": 24,
+  "actual": 24.000000000000004,
+  "error": 3.552713678800501e-15,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "输出中心中点至夹持带中心"
+ },
+ {
+  "side": "L",
+  "item": "Pitch→Roll有向高度",
+  "source": "L.Roll_axis.cyl[2] planes [0, 1]; L.Pitch_axis.cyl[2] planes [0, 1]",
+  "target": 14,
+  "actual": 14.0,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两实际销轴中心在世界Z的有向差"
+ },
+ {
+  "side": "L",
+  "item": "Pitch与Roll正交",
+  "source": "L.Roll_axis.cyl[2] planes [0, 1]; L.Pitch_axis.cyl[2] planes [0, 1]",
+  "target": 90,
+  "actual": 90.0,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两销圆柱轴"
+ },
+ {
+  "side": "L",
+  "item": "足底E0水平贴地",
+  "source": "L.footplate",
+  "target": 0,
+  "actual": 0,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "实际平面足板下表面"
+ },
+ {
+  "side": "L",
+  "item": "wheel.center",
+  "source": "L.wheel.cyl[2] planes [0, 1]",
+  "target": [
+   -93.76110861413383,
+   -124.99999999999996,
+   220.95322684142548
+  ],
+  "actual": [
+   -93.76110861413383,
+   -124.99999999999994,
+   220.95322684142548
+  ],
+  "error": 1.4210854715202004e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "同半径外圆两端界面中心；辅轮分带左右端分别取极值"
+ },
+ {
+  "side": "L",
+  "item": "wheel.gap",
+  "source": "L.wheel.cyl[2] planes [0, 1]",
+  "target": 137.4460390312578,
+  "actual": 137.4460390312578,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "水平轮轴实际胎环外半径与轮心高度"
+ },
+ {
+  "side": "L",
+  "item": "aux_wheel.center",
+  "source": "L.aux_wheel.cyl[2] planes [1, 3, 4, 6]",
+  "target": [
+   -308.85166414945735,
+   -124.99999999999997,
+   526.3181622375887
+  ],
+  "actual": [
+   -308.85166414945735,
+   -124.99999999999997,
+   526.3181622375887
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "同半径外圆两端界面中心；辅轮分带左右端分别取极值"
+ },
+ {
+  "side": "L",
+  "item": "aux_wheel.gap",
+  "source": "L.aux_wheel.cyl[2] planes [1, 3, 4, 6]",
+  "target": 462.15251011337745,
+  "actual": 462.1525101133775,
+  "error": 5.684341886080802e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "水平轮轴实际胎环外半径与轮心高度"
+ },
+ {
+  "side": "L",
+  "item": "L_M1",
+  "source": "L.L1 face [1, 10, 15, 16, 18, 21, 24, 28, 33]",
+  "target": 27.678444642906804,
+  "actual": 27.678444642906804,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "按圆柱倾角辨识相邻J2/J4轴，由CAD原参考射线恢复绕共同X的角度"
+ },
+ {
+  "side": "L",
+  "item": "L_M2",
+  "source": "L.L4 face [1, 10, 16, 17, 19, 22, 25, 26, 29, 31, 33]",
+  "target": 27.678444642906804,
+  "actual": 27.678444642906808,
+  "error": 3.552713678800501e-15,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "按圆柱倾角辨识相邻J2/J4轴，由CAD原参考射线恢复绕共同X的角度"
+ },
+ {
+  "side": "L",
+  "item": "L_M3",
+  "source": "L.G2_L1 face [6]",
+  "target": -28.881142122286033,
+  "actual": -28.881142122286033,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "按圆柱倾角辨识相邻J2/J4轴，由CAD原参考射线恢复绕共同X的角度"
+ },
+ {
+  "side": "L",
+  "item": "L_M4",
+  "source": "L.G2_L4 face [6]",
+  "target": -28.881142122286033,
+  "actual": -28.881142122286033,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "按圆柱倾角辨识相邻J2/J4轴，由CAD原参考射线恢复绕共同X的角度"
+ },
+ {
+  "side": "R",
+  "item": "R.clamp1.band_z",
+  "source": "R.clamp1.cyl[3] planes [0, 1]",
+  "target": [
+   224.0,
+   228.0
+  ],
+  "actual": [
+   223.9999999999999,
+   227.9999999999999
+  ],
+  "error": 1.6077746776921858e-13,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "夹具圆柱中心线与两端平面相交，对实际CPE轴投影"
+ },
+ {
+  "side": "R",
+  "item": "R.clamp1.coaxial",
+  "source": "R.clamp1.cyl[3] planes [0, 1] CPE face 7",
+  "target": 0,
+  "actual": 6.940740603964174e-14,
+  "error": 6.940740603964174e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "夹具内圆距CPE外圆中心线"
+ },
+ {
+  "side": "R",
+  "item": "R.clamp2.band_z",
+  "source": "R.clamp2.cyl[3] planes [0, 1]",
+  "target": [
+   230.0,
+   234.0
+  ],
+  "actual": [
+   229.99999999999994,
+   233.99999999999994
+  ],
+  "error": 8.038873388460929e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "夹具圆柱中心线与两端平面相交，对实际CPE轴投影"
+ },
+ {
+  "side": "R",
+  "item": "R.clamp2.coaxial",
+  "source": "R.clamp2.cyl[3] planes [0, 1] CPE face 7",
+  "target": 0,
+  "actual": 5.689370678961081e-14,
+  "error": 5.689370678961081e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "夹具内圆距CPE外圆中心线"
+ },
+ {
+  "side": "R",
+  "item": "两夹持段中心 F",
+  "source": "R.clamp1,2",
+  "target": [
+   -146.6006596042122,
+   124.99999999999999,
+   317.2947897785797
+  ],
+  "actual": [
+   -146.6006596042122,
+   124.99999999999999,
+   317.2947897785797
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "两个圆环实测中心的均值"
+ },
+ {
+  "side": "R",
+  "item": "R.N1_U",
+  "source": "R.N1_Ueye.cyl[2] planes [0, 1]",
+  "target": [
+   -144.6031256507015,
+   64.99999999999999,
+   299.0349199494251
+  ],
+  "actual": [
+   -144.6031256507015,
+   64.99999999999999,
+   299.0349199494251
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "R",
+  "item": "R.N1_V",
+  "source": "R.N1_Veye.cyl[2] planes [0, 1]",
+  "target": [
+   -3.746738553693436e-20,
+   95.0,
+   20.000000000000004
+  ],
+  "actual": [
+   -3.746738553693436e-20,
+   95.0,
+   20.000000000000004
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "R",
+  "item": "R.N1_O",
+  "source": "R.N1_shaft.cyl[2] planes [0, 1]",
+  "target": [
+   -167.64350532181297,
+   64.99999999999999,
+   305.7536180830692
+  ],
+  "actual": [
+   -167.64350532181297,
+   64.99999999999999,
+   305.7536180830692
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "R",
+  "item": "R.N1_outward_axis",
+  "source": "R.N1_shaft.cyl[2] planes [0, 1]",
+  "target": 0,
+  "actual": 1.1401069316598362e-16,
+  "error": 1.1401069316598362e-16,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "轴线由壳体内侧至曲柄外侧定向"
+ },
+ {
+  "side": "R",
+  "item": "R.N1_rod.eye.distance",
+  "source": "R.N1_Ueye.cyl[2] planes [0, 1]; R.N1_Veye.cyl[2] planes [0, 1]",
+  "target": 315.7064308802319,
+  "actual": 315.7064308802319,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两圈轴与两侧端面确定眼心"
+ },
+ {
+  "side": "R",
+  "item": "R.N1_crank.radius",
+  "source": "R.N1_Ueye.cyl[2] planes [0, 1]; R.N1_shaft.cyl[2] planes [0, 1]",
+  "target": 24,
+  "actual": 24.000000000000004,
+  "error": 3.552713678800501e-15,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "曲柄销眼心相对输出轴中心"
+ },
+ {
+  "side": "R",
+  "item": "R.N1_gamma0",
+  "source": "R.N1_Ueye.cyl[2] planes [0, 1]; R.N1_shaft.cyl[2] planes [0, 1]; CPE face 7",
+  "target": 135,
+  "actual": 134.99999999999991,
+  "error": 8.526512829121202e-14,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "对CPE轴与轮轴构成的归档初相平面读取有向角"
+ },
+ {
+  "side": "R",
+  "item": "R_N16_1",
+  "source": "R.N1_Ueye.cyl[2] planes [0, 1]; R.N1_shaft.cyl[2] planes [0, 1]",
+  "target": 5.088887490341627e-14,
+  "actual": 8.526512829121202e-14,
+  "error": 3.4376253387795754e-14,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "归档135°基准到曲柄眼有向角，转换到物理外向轴"
+ },
+ {
+  "side": "R",
+  "item": "R.N1_parallel_to_WM",
+  "source": "R.N1_shaft.cyl[2] planes [0, 1]; R.wheel",
+  "target": 0,
+  "actual": 4.528536333955617e-15,
+  "error": 4.528536333955617e-15,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "轴线平行性，物理外向另验"
+ },
+ {
+  "side": "R",
+  "item": "R.N2_U",
+  "source": "R.N2_Ueye.cyl[2] planes [0, 1]",
+  "target": [
+   -144.6031256507015,
+   185.0,
+   299.0349199494251
+  ],
+  "actual": [
+   -144.6031256507015,
+   185.0,
+   299.0349199494251
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "R",
+  "item": "R.N2_V",
+  "source": "R.N2_Veye.cyl[2] planes [0, 1]",
+  "target": [
+   -3.746738553693436e-20,
+   155.0,
+   20.000000000000004
+  ],
+  "actual": [
+   -3.746738553693436e-20,
+   155.0,
+   20.000000000000004
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "R",
+  "item": "R.N2_O",
+  "source": "R.N2_shaft.cyl[2] planes [0, 1]",
+  "target": [
+   -167.64350532181297,
+   185.0,
+   305.7536180830692
+  ],
+  "actual": [
+   -167.64350532181297,
+   185.0,
+   305.7536180830692
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "圆孔轴与两端面的中面交点，轴心O用曲柄眼中面定位"
+ },
+ {
+  "side": "R",
+  "item": "R.N2_outward_axis",
+  "source": "R.N2_shaft.cyl[2] planes [0, 1]",
+  "target": 0,
+  "actual": 1.1401069316598362e-16,
+  "error": 1.1401069316598362e-16,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "轴线由壳体内侧至曲柄外侧定向"
+ },
+ {
+  "side": "R",
+  "item": "R.N2_rod.eye.distance",
+  "source": "R.N2_Ueye.cyl[2] planes [0, 1]; R.N2_Veye.cyl[2] planes [0, 1]",
+  "target": 315.7064308802319,
+  "actual": 315.7064308802319,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两圈轴与两侧端面确定眼心"
+ },
+ {
+  "side": "R",
+  "item": "R.N2_crank.radius",
+  "source": "R.N2_Ueye.cyl[2] planes [0, 1]; R.N2_shaft.cyl[2] planes [0, 1]",
+  "target": 24,
+  "actual": 24.000000000000004,
+  "error": 3.552713678800501e-15,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "曲柄销眼心相对输出轴中心"
+ },
+ {
+  "side": "R",
+  "item": "R.N2_gamma0",
+  "source": "R.N2_Ueye.cyl[2] planes [0, 1]; R.N2_shaft.cyl[2] planes [0, 1]; CPE face 7",
+  "target": 135,
+  "actual": 134.99999999999991,
+  "error": 8.526512829121202e-14,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "对CPE轴与轮轴构成的归档初相平面读取有向角"
+ },
+ {
+  "side": "R",
+  "item": "R_N16_2",
+  "source": "R.N2_Ueye.cyl[2] planes [0, 1]; R.N2_shaft.cyl[2] planes [0, 1]",
+  "target": -5.088887490341627e-14,
+  "actual": -8.526512829121202e-14,
+  "error": 3.4376253387795754e-14,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "归档135°基准到曲柄眼有向角，转换到物理外向轴"
+ },
+ {
+  "side": "R",
+  "item": "R.N2_parallel_to_WM",
+  "source": "R.N2_shaft.cyl[2] planes [0, 1]; R.wheel",
+  "target": 0,
+  "actual": 4.528536333955617e-15,
+  "error": 4.528536333955617e-15,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "轴线平行性，物理外向另验"
+ },
+ {
+  "side": "R",
+  "item": "输出中心距",
+  "source": "R.N1/2",
+  "target": 120,
+  "actual": 120.00000000000001,
+  "error": 1.4210854715202004e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两输出轴站位由对应眼心中面定位"
+ },
+ {
+  "side": "R",
+  "item": "输出站位法向偏置",
+  "source": "R.clamps / shafts",
+  "target": 24,
+  "actual": 24.000000000000004,
+  "error": 3.552713678800501e-15,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "输出中心中点至夹持带中心"
+ },
+ {
+  "side": "R",
+  "item": "Pitch→Roll有向高度",
+  "source": "R.Roll_axis.cyl[2] planes [0, 1]; R.Pitch_axis.cyl[2] planes [0, 1]",
+  "target": 14,
+  "actual": 14.0,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两实际销轴中心在世界Z的有向差"
+ },
+ {
+  "side": "R",
+  "item": "Pitch与Roll正交",
+  "source": "R.Roll_axis.cyl[2] planes [0, 1]; R.Pitch_axis.cyl[2] planes [0, 1]",
+  "target": 90,
+  "actual": 90.0,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "两销圆柱轴"
+ },
+ {
+  "side": "R",
+  "item": "足底E0水平贴地",
+  "source": "R.footplate",
+  "target": 0,
+  "actual": 0,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "实际平面足板下表面"
+ },
+ {
+  "side": "R",
+  "item": "wheel.center",
+  "source": "R.wheel.cyl[2] planes [0, 1]",
+  "target": [
+   -93.76110861413383,
+   125.00000000000006,
+   220.95322684142548
+  ],
+  "actual": [
+   -93.76110861413383,
+   125.00000000000006,
+   220.95322684142548
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "同半径外圆两端界面中心；辅轮分带左右端分别取极值"
+ },
+ {
+  "side": "R",
+  "item": "wheel.gap",
+  "source": "R.wheel.cyl[2] planes [0, 1]",
+  "target": 137.4460390312578,
+  "actual": 137.4460390312578,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "水平轮轴实际胎环外半径与轮心高度"
+ },
+ {
+  "side": "R",
+  "item": "aux_wheel.center",
+  "source": "R.aux_wheel.cyl[2] planes [1, 3, 4, 6]",
+  "target": [
+   -308.85166414945735,
+   125.00000000000003,
+   526.3181622375887
+  ],
+  "actual": [
+   -308.85166414945735,
+   125.00000000000003,
+   526.3181622375887
+  ],
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.05,
+  "status": "通过",
+  "method": "同半径外圆两端界面中心；辅轮分带左右端分别取极值"
+ },
+ {
+  "side": "R",
+  "item": "aux_wheel.gap",
+  "source": "R.aux_wheel.cyl[2] planes [1, 3, 4, 6]",
+  "target": 462.15251011337745,
+  "actual": 462.1525101133775,
+  "error": 5.684341886080802e-14,
+  "error_allowance": 1e-06,
+  "unit": "mm",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "水平轮轴实际胎环外半径与轮心高度"
+ },
+ {
+  "side": "R",
+  "item": "R_M1",
+  "source": "R.L1 face [1, 10, 15, 16, 18, 21, 24, 28, 33]",
+  "target": 27.678444642906804,
+  "actual": 27.678444642906804,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "按圆柱倾角辨识相邻J2/J4轴，由CAD原参考射线恢复绕共同X的角度"
+ },
+ {
+  "side": "R",
+  "item": "R_M2",
+  "source": "R.L4 face [1, 10, 16, 17, 19, 22, 25, 26, 29, 31, 33]",
+  "target": 27.678444642906804,
+  "actual": 27.678444642906808,
+  "error": 3.552713678800501e-15,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "按圆柱倾角辨识相邻J2/J4轴，由CAD原参考射线恢复绕共同X的角度"
+ },
+ {
+  "side": "R",
+  "item": "R_M3",
+  "source": "R.G2_L1 face [6]",
+  "target": -28.881142122286033,
+  "actual": -28.881142122286033,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "按圆柱倾角辨识相邻J2/J4轴，由CAD原参考射线恢复绕共同X的角度"
+ },
+ {
+  "side": "R",
+  "item": "R_M4",
+  "source": "R.G2_L4 face [6]",
+  "target": -28.881142122286033,
+  "actual": -28.881142122286033,
+  "error": 0.0,
+  "error_allowance": 1e-06,
+  "unit": "°",
+  "tolerance": 0.02,
+  "status": "通过",
+  "method": "按圆柱倾角辨识相邻J2/J4轴，由CAD原参考射线恢复绕共同X的角度"
+ }
+]

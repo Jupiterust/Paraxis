@@ -1,0 +1,950 @@
+{
+  "24Nm": {
+    "single_pitch": {
+      "fixed_pose_ankle_closure": 1,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": -3.322441948228061e-07,
+        "max_offset_mm": 2.5324586304240974e-13,
+        "yaw_left_deg": -2.925243289115467,
+        "yaw_right_deg": 5.7667736579254445
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.496975999476917,
+        6.497747295473689
+      ]
+    },
+    "coincident_pitch_roll_free": {
+      "fixed_pose_ankle_closure": 2,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": 3.322441943787169e-07,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": 3.322441943787169e-07,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": -3.322441948228061e-07,
+        "max_offset_mm": 2.5324586304240974e-13,
+        "yaw_left_deg": -2.925243289115467,
+        "yaw_right_deg": 5.7667736579254445
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.496975999476917,
+        6.497747295473689
+      ],
+      "local_replan": {
+        "terminal_search": {
+          "geometry_and_CoP": {
+            "mixed_objective_only_for_solver": 6.415713229776521e-13,
+            "body_pose": [
+              0.06584685478483226,
+              0.2345973545028173,
+              -0.27599110651123776,
+              -0.060663839062359615,
+              -0.003269170876854484,
+              0.0008609341470351837,
+              -0.000875837701570316
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -16.748799559135456,
+                10.48826836827474,
+                -0.05000000001178562
+              ],
+              [
+                -18.072593071157844,
+                0.7403080486030752,
+                0.050000000036759334
+              ]
+            ],
+            "ankle_position_residual_mm": 1.5265566588595902e-13,
+            "CoP_rel_mm": [
+              24.895603527828946,
+              1.0769829486548532
+            ],
+            "max_passive_moment_mismatch_Nm": 4.794726698730717,
+            "closure_pass": true
+          },
+          "force_constrained": {
+            "mixed_objective_only_for_solver": 0.6083574174957531,
+            "body_pose": [
+              0.023474143716260235,
+              0.23443030946751403,
+              -0.5308234383179863,
+              -0.04849282054666869,
+              0.1799999999999807,
+              -0.02555105671748938,
+              -0.06024252460171643
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -17.6689702777663,
+                16.544957747690848,
+                1.523859673005155
+              ],
+              [
+                -16.902905839990105,
+                -9.063237671594932,
+                3.4947683285276345
+              ]
+            ],
+            "ankle_position_residual_mm": 5.447031714567174e-13,
+            "CoP_rel_mm": [
+              -10.860828492460142,
+              4.236203992495774
+            ],
+            "max_passive_moment_mismatch_Nm": 0.6233574174957531,
+            "closure_pass": false
+          }
+        },
+        "continuation": {
+          "frames": 41,
+          "geometry_pass": 41,
+          "short_force_pass": 0,
+          "continuous_force": false
+        }
+      }
+    },
+    "coincident_pitch_roll_elastic": {
+      "fixed_pose_ankle_closure": 2,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": -3.322441948228061e-07,
+        "max_offset_mm": 2.5324586304240974e-13,
+        "yaw_left_deg": -2.925243289115467,
+        "yaw_right_deg": 5.7667736579254445
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.496975999476917,
+        6.497747295473689
+      ]
+    },
+    "offset14_pitch_roll_free": {
+      "fixed_pose_ankle_closure": 2,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": 3.322441943787169e-07,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": 3.322441943787169e-07,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": -3.322441948228061e-07,
+        "max_offset_mm": 4.296633003189641,
+        "yaw_left_deg": -2.925243289115467,
+        "yaw_right_deg": 5.7667736579254445
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.512865250386012,
+        6.610922538206321
+      ]
+    },
+    "offset14_pitch_roll_elastic": {
+      "fixed_pose_ankle_closure": 2,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": -3.322441948228061e-07,
+        "max_offset_mm": 4.296633003189641,
+        "yaw_left_deg": -2.925243289115467,
+        "yaw_right_deg": 5.7667736579254445
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.512865250386012,
+        6.610922538206321
+      ],
+      "local_replan": {
+        "terminal_search": {
+          "geometry_and_CoP": {
+            "mixed_objective_only_for_solver": 6.491485951207188e-13,
+            "body_pose": [
+              0.06584693424232049,
+              0.23459691248381884,
+              -0.2759913466529942,
+              -0.06066388563348163,
+              -0.003269010209833334,
+              0.0008607459010243295,
+              -0.0008758215024683238
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -17.02833403592182,
+                10.55426937378641,
+                -0.0500000000124917
+              ],
+              [
+                -18.41898016350327,
+                0.7892130457415103,
+                0.05000000003719348
+              ]
+            ],
+            "ankle_position_residual_mm": 5.50165413226722e-07,
+            "CoP_rel_mm": [
+              24.954896085164993,
+              0.4513559866643757
+            ],
+            "max_passive_moment_mismatch_Nm": 4.792553626701988,
+            "closure_pass": true
+          },
+          "force_constrained": {
+            "mixed_objective_only_for_solver": 5.032820507243345,
+            "body_pose": [
+              0.0690140224606581,
+              0.21712952722921464,
+              -0.5210856243287582,
+              0.2027718858239236,
+              0.054211121221315446,
+              0.04423781571595658,
+              0.6812206751008181
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -15.723553598779255,
+                15.015385896079149,
+                -2.6185692686508295
+              ],
+              [
+                -21.637914829695028,
+                0.6681808149577635,
+                -38.72005695032319
+              ]
+            ],
+            "ankle_position_residual_mm": 9.049575533381926e-07,
+            "CoP_rel_mm": [
+              27.281730686083044,
+              2.865524188895213
+            ],
+            "max_passive_moment_mismatch_Nm": 5.047820507243345,
+            "closure_pass": false
+          }
+        },
+        "continuation": {
+          "frames": 41,
+          "geometry_pass": 41,
+          "short_force_pass": 0,
+          "continuous_force": false
+        }
+      }
+    },
+    "offset14_pitch_first_elastic": {
+      "fixed_pose_ankle_closure": 2,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": -3.322118212497653e-07,
+        "max_offset_mm": 4.296243449872226,
+        "yaw_left_deg": -6.000903392082936,
+        "yaw_right_deg": 5.524212754113113
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.4967910808310627,
+        6.628232120083514
+      ]
+    },
+    "offset14_finite_yaw": {
+      "fixed_pose_ankle_closure": 2,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": -3.322441948228061e-07,
+        "max_offset_mm": 4.296633003189641,
+        "yaw_left_deg": -2.925243289115467,
+        "yaw_right_deg": 5.7667736579254445
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.512865250386012,
+        6.610922538206321
+      ],
+      "local_replan": {
+        "terminal_search": {
+          "geometry_and_CoP": {
+            "mixed_objective_only_for_solver": 7.147982206134884e-11,
+            "body_pose": [
+              0.06567002372342079,
+              0.234199153825155,
+              -0.2793606097221752,
+              -0.06273573433497674,
+              -0.003975156096441793,
+              0.04883171137969778,
+              -0.09925711420207244
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -16.706082379197415,
+                10.594979866796118,
+                -2.8370563164325384
+              ],
+              [
+                -17.970715312360216,
+                0.7384408866804861,
+                5.666464993268656
+              ]
+            ],
+            "ankle_position_residual_mm": 5.498756727728704e-07,
+            "CoP_rel_mm": [
+              24.961747806118773,
+              -0.8646809494799457
+            ],
+            "max_passive_moment_mismatch_Nm": 4.806155595966571,
+            "closure_pass": true
+          },
+          "force_constrained": {
+            "mixed_objective_only_for_solver": 5.110805995521965,
+            "body_pose": [
+              -0.027489696473465608,
+              0.22031751711986633,
+              -0.5699999999998298,
+              0.04402319602671456,
+              0.03247328607469893,
+              0.046167059643563074,
+              0.32918855423797827
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -16.003915866097252,
+                11.266137700846754,
+                -2.695981383515374
+              ],
+              [
+                -19.627169415612702,
+                -10.60821621974574,
+                -19.184140545631703
+              ]
+            ],
+            "ankle_position_residual_mm": 8.359180014849699e-07,
+            "CoP_rel_mm": [
+              -52.1945980129447,
+              0.15533033328371526
+            ],
+            "max_passive_moment_mismatch_Nm": 5.125805995521965,
+            "closure_pass": false
+          }
+        },
+        "continuation": {
+          "frames": 41,
+          "geometry_pass": 41,
+          "short_force_pass": 0,
+          "continuous_force": false
+        }
+      }
+    },
+    "offset14_axes_rotated_left_plus10_right_minus10": {
+      "fixed_pose_ankle_closure": 2,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": -0.0076656988031066405,
+        "right_roll_demand_Nm": 0.64655980800735,
+        "max_offset_mm": 4.266326126945963,
+        "yaw_left_deg": -2.7723576892098323,
+        "yaw_right_deg": 5.2988599592702785
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.2807573176160574,
+        7.133848643000223
+      ]
+    },
+    "offset14_axes_rotated_left_minus10_right_plus10": {
+      "fixed_pose_ankle_closure": 2,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0076656988031066405,
+        "right_roll_demand_Nm": -0.646560462400668,
+        "max_offset_mm": 4.373585094869065,
+        "yaw_left_deg": -3.255010694952802,
+        "yaw_right_deg": 6.221365200015375
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.752959798426202,
+        5.913795588138532
+      ]
+    },
+    "ideal_level": {
+      "fixed_pose_ankle_closure": 161,
+      "relaxed_geometry_force_only": 161,
+      "on_same_pose_geometry_and_force": 161,
+      "on_same_pose_geometry_force_continuous": 91,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": true,
+        "force_only": "passed",
+        "combined_geometry_force": "passed",
+        "torque_peak_Nm": 24.018046531344247,
+        "at_historical_3mm_edge": "passed",
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": -3.322441948228061e-07,
+        "max_offset_mm": 2.5324586304240974e-13,
+        "yaw_left_deg": -2.925243289115467,
+        "yaw_right_deg": 5.7667736579254445
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.496975999476917,
+        6.497747295473689
+      ],
+      "legacy_3mm_joint": {
+        "passed": true,
+        "frames": 161,
+        "peak_Nm": 24.018046531344247,
+        "terminal_peak_Nm": 24.018046531344247
+      }
+    }
+  },
+  "22Nm": {
+    "single_pitch": {
+      "fixed_pose_ankle_closure": 1,
+      "relaxed_geometry_force_only": 11,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": 1.0759621485558375,
+        "max_offset_mm": 1.986996825864056e-13,
+        "yaw_left_deg": -14.996280597775863,
+        "yaw_right_deg": -7.619454883804592
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.433412739155828,
+        6.557504824691733
+      ]
+    },
+    "coincident_pitch_roll_free": {
+      "fixed_pose_ankle_closure": 1,
+      "relaxed_geometry_force_only": 9,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": 0.13835455667577407,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": 1.0759621485558375,
+        "max_offset_mm": 1.986996825864056e-13,
+        "yaw_left_deg": -14.996280597775863,
+        "yaw_right_deg": -7.619454883804592
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.433412739155828,
+        6.557504824691733
+      ],
+      "local_replan": {
+        "terminal_search": {
+          "geometry_and_CoP": {
+            "mixed_objective_only_for_solver": 1.8428758519206667e-10,
+            "body_pose": [
+              -0.061364472343966914,
+              0.22890837171438336,
+              -0.2694303937739071,
+              0.15542204706479662,
+              -0.047313438541604594,
+              0.0008765128072815941,
+              0.0008662540780325254
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -16.42882632051828,
+                0.1797921178087565,
+                -0.05000000000126911
+              ],
+              [
+                -17.593121560001613,
+                -7.751445978109114,
+                -0.04999999999959614
+              ]
+            ],
+            "ankle_position_residual_mm": 2.0122792321330962e-13,
+            "CoP_rel_mm": [
+              -84.99999999518964,
+              -5.009962058825118
+            ],
+            "max_passive_moment_mismatch_Nm": 10.014394258196095,
+            "closure_pass": true
+          },
+          "force_constrained": {
+            "mixed_objective_only_for_solver": 0.4727153047687508,
+            "body_pose": [
+              0.017267012381408823,
+              0.22833380558751795,
+              -0.57,
+              -0.1468664471428015,
+              0.17999999999999997,
+              -0.08274951636882767,
+              -0.01882277504858222
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -18.396546144451232,
+                17.684849236417953,
+                4.9647086346185265
+              ],
+              [
+                -16.38745791775528,
+                -11.018716220072236,
+                1.097739205344648
+              ]
+            ],
+            "ankle_position_residual_mm": 4.440892098500626e-13,
+            "CoP_rel_mm": [
+              -14.07310069669866,
+              0.43838978825327946
+            ],
+            "max_passive_moment_mismatch_Nm": 0.15124248603350599,
+            "closure_pass": false
+          }
+        },
+        "continuation": {
+          "frames": 41,
+          "geometry_pass": 41,
+          "short_force_pass": 3,
+          "continuous_force": false
+        }
+      }
+    },
+    "coincident_pitch_roll_elastic": {
+      "fixed_pose_ankle_closure": 1,
+      "relaxed_geometry_force_only": 9,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": 1.0759621485558375,
+        "max_offset_mm": 1.986996825864056e-13,
+        "yaw_left_deg": -14.996280597775863,
+        "yaw_right_deg": -7.619454883804592
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.433412739155828,
+        6.557504824691733
+      ]
+    },
+    "offset14_pitch_roll_free": {
+      "fixed_pose_ankle_closure": 1,
+      "relaxed_geometry_force_only": 9,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": 0.13835455667577407,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": 1.0759621485558375,
+        "max_offset_mm": 4.50886083871889,
+        "yaw_left_deg": -14.996280597775863,
+        "yaw_right_deg": -7.619454883804592
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.4363805264825107,
+        6.654512175605419
+      ]
+    },
+    "offset14_pitch_roll_elastic": {
+      "fixed_pose_ankle_closure": 1,
+      "relaxed_geometry_force_only": 9,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": 1.0759621485558375,
+        "max_offset_mm": 4.50886083871889,
+        "yaw_left_deg": -14.996280597775863,
+        "yaw_right_deg": -7.619454883804592
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.4363805264825107,
+        6.654512175605419
+      ],
+      "local_replan": {
+        "terminal_search": {
+          "geometry_and_CoP": {
+            "mixed_objective_only_for_solver": 1.976499638869228e-11,
+            "body_pose": [
+              -0.061380150680409785,
+              0.22840484174603043,
+              -0.27216605611700323,
+              0.156404755159382,
+              -0.043585617538500876,
+              0.0008764384604345337,
+              0.0008662051534173788
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -16.66638203544416,
+                0.3266927559467468,
+                -0.05000000113245088
+              ],
+              [
+                -17.89827876914441,
+                -7.796099990810967,
+                -0.04999999996266354
+              ]
+            ],
+            "ankle_position_residual_mm": 5.3893467466537e-07,
+            "CoP_rel_mm": [
+              -84.99854928161879,
+              -6.007677301624548
+            ],
+            "max_passive_moment_mismatch_Nm": 9.990823823381909,
+            "closure_pass": true
+          },
+          "force_constrained": {
+            "mixed_objective_only_for_solver": 24.973088533326685,
+            "body_pose": [
+              0.23713820592671422,
+              0.24209833959622717,
+              -0.5569748813929636,
+              -0.11418201676323912,
+              -0.11603156603788256,
+              0.16385635867885331,
+              0.09466132911906894
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -14.00149264814078,
+                34.04265298033621,
+                -10.995587082403796
+              ],
+              [
+                -19.089952655348903,
+                14.73578239070304,
+                -5.275847991556504
+              ]
+            ],
+            "ankle_position_residual_mm": 7.566761939248323e-07,
+            "CoP_rel_mm": [
+              177.32772534202635,
+              15.92245152776664
+            ],
+            "max_passive_moment_mismatch_Nm": 24.988088533326685,
+            "closure_pass": false
+          }
+        },
+        "continuation": {
+          "frames": 41,
+          "geometry_pass": 41,
+          "short_force_pass": 3,
+          "continuous_force": false
+        }
+      }
+    },
+    "offset14_pitch_first_elastic": {
+      "fixed_pose_ankle_closure": 1,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": 1.069561458205368,
+        "max_offset_mm": 4.484072328748936,
+        "yaw_left_deg": -14.48867281721626,
+        "yaw_right_deg": -5.635525713956239
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.453084255949669,
+        6.571003832959442
+      ]
+    },
+    "offset14_finite_yaw": {
+      "fixed_pose_ankle_closure": 2,
+      "relaxed_geometry_force_only": 0,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": 1.0759621485558375,
+        "max_offset_mm": 4.50886083871889,
+        "yaw_left_deg": -14.996280597775863,
+        "yaw_right_deg": -7.619454883804592
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.4363805264825107,
+        6.654512175605419
+      ],
+      "local_replan": {
+        "terminal_search": {
+          "geometry_and_CoP": {
+            "mixed_objective_only_for_solver": 3.429602435378598e-11,
+            "body_pose": [
+              -0.06324537458616461,
+              0.23692251205998793,
+              -0.23189722126747103,
+              0.1448587230698786,
+              -0.14476612149653975,
+              0.26208305573072255,
+              0.13331003650899384
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -16.012390135047546,
+                -1.5195332612694685,
+                -14.91662004508025
+              ],
+              [
+                -18.80776970175329,
+                -5.793444145112312,
+                -7.671811085479472
+              ]
+            ],
+            "ankle_position_residual_mm": 5.247089152060624e-07,
+            "CoP_rel_mm": [
+              -84.99999999616274,
+              5.798651339457339
+            ],
+            "max_passive_moment_mismatch_Nm": 10.069324247053327,
+            "closure_pass": true
+          },
+          "force_constrained": {
+            "mixed_objective_only_for_solver": 3.852121088162528,
+            "body_pose": [
+              -0.01752300586802747,
+              0.24107508723717025,
+              -0.5699999999999982,
+              0.02693868108596707,
+              0.0007055043857965207,
+              0.20251917613282477,
+              0.2616514984733032
+            ],
+            "ankle_pose_angle_deg": [
+              [
+                -14.993294701759185,
+                12.479167256313715,
+                -11.88524835532065
+              ],
+              [
+                -20.65509373453164,
+                -9.259356490551484,
+                -15.190489613125827
+              ]
+            ],
+            "ankle_position_residual_mm": 8.307026178044907e-07,
+            "CoP_rel_mm": [
+              -42.708123673066986,
+              17.357160145225397
+            ],
+            "max_passive_moment_mismatch_Nm": 3.867121088162528,
+            "closure_pass": false
+          }
+        },
+        "continuation": {
+          "frames": 41,
+          "geometry_pass": 41,
+          "short_force_pass": 0,
+          "continuous_force": false
+        }
+      }
+    },
+    "offset14_axes_rotated_left_plus10_right_minus10": {
+      "fixed_pose_ankle_closure": 1,
+      "relaxed_geometry_force_only": 10,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": -0.0076656988031066405,
+        "right_roll_demand_Nm": -1.1552869675341353,
+        "max_offset_mm": 4.2068637775055375,
+        "yaw_left_deg": -14.61358685029786,
+        "yaw_right_deg": -8.023407319139713
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.466091697313969,
+        4.8489581917655284
+      ]
+    },
+    "offset14_axes_rotated_left_minus10_right_plus10": {
+      "fixed_pose_ankle_closure": 1,
+      "relaxed_geometry_force_only": 10,
+      "on_same_pose_geometry_and_force": 0,
+      "on_same_pose_geometry_force_continuous": 0,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": false,
+        "force_only": "force",
+        "combined_geometry_force": "ankle_closure",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": null,
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0076656988031066405,
+        "right_roll_demand_Nm": 3.2745186992250592,
+        "max_offset_mm": 4.681101991697641,
+        "yaw_left_deg": -15.350554737207403,
+        "yaw_right_deg": -7.106437120803574
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.3656310978173836,
+        8.461224338547941
+      ]
+    },
+    "ideal_level": {
+      "fixed_pose_ankle_closure": 161,
+      "relaxed_geometry_force_only": 156,
+      "on_same_pose_geometry_and_force": 156,
+      "on_same_pose_geometry_force_continuous": 104,
+      "optimally_distributed_roll_lower_bound_worst_frame_Nm": null,
+      "terminal": {
+        "sample": 160,
+        "closure_pass": true,
+        "force_only": "force",
+        "combined_geometry_force": "force",
+        "torque_peak_Nm": null,
+        "at_historical_3mm_edge": "passed",
+        "min_roll_holding_with_ideal_pitch_Nm": null,
+        "left_roll_demand_Nm": 0.0,
+        "right_roll_demand_Nm": 1.0759621485558375,
+        "max_offset_mm": 1.986996825864056e-13,
+        "yaw_left_deg": -14.996280597775863,
+        "yaw_right_deg": -7.619454883804592
+      },
+      "worst_roll_holding_demand_Nm": [
+        3.433412739155828,
+        6.557504824691733
+      ],
+      "legacy_3mm_joint": {
+        "passed": true,
+        "frames": 161,
+        "peak_Nm": 22.11689476562127,
+        "terminal_peak_Nm": 22.11689476562127
+      }
+    }
+  }
+}

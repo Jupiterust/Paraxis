@@ -1,0 +1,16 @@
+{"call": "B-01", "phase": "start", "combo": "T04", "case": "064L", "config_sha256": "E0D7980702D367FE80240A82D1FB8CB7CC933D58BE0414D1DA3A00E814CC58E9", "side": "L", "frame": "C-L-balanced-2/L/064", "direction": "L", "node": "64", "version": "归档起步节点_v1.0", "force_key": "064_L_A_replay", "source_call": "B-explicit-385", "local_eval": "G2-explicit_B-0065"}
+{"call": "B-01", "phase": "returned", "combo": "T04"}
+{"call": "B-02", "phase": "start", "combo": "T04", "case": "064R", "config_sha256": "E0D7980702D367FE80240A82D1FB8CB7CC933D58BE0414D1DA3A00E814CC58E9", "side": "R", "frame": "C-L-balanced-2/L/064/strict_reflect", "direction": "R", "node": "64", "version": "归档起步节点_v1.0", "force_key": "064_R_A_replay", "source_call": "B-explicit-388", "local_eval": "G2-explicit_B-0068"}
+{"call": "B-02", "phase": "returned", "combo": "T04"}
+{"call": "B-03", "phase": "start", "combo": "T04", "case": "space", "config_sha256": "E0D7980702D367FE80240A82D1FB8CB7CC933D58BE0414D1DA3A00E814CC58E9", "side": "L", "frame": "L/9x9/8/0", "direction": "", "node": "", "version": "足式复合角域，无同版外载", "force_key": "L/9x9/8/0", "source_call": "B-explicit-647", "local_eval": "G2-explicit_B-0443"}
+{"call": "B-03", "phase": "returned", "combo": "T04"}
+{"call": "B-04", "phase": "start", "combo": "T04", "case": "angle", "config_sha256": "E0D7980702D367FE80240A82D1FB8CB7CC933D58BE0414D1DA3A00E814CC58E9", "side": "R", "frame": "R/9x9/8/8", "direction": "", "node": "", "version": "足式复合角域，无同版外载", "force_key": "R/9x9/8/8", "source_call": "B-explicit-746", "local_eval": "G2-explicit_B-0525"}
+{"call": "B-04", "phase": "returned", "combo": "T04"}
+{"call": "B-05", "phase": "start", "combo": "T05", "case": "064L", "config_sha256": "E0D7980702D367FE80240A82D1FB8CB7CC933D58BE0414D1DA3A00E814CC58E9", "side": "L", "frame": "C-L-balanced-2/L/064", "direction": "L", "node": "64", "version": "归档起步节点_v1.0", "force_key": "064_L_A_replay", "source_call": "B-explicit-385", "local_eval": "G2-explicit_B-0065"}
+{"call": "B-05", "phase": "returned", "combo": "T05"}
+{"call": "B-06", "phase": "start", "combo": "T05", "case": "064R", "config_sha256": "E0D7980702D367FE80240A82D1FB8CB7CC933D58BE0414D1DA3A00E814CC58E9", "side": "R", "frame": "C-L-balanced-2/L/064/strict_reflect", "direction": "R", "node": "64", "version": "归档起步节点_v1.0", "force_key": "064_R_A_replay", "source_call": "B-explicit-388", "local_eval": "G2-explicit_B-0068"}
+{"call": "B-06", "phase": "returned", "combo": "T05"}
+{"call": "B-07", "phase": "start", "combo": "T05", "case": "space", "config_sha256": "E0D7980702D367FE80240A82D1FB8CB7CC933D58BE0414D1DA3A00E814CC58E9", "side": "L", "frame": "L/9x9/8/0", "direction": "", "node": "", "version": "足式复合角域，无同版外载", "force_key": "L/9x9/8/0", "source_call": "B-explicit-647", "local_eval": "G2-explicit_B-0443"}
+{"call": "B-07", "phase": "returned", "combo": "T05"}
+{"call": "B-08", "phase": "start", "combo": "T05", "case": "angle", "config_sha256": "E0D7980702D367FE80240A82D1FB8CB7CC933D58BE0414D1DA3A00E814CC58E9", "side": "R", "frame": "R/9x9/8/8", "direction": "", "node": "", "version": "足式复合角域，无同版外载", "force_key": "R/9x9/8/8", "source_call": "B-explicit-746", "local_eval": "G2-explicit_B-0525"}
+{"call": "B-08", "phase": "returned", "combo": "T05"}

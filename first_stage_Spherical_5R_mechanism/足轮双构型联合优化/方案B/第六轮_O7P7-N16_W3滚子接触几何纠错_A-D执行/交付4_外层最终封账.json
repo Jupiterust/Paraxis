@@ -1,0 +1,21 @@
+{
+  "package_wall_s": {
+    "A": 26.4391206,
+    "B": 0.6076972,
+    "C": 1.1947536,
+    "D": 2.1604575
+  },
+  "package_remaining_s": {
+    "A": 1173.5608794,
+    "B": 1799.3923028,
+    "C": 898.8052464,
+    "D": 1197.8395425
+  },
+  "final_package_end_monotonic_ns": 110003057842200,
+  "post_close_read_monotonic_ns": 110003063710200,
+  "last_run": "c2b6ee64cfdb47b6855155f5315492e6",
+  "ledger_events": 181,
+  "ledger_sha256": "50FBC4A7E46DE37BEBAA037FF3DCEA2D7083DD4848EC7D9C48A353835764DD12",
+  "output_manifest_sha256": "14149837BA6E27C2C210B9840528DB014271255B6E1F6014B90B7B88713307AC",
+  "package_scope": "累计各包不重叠的实际监督时段；重复只读显示与此封账回读分列，未估算。"
+}

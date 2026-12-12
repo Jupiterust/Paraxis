@@ -1,0 +1,76 @@
+{
+  "excluded": [
+    {
+      "case_id": "C021_250_250",
+      "stage": "C021端点逐案.jsonl",
+      "seed": "S6",
+      "source": "水平深蹲侧移",
+      "left_floor_mm": 0.0,
+      "outer_iterations_this_record": 160,
+      "cumulative_before": 38,
+      "cumulative_after": 198,
+      "iteration_limit_applied": 160,
+      "included_in_primary_conclusions": false,
+      "number_trials": 1,
+      "solver_status": 0,
+      "objective_samples": 2897,
+      "result_codes": [
+        2
+      ],
+      "best_zero_peak_Nm": null,
+      "critical_axis": null,
+      "min_left_N": null
+    },
+    {
+      "case_id": "C021_250_250",
+      "stage": "C021有限压力端点.jsonl",
+      "seed": "S6",
+      "source": "水平深蹲侧移",
+      "left_floor_mm": 0.0,
+      "outer_iterations_this_record": 79,
+      "cumulative_before": 198,
+      "cumulative_after": 277,
+      "iteration_limit_applied": 160,
+      "included_in_primary_conclusions": false,
+      "number_trials": 2,
+      "solver_status": 8,
+      "objective_samples": 793,
+      "result_codes": [
+        0,
+        0
+      ],
+      "best_zero_peak_Nm": 12.171184778148499,
+      "critical_axis": "R_M1",
+      "min_left_N": 4.028507461672979
+    },
+    {
+      "case_id": "C021_250_250",
+      "stage": "C021有限压力端点.jsonl",
+      "seed": "S6",
+      "source": "水平深蹲侧移",
+      "left_floor_mm": 0.0,
+      "outer_iterations_this_record": 23,
+      "cumulative_before": 277,
+      "cumulative_after": 300,
+      "iteration_limit_applied": 160,
+      "included_in_primary_conclusions": false,
+      "number_trials": 1,
+      "solver_status": 0,
+      "objective_samples": 359,
+      "result_codes": [
+        0
+      ],
+      "best_zero_peak_Nm": null,
+      "critical_axis": null,
+      "min_left_N": 3.8987880236686685
+    }
+  ],
+  "maximum_approved_per_initial_guess": 160,
+  "true_calls_retained": true,
+  "rule": "The rejected start keeps the first in-budget zero attempt and eligible fixed results. Trajectories from its over-budget sequence are excluded.",
+  "replay_and_mass_stale_flags": {
+    "关口I与独立复核.json": "before audit; includes excluded 3.899 N",
+    "质量与部件分账.json": "partial event before audit; only other events quoted",
+    "质量分账_审计后余载.json": "accepted representative pose"
+  }
+}

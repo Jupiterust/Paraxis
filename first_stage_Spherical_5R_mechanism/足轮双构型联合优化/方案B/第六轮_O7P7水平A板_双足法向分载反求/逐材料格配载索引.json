@@ -1,0 +1,92 @@
+{
+  "000_L_A_replay": {
+    "frame_id": "C-L-balanced-2/L/000",
+    "tag": "A_replay",
+    "point_count": 1440
+  },
+  "064_L_A_replay": {
+    "frame_id": "C-L-balanced-2/L/064",
+    "tag": "A_replay",
+    "point_count": 1440
+  },
+  "064_R_A_replay": {
+    "frame_id": "C-L-balanced-2/L/064/strict_reflect",
+    "tag": "A_replay",
+    "point_count": 1440
+  },
+  "000_R_A_replay": {
+    "frame_id": "C-L-balanced-2/L/000/strict_reflect",
+    "tag": "A_replay",
+    "point_count": 1440
+  },
+  "001_L_IPM": {
+    "frame_id": "C-L-balanced-2/L/001",
+    "tag": "IPM",
+    "point_count": 1440
+  },
+  "001_L_DS": {
+    "frame_id": "C-L-balanced-2/L/001",
+    "tag": "DS",
+    "point_count": 1440
+  },
+  "001_R_IPM": {
+    "frame_id": "C-L-balanced-2/L/001/strict_reflect",
+    "tag": "IPM",
+    "point_count": 1440
+  },
+  "001_R_DS": {
+    "frame_id": "C-L-balanced-2/L/001/strict_reflect",
+    "tag": "DS",
+    "point_count": 1440
+  },
+  "063_L_IPM": {
+    "frame_id": "C-L-balanced-2/L/063",
+    "tag": "IPM",
+    "point_count": 1440
+  },
+  "063_L_DS": {
+    "frame_id": "C-L-balanced-2/L/063",
+    "tag": "DS",
+    "point_count": 1440
+  },
+  "063_R_IPM": {
+    "frame_id": "C-L-balanced-2/L/063/strict_reflect",
+    "tag": "IPM",
+    "point_count": 1440
+  },
+  "063_R_DS": {
+    "frame_id": "C-L-balanced-2/L/063/strict_reflect",
+    "tag": "DS",
+    "point_count": 1440
+  },
+  "016_L_IPM": {
+    "frame_id": "C-L-balanced-2/L/016",
+    "tag": "IPM",
+    "point_count": 1440
+  },
+  "016_R_IPM": {
+    "frame_id": "C-L-balanced-2/L/016/strict_reflect",
+    "tag": "IPM",
+    "point_count": 1440
+  },
+  "032_L_IPM": {
+    "frame_id": "C-L-balanced-2/L/032",
+    "tag": "IPM",
+    "point_count": 1440
+  },
+  "032_R_IPM": {
+    "frame_id": "C-L-balanced-2/L/032/strict_reflect",
+    "tag": "IPM",
+    "point_count": 1440
+  },
+  "048_L_IPM": {
+    "frame_id": "C-L-balanced-2/L/048",
+    "tag": "IPM",
+    "point_count": 1440
+  },
+  "048_R_IPM": {
+    "frame_id": "C-L-balanced-2/L/048/strict_reflect",
+    "tag": "IPM",
+    "point_count": 1440
+  }
+}

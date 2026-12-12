@@ -1,0 +1,73 @@
+{
+  "timestamp_local": "2026-12-01T07:17:30+08:00",
+  "original_logs": {
+    "R6-2_调用_详细.jsonl": {
+      "calls": 126,
+      "sha256": "5ab21336339739a9aaff91aad50efa68e12efde9a3b0aea894aa27e3fba3c8fe",
+      "status": {
+        "2": 119,
+        "4": 7
+      }
+    },
+    "R6-2_调用_详细续跑.jsonl": {
+      "calls": 3,
+      "sha256": "28fe134a60bf0b0ea4d1c2607f1762ed760100cfb1b6719effffc0f3d5958f0d",
+      "status": {
+        "0": 2,
+        "exception": 1
+      }
+    }
+  },
+  "light_used": 1998,
+  "detailed_used": 129,
+  "review_used": 0,
+  "overall_used": 2127,
+  "detailed_remaining": 13871,
+  "overall_remaining": 21873,
+  "detailed_methods": {
+    "LP_HiGHS": 127,
+    "Brent_scalar": 1,
+    "SLSQP": 1
+  },
+  "by_config": {
+    "N0372": 6,
+    "H4008-control": 3,
+    "H2624-control": 3,
+    "R1P2121": 3,
+    "C021": 6,
+    "R1P0649": 3,
+    "C014": 6,
+    "R1P1933": 3,
+    "C022": 6,
+    "H1132": 3,
+    "C015": 6,
+    "H1209": 3,
+    "C016": 6,
+    "H0168": 3,
+    "C013": 5,
+    "H1572": 3,
+    "N0048": 3,
+    "H2552": 3,
+    "N0250": 3,
+    "H2267": 3,
+    "N0461": 3,
+    "H3151": 3,
+    "N0198": 3,
+    "H2489": 3,
+    "N0133": 3,
+    "H2944": 3,
+    "N0200": 3,
+    "H4592": 3,
+    "H4648": 3,
+    "H5052": 3,
+    "H4252": 3,
+    "H5008": 2,
+    "H5220": 2,
+    "W000021": 2,
+    "W001738": 2,
+    "W000149": 2,
+    "W003020": 2,
+    "W002343": 2,
+    "R3TOP15": 2
+  }
+}

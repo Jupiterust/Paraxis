@@ -1,0 +1,15 @@
+﻿i,side,frame_id,physical_unloading,original_unloading_N,analytically_needed_unloading_N,feasible_unloading_N,status,change_since_previous_checked_N,rise,sign_anomaly,early_zero,interval_witness
+0,L,C-L-balanced-2/L/000,R,73.575,,73.575,既有端点回放,,,False,False,False
+1,L,C-L-balanced-2/L/001,R,72.42539062740529,72.42846771104902,72.428467711049,通过,-1.1465322889510077,False,False,False,False
+16,L,C-L-balanced-2/L/016,R,55.18125000183278,55.2233165269532,55.22331652695323,通过,-17.20515118409577,False,False,False,False
+32,L,C-L-balanced-2/L/032,R,36.787500001221716,36.85283655282559,36.852836552825636,通过,-18.37047997412759,False,False,False,False
+48,L,C-L-balanced-2/L/048,R,18.393750000610872,18.452183199516924,18.452183199516934,通过,-18.4006533533087,False,False,False,False
+63,L,C-L-balanced-2/L/063,R,2.0053512804165825,1.1553616006688117,1.1553616006688132,通过,-17.296821598848123,False,False,False,False
+64,L,C-L-balanced-2/L/064,R,0.0,,0.0,既有端点回放,-1.1553616006688132,False,False,False,False
+0,R,C-L-balanced-2/L/000/strict_reflect,L,73.575,,73.575,既有端点回放,,,False,False,False
+1,R,C-L-balanced-2/L/001/strict_reflect,L,72.42539062740529,72.42846771104901,72.42846771104901,通过,-1.1465322889509935,False,False,False,False
+16,R,C-L-balanced-2/L/016/strict_reflect,L,55.18125000183278,55.2233165269532,55.223316526953205,通过,-17.205151184095804,False,False,False,False
+32,R,C-L-balanced-2/L/032/strict_reflect,L,36.787500001221716,36.85283655282561,36.8528365528256,通过,-18.370479974127605,False,False,False,False
+48,R,C-L-balanced-2/L/048/strict_reflect,L,18.393750000610872,18.45218319951691,18.452183199516913,通过,-18.400653353308687,False,False,False,False
+63,R,C-L-balanced-2/L/063/strict_reflect,L,2.0053512804165825,1.1553616006688312,1.1553616006688312,通过,-17.296821598848084,False,False,False,False
+64,R,C-L-balanced-2/L/064/strict_reflect,L,0.0,,0.0,既有端点回放,-1.1553616006688312,False,False,False,False

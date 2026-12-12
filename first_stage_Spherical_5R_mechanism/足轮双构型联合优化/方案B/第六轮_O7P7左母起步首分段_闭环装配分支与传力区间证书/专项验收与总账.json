@@ -1,0 +1,46 @@
+{
+  "new_contact_solves": 0,
+  "cumulative_solver": 11927,
+  "global_solver_limit": 24000,
+  "gate_counts": {
+    "1": 4,
+    "2": 4,
+    "3": 0
+  },
+  "interval_limits": {
+    "1": 160,
+    "2": 64,
+    "3": 32
+  },
+  "summed_interval_evaluations": 8,
+  "total_interval_budget": 256,
+  "depth_max_actual": 0,
+  "precision_modes": [
+    53,
+    128,
+    256
+  ],
+  "gates": {
+    "1": "覆盖 [0,1/2]，闭环根与原装配分支通过",
+    "2": "严格闭环根与冻结目标在 1/2 不相等，端点连续性不通过",
+    "3": "未开启，E0格975与关口一独立反证"
+  },
+  "certified_geometry_parameter_intervals": [
+    [
+      0.0,
+      0.5
+    ]
+  ],
+  "characterized_full_force_intervals": [],
+  "claims_hold_for": "000_L 段 0，原姿态内插、原硬件、原端点和原始力函数系数",
+  "robot_promoted": 0,
+  "stop": "交三方联合审核",
+  "sources": {
+    "branch_certificate.py": "67baa6866c5410bcd1a3a62c0a707104b1be2d0c7b18ecfb786ebaf287ae322c",
+    "independent_verify.py": "9e13a7a2425b61281036bb283adadcae3019587cf68e5e9e4999c90d5c63e382",
+    "inputs.py": "533d02a07a6f0ef9640808a74372177129ba13107c13f5c1f5cf6410168092f5",
+    "record_results.py": "f74807d5af4b6db00ff653c0a3dbef4f6e19d71b1793f4d488e30059fd1e2575",
+    "transfer_endpoint.py": "528d80ced02a859b683f57e5b8ca7e8d6ed492462c5b20f678d895a88687269c",
+    "verify_archive.py": "6b9ea07a7e9803a4ad7f6e6a721658e2024a848b9d3dcbbb6004c630b3e79beb"
+  }
+}

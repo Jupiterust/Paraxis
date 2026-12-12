@@ -1,0 +1,312 @@
+{
+  "schema": "Paraxis-F1G-G1-math-readback-v1.0",
+  "date_local": "2026-12-02",
+  "frozen_math_model": "O7P7-AA2-JM-v1.0",
+  "gates": [
+    {
+      "gate": "G1",
+      "result": "未通过",
+      "basis": "±向轴肩移动0.250 mm即受阻；双向定位和现场装拆未闭合"
+    },
+    {
+      "gate": "G2",
+      "result": "未进入",
+      "basis": "F1母型双档与临界帧仅用于关口一诊断，无同版足轮验收"
+    },
+    {
+      "gate": "G3",
+      "result": "未进入",
+      "basis": "未达到关口二前置条件，收纳入口短段0条"
+    }
+  ],
+  "counts": {
+    "F1G冻结输入": 48,
+    "上游FW冻结输入": 68,
+    "ZIP归档与研究目录副本": 40,
+    "定姿原生程序集": 6
+  },
+  "source_docs_sampled": 6,
+  "geometry_query_rows": {
+    "native_pairs": 156,
+    "critical_bounds_and_booleans": 936
+  },
+  "sample_key": "hardware / path_id / frame_id / physical_leg / shell; support_leg tracked separately",
+  "e0_roll_points_world_mm": {
+    "L": [
+      0.0,
+      -125.0,
+      64
+    ],
+    "R": [
+      0.0,
+      125.0,
+      64
+    ]
+  },
+  "e0_roll_axis_world": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "dimensions": [
+    {
+      "item": "向 +X 清耳",
+      "available_or_original_mm": 0.25,
+      "required_or_comparison_mm": 8.0,
+      "shortfall_or_difference_mm": 7.75,
+      "note": "清出中间架耳需要轴尾 x20 到 x28；与固定支座轴向挡肩在 x30 首触",
+      "structural_min_wall_mm": ""
+    },
+    {
+      "item": "向 +X 清固定支座",
+      "available_or_original_mm": 0.25,
+      "required_or_comparison_mm": 18.0,
+      "shortfall_or_difference_mm": 17.75,
+      "note": "清出支座需轴尾 x20 到 x38；启动 0.25 后即首触",
+      "structural_min_wall_mm": ""
+    },
+    {
+      "item": "向 −X 清耳",
+      "available_or_original_mm": 0.25,
+      "required_or_comparison_mm": 19.0,
+      "shortfall_or_difference_mm": 18.75,
+      "note": "整体肩内侧面 x28.25 到 x28；即使先解除外侧固定端，也要把轴外端 x39 移到耳座内端 x20 才能清出耳座",
+      "structural_min_wall_mm": ""
+    },
+    {
+      "item": "保持原外径的通行孔壁厚",
+      "available_or_original_mm": 0.4,
+      "required_or_comparison_mm": 2.0,
+      "shortfall_or_difference_mm": 1.6,
+      "note": "0.40 是扩孔后名义壁厚；2.00 为原内外径差值对照，结构最低许可厚度未知",
+      "structural_min_wall_mm": "未知"
+    },
+    {
+      "item": "维持原名义壁厚的外径",
+      "available_or_original_mm": 14.0,
+      "required_or_comparison_mm": 17.2,
+      "shortfall_or_difference_mm": 3.2,
+      "note": "用 Ø13.20 孔作 0.10 单边通行量规，并保持原名义 2.00 mm 壁厚",
+      "structural_min_wall_mm": "未知"
+    },
+    {
+      "item": "内挡量规需新增的轴料",
+      "available_or_original_mm": 0.0,
+      "required_or_comparison_mm": 1.45,
+      "shortfall_or_difference_mm": 1.45,
+      "note": "x18.55–19.65 环宽 1.10，原轴实体从 x20 起；差值未含端部余量",
+      "structural_min_wall_mm": ""
+    }
+  ],
+  "former_nominal_wall_mm": 2.0,
+  "enlarged_bore_nominal_wall_mm": 0.4,
+  "structural_minimum_wall_mm": null,
+  "wheel_tool_hits": [
+    {
+      "version": "F1母型＋量规",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/20/88.0",
+      "physical_leg": "L",
+      "pair_a": "face_tool",
+      "pair_b": "CPE",
+      "last_nonpositive_baseline_mm": 0.0,
+      "first_positive_depth_mm": 0.25,
+      "volume_mm3": 11.505572887902952,
+      "centroid_world_mm": "[329.76217436631083, -124.99979120737528, 77.6694832113882]",
+      "nominal_extractor_diameter_mm": 16.0,
+      "nominal_extractor_length_mm": 18.0,
+      "difference_from_first_positive_mm": 17.75,
+      "evidence": "17个非零深度的定姿原生布尔；0为报告所列基线，深度CSV无0记录",
+      "saved_fixed_pose": "AA2_G1_W20_L_reduced",
+      "saved_fixed_pose_shell": "reduced"
+    },
+    {
+      "version": "F1母型＋量规",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/20/88.0",
+      "physical_leg": "L",
+      "pair_a": "face_tool",
+      "pair_b": "CPE_seat",
+      "last_nonpositive_baseline_mm": 0.0,
+      "first_positive_depth_mm": 0.25,
+      "volume_mm3": 12.583891815562094,
+      "centroid_world_mm": "[329.7205682509267, -124.9999999999999, 77.60379851425148]",
+      "nominal_extractor_diameter_mm": 16.0,
+      "nominal_extractor_length_mm": 18.0,
+      "difference_from_first_positive_mm": 17.75,
+      "evidence": "17个非零深度的定姿原生布尔；0为报告所列基线，深度CSV无0记录",
+      "saved_fixed_pose": "AA2_G1_W20_L_reduced",
+      "saved_fixed_pose_shell": "reduced"
+    },
+    {
+      "version": "F1母型＋量规",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/20/88.0",
+      "physical_leg": "R",
+      "pair_a": "face_tool",
+      "pair_b": "CPE",
+      "last_nonpositive_baseline_mm": 0.0,
+      "first_positive_depth_mm": 0.25,
+      "volume_mm3": 11.505572887902753,
+      "centroid_world_mm": "[329.7621743663109, 125.00020879262472, 77.66948321138821]",
+      "nominal_extractor_diameter_mm": 16.0,
+      "nominal_extractor_length_mm": 18.0,
+      "difference_from_first_positive_mm": 17.75,
+      "evidence": "17个非零深度的定姿原生布尔；0为报告所列基线，深度CSV无0记录",
+      "saved_fixed_pose": "",
+      "saved_fixed_pose_shell": ""
+    },
+    {
+      "version": "F1母型＋量规",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/20/88.0",
+      "physical_leg": "R",
+      "pair_a": "face_tool",
+      "pair_b": "CPE_seat",
+      "last_nonpositive_baseline_mm": 0.0,
+      "first_positive_depth_mm": 0.25,
+      "volume_mm3": 12.58389181556251,
+      "centroid_world_mm": "[329.7205682509268, 125.00000000000006, 77.60379851425151]",
+      "nominal_extractor_diameter_mm": 16.0,
+      "nominal_extractor_length_mm": 18.0,
+      "difference_from_first_positive_mm": 17.75,
+      "evidence": "17个非零深度的定姿原生布尔；0为报告所列基线，深度CSV无0记录",
+      "saved_fixed_pose": "",
+      "saved_fixed_pose_shell": ""
+    },
+    {
+      "version": "F1母型＋量规",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/95.0",
+      "physical_leg": "L",
+      "pair_a": "face_tool",
+      "pair_b": "CPE",
+      "last_nonpositive_baseline_mm": 0.0,
+      "first_positive_depth_mm": 0.25,
+      "volume_mm3": 27.95457063880196,
+      "centroid_world_mm": "[330.60617355839975, -125.00032481614393, 74.82192215133176]",
+      "nominal_extractor_diameter_mm": 16.0,
+      "nominal_extractor_length_mm": 18.0,
+      "difference_from_first_positive_mm": 17.75,
+      "evidence": "17个非零深度的定姿原生布尔；0为报告所列基线，深度CSV无0记录",
+      "saved_fixed_pose": "",
+      "saved_fixed_pose_shell": ""
+    },
+    {
+      "version": "F1母型＋量规",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/95.0",
+      "physical_leg": "L",
+      "pair_a": "face_tool",
+      "pair_b": "CPE_seat",
+      "last_nonpositive_baseline_mm": 0.0,
+      "first_positive_depth_mm": 0.25,
+      "volume_mm3": 35.45387075684786,
+      "centroid_world_mm": "[330.9774926331563, -124.99999999999983, 75.55590140285284]",
+      "nominal_extractor_diameter_mm": 16.0,
+      "nominal_extractor_length_mm": 18.0,
+      "difference_from_first_positive_mm": 17.75,
+      "evidence": "17个非零深度的定姿原生布尔；0为报告所列基线，深度CSV无0记录",
+      "saved_fixed_pose": "",
+      "saved_fixed_pose_shell": ""
+    },
+    {
+      "version": "F1母型＋量规",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/95.0",
+      "physical_leg": "R",
+      "pair_a": "face_tool",
+      "pair_b": "CPE",
+      "last_nonpositive_baseline_mm": 0.0,
+      "first_positive_depth_mm": 0.25,
+      "volume_mm3": 27.954570638799872,
+      "centroid_world_mm": "[330.60617355839975, 124.99967518385624, 74.82192215133165]",
+      "nominal_extractor_diameter_mm": 16.0,
+      "nominal_extractor_length_mm": 18.0,
+      "difference_from_first_positive_mm": 17.75,
+      "evidence": "17个非零深度的定姿原生布尔；0为报告所列基线，深度CSV无0记录",
+      "saved_fixed_pose": "AA2_G1_W39_R_light",
+      "saved_fixed_pose_shell": "light"
+    },
+    {
+      "version": "F1母型＋量规",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/95.0",
+      "physical_leg": "R",
+      "pair_a": "face_tool",
+      "pair_b": "CPE_seat",
+      "last_nonpositive_baseline_mm": 0.0,
+      "first_positive_depth_mm": 0.25,
+      "volume_mm3": 35.45387075684431,
+      "centroid_world_mm": "[330.9774926331563, 125.00000000000014, 75.55590140285283]",
+      "nominal_extractor_diameter_mm": 16.0,
+      "nominal_extractor_length_mm": 18.0,
+      "difference_from_first_positive_mm": 17.75,
+      "evidence": "17个非零深度的定姿原生布尔；0为报告所列基线，深度CSV无0记录",
+      "saved_fixed_pose": "AA2_G1_W39_R_light",
+      "saved_fixed_pose_shell": "light"
+    }
+  ],
+  "wrench": {
+    "path_id": "C-L-balanced-2",
+    "frame_id": "C-L-balanced-2/L/064",
+    "physical_leg": "L",
+    "support_leg": "L",
+    "shell": "reduced",
+    "reference": "foot and installation load on upstream CPE transported from E to Roll midpoint",
+    "E_world_m": [
+      -9.71445146547012e-17,
+      -0.12245233236310227,
+      0.050233759060226535
+    ],
+    "roll_midpoint_world_m": [
+      0.0,
+      -0.125,
+      0.064
+    ],
+    "axis_world": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "span_mm": 48,
+    "F_world_N": [
+      0.0,
+      0.0,
+      136.84949999999998
+    ],
+    "M_at_E_world_Nm": [
+      2.7551694709081085,
+      16.127953747109473,
+      0.0
+    ],
+    "M_at_midpoint_world_Nm": [
+      3.1038165131837445,
+      16.127953747109487,
+      0.0
+    ],
+    "A_world_equivalent_N": [
+      0.0,
+      0.0,
+      404.4237863981143
+    ],
+    "B_world_equivalent_N": [
+      0.0,
+      0.0,
+      -267.5742863981143
+    ],
+    "A_radial_equivalent_N": 404.4237863981143,
+    "B_radial_equivalent_N": 267.5742863981143,
+    "axial_signed_N": 0.0,
+    "rollover_couple_Nm": 16.127953747109487,
+    "axis_torsion_Nm": 3.1038165131837445,
+    "actual_bearing_reactions_N": null,
+    "bidirectional_axial_retention_verified": false
+  },
+  "math_solve_calls": 0,
+  "additional_hardware_revisions": 0,
+  "entry_segments": 0,
+  "total_calls": 11184,
+  "total_call_limit": 24000,
+  "promoted_robot_candidates": 0
+}

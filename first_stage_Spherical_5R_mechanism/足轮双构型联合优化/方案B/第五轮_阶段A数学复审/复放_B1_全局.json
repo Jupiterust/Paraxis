@@ -1,0 +1,1195 @@
+{
+  "name": "B1_全局",
+  "samples": 1048576,
+  "counts": [
+    [
+      10,
+      2,
+      1
+    ],
+    [
+      305,
+      50,
+      13
+    ],
+    [
+      2268,
+      595,
+      302
+    ],
+    [
+      16235,
+      5195,
+      3849
+    ]
+  ],
+  "width_breakdown": {
+    "20": {
+      "counts": [
+        10,
+        2,
+        1
+      ],
+      "only_projection_fail": 8,
+      "only_nonprojection_fail": 0,
+      "both_fail": 0,
+      "endpoint_reasons": {
+        "motor_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OC": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OC_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OD_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "DP_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "rod_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_DP": {
+          "any": 8,
+          "exclusive": 8
+        },
+        "motor_caster": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_main_wheel_lift": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_caster_lift": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_transmission": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "wheel_foot_lift_20": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "wheel_transmission": {
+          "any": 0,
+          "exclusive": 0
+        }
+      },
+      "endpoint_combinations": {
+        "00000000000000000000000": 2,
+        "00000000001000000000000": 8
+      },
+      "endpoint_mask_order": [
+        "motor_CPE",
+        "motor_DP",
+        "motor_mainwheel",
+        "mainwheel_foot_disk",
+        "mainwheel_OC",
+        "mainwheel_OD",
+        "OC_DP",
+        "OD_CPE",
+        "DP_foot_disk",
+        "rod_ground",
+        "mainwheel_DP",
+        "motor_caster",
+        "caster_foot_disk",
+        "caster_mainwheel",
+        "caster_DP",
+        "caster_OD",
+        "caster_stay_OD",
+        "caster_stay_DP",
+        "stand_main_wheel_lift",
+        "stand_caster_lift",
+        "stand_transmission",
+        "wheel_foot_lift_20",
+        "wheel_transmission"
+      ],
+      "walking_mask_order": [
+        "motor_CPE",
+        "motor_DP",
+        "motor_mainwheel",
+        "mainwheel_foot_disk",
+        "mainwheel_OC",
+        "mainwheel_OD",
+        "OC_DP",
+        "OD_CPE",
+        "DP_foot_disk",
+        "rod_ground",
+        "mainwheel_DP",
+        "motor_caster",
+        "caster_foot_disk",
+        "caster_mainwheel",
+        "caster_DP",
+        "caster_OD",
+        "caster_stay_OD",
+        "caster_stay_DP",
+        "walk_branch",
+        "walk_main_ground",
+        "walk_caster_ground",
+        "walk_transmission",
+        "walk_angle"
+      ],
+      "walking_reasons": {
+        "motor_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OC": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OC_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OD_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "DP_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "rod_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_caster": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_branch": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_main_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_caster_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_transmission": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_angle": {
+          "any": 1,
+          "exclusive": 1
+        }
+      },
+      "walking_combinations": {
+        "00000000000000000000000": 1,
+        "00000000000000000000001": 1
+      },
+      "masked_counts_difference": 0
+    },
+    "30": {
+      "counts": [
+        305,
+        50,
+        13
+      ],
+      "only_projection_fail": 255,
+      "only_nonprojection_fail": 0,
+      "both_fail": 0,
+      "endpoint_reasons": {
+        "motor_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OC": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OC_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OD_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "DP_foot_disk": {
+          "any": 5,
+          "exclusive": 0
+        },
+        "rod_ground": {
+          "any": 14,
+          "exclusive": 0
+        },
+        "mainwheel_DP": {
+          "any": 254,
+          "exclusive": 235
+        },
+        "motor_caster": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_mainwheel": {
+          "any": 1,
+          "exclusive": 0
+        },
+        "caster_DP": {
+          "any": 1,
+          "exclusive": 1
+        },
+        "caster_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_main_wheel_lift": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_caster_lift": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_transmission": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "wheel_foot_lift_20": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "wheel_transmission": {
+          "any": 0,
+          "exclusive": 0
+        }
+      },
+      "endpoint_combinations": {
+        "00000000000000000000000": 50,
+        "00000000000000100000000": 1,
+        "00000000001000000000000": 235,
+        "00000000001001000000000": 1,
+        "00000000011000000000000": 13,
+        "00000000101000000000000": 4,
+        "00000000111000000000000": 1
+      },
+      "endpoint_mask_order": [
+        "motor_CPE",
+        "motor_DP",
+        "motor_mainwheel",
+        "mainwheel_foot_disk",
+        "mainwheel_OC",
+        "mainwheel_OD",
+        "OC_DP",
+        "OD_CPE",
+        "DP_foot_disk",
+        "rod_ground",
+        "mainwheel_DP",
+        "motor_caster",
+        "caster_foot_disk",
+        "caster_mainwheel",
+        "caster_DP",
+        "caster_OD",
+        "caster_stay_OD",
+        "caster_stay_DP",
+        "stand_main_wheel_lift",
+        "stand_caster_lift",
+        "stand_transmission",
+        "wheel_foot_lift_20",
+        "wheel_transmission"
+      ],
+      "walking_mask_order": [
+        "motor_CPE",
+        "motor_DP",
+        "motor_mainwheel",
+        "mainwheel_foot_disk",
+        "mainwheel_OC",
+        "mainwheel_OD",
+        "OC_DP",
+        "OD_CPE",
+        "DP_foot_disk",
+        "rod_ground",
+        "mainwheel_DP",
+        "motor_caster",
+        "caster_foot_disk",
+        "caster_mainwheel",
+        "caster_DP",
+        "caster_OD",
+        "caster_stay_OD",
+        "caster_stay_DP",
+        "walk_branch",
+        "walk_main_ground",
+        "walk_caster_ground",
+        "walk_transmission",
+        "walk_angle"
+      ],
+      "walking_reasons": {
+        "motor_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OC": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OC_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OD_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "DP_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "rod_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_caster": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_branch": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_main_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_caster_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_transmission": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_angle": {
+          "any": 37,
+          "exclusive": 37
+        }
+      },
+      "walking_combinations": {
+        "00000000000000000000000": 13,
+        "00000000000000000000001": 37
+      },
+      "masked_counts_difference": 0
+    },
+    "40": {
+      "counts": [
+        2268,
+        595,
+        302
+      ],
+      "only_projection_fail": 1663,
+      "only_nonprojection_fail": 0,
+      "both_fail": 10,
+      "endpoint_reasons": {
+        "motor_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OC": {
+          "any": 15,
+          "exclusive": 1
+        },
+        "mainwheel_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OC_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OD_CPE": {
+          "any": 1,
+          "exclusive": 0
+        },
+        "DP_foot_disk": {
+          "any": 76,
+          "exclusive": 4
+        },
+        "rod_ground": {
+          "any": 197,
+          "exclusive": 30
+        },
+        "mainwheel_DP": {
+          "any": 1614,
+          "exclusive": 1358
+        },
+        "motor_caster": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_mainwheel": {
+          "any": 58,
+          "exclusive": 17
+        },
+        "caster_DP": {
+          "any": 13,
+          "exclusive": 2
+        },
+        "caster_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_main_wheel_lift": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_caster_lift": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_transmission": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "wheel_foot_lift_20": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "wheel_transmission": {
+          "any": 10,
+          "exclusive": 0
+        }
+      },
+      "endpoint_combinations": {
+        "00000000000000000000000": 595,
+        "00000000000000100000000": 2,
+        "00000000000001000000000": 17,
+        "00000000001000000000000": 1358,
+        "00000000001000100000000": 4,
+        "00000000001001000000000": 26,
+        "00000000001001100000000": 4,
+        "00000000010000000000000": 30,
+        "00000000010001000000000": 1,
+        "00000000011000000000000": 143,
+        "00000000011000100000000": 1,
+        "00000000100000000000000": 4,
+        "00000000101000000000000": 36,
+        "00000000101000000000001": 8,
+        "00000000101000100000000": 1,
+        "00000000101001000000000": 4,
+        "00000000110000000000000": 2,
+        "00000000111000000000000": 14,
+        "00000000111000000000001": 1,
+        "00000000111000100000000": 1,
+        "00000001101001000000001": 1,
+        "00001000000000000000000": 1,
+        "00001000001000000000000": 3,
+        "00001000001001000000000": 4,
+        "00001000011000000000000": 3,
+        "00001000100001000000000": 1,
+        "00001000101000000000000": 2,
+        "00001000110000000000000": 1
+      },
+      "endpoint_mask_order": [
+        "motor_CPE",
+        "motor_DP",
+        "motor_mainwheel",
+        "mainwheel_foot_disk",
+        "mainwheel_OC",
+        "mainwheel_OD",
+        "OC_DP",
+        "OD_CPE",
+        "DP_foot_disk",
+        "rod_ground",
+        "mainwheel_DP",
+        "motor_caster",
+        "caster_foot_disk",
+        "caster_mainwheel",
+        "caster_DP",
+        "caster_OD",
+        "caster_stay_OD",
+        "caster_stay_DP",
+        "stand_main_wheel_lift",
+        "stand_caster_lift",
+        "stand_transmission",
+        "wheel_foot_lift_20",
+        "wheel_transmission"
+      ],
+      "walking_mask_order": [
+        "motor_CPE",
+        "motor_DP",
+        "motor_mainwheel",
+        "mainwheel_foot_disk",
+        "mainwheel_OC",
+        "mainwheel_OD",
+        "OC_DP",
+        "OD_CPE",
+        "DP_foot_disk",
+        "rod_ground",
+        "mainwheel_DP",
+        "motor_caster",
+        "caster_foot_disk",
+        "caster_mainwheel",
+        "caster_DP",
+        "caster_OD",
+        "caster_stay_OD",
+        "caster_stay_DP",
+        "walk_branch",
+        "walk_main_ground",
+        "walk_caster_ground",
+        "walk_transmission",
+        "walk_angle"
+      ],
+      "walking_reasons": {
+        "motor_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OC": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OC_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OD_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "DP_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "rod_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_caster": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_branch": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_main_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_caster_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_transmission": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_angle": {
+          "any": 293,
+          "exclusive": 293
+        }
+      },
+      "walking_combinations": {
+        "00000000000000000000000": 302,
+        "00000000000000000000001": 293
+      },
+      "masked_counts_difference": 0
+    },
+    "60": {
+      "counts": [
+        16235,
+        5195,
+        3849
+      ],
+      "only_projection_fail": 10982,
+      "only_nonprojection_fail": 0,
+      "both_fail": 58,
+      "endpoint_reasons": {
+        "motor_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_DP": {
+          "any": 120,
+          "exclusive": 76
+        },
+        "motor_mainwheel": {
+          "any": 5,
+          "exclusive": 1
+        },
+        "mainwheel_foot_disk": {
+          "any": 30,
+          "exclusive": 0
+        },
+        "mainwheel_OC": {
+          "any": 490,
+          "exclusive": 105
+        },
+        "mainwheel_OD": {
+          "any": 24,
+          "exclusive": 0
+        },
+        "OC_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OD_CPE": {
+          "any": 65,
+          "exclusive": 4
+        },
+        "DP_foot_disk": {
+          "any": 486,
+          "exclusive": 56
+        },
+        "rod_ground": {
+          "any": 2084,
+          "exclusive": 777
+        },
+        "mainwheel_DP": {
+          "any": 9764,
+          "exclusive": 7539
+        },
+        "motor_caster": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_mainwheel": {
+          "any": 682,
+          "exclusive": 153
+        },
+        "caster_DP": {
+          "any": 72,
+          "exclusive": 4
+        },
+        "caster_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_DP": {
+          "any": 4,
+          "exclusive": 0
+        },
+        "stand_main_wheel_lift": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_caster_lift": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "stand_transmission": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "wheel_foot_lift_20": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "wheel_transmission": {
+          "any": 58,
+          "exclusive": 0
+        }
+      },
+      "endpoint_combinations": {
+        "00000000000000000000000": 5195,
+        "00000000000000100000000": 4,
+        "00000000000001000000000": 153,
+        "00000000001000000000000": 7539,
+        "00000000001000100000000": 26,
+        "00000000001001000000000": 279,
+        "00000000001001100000000": 17,
+        "00000000001001100100000": 1,
+        "00000000010000000000000": 777,
+        "00000000010001000000000": 4,
+        "00000000011000000000000": 1155,
+        "00000000011000100000000": 2,
+        "00000000011001000000000": 8,
+        "00000000011001100000000": 3,
+        "00000000011001100100000": 1,
+        "00000000100000000000000": 56,
+        "00000000100000000000001": 2,
+        "00000000100001000000000": 11,
+        "00000000101000000000000": 191,
+        "00000000101000000000001": 15,
+        "00000000101000100000000": 1,
+        "00000000101001000000000": 20,
+        "00000000101001000000001": 1,
+        "00000000110000000000000": 16,
+        "00000000110001000000000": 2,
+        "00000000111000000000000": 50,
+        "00000000111000000000001": 5,
+        "00000000111000100000000": 3,
+        "00000000111001000000000": 2,
+        "00000001000000000000000": 4,
+        "00000001001000000000000": 8,
+        "00000001001000000000001": 7,
+        "00000001001001000000000": 1,
+        "00000001001001000000001": 1,
+        "00000001010000000000000": 1,
+        "00000001011000000000000": 2,
+        "00000001011000000000001": 1,
+        "00000001100000000000001": 1,
+        "00000001101000000000000": 8,
+        "00000001101000000000001": 8,
+        "00000001101001000000001": 1,
+        "00000001110000000000000": 1,
+        "00000001111000000000000": 2,
+        "00000001111000000000001": 3,
+        "00000100001000000000000": 12,
+        "00000100001001000000000": 3,
+        "00000101001000000000000": 1,
+        "00000101001000000000001": 4,
+        "00001000000000000000000": 105,
+        "00001000000001000000000": 31,
+        "00001000001000000000000": 132,
+        "00001000001000100000000": 1,
+        "00001000001001000000000": 85,
+        "00001000001001100000000": 3,
+        "00001000010000000000000": 7,
+        "00001000010001000000000": 2,
+        "00001000011000000000000": 18,
+        "00001000011000100000000": 1,
+        "00001000011001000000000": 3,
+        "00001000011001100000000": 1,
+        "00001000100000000000000": 5,
+        "00001000100000000000001": 2,
+        "00001000100001000000000": 7,
+        "00001000101000000000000": 28,
+        "00001000101000000000001": 1,
+        "00001000101001000000000": 14,
+        "00001000101001000000001": 1,
+        "00001000110000000000000": 1,
+        "00001000110001000000000": 1,
+        "00001000111000000000000": 6,
+        "00001000111001000000000": 2,
+        "00001001000001000000001": 1,
+        "00001001001000000000000": 1,
+        "00001001001000000000001": 1,
+        "00001001001001000000000": 1,
+        "00001001001001000000001": 1,
+        "00001001100001000000000": 1,
+        "00001001101000000000000": 1,
+        "00001001101001000000000": 1,
+        "00001001101001000000001": 1,
+        "00001001101001100000000": 1,
+        "00001001111000100000000": 1,
+        "00001100001000000000000": 2,
+        "00001100001001000000000": 1,
+        "00001100101001000000000": 1,
+        "00010000001000000000000": 9,
+        "00010000001001000000000": 3,
+        "00010000001001100000000": 1,
+        "00010000001001100100000": 1,
+        "00010000101001000000000": 1,
+        "00010000101001100000000": 1,
+        "00011000001000000000000": 2,
+        "00011000001000100100000": 1,
+        "00011000001001100000000": 1,
+        "00011000101000000000000": 5,
+        "00011000101000000000001": 1,
+        "00011000101001000000000": 3,
+        "00011000101001100000000": 1,
+        "00100000000000000000000": 1,
+        "00100000001000000000000": 2,
+        "00101000000000000000000": 1,
+        "00101000000001000000000": 1,
+        "01000000000000000000000": 76,
+        "01000000001000000000000": 37,
+        "01000000001001000000000": 2,
+        "01000000010000000000000": 2,
+        "01000000011000000000000": 1,
+        "01001000001000000000000": 2
+      },
+      "endpoint_mask_order": [
+        "motor_CPE",
+        "motor_DP",
+        "motor_mainwheel",
+        "mainwheel_foot_disk",
+        "mainwheel_OC",
+        "mainwheel_OD",
+        "OC_DP",
+        "OD_CPE",
+        "DP_foot_disk",
+        "rod_ground",
+        "mainwheel_DP",
+        "motor_caster",
+        "caster_foot_disk",
+        "caster_mainwheel",
+        "caster_DP",
+        "caster_OD",
+        "caster_stay_OD",
+        "caster_stay_DP",
+        "stand_main_wheel_lift",
+        "stand_caster_lift",
+        "stand_transmission",
+        "wheel_foot_lift_20",
+        "wheel_transmission"
+      ],
+      "walking_mask_order": [
+        "motor_CPE",
+        "motor_DP",
+        "motor_mainwheel",
+        "mainwheel_foot_disk",
+        "mainwheel_OC",
+        "mainwheel_OD",
+        "OC_DP",
+        "OD_CPE",
+        "DP_foot_disk",
+        "rod_ground",
+        "mainwheel_DP",
+        "motor_caster",
+        "caster_foot_disk",
+        "caster_mainwheel",
+        "caster_DP",
+        "caster_OD",
+        "caster_stay_OD",
+        "caster_stay_DP",
+        "walk_branch",
+        "walk_main_ground",
+        "walk_caster_ground",
+        "walk_transmission",
+        "walk_angle"
+      ],
+      "walking_reasons": {
+        "motor_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "motor_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OC": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OC_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "OD_CPE": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "DP_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "rod_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "mainwheel_DP": {
+          "any": 9,
+          "exclusive": 4
+        },
+        "motor_caster": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_foot_disk": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_mainwheel": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_OD": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "caster_stay_DP": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_branch": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_main_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_caster_ground": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_transmission": {
+          "any": 0,
+          "exclusive": 0
+        },
+        "walk_angle": {
+          "any": 1342,
+          "exclusive": 1337
+        }
+      },
+      "walking_combinations": {
+        "00000000000000000000000": 3849,
+        "00000000000000000000001": 1337,
+        "00000000001000000000000": 4,
+        "00000000001000000000001": 5
+      },
+      "masked_counts_difference": 0
+    }
+  }
+}

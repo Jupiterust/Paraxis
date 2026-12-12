@@ -1,0 +1,357 @@
+{
+  "physical_key": "A/F1/+16mm/W0/51",
+  "mass_kg": 15.0,
+  "per_foot_N16_kg": 0.65,
+  "wheel_gap_lower_m": 0.13317615617988943,
+  "original_insets": {
+    "friction_inset": 5e-05,
+    "pressure_inset": 2e-05,
+    "positive_query_inset_N": 2e-08,
+    "cop_inset_m": 2e-08,
+    "capacity_fraction_inset": 2e-07
+  },
+  "registered_dependencies": 346,
+  "backends": {
+    "C": {
+      "technical_binding_pass": true,
+      "structure": {
+        "equal_rows": 6,
+        "common_work_rows": 11552,
+        "transfer_work_rows": 11553,
+        "work_bounds": 4321,
+        "right_material_cells": 696,
+        "right_unfrozen_variables": 2088,
+        "changed_lower": 1392,
+        "changed_upper": 2088,
+        "always_zero": 144,
+        "zero_endpoint_fixed": 2232,
+        "query_row_0": 11552,
+        "query_upper_N": 0.99999998,
+        "frozen_matrix_sha256": "3AF01406D0145BEE2996B068AC4597036A25A919FCF65A5E45A9AD2798DDD54B",
+        "moment_origin_m": [
+          -0.11859049345227128,
+          -0.10809899305400711,
+          0.6539814996254971
+        ]
+      },
+      "zero": {
+        "result": "C-Z固定三列同键算术补正/C-Z固定三列_完整格力与承力验收.json",
+        "result_sha256": "22E084EEF27C519DFCC680176E47AEBD82EF765CC02DC1F1BDB4F7EBE7C95E58",
+        "vector": "C-Z固定三列同键算术补正/C-Z固定三列_补正向量与误差分项.json",
+        "vector_sha256": "056B74BACFB9FFD4B284C54D7104A72ED79078E646BE514213907C004C17AF03",
+        "vector_field": "full_corrected_4321",
+        "error_field": "component_error_bound_4321",
+        "bill": "C-Z固定三列同键算术补正/C-Z固定三列_执行账.json",
+        "bill_sha256": "734749C647DB2ED1E0B48837BE32061B5D3F1F9D152EB64E96370E5C0612DD7B",
+        "matrix": "C-Z_LP矩阵与格序.npz",
+        "matrix_sha256": "E2A722EB7F6584DAC5E85E5AFB9C5FFAAD46F32FF16AB92F57B5199F4032E2E7",
+        "archived_twelve_axis_margin_Nm": [
+          8.253252205118647,
+          0.2584446694770607,
+          0.5815575080952335,
+          7.274583887650465,
+          10.89222562473613,
+          9.64911251101859,
+          9.294342734144665,
+          10.143547973447584,
+          2.608354119994593,
+          0.39127307336128425,
+          9.970163355229953,
+          9.97901834576072
+        ],
+        "archived_controlling_axis": "L_M2",
+        "normal": [
+          {
+            "nominal_N": 147.15,
+            "lower_N": 147.14999996541195,
+            "upper_N": 147.15000003458806
+          },
+          {
+            "nominal_N": 0.0,
+            "lower_N": 0.0,
+            "upper_N": 0.0
+          }
+        ],
+        "right_interval": [
+          0.0,
+          0.0
+        ],
+        "archived_weighted_CoP_margin_Nm": [
+          [
+            21.129341106416952,
+            3.8861588871144783,
+            4.134766826246539,
+            9.108733170002528
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        ],
+        "capacity_fraction": 0.023158125209521718
+      },
+      "positive": {
+        "result": "C-P固定比例0p4单次定姿回验/C-P定姿回验_完整约束及接口.json",
+        "result_sha256": "831A04BFB82A3BDC5A7A2C89DD970E7626F102ED24FB7C825215286A9477763B",
+        "vector": "C-P固定比例0p4单次定姿回验/C-P定姿回验_唯一格力与误差.json",
+        "vector_sha256": "DE582143C48A586F64559C594FAEBC40B28653CBBD9F00A39512D34F4FE04CBF",
+        "vector_field": "full_4321",
+        "error_field": "full_error_4321",
+        "bill": "C-P固定比例0p4单次定姿回验/C-P定姿回验_执行账.json",
+        "bill_sha256": "7644FC7CF9F57F18B3AFEA569368DA01828DCBF831575BBC5F9C747D09F0DB06",
+        "matrix": "C-P原预留槽正载查询/C-P_原矩阵与格序.npz",
+        "matrix_sha256": "6992D66F6C98CAB91630B81E3AC8073C63B1B10A83264BA8F56F883D9CDAE915",
+        "archived_twelve_axis_margin_Nm": [
+          8.233235551563043,
+          0.3183651743269198,
+          0.6437334056131451,
+          7.27295519886341,
+          10.886884309945303,
+          9.679180113399873,
+          9.328068587976489,
+          10.155191759046119,
+          2.6401094426743286,
+          0.3697971959087265,
+          9.993835300694121,
+          9.998972309367272
+        ],
+        "archived_controlling_axis": "L_M2",
+        "normal": [
+          {
+            "nominal_N": 146.750000008,
+            "lower_N": 146.74999980410624,
+            "upper_N": 146.75000021189376
+          },
+          {
+            "nominal_N": 0.399999992,
+            "lower_N": 0.3999999919999965,
+            "upper_N": 0.3999999920000036
+          }
+        ],
+        "right_interval": [
+          0.3999999919999964,
+          0.39999999200000363
+        ],
+        "archived_weighted_CoP_margin_Nm": [
+          [
+            21.076741078068864,
+            3.8707588874012084,
+            4.231766811297487,
+            8.975733170455428
+          ],
+          [
+            0.05899999881919948,
+            0.008999999819199918,
+            0.0029999999391999736,
+            0.032999999339199705
+          ]
+        ],
+        "capacity_fraction": 0.013894955125713029
+      }
+    },
+    "D": {
+      "technical_binding_pass": true,
+      "structure": {
+        "equal_rows": 6,
+        "common_work_rows": 11552,
+        "transfer_work_rows": 11553,
+        "work_bounds": 4321,
+        "right_material_cells": 696,
+        "right_unfrozen_variables": 2088,
+        "changed_lower": 1392,
+        "changed_upper": 2088,
+        "always_zero": 144,
+        "zero_endpoint_fixed": 2232,
+        "query_row_0": 11552,
+        "query_upper_N": 0.99999998,
+        "frozen_matrix_sha256": "316A650C37C8698AD38AA1EC3E60A7CCD9F88730C92DE61747E25194D64BD4BA",
+        "moment_origin_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "zero": {
+        "result": "D-Z同键零LP静力回验/D-Z静力回验_完整约束及承力验收.json",
+        "result_sha256": "9D2026227334657B4BC3A63A5F9E1633A88621F34DB288EFDDB1C4C585C65695",
+        "vector": "D-Z同键零LP静力回验/D-Z静力回验_补正向量与误差.json",
+        "vector_sha256": "3E85EC0F91276B91F53DB8BCF9BD3EE967889AD656B73674B865FE5B2A5D08E2",
+        "vector_field": "full_4321",
+        "error_field": "component_error_4321",
+        "bill": "D-Z同键零LP静力回验/D-Z静力回验_执行账.json",
+        "bill_sha256": "8F1D94D32E59A24FD3364115AEF3DBD689B0FAD3DEF2BF8B5C9121988F0DE15F",
+        "matrix": "D-Z原预留槽独立零载/D-Z_LP矩阵与格序.npz",
+        "matrix_sha256": "EBA93C5C50DF7D451B6E81FB48296B16E74E83CB469830120289832183358828",
+        "archived_twelve_axis_margin_Nm": [
+          8.253252110462263,
+          0.25844457419686384,
+          0.5815574222615295,
+          7.274583815698662,
+          10.892225624691628,
+          9.649112510974089,
+          9.294342734100162,
+          10.143547973403082,
+          2.6083540869655972,
+          0.39127300815268967,
+          9.970163355185452,
+          9.979018345716218
+        ],
+        "archived_controlling_axis": "L_M2",
+        "normal": [
+          {
+            "nominal_N": 147.15,
+            "lower_N": 147.14999944301232,
+            "upper_N": 147.1500005569877
+          },
+          {
+            "nominal_N": 0.0,
+            "lower_N": 0.0,
+            "upper_N": 0.0
+          }
+        ],
+        "right_interval": [
+          0.0,
+          0.0
+        ],
+        "archived_weighted_CoP_margin_Nm": [
+          [
+            21.1293410158233,
+            3.8861588868114816,
+            4.134766776777807,
+            9.108733170416023
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        ],
+        "capacity_fraction": 0.023158125209519452
+      },
+      "positive": {
+        "result": "D-P同键零LP静力回验/D-P_完整正载验收.json",
+        "result_sha256": "65B150A4E29B227927E9F909214C0AF4475BE0838A54B004595307E71A16D6B5",
+        "vector": "D-P同键零LP静力回验/D-P_补正向量与误差.json",
+        "vector_sha256": "A311DB6DBE980903B935AFA72FD502D89BF5515A255B870DCD045465667F6AE5",
+        "vector_field": "full_4321",
+        "error_field": "component_error_4321",
+        "bill": "D-P同键零LP静力回验/D-P同键回验_调用账.json",
+        "bill_sha256": "6776E919D8DEF909AC69C8586AD7F5903D83257FA9CA2E5B13E513FF412203FE",
+        "matrix": "D-P原预留槽独立正载/D-P_原矩阵与格序.npz",
+        "matrix_sha256": "81E471B49CA84FE9022801D6A9102DCAD4F7A10BFC839B584EF84510708C6678",
+        "archived_twelve_axis_margin_Nm": [
+          8.209377329787404,
+          0.38892495718389386,
+          0.7581968299781747,
+          7.30060599531997,
+          10.88726952603558,
+          9.702209800959182,
+          9.402866748219484,
+          10.199221135873003,
+          2.655287856019496,
+          0.3114198100486178,
+          9.996639781685577,
+          9.998665557077786
+        ],
+        "archived_controlling_axis": "L_N16_2",
+        "normal": [
+          {
+            "nominal_N": 146.1500000200045,
+            "lower_N": 146.14999946710378,
+            "upper_N": 146.15000057290524
+          },
+          {
+            "nominal_N": 0.9999999799954883,
+            "lower_N": 0.9999999799954812,
+            "upper_N": 0.9999999799954954
+          }
+        ],
+        "right_interval": [
+          0.9999999799954811,
+          0.9999999799954955
+        ],
+        "archived_weighted_CoP_margin_Nm": [
+          [
+            21.065837270674727,
+            3.7796626360749044,
+            4.339565233031946,
+            8.813934716349443
+          ],
+          [
+            0.07950374552836396,
+            0.09049625106686782,
+            0.04520153911766672,
+            0.04479845907792657
+          ]
+        ],
+        "capacity_fraction": 2e-07
+      }
+    }
+  },
+  "registries": {
+    "送审指纹.json": {
+      "bytes": 943,
+      "sha256": "4AFFF091D6C9AD821D9209A2BB39722BC1CE4F35A03BB04E1DA01145A7274FBB",
+      "members": 6
+    },
+    "A-B-C技术补充_交付指纹.json": {
+      "bytes": 592,
+      "sha256": "CF644FAC1A42342EEE833E7E7BA4E2F05F706864EF5B1B30146E07B7DBB44BDA",
+      "members": 4
+    }
+  },
+  "runtime_sources": {
+    "run_A.py": {
+      "bytes": 13387,
+      "sha256": "7E251960C33584BC848B824996344AB5368378B2F8167CF752DD8C7A3946BC6F"
+    },
+    "preflight.py": {
+      "bytes": 14769,
+      "sha256": "80A94058BAF3140EB4E44098995C5243FF88C6AB096EAD14A833D669B57978F5"
+    },
+    "static_lp.py": {
+      "bytes": 9760,
+      "sha256": "D9F5550FA658F28C2DB8C3171C5A74A55C1F18919B18FEF11F3A227B16B8F11A"
+    }
+  },
+  "authorization": {
+    "task": "Paraxis_F1同姿双后端完整格力载荷交接验收_正式研究任务书_v1.0_待三方签批.md",
+    "task_sha256": "3BA0BD59855FB6FA89B84DA19E0E0AE0ADB0D87C172CBCF57056C18F8092C48C",
+    "JP": {
+      "bytes": 479,
+      "sha256": "0633D4D0AF90FCCCAEE8D16BFE2C2F54AF6F4846E08D87791B219ED542DE09FF"
+    },
+    "analysis_Agent_1": {
+      "path": "分析Agent1_F1同姿双后端完整格力载荷交接验收_正式任务书v1.0_签批意见.md",
+      "bytes": 2497,
+      "sha256": "843ECEC3B5238FAAC7CC55586BD349BCA938FBCC9F71948D6C0D243D981BA74E"
+    },
+    "analysis_Agent_2": [],
+    "three_party_approval_confirmed": false
+  },
+  "synthetic_pass": true,
+  "packages_B_C": {
+    "C": {
+      "technically_bound": true,
+      "release_recorded": false
+    },
+    "D": {
+      "technically_bound": true,
+      "release_recorded": false
+    }
+  },
+  "work_seconds": 3.8580195,
+  "actual": {
+    "LP": 0,
+    "nonlinear_roots": 0,
+    "poses": 0,
+    "corrections": 0,
+    "case_blends": 0
+  },
+  "cumulative": 12530,
+  "remaining": 11470,
+  "stop_reason": "A only, pending matching independent Agent 2 record"
+}

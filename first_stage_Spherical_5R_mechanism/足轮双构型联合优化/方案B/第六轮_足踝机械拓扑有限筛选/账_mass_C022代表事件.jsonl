@@ -1,0 +1,31 @@
+{"call": 1, "package": "mass", "label": "B2_OC/lift", "method": "bounded equilibrium energy", "status": 0}
+{"call": 2, "package": "mass", "label": "B2_OC/swing", "method": "bounded equilibrium energy", "status": 0}
+{"call": 3, "package": "mass", "label": "B2_OC/landing", "method": "bounded equilibrium energy", "status": 0}
+{"call": 4, "package": "mass", "label": "B2_OC/A_zero/0", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 5, "package": "mass", "label": "B2_OC/A_zero/1", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 6, "package": "mass", "label": "B2_OC/A_zero/2", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 7, "package": "mass", "label": "B2_OC/A_zero/exact", "method": "HiGHS-IPM", "status": 2}
+{"call": 8, "package": "mass", "label": "B2_OC/A_5N/0", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 9, "package": "mass", "label": "B2_OC/A_5N/1", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 10, "package": "mass", "label": "B2_OC/A_5N/2", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 11, "package": "mass", "label": "B2_OC/A_5N/exact", "method": "HiGHS-IPM", "status": 2}
+{"call": 12, "package": "mass", "label": "B2_OC/terminal/free0", "method": "bounded equilibrium energy", "status": 0}
+{"call": 13, "package": "mass", "label": "B2_OC/terminal/free1", "method": "bounded equilibrium energy", "status": 0}
+{"call": 14, "package": "mass", "label": "B2_OC/terminal/reference", "method": "HiGHS-IPM", "status": 2}
+{"call": 15, "package": "mass", "label": "B2_OC/terminal/free_equilibrium", "method": "HiGHS-IPM", "status": 2}
+{"call": 16, "package": "mass", "label": "C2_OC/lift", "method": "bounded equilibrium energy", "status": 0}
+{"call": 17, "package": "mass", "label": "C2_OC/swing", "method": "bounded equilibrium energy", "status": 0}
+{"call": 18, "package": "mass", "label": "C2_OC/landing", "method": "bounded equilibrium energy", "status": 0}
+{"call": 19, "package": "mass", "label": "C2_OC/A_zero/0", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 20, "package": "mass", "label": "C2_OC/A_zero/1", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 21, "package": "mass", "label": "C2_OC/A_zero/2", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 22, "package": "mass", "label": "C2_OC/A_zero/exact", "method": "HiGHS-IPM", "status": 2}
+{"call": 23, "package": "mass", "label": "C2_OC/A_5N/0", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 24, "package": "mass", "label": "C2_OC/A_5N/1", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 25, "package": "mass", "label": "C2_OC/A_5N/2", "method": "wheel snapshot kinematic search", "status": 0}
+{"call": 26, "package": "mass", "label": "C2_OC/A_5N/exact", "method": "HiGHS-IPM", "status": 2}
+{"call": 27, "package": "mass", "label": "C2_OC/terminal/free0", "method": "bounded equilibrium energy", "status": 0}
+{"call": 28, "package": "mass", "label": "C2_OC/terminal/free1", "method": "bounded equilibrium energy", "status": 0}
+{"call": 29, "package": "mass", "label": "C2_OC/terminal/reference", "method": "HiGHS-IPM", "status": 2}
+{"call": 30, "package": "mass", "label": "C2_OC/terminal/free_equilibrium", "method": "HiGHS-IPM", "status": 0}
+{"call": 31, "package": "mass", "label": "C2_OC/terminal/declared_stop", "method": "HiGHS-IPM", "status": 0}

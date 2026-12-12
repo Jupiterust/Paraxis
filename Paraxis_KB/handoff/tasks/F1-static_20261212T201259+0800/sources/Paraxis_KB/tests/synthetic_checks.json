@@ -1,0 +1,155 @@
+{
+  "time": "2026-12-12T20:12:59+08:00",
+  "version": "1.1",
+  "tests": [
+    {
+      "test_id": "A",
+      "input_condition": "v1 -> v2 -> replay v1 with stale base",
+      "function": "publish_if_unchanged",
+      "actual_result": [
+        true,
+        2
+      ],
+      "expected_result": [
+        true,
+        2
+      ],
+      "status": "PASS",
+      "log": "publish_if_unchanged returned [True, 2]"
+    },
+    {
+      "test_id": "B",
+      "input_condition": "one session, two signatures",
+      "function": "append_jsonl/effective_roles",
+      "actual_result": [
+        {
+          "event_id": "role-1",
+          "role": "analysis-agent-1",
+          "status": "original"
+        },
+        {
+          "role-1": "analysis-agent-2"
+        },
+        1
+      ],
+      "expected_result": [
+        {
+          "event_id": "role-1",
+          "role": "analysis-agent-1",
+          "status": "original"
+        },
+        {
+          "role-1": "analysis-agent-2"
+        },
+        1
+      ],
+      "status": "PASS",
+      "log": "append_jsonl/effective_roles returned [{'event_id': 'role-1', 'role': 'analysis-agent-1', 'status': 'original'}, {'role-1': 'analysis-agent-2'}, 1]"
+    },
+    {
+      "test_id": "C",
+      "input_condition": "missing E1",
+      "function": "inspect_refs",
+      "actual_result": [
+        {
+          "file": "missing/source.json",
+          "affected": "E1",
+          "reason": "missing"
+        }
+      ],
+      "expected_result": [
+        {
+          "file": "missing/source.json",
+          "affected": "E1",
+          "reason": "missing"
+        }
+      ],
+      "status": "PASS",
+      "log": "inspect_refs returned [{'file': 'missing/source.json', 'affected': 'E1', 'reason': 'missing'}]"
+    },
+    {
+      "test_id": "D",
+      "input_condition": "same name, copy, different bytes",
+      "function": "same_name_different_hashes",
+      "actual_result": [
+        "receipt.json",
+        2,
+        true,
+        true
+      ],
+      "expected_result": [
+        "receipt.json",
+        2,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "log": "same_name_different_hashes returned ['receipt.json', 2, True, True]"
+    },
+    {
+      "test_id": "E",
+      "input_condition": "interrupt after half write",
+      "function": "atomic_write/pending",
+      "actual_result": [
+        "{\"v\":1}",
+        [
+          "atomic.json.writing"
+        ],
+        3
+      ],
+      "expected_result": [
+        "{\"v\":1}",
+        [
+          "atomic.json.writing"
+        ],
+        3
+      ],
+      "status": "PASS",
+      "log": "atomic_write/pending returned ['{\"v\":1}', ['atomic.json.writing'], 3]"
+    },
+    {
+      "test_id": "F",
+      "input_condition": "duplicate event, overlapping receipts, distinct call",
+      "function": "append_jsonl/receipt_total",
+      "actual_result": [
+        [
+          "appended",
+          1
+        ],
+        [
+          "duplicate",
+          1
+        ],
+        [
+          "appended",
+          1
+        ],
+        [
+          "appended",
+          2
+        ]
+      ],
+      "expected_result": [
+        [
+          "appended",
+          1
+        ],
+        [
+          "duplicate",
+          1
+        ],
+        [
+          "appended",
+          1
+        ],
+        [
+          "appended",
+          2
+        ]
+      ],
+      "status": "PASS",
+      "log": "append_jsonl/receipt_total returned [['appended', 1], ['duplicate', 1], ['appended', 1], ['appended', 2]]"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,60 @@
+{
+  "R": {
+    "worst": [
+      10.881576377643936,
+      48.997999999999905,
+      15.995223082141383,
+      0.9997990322855294,
+      54.50000000000028
+    ],
+    "count": 81,
+    "peak_delta": [
+      3.552713678800501e-15,
+      0.0,
+      -1.7763568394002505e-14,
+      1.1102230246251565e-15,
+      -25.499999999999723
+    ],
+    "accepted": true,
+    "goals": [
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "press_protocols": {
+      "continuous fixed-width separable rectangles": 73,
+      "statically reallocated finite pressure": 8
+    }
+  },
+  "L": {
+    "worst": [
+      10.881576416470114,
+      48.99800000000013,
+      15.995214716323753,
+      0.9997990322855287,
+      54.50000000000033
+    ],
+    "count": 81,
+    "peak_delta": [
+      1.0658141036401503e-14,
+      0.0,
+      3.552713678800501e-15,
+      9.992007221626409e-16,
+      -25.499999999999673
+    ],
+    "accepted": true,
+    "goals": [
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "press_protocols": {
+      "continuous fixed-width separable rectangles": 64,
+      "statically reallocated finite pressure": 17
+    }
+  }
+}

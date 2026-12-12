@@ -1,0 +1,3 @@
+{"event": "clock_start", "monotonic_ns": 220791753863700, "run": "2411eab93fb24e7a8cf9cf0dd9860b69", "request_at_ns": 220814753863700, "original_deadline_ns": 220816753863700, "clock": "time.perf_counter_ns", "slot": "D-P"}
+{"event": "confined_worker_ready", "monotonic_ns": 220791868944800, "run": "2411eab93fb24e7a8cf9cf0dd9860b69", "root_pid": 43384, "job": {"counts": {"total": 2, "active": 2}, "members": [{"pid": 43384, "image": "python.exe"}, {"pid": 5980, "image": "conhost.exe"}]}}
+{"event": "whole_tree_exit", "monotonic_ns": 220793422550200, "run": "2411eab93fb24e7a8cf9cf0dd9860b69", "job": {"total": 2, "active": 0}, "handles": {"43384": 0, "5980": 0}, "confirmed": true, "passed_deadline": true, "original_deadline_ns": 220816753863700, "exit_kind": "worker_return"}

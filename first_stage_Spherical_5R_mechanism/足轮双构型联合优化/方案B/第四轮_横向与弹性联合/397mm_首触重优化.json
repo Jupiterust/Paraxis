@@ -1,0 +1,101 @@
+{
+  "grid": 861,
+  "pointwise_landing_candidates": 227,
+  "connected": true,
+  "best_endpoints": [
+    {
+      "height_mm": 394.0,
+      "pitch_deg": 0.0,
+      "torque_Nm": 10.801410903727305
+    },
+    {
+      "height_mm": 394.0,
+      "pitch_deg": -0.25,
+      "torque_Nm": 10.776548635991462
+    },
+    {
+      "height_mm": 394.0,
+      "pitch_deg": -0.5,
+      "torque_Nm": 10.751686838051901
+    },
+    {
+      "height_mm": 395.5,
+      "pitch_deg": -2.0,
+      "torque_Nm": 10.78845190698862
+    },
+    {
+      "height_mm": 394.0,
+      "pitch_deg": -0.75,
+      "torque_Nm": 10.726825989161341
+    },
+    {
+      "height_mm": 395.5,
+      "pitch_deg": -2.25,
+      "torque_Nm": 10.76414618780628
+    },
+    {
+      "height_mm": 394.0,
+      "pitch_deg": -1.0,
+      "torque_Nm": 10.701966559764877
+    },
+    {
+      "height_mm": 395.5,
+      "pitch_deg": -2.5,
+      "torque_Nm": 10.739844638702053
+    }
+  ],
+  "landing_shift_mm": -3.0000000000000027,
+  "landing_pitch_deg": 0.0,
+  "frames": {
+    "status": "pass",
+    "frames": 554,
+    "joint_peak": 10.801410903727298,
+    "elastic_peak": 16.594837091942907,
+    "stop_peak": 7.5490893333396984,
+    "CoP_min_mm": 4.999999999999984,
+    "friction_peak": 1.0000000000000007,
+    "min_terminal_aux_N": 10.0
+  },
+  "dense": {
+    "status": "pass",
+    "frames": 1090,
+    "joint_peak": 10.801410903727298,
+    "elastic_peak": 16.594837091942907,
+    "stop_peak": 7.5490893333396984,
+    "CoP_min_mm": 4.999999999999984,
+    "friction_peak": 1.0000000000000007,
+    "min_terminal_aux_N": 10.0
+  },
+  "joint_reference_and_landing": {
+    "0.5": {
+      "status": "pass",
+      "frames": 1090,
+      "joint_peak": 10.801410903727295,
+      "elastic_peak": 12.920643812989201,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 4.999999999999984,
+      "friction_peak": 1.0000000000000009,
+      "min_terminal_aux_N": 10.0
+    },
+    "0.45": {
+      "status": "pass",
+      "frames": 1090,
+      "joint_peak": 10.80177322860499,
+      "elastic_peak": 12.920643812989201,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 4.999999999999984,
+      "friction_peak": 1.0000000000000007,
+      "min_terminal_aux_N": 10.0
+    },
+    "0.4": {
+      "status": "force",
+      "pointwise_failed": 4,
+      "first_failed_frame": [
+        205,
+        206,
+        207,
+        208
+      ]
+    }
+  }
+}

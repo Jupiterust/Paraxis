@@ -1,0 +1,8 @@
+W1 Q1_K012_DS 3.552713678800501e-15 3.552713678800501e-15 2.842170943040401e-14 0 0
+W1 Wheel_450_DS 2.6645352591003757e-15 2.842170943040401e-14 2.842170943040401e-14 3.552713678800501e-15 1.7763568394002505e-15
+W2 Q1_K012_DS 1.7763568394002505e-15 3.552713678800501e-15 1.7763568394002505e-15 0 0
+W2 Wheel_450_DS 8.881784197001252e-16 1.7763568394002505e-15 2.842170943040401e-14 5.329070518200751e-15 5.329070518200751e-15
+W3 Q1_K012_DS 1.7763568394002505e-15 3.552713678800501e-15 1.3322676295501878e-15 0 0
+W3 Wheel_450_DS 8.881784197001252e-16 8.881784197001252e-16 8.881784197001252e-16 3.552713678800501e-15 3.552713678800501e-15
+{'CW1': {'sample': 12, 'eligible': 12, 'reasons': Counter()}, 'EW1': {'sample': 32, 'eligible': 32, 'reasons': Counter()}, 'CW2': {'sample': 12, 'eligible': 2, 'reasons': Counter({'equatorial_width': 10, 'h outside window': 2})}, 'EW2': {'sample': 32, 'eligible': 1, 'reasons': Counter({'equatorial_width': 31, 'h outside window': 7})}, 'CW3': {'sample': 12, 'eligible': 8, 'reasons': Counter({'neighbour_interior_witness': 3, 'width': 3})}, 'EW3': {'sample': 32, 'eligible': 14, 'reasons': Counter({'width': 14, 'neighbour_interior_witness': 8})}}
+perr 1.1018204577883939e-17 2.2204466495004115e-16

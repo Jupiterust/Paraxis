@@ -1,0 +1,20 @@
+{"event":"begin","ticks":950302060881,"utc":"2026-12-10T10:46:43.2577478Z","batch":"C","hz":10000000}
+{"event": "read", "monotonic_ns": 95309515132100, "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行\\A_数学Agent_11配置独立源核验与注册锚点.json"}
+{"event": "read", "monotonic_ns": 95309516273200, "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行\\A_E0原生刚体注册与双侧接口.json"}
+{"event": "read", "monotonic_ns": 95309517047700, "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P0_02_关节安装面与质量.json"}
+{"event": "read", "monotonic_ns": 95309519996900, "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行\\B_共同E0\\B_最终原生显示及质量索引.json"}
+{"event": "read", "monotonic_ns": 95309521203200, "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机SolidWorks数学数据交接_待联合审核\\03_逐配置姿态与回测表.json"}
+{"event": "configuration", "monotonic_ns": 95309526019800, "id": "E0", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309528269500, "id": "I_L_064", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309530404900, "id": "I_R_064", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309532455600, "id": "I_L_080", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309534526100, "id": "I_R_080", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309536492600, "id": "II_L_064", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309538505200, "id": "II_L_080", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309541372400, "id": "II_R_064", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309543660600, "id": "II_R_080", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309545783700, "id": "Wheel_450", "transforms": 29}
+{"event": "configuration", "monotonic_ns": 95309547800900, "id": "Q1_K012", "transforms": 29}
+{"event": "read", "monotonic_ns": 95309555588500, "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行\\C_十配置\\C_上部与姿态锚点.json"}
+{"event": "validated", "monotonic_ns": 95309558341700, "configs": 10, "transforms": 290, "kernel": 0, "new_poses": 0, "solves": 0}
+{"active_span_s":299.056222,"frozen_targets":10,"sha256":"2EDA6A8E7F473D96EDDA453F2DB45C03D5C0F664E52DAA963E003B14E656B9C9","batch":"C","new_solves":0,"utc":"2026-12-10T10:51:42.3217526Z","new_poses":0,"kernel_calls":0,"event":"close","transform2":290,"retries":0}

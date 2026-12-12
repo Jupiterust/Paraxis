@@ -1,0 +1,8 @@
+{"call": 1, "package": "verify", "method": "highs-ds", "label": "C021/ground/dual_simplex", "status": 0, "utc_offset_time": "2026-12-01T10:57:14+08:00"}
+{"call": 2, "package": "verify", "method": "highs-ds", "label": "C021/ground/11.16_independent", "status": 2, "utc_offset_time": "2026-12-01T10:57:14+08:00"}
+{"call": 3, "package": "verify", "method": "highs-ds", "label": "C021/air/dual_simplex", "status": 0, "utc_offset_time": "2026-12-01T10:57:14+08:00"}
+{"call": 4, "package": "verify", "method": "highs-ds", "label": "C021/air/11.16_independent", "status": 2, "utc_offset_time": "2026-12-01T10:57:14+08:00"}
+{"call": 5, "package": "verify", "method": "highs-ds", "label": "C021/partial/dual_simplex", "status": 0, "utc_offset_time": "2026-12-01T10:57:15+08:00"}
+{"call": 6, "package": "verify", "method": "highs-ds", "label": "C022/ground/dual_simplex", "status": 0, "utc_offset_time": "2026-12-01T10:57:15+08:00"}
+{"call": 7, "package": "verify", "method": "highs-ds", "label": "C022/ground/11.16_independent", "status": 2, "utc_offset_time": "2026-12-01T10:57:15+08:00"}
+{"call": 8, "package": "verify", "method": "highs-ds", "label": "C022/partial/dual_simplex", "status": 0, "utc_offset_time": "2026-12-01T10:57:16+08:00"}

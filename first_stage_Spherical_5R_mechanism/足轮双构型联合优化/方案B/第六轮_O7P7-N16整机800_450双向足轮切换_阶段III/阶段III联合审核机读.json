@@ -1,0 +1,55 @@
+{
+  "task": "AA44DC68661313EF7E47E4702A8D510A938923573828D29FEDC30D7418D05799",
+  "prior": 12317,
+  "total": 40,
+  "cumulative": 12357,
+  "strict_boxes": 0,
+  "certificates": 1,
+  "promotion": 0,
+  "calls": {
+    "A": {
+      "shared": 1
+    },
+    "B": {
+      "geom": 11,
+      "load": 6,
+      "join": 0
+    },
+    "C": {
+      "geom": 8,
+      "load": 9,
+      "join": 0
+    },
+    "D": {
+      "forward": 2,
+      "reverse": 2,
+      "shared": 1
+    }
+  },
+  "successful_full_forward": false,
+  "successful_full_reverse": false,
+  "B1_nominal_capacity_interval": [
+    0.0078125,
+    0.01171875
+  ],
+  "B1_nominal_first_geometric_contact_interval": [
+    0.99609375,
+    1.0
+  ],
+  "B1_nominal_first_geometric_wheels": [
+    "WM-R",
+    "WA-R"
+  ],
+  "B1_last_original_zero_wheel_s": 0.0078125,
+  "B1_isolated_corrected_max_s": 0.03125,
+  "B2_h450_min_wheel_gap_mm": 103.27712628946992,
+  "C1_last_fourwheel_s": 0.0166015625,
+  "C1_only_conditional": true,
+  "C1_last_arc_max_mm": 13.677889520818333,
+  "C2_dual_foot_CoM_hull_gap_mm": 152.67350530702905,
+  "stageIII_next_gate": "三方审核，不给未获证实的完整双向切换",
+  "probe_count": {
+    "B": 15,
+    "C": 15
+  }
+}

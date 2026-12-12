@@ -1,0 +1,111 @@
+{
+  "groups": [
+    [
+      60.0,
+      50.0,
+      -70.0
+    ],
+    [
+      65.0,
+      45.0,
+      65.0
+    ]
+  ],
+  "theta_samples_deg": [
+    75,
+    105,
+    0.25
+  ],
+  "active_windows_deg": [
+    40,
+    45,
+    50,
+    60
+  ],
+  "common_drive_invariance_error_deg": 1.4210854715202004e-14,
+  "metrics": [
+    {
+      "group": "G1",
+      "theta_half_deg": 5.0,
+      "ideal_branch_theta_deg": [
+        70.0,
+        110.0
+      ],
+      "J_min_singular_value": 1.3609583337919593,
+      "J_max_singular_value": 1.6806119870311382,
+      "maximum_inverse_gain": 0.7347763522001133,
+      "max_condition_number": 1.2348739452945239,
+      "maximum_per_actuator_theta_gain": 1.31815542317893
+    },
+    {
+      "group": "G1",
+      "theta_half_deg": 10.0,
+      "ideal_branch_theta_deg": [
+        70.0,
+        110.0
+      ],
+      "J_min_singular_value": 1.2890990388621062,
+      "J_max_singular_value": 1.9784329618333603,
+      "maximum_inverse_gain": 0.7757355873003402,
+      "max_condition_number": 1.5347408555821533,
+      "maximum_per_actuator_theta_gain": 1.6775121722983035
+    },
+    {
+      "group": "G1",
+      "theta_half_deg": 15.0,
+      "ideal_branch_theta_deg": [
+        70.0,
+        110.0
+      ],
+      "J_min_singular_value": 1.2133801680276635,
+      "J_max_singular_value": 2.711438689037425,
+      "maximum_inverse_gain": 0.8241440121981632,
+      "max_condition_number": 2.2346159600126314,
+      "maximum_per_actuator_theta_gain": 2.4852772307825717
+    },
+    {
+      "group": "G2",
+      "theta_half_deg": 5.0,
+      "ideal_branch_theta_deg": [
+        70.0,
+        110.0
+      ],
+      "J_min_singular_value": 1.3844946888084635,
+      "J_max_singular_value": 1.8577934003862573,
+      "maximum_inverse_gain": 0.722285183239402,
+      "max_condition_number": 1.3418566466189397,
+      "maximum_per_actuator_theta_gain": 1.459775819333223
+    },
+    {
+      "group": "G2",
+      "theta_half_deg": 10.0,
+      "ideal_branch_theta_deg": [
+        70.0,
+        110.0
+      ],
+      "J_min_singular_value": 1.3243833243215228,
+      "J_max_singular_value": 2.1552223339390246,
+      "maximum_inverse_gain": 0.7550684017501479,
+      "max_condition_number": 1.6273402831035628,
+      "maximum_per_actuator_theta_gain": 1.8304968013284073
+    },
+    {
+      "group": "G2",
+      "theta_half_deg": 15.0,
+      "ideal_branch_theta_deg": [
+        70.0,
+        110.0
+      ],
+      "J_min_singular_value": 1.2464985868050729,
+      "J_max_singular_value": 2.9236425640865886,
+      "maximum_inverse_gain": 0.802247199142938,
+      "max_condition_number": 2.3454840583335432,
+      "maximum_per_actuator_theta_gain": 2.6768288102250777
+    }
+  ],
+  "hardware": {
+    "hard": null,
+    "controller": null,
+    "zero": null
+  }
+}

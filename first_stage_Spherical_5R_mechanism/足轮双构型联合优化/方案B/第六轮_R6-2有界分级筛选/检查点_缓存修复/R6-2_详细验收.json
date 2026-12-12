@@ -1,0 +1,136 @@
+{
+  "attempts": 130,
+  "statuses": {
+    "force_status_2": 120,
+    "force_status_4": 9,
+    "mathematical_angle_window": 1
+  },
+  "complete": [],
+  "declarations": {
+    "limit_detailed": 14000,
+    "limit_total": 24000,
+    "light": 1998,
+    "detailed": 141,
+    "review": 0,
+    "total": 2139,
+    "methods": {
+      "LP_HiGHS": 133,
+      "Brent_scalar": 4,
+      "SLSQP": 4
+    },
+    "sources": [
+      {
+        "file": "R6-2_调用_详细.jsonl",
+        "number_of_calls": 126,
+        "sha256": "5ab21336339739a9aaff91aad50efa68e12efde9a3b0aea894aa27e3fba3c8fe"
+      },
+      {
+        "file": "R6-2_调用_详细续跑.jsonl",
+        "number_of_calls": 3,
+        "sha256": "28fe134a60bf0b0ea4d1c2607f1762ed760100cfb1b6719effffc0f3d5958f0d"
+      },
+      {
+        "file": "R6-2_调用_详细接续_001.jsonl",
+        "number_of_calls": 12,
+        "sha256": "bf27e10913363e6538f955d6e4e973c6d65be9f0f552efde0cb5a5e18da97171"
+      }
+    ],
+    "per_configuration": {
+      "N0372": 10,
+      "H4008-control": 7,
+      "H2624-control": 7,
+      "R1P2121": 3,
+      "C021": 6,
+      "R1P0649": 3,
+      "C014": 6,
+      "R1P1933": 3,
+      "C022": 6,
+      "H1132": 3,
+      "C015": 6,
+      "H1209": 3,
+      "C016": 6,
+      "H0168": 3,
+      "C013": 5,
+      "H1572": 3,
+      "N0048": 3,
+      "H2552": 3,
+      "N0250": 3,
+      "H2267": 3,
+      "N0461": 3,
+      "H3151": 3,
+      "N0198": 3,
+      "H2489": 3,
+      "N0133": 3,
+      "H2944": 3,
+      "N0200": 3,
+      "H4592": 3,
+      "H4648": 3,
+      "H5052": 3,
+      "H4252": 3,
+      "H5008": 2,
+      "H5220": 2,
+      "W000021": 2,
+      "W001738": 2,
+      "W000149": 2,
+      "W003020": 2,
+      "W002343": 2,
+      "R3TOP15": 2
+    }
+  },
+  "local_new_run": {
+    "calls": 12,
+    "methods": {
+      "Brent_scalar": 3,
+      "LP_HiGHS": 6,
+      "SLSQP": 3
+    },
+    "per_configuration": {
+      "N0372/nominal/3": 4,
+      "H4008-control/nominal/3": 4,
+      "H2624-control/nominal/3": 4
+    }
+  },
+  "attempts_per_configuration": {
+    "N0372": 4,
+    "H4008-control": 4,
+    "H2624-control": 4,
+    "R1P2121": 3,
+    "C021": 6,
+    "R1P0649": 3,
+    "C014": 6,
+    "R1P1933": 3,
+    "C022": 6,
+    "H1132": 3,
+    "C015": 6,
+    "H1209": 3,
+    "C016": 6,
+    "H0168": 3,
+    "C013": 6,
+    "H1572": 3,
+    "N0048": 3,
+    "H2552": 3,
+    "N0250": 3,
+    "H2267": 3,
+    "N0461": 3,
+    "H3151": 3,
+    "N0198": 3,
+    "H2489": 3,
+    "N0133": 3,
+    "H2944": 3,
+    "N0200": 3,
+    "H4592": 3,
+    "H4648": 3,
+    "H5052": 3,
+    "H4252": 3,
+    "H5008": 2,
+    "H5220": 2,
+    "W000021": 2,
+    "W001738": 2,
+    "W000149": 2,
+    "W003020": 2,
+    "W002343": 2,
+    "R3TOP15": 2
+  },
+  "stop": "explicit_checkpoint",
+  "finite_scope": "local anchored path family with fixed neutral assembly, shared original sole, two C2 topologies"
+}

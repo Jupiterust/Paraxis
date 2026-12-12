@@ -1,0 +1,7 @@
+{
+  "success": false,
+  "status": 1,
+  "message": "Iteration limit reached. (HiGHS Status 14: model_status is Iteration limit reached; primal_status is None)",
+  "iterations": 500,
+  "crossover_iterations": 0
+}

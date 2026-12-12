@@ -1,0 +1,605 @@
+[
+  {
+    "witness": "A_C_000",
+    "side": "L",
+    "frame": 0,
+    "source": "A_C_000",
+    "rank_check_closed": true,
+    "sole_wrench_world": [
+      [
+        0.0,
+        0.0,
+        73.57499999999955,
+        -9.196874999999942,
+        3.1787058051827306,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        73.57499999999936,
+        9.196874999999944,
+        3.178711491080702,
+        0.0
+      ]
+    ],
+    "gravity_wrench_world": [
+      0.0,
+      0.0,
+      -147.15000000000003,
+      -1.7655798698057446e-15,
+      -6.357417296263468,
+      -0.0
+    ],
+    "supported_wrench_error": null,
+    "cop_projection_error_m": null,
+    "torque_archive_difference": 0.0,
+    "angle_archive_difference_deg": 0.0,
+    "foot_R_archive_difference": 0.0,
+    "interface_archive_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cg_archive_difference_m": 0.0,
+    "checks": {
+      "float_force": 2.842170943040401e-14,
+      "float_moment": 6.039613253960852e-14,
+      "legs": 5.1514348342607263e-14,
+      "ankle": 3.552713678800501e-15,
+      "rodf": 9.936496070395151e-15,
+      "rodm": 5.247538514829841e-16,
+      "assembly": 6.394884621840902e-14,
+      "passive": 5.957188909505673e-16,
+      "eq": 1.1084466677857563e-12,
+      "ub": 0.0,
+      "bound": 0.0,
+      "weak": 0.0
+    },
+    "passed": true,
+    "conclusion": "双足分扳手自由；代数零空间方向须另验可行"
+  },
+  {
+    "witness": "A_L_063",
+    "side": "L",
+    "frame": 63,
+    "source": "B_L_063",
+    "rank_check_closed": true,
+    "sole_wrench_world": [
+      [
+        0.8337163515624861,
+        -0.27869232203287186,
+        145.14464871958347,
+        -15.750299506672967,
+        17.670450534835577,
+        -0.026421436926359634
+      ],
+      [
+        -0.8337163515624862,
+        0.2786923220328719,
+        2.0053512804165923,
+        0.16042810243332734,
+        0.2907759356604058,
+        0.026421436926359683
+      ]
+    ],
+    "gravity_wrench_world": [
+      0.0,
+      0.0,
+      -147.15000000000003,
+      15.589871404239643,
+      -17.961226470495983,
+      0.0
+    ],
+    "supported_wrench_error": null,
+    "cop_projection_error_m": null,
+    "torque_archive_difference": 0.0,
+    "angle_archive_difference_deg": 0.0,
+    "foot_R_archive_difference": 0.0,
+    "interface_archive_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cg_archive_difference_m": 0.0,
+    "checks": {
+      "float_force": 2.842170943040401e-14,
+      "float_moment": 2.1316282072803006e-14,
+      "legs": 3.0590591615364815e-08,
+      "ankle": 7.553152308048539e-07,
+      "rodf": 8.748557434046234e-14,
+      "rodm": 1.140407213107153e-14,
+      "assembly": 2.398081733190338e-14,
+      "passive": 1.9012569296705806e-15,
+      "eq": 5.684341886080802e-14,
+      "ub": 5.288196096298048e-17,
+      "bound": 0.0,
+      "weak": 0.0
+    },
+    "passed": true,
+    "conclusion": "双足分扳手自由；代数零空间方向须另验可行"
+  },
+  {
+    "witness": "A_L_064",
+    "side": "L",
+    "frame": 64,
+    "source": "B_L_064_接续",
+    "rank_check_closed": true,
+    "sole_wrench_world": [
+      [
+        5.551115123125783e-17,
+        -4.440892098500626e-16,
+        147.15000000000003,
+        -15.841644773645053,
+        18.16928469531994,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "gravity_wrench_world": [
+      0.0,
+      0.0,
+      -147.15000000000003,
+      15.841644773645058,
+      -18.16928469531994,
+      0.0
+    ],
+    "supported_wrench_error": 5.329070518200751e-15,
+    "cop_projection_error_m": 4.163336342344337e-17,
+    "torque_archive_difference": 0.0,
+    "angle_archive_difference_deg": 0.0,
+    "foot_R_archive_difference": 0.0,
+    "interface_archive_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cg_archive_difference_m": 0.0,
+    "checks": {
+      "float_force": 2.842170943040401e-14,
+      "float_moment": 1.5987211554602254e-14,
+      "legs": 3.106499968374976e-08,
+      "ankle": 7.761609044365514e-07,
+      "rodf": 1.7430501486614958e-14,
+      "rodm": 6.432354648922001e-15,
+      "assembly": 2.842170943040401e-14,
+      "passive": 5.204170427930421e-15,
+      "eq": 2.842170943040401e-14,
+      "ub": 0.0,
+      "bound": 0.0,
+      "weak": 0.0
+    },
+    "passed": true,
+    "conclusion": "解析轴矩唯一（定几何、确定实际支撑与全机重力）。球面共心环存在被动自应力。"
+  },
+  {
+    "witness": "A_L_065",
+    "side": "L",
+    "frame": 65,
+    "source": "C_L_065",
+    "rank_check_closed": true,
+    "sole_wrench_world": [
+      [
+        5.551115123125783e-17,
+        -4.440892098500626e-16,
+        147.15000000000003,
+        -15.847144019957685,
+        18.162500644876133,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "gravity_wrench_world": [
+      0.0,
+      0.0,
+      -147.15000000000003,
+      15.84714401995769,
+      -18.162500644876133,
+      0.0
+    ],
+    "supported_wrench_error": 5.329070518200751e-15,
+    "cop_projection_error_m": 4.163336342344337e-17,
+    "torque_archive_difference": 0.0,
+    "angle_archive_difference_deg": 0.0,
+    "foot_R_archive_difference": 0.0,
+    "interface_archive_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cg_archive_difference_m": 0.0,
+    "checks": {
+      "float_force": 2.842170943040401e-14,
+      "float_moment": 1.7763568394002505e-14,
+      "legs": 3.107901341836694e-08,
+      "ankle": 7.753639650331934e-07,
+      "rodf": 1.7541523789077473e-14,
+      "rodm": 2.7190055762460474e-14,
+      "assembly": 1.580957587066223e-13,
+      "passive": 3.594347042223944e-15,
+      "eq": 2.842170943040401e-14,
+      "ub": 0.0,
+      "bound": 0.0,
+      "weak": 0.0
+    },
+    "passed": true,
+    "conclusion": "解析轴矩唯一（定几何、确定实际支撑与全机重力）。球面共心环存在被动自应力。"
+  },
+  {
+    "witness": "A_L_080",
+    "side": "L",
+    "frame": 80,
+    "source": "C_L_080",
+    "rank_check_closed": true,
+    "sole_wrench_world": [
+      [
+        5.551115123125783e-17,
+        -4.440892098500626e-16,
+        147.15000000000003,
+        -15.911336565321216,
+        18.02232989004936,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "gravity_wrench_world": [
+      0.0,
+      0.0,
+      -147.15000000000003,
+      15.911336565321218,
+      -18.022329890049356,
+      0.0
+    ],
+    "supported_wrench_error": 3.552713678800501e-15,
+    "cop_projection_error_m": 4.163336342344337e-17,
+    "torque_archive_difference": 0.0,
+    "angle_archive_difference_deg": 0.0,
+    "foot_R_archive_difference": 0.0,
+    "interface_archive_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cg_archive_difference_m": 0.0,
+    "checks": {
+      "float_force": 4.718447854656915e-16,
+      "float_moment": 1.9539925233402755e-14,
+      "legs": 3.123853675734978e-08,
+      "ankle": 7.620812372266528e-07,
+      "rodf": 4.651834473179406e-14,
+      "rodm": 1.2833484275276419e-14,
+      "assembly": 5.684341886080802e-14,
+      "passive": 8.465450562766819e-16,
+      "eq": 2.842170943040401e-14,
+      "ub": 0.0,
+      "bound": 0.0,
+      "weak": 0.0
+    },
+    "passed": true,
+    "conclusion": "解析轴矩唯一（定几何、确定实际支撑与全机重力）。球面共心环存在被动自应力。"
+  },
+  {
+    "witness": "A_R_063",
+    "side": "R",
+    "frame": 63,
+    "source": "B_R_063",
+    "rank_check_closed": true,
+    "sole_wrench_world": [
+      [
+        -0.833716351562482,
+        -0.27869231241439385,
+        2.005351280416582,
+        -0.16042810243332659,
+        0.29077593566040444,
+        -0.026421438345040398
+      ],
+      [
+        0.8337163515624819,
+        0.27869231241439396,
+        145.1446487195835,
+        15.750299506672967,
+        17.67045053483558,
+        0.02642143834504039
+      ]
+    ],
+    "gravity_wrench_world": [
+      0.0,
+      0.0,
+      -147.15000000000003,
+      -15.589871404239643,
+      -17.961226470495987,
+      -0.0
+    ],
+    "supported_wrench_error": null,
+    "cop_projection_error_m": null,
+    "torque_archive_difference": 0.0,
+    "angle_archive_difference_deg": 0.0,
+    "foot_R_archive_difference": 0.0,
+    "interface_archive_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cg_archive_difference_m": 0.0,
+    "checks": {
+      "float_force": 1.1102230246251565e-16,
+      "float_moment": 1.7763568394002505e-14,
+      "legs": 3.059059183740942e-08,
+      "ankle": 7.553152236994265e-07,
+      "rodf": 8.748557434046234e-14,
+      "rodm": 1.140407213107153e-14,
+      "assembly": 8.526512829121202e-14,
+      "passive": 1.6237011735142914e-15,
+      "eq": 8.526512829121202e-14,
+      "ub": 0.0,
+      "bound": 0.0,
+      "weak": 0.0
+    },
+    "passed": true,
+    "conclusion": "双足分扳手自由；代数零空间方向须另验可行"
+  },
+  {
+    "witness": "A_R_064",
+    "side": "R",
+    "frame": 64,
+    "source": "B_R_064_接续",
+    "rank_check_closed": true,
+    "sole_wrench_world": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        5.551115123125783e-17,
+        3.3306690738754696e-16,
+        147.15000000000003,
+        15.841644773645054,
+        18.16928469531994,
+        -1.3877787807814457e-17
+      ]
+    ],
+    "gravity_wrench_world": [
+      0.0,
+      0.0,
+      -147.15000000000003,
+      -15.84164477364506,
+      -18.16928469531994,
+      -0.0
+    ],
+    "supported_wrench_error": 5.329070518200751e-15,
+    "cop_projection_error_m": 1.3877787807814457e-17,
+    "torque_archive_difference": 0.0,
+    "angle_archive_difference_deg": 0.0,
+    "foot_R_archive_difference": 0.0,
+    "interface_archive_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cg_archive_difference_m": 0.0,
+    "checks": {
+      "float_force": 1.1102230246251565e-16,
+      "float_moment": 1.4210854715202004e-14,
+      "legs": 3.1064999850283215e-08,
+      "ankle": 7.761609044365514e-07,
+      "rodf": 1.7430501486614958e-14,
+      "rodm": 6.432354648922001e-15,
+      "assembly": 5.684341886080802e-14,
+      "passive": 1.9012569296705806e-15,
+      "eq": 2.842170943040401e-14,
+      "ub": 0.0,
+      "bound": 0.0,
+      "weak": 0.0
+    },
+    "passed": true,
+    "conclusion": "解析轴矩唯一（定几何、确定实际支撑与全机重力）。球面共心环存在被动自应力。"
+  },
+  {
+    "witness": "A_R_065",
+    "side": "R",
+    "frame": 65,
+    "source": "C_R_065",
+    "rank_check_closed": true,
+    "sole_wrench_world": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        5.551115123125783e-17,
+        3.3306690738754696e-16,
+        147.15000000000006,
+        15.847144019957685,
+        18.162500644876133,
+        -1.3877787807814457e-17
+      ]
+    ],
+    "gravity_wrench_world": [
+      0.0,
+      0.0,
+      -147.15000000000003,
+      -15.84714401995769,
+      -18.162500644876133,
+      -0.0
+    ],
+    "supported_wrench_error": 2.842170943040401e-14,
+    "cop_projection_error_m": 2.7755575615628914e-17,
+    "torque_archive_difference": 0.0,
+    "angle_archive_difference_deg": 0.0,
+    "foot_R_archive_difference": 0.0,
+    "interface_archive_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cg_archive_difference_m": 0.0,
+    "checks": {
+      "float_force": 2.842170943040401e-14,
+      "float_moment": 1.5987211554602254e-14,
+      "legs": 3.1079013196322336e-08,
+      "ankle": 7.753639756913344e-07,
+      "rodf": 1.7541523789077473e-14,
+      "rodm": 2.2195786875123247e-15,
+      "assembly": 7.815970093361102e-14,
+      "passive": 4.614364446098307e-15,
+      "eq": 5.684341886080802e-14,
+      "ub": 0.0,
+      "bound": 0.0,
+      "weak": 0.0
+    },
+    "passed": true,
+    "conclusion": "解析轴矩唯一（定几何、确定实际支撑与全机重力）。球面共心环存在被动自应力。"
+  },
+  {
+    "witness": "A_R_080",
+    "side": "R",
+    "frame": 80,
+    "source": "C_R_080",
+    "rank_check_closed": true,
+    "sole_wrench_world": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        5.551115123125783e-17,
+        3.3306690738754696e-16,
+        147.15000000000003,
+        15.911336565321209,
+        18.022329890049356,
+        -1.3877787807814457e-17
+      ]
+    ],
+    "gravity_wrench_world": [
+      0.0,
+      0.0,
+      -147.15000000000003,
+      -15.911336565321218,
+      -18.022329890049356,
+      -0.0
+    ],
+    "supported_wrench_error": 8.881784197001252e-15,
+    "cop_projection_error_m": 1.3877787807814457e-17,
+    "torque_archive_difference": 0.0,
+    "angle_archive_difference_deg": 0.0,
+    "foot_R_archive_difference": 0.0,
+    "interface_archive_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cg_archive_difference_m": 0.0,
+    "checks": {
+      "float_force": 1.1102230246251565e-16,
+      "float_moment": 1.4210854715202004e-14,
+      "legs": 3.123853686837208e-08,
+      "ankle": 7.620812301212254e-07,
+      "rodf": 4.6629367034256575e-14,
+      "rodm": 3.2057689836051395e-15,
+      "assembly": 1.5654144647214707e-13,
+      "passive": 6.432354648922001e-15,
+      "eq": 2.842170943040401e-14,
+      "ub": 0.0,
+      "bound": 0.0,
+      "weak": 0.0
+    },
+    "passed": true,
+    "conclusion": "解析轴矩唯一（定几何、确定实际支撑与全机重力）。球面共心环存在被动自应力。"
+  }
+]

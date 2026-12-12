@@ -1,0 +1,502 @@
+{
+ "W0": "K0与KI保留四个相连零隙点与共同相位，纵向差行和刚体角速度仍钉住侧向约束；阶段I档及本次KI实算秩17。",
+ "W1": "点支撑。Vr(p)=Vhost(O)+ωhost×(p−O)+(k×(p−S))ψdot+(e×(p−C))φdot。回转及滚动被动轴分别承受接触矩与分体重力矩；有效拖距按轮轴地面交点至实际接触点投影。",
+ "W2": "球心随座，三个球角速度。水平切向两分量消去滚动，法向自旋为无任务零空间。球上接触力和球重力对球心自由轴平衡。",
+ "W3": "每只滚子由同一毂相位和独立滚子相位决定，真实端部/圆柱边缘接触。最低母线两端共用同一滚子转速及同一毂速；母线上刚体速度为仿射，两端足以约束全线。端点法向分配描述该线接触合力与一阶矩；接替/多支仍依初相而变。",
+ "duality": "同一列e×(p−o)与轮地力f的内积等于轴上的力矩e·((p−o)×f)，被动自由轴计分体重力、主轮单列驱动及宿主反矩。",
+ "attributions": [
+  "K0到KI横向单行的独立释放等效性可证",
+  "单支/母线/多支改变接触点及共相位；仅显式并列原形态，不把合成变化拆为虚构独立增益",
+  "新支点力臂由G_endpoint记录，面内外分别输出",
+  "被动速度及对偶物理行在对应种子建立",
+  "新静力逐型重新配载；不得用W0四点法向分配替代"
+ ],
+ "quantitative": {
+  "W1": {
+   "g": {
+    "x": 0,
+    "y": 0,
+    "w": 20,
+    "R": 48.124239093158394,
+    "d": 16.041413031052798,
+    "L": 16.041413031052798,
+    "p": 0,
+    "q": 0,
+    "psi": 0
+   },
+   "h": 5.6843418860808e-14,
+   "G_Q1_source_row": {
+    "side": "R",
+    "mode": "contact",
+    "gap_mm": 0.0,
+    "features": [
+     {
+      "index": 0,
+      "p_mm": [
+       -167.60536070869347,
+       125.00000000000003,
+       0.0
+      ],
+      "axes": [
+       {
+        "unit": [
+         -1.3196695914705423e-18,
+         -9.251031892567806e-33,
+         1.0000000000000002
+        ],
+        "origin_mm": [
+         -183.64677373974627,
+         125.00000000000003,
+         64.16565212421119
+        ]
+       },
+       {
+        "unit": [
+         -1.0999614852559681e-32,
+         -1.0,
+         9.251031892567806e-33
+        ],
+        "origin_mm": [
+         -167.60536070869347,
+         125.00000000000003,
+         48.124239093158394
+        ]
+       }
+      ]
+     }
+    ],
+    "aux": {
+     "ground_axis": [
+      -183.64677373974627,
+      125.00000000000003,
+      0.0
+     ],
+     "trail": 16.041413031052798,
+     "lateral": 1.7644936503241278e-31,
+     "center": [
+      -167.60536070869347,
+      125.00000000000003,
+      48.124239093158394
+     ]
+    },
+    "problems": [],
+    "origin_mm": [
+     -183.64677373974627,
+     125.00000000000003,
+     64.16565212421114
+    ],
+    "passive_singular_scaled": [
+     0.4812423909315839,
+     0.160414130310528
+    ],
+    "inv_smallest_nonzero": 6.2338647977220605,
+    "independent_column_work_residual": 0.0
+   },
+   "passive_rates": [
+    5.12420472320324e-06,
+    0.04398300628831628
+   ],
+   "WM_speed": [
+    -0.003404910411276132,
+    0.025346904454099012
+   ],
+   "Q1_tangent_F": 1.4151284827997845,
+   "Q1_tangent_F_second": 1.4151284827998196,
+   "all_active_velocity_residual": [
+    0.0,
+    2.668153783851046e-19,
+    -2.4829879770099303e-14
+   ],
+   "Q1_loads": {
+    "WA-R": 48.019125718820035,
+    "WM-L": 73.57489496843203,
+    "WM-R": 25.55597931274794
+   },
+   "Wheel450_loads": {
+    "WA-L": 26.772245225427433,
+    "WA-R": 26.7722452254274,
+    "WM-L": 46.802754774572556,
+    "WM-R": 46.80275477457257
+   },
+   "D_unit_sensitivities": [
+    {
+     "key": "d",
+     "dh_dvar": 0.0,
+     "method": "unit-vector projector, Rodrigues derivative and toroidal support derivative"
+    },
+    {
+     "key": "p",
+     "dh_dvar": -16.041413031052798,
+     "method": "unit-vector projector, Rodrigues derivative and toroidal support derivative"
+    },
+    {
+     "key": "q",
+     "dh_dvar": 0.0,
+     "method": "unit-vector projector, Rodrigues derivative and toroidal support derivative"
+    },
+    {
+     "key": "psi",
+     "dh_dvar": 0.0,
+     "method": "unit-vector projector, Rodrigues derivative and toroidal support derivative"
+    },
+    {
+     "key": "L",
+     "dh_dvar": 1.0,
+     "method": "unit-vector projector, Rodrigues derivative and toroidal support derivative"
+    },
+    {
+     "key": "R",
+     "dh_dvar": 1.0,
+     "method": "unit-vector projector, Rodrigues derivative and toroidal support derivative"
+    }
+   ]
+  },
+  "W2": {
+   "g": {
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "R": 16.041413031052798,
+    "e": 0.25,
+    "ts": 1,
+    "ds": 48.124239093158394
+   },
+   "h": 7.105427357601e-14,
+   "G_Q1_source_row": {
+    "side": "R",
+    "mode": "contact",
+    "gap_mm": 0.0,
+    "features": [
+     {
+      "index": 0,
+      "p_mm": [
+       -183.64677373974627,
+       125.00000000000003,
+       0.0
+      ],
+      "axes": [
+       {
+        "unit": [
+         1.0000000000000002,
+         1.0999614852559681e-32,
+         -1.3196695914705423e-18
+        ],
+        "origin_mm": [
+         -183.64677373974627,
+         125.00000000000003,
+         16.041413031052798
+        ]
+       },
+       {
+        "unit": [
+         1.0999614852559681e-32,
+         1.0,
+         -9.251031892567806e-33
+        ],
+        "origin_mm": [
+         -183.64677373974627,
+         125.00000000000003,
+         16.041413031052798
+        ]
+       },
+       {
+        "unit": [
+         -1.3196695914705423e-18,
+         -9.251031892567806e-33,
+         1.0000000000000002
+        ],
+        "origin_mm": [
+         -183.64677373974627,
+         125.00000000000003,
+         16.041413031052798
+        ]
+       }
+      ]
+     }
+    ],
+    "aux": {
+     "center": [
+      -183.64677373974627,
+      125.00000000000003,
+      16.041413031052798
+     ],
+     "shell_width": 34.082826062105596
+    },
+    "problems": [],
+    "origin_mm": [
+     -183.64677373974627,
+     125.00000000000003,
+     64.16565212421114
+    ],
+    "passive_singular_scaled": [
+     0.16041413031052798,
+     0.16041413031052792,
+     0.0
+    ],
+    "inv_smallest_nonzero": 6.233864797722064,
+    "independent_column_work_residual": 0.0
+   },
+   "passive_rates": [
+    5.354474659698378e-06,
+    -0.13194901886494886,
+    0.0
+   ],
+   "WM_speed": [
+    -0.003404910411276132,
+    0.025346904454099012
+   ],
+   "Q1_tangent_F": 1.4151284827997845,
+   "Q1_tangent_F_second": 1.4151284827998196,
+   "all_active_velocity_residual": [
+    0.0,
+    3.6859168095362913e-20,
+    -2.5945693212176338e-14
+   ],
+   "Q1_loads": {
+    "WA-R": 45.954056457479204,
+    "WM-L": 73.57489496843203,
+    "WM-R": 27.621048574088768
+   },
+   "Wheel450_loads": {
+    "WA-L": 25.620901050694986,
+    "WA-R": 25.620901050694957,
+    "WM-L": 47.95409894930502,
+    "WM-R": 47.954098949305035
+   },
+   "D_unit_sensitivities": [
+    {
+     "key": "ds",
+     "dh_dvar": 1.0,
+     "shell_width_dvar": 0.0,
+     "method": "sphere lowest point and shell derivatives from exact formula"
+    },
+    {
+     "key": "R",
+     "dh_dvar": 1.0,
+     "shell_width_dvar": 2.0,
+     "method": "sphere lowest point and shell derivatives from exact formula"
+    },
+    {
+     "key": "e",
+     "dh_dvar": 0.0,
+     "shell_width_dvar": 0.0,
+     "method": "sphere lowest point and shell derivatives from exact formula"
+    },
+    {
+     "key": "ts",
+     "dh_dvar": 0.0,
+     "shell_width_dvar": 2.0,
+     "method": "sphere lowest point and shell derivatives from exact formula"
+    },
+    {
+     "key": "x",
+     "dh_dvar": 0.0,
+     "shell_width_dvar": 0.0,
+     "method": "sphere lowest point and shell derivatives from exact formula"
+    },
+    {
+     "key": "w",
+     "dh_dvar": 0.0,
+     "shell_width_dvar": 0.0,
+     "method": "sphere lowest point and shell derivatives from exact formula"
+    }
+   ]
+  },
+  "W3": {
+   "g": {
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "R": 48.124239093158394,
+    "r_frac": 0.125,
+    "delta": 1.0471975511965976,
+    "length": 20,
+    "eta": 0,
+    "N": 8,
+    "hand": 1
+   },
+   "h": -16.04141303105273,
+   "G_Q1_source_row": {
+    "side": "R",
+    "mode": "contact",
+    "gap_mm": -1.1428673908153261e-17,
+    "features": [
+     {
+      "index": 0,
+      "p_mm": [
+       -166.32626566405747,
+       135.00000000000003,
+       -1.1428673908153261e-17
+      ],
+      "axes": [
+       {
+        "unit": [
+         -1.0999614852559681e-32,
+         -1.0,
+         9.251031892567806e-33
+        ],
+        "origin_mm": [
+         -183.64677373974627,
+         125.00000000000003,
+         48.1242390931584
+        ]
+       },
+       {
+        "unit": [
+         -0.8660254037844388,
+         -0.5000000000000001,
+         1.1428673908153261e-18
+        ],
+        "origin_mm": [
+         -183.64677373974627,
+         125.00000000000003,
+         6.015529886644799
+        ]
+       }
+      ]
+     },
+     {
+      "index": 0,
+      "p_mm": [
+       -183.64677373974627,
+       125.00000000000003,
+       1.1428673908153261e-17
+      ],
+      "axes": [
+       {
+        "unit": [
+         -1.0999614852559681e-32,
+         -1.0,
+         9.251031892567806e-33
+        ],
+        "origin_mm": [
+         -183.64677373974627,
+         125.00000000000003,
+         48.1242390931584
+        ]
+       },
+       {
+        "unit": [
+         -0.8660254037844388,
+         -0.5000000000000001,
+         1.1428673908153261e-18
+        ],
+        "origin_mm": [
+         -183.64677373974627,
+         125.00000000000003,
+         6.015529886644799
+        ]
+       }
+      ]
+     }
+    ],
+    "aux": {
+     "center": [
+      -183.64677373974627,
+      125.00000000000003,
+      48.1242390931584
+     ],
+     "width": 20.419203398117844
+    },
+    "problems": [],
+    "origin_mm": [
+     -183.64677373974627,
+     125.00000000000003,
+     64.16565212421114
+    ],
+    "passive_singular_scaled": [
+     0.512253696236787,
+     0.05300046700745979
+    ],
+    "inv_smallest_nonzero": 18.867758275776144,
+    "independent_column_work_residual": 6.938893903907228e-18
+   },
+   "passive_rates": [
+    -0.0,
+    -0.0
+   ],
+   "WM_speed": [
+    -0.02875181499835494,
+    -0.0
+   ],
+   "Q1_tangent_F": 1.534245452451574,
+   "Q1_tangent_F_second": 1.5342454524515738,
+   "all_active_velocity_residual": [
+    -1.734723475976807e-18,
+    -4.252105395216588e-18,
+    4.336808689942018e-19,
+    -2.168404344971009e-18,
+    -3.759132219914585e-18,
+    4.2351647362715017e-19
+   ],
+   "Q1_loads": {
+    "WA-R": 45.954056457479204,
+    "WM-L": 73.57489496843203,
+    "WM-R": 27.621048574088768
+   },
+   "Wheel450_loads": {
+    "WA-L": 25.620901050694986,
+    "WA-R": 25.620901050694965,
+    "WM-L": 47.954098949305035,
+    "WM-R": 47.95409894930503
+   },
+   "D_unit_sensitivities": [
+    {
+     "key": "eta",
+     "support_height_one_sided_derivative": [
+      -14.972597913786286,
+      14.972597913786315
+     ],
+     "n_active": 2,
+     "method": "finite-cylinder support function derivative on all active branches"
+    },
+    {
+     "key": "delta",
+     "support_height_one_sided_derivative": [
+      0.39153235775060624,
+      0.39153235775060635
+     ],
+     "n_active": 2,
+     "method": "finite-cylinder support function derivative on all active branches"
+    },
+    {
+     "key": "r_frac",
+     "support_height_one_sided_derivative": [
+      0.7094993815696213,
+      0.7094993815696284
+     ],
+     "n_active": 2,
+     "method": "finite-cylinder support function derivative on all active branches"
+    },
+    {
+     "key": "length",
+     "support_height_one_sided_derivative": [
+      0.17694636419765836,
+      0.17694636419765866
+     ],
+     "n_active": 2,
+     "method": "finite-cylinder support function derivative on all active branches"
+    },
+    {
+     "key": "R",
+     "support_height_one_sided_derivative": [
+      0.925050032816501,
+      0.9250500328165012
+     ],
+     "n_active": 2,
+     "method": "finite-cylinder support function derivative on all active branches"
+    },
+    {
+     "key": "w",
+     "support_height_one_sided_derivative": [
+      0.0,
+      0.0
+     ],
+     "n_active": 2,
+     "method": "finite-cylinder support function derivative on all active branches"
+    }
+   ]
+  }
+ },
+ "scope": "输入像为共同内域，额外受控自由量只在旧十二轴像中比较；未覆盖更大的物理可用速度域。W3全接触分支的误差下界/秩分离未全部完成；首点的被动列奇异值仅作局部诊断。"
+}

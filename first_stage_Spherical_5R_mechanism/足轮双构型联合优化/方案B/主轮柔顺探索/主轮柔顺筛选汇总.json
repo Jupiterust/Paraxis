@@ -1,0 +1,5698 @@
+{
+  "397": {
+    "F2": {
+      "preserved_foot_spring": null,
+      "rigid_summary": {
+        "start": {
+          "peak_joint_Nm": 7.440261543342622,
+          "peak_ankle_Nm": 6.982938523973525,
+          "cop_margin_mm": 3.0000000000000164,
+          "friction_util": 0.13175571999429178,
+          "wheel_friction_util": null,
+          "L_wheel_N": 0.0,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 0.0,
+          "compression_R_mm": 0.0,
+          "mode_L": "rigid",
+          "mode_R": "rigid"
+        },
+        "end": {
+          "peak_joint_Nm": 6.451084804112972,
+          "peak_ankle_Nm": 4.782595903327735,
+          "cop_margin_mm": 3.0000000000000027,
+          "friction_util": 0.9469674859621519,
+          "wheel_friction_util": 0.9469674859621519,
+          "L_wheel_N": 29.43,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 0.0,
+          "compression_R_mm": 0.0,
+          "mode_L": "rigid",
+          "mode_R": "rigid"
+        },
+        "peak_joint_Nm": 8.882705641863229,
+        "min_mu_at_29N": 0.0
+      },
+      "screened_passes": 221,
+      "dense_passes": 23,
+      "witnesses": [
+        {
+          "fixed_pose_max_wheel_N": 21.57651186940074,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.264021662078087,
+            "peak_ankle_Nm": 3.306734573459148,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9449005449855575,
+            "wheel_friction_util": 0.9449005449855575,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.241481530158273,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.30548095703125,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 17.878412805363478
+        },
+        {
+          "fixed_pose_max_wheel_N": 23.08850583023472,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.155811490868181,
+            "peak_ankle_Nm": 3.5563816168816453,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9755696560744929,
+            "wheel_friction_util": 0.9755696560744929,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.18664550781250003,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 19.661943750340495
+        },
+        {
+          "fixed_pose_max_wheel_N": 29.18212705658315,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.326467423839317,
+            "peak_ankle_Nm": 3.55072509520536,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9965451250377569,
+            "wheel_friction_util": 0.9965451250377569,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.23176269531250002,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 24.18046611120978
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221833,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.329018127083111,
+            "peak_ankle_Nm": 3.16737065675765,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.925122742889157,
+            "wheel_friction_util": 0.925122742889157,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.241481530158273,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.36885986328125003,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.576359499517174
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.352208446251486,
+            "peak_ankle_Nm": 3.1021873746506654,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9241976904002545,
+            "wheel_friction_util": 0.9241976904002545,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.39920654296875,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 29.18212705658315,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.2260150524068285,
+            "peak_ankle_Nm": 4.145290305962446,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.8088519276273843,
+            "wheel_friction_util": 0.8088519276273843,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.11601562500000001,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 24.18046611120978
+        },
+        {
+          "fixed_pose_max_wheel_N": 29.18212705658315,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.2260150524068285,
+            "peak_ankle_Nm": 4.145290305962446,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.8088519276273843,
+            "wheel_friction_util": 0.8088519276273843,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 10.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.11601562500000001,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 24.18046611120978
+        },
+        {
+          "fixed_pose_max_wheel_N": 29.18212705658315,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.2260150524068285,
+            "peak_ankle_Nm": 4.145290305962446,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.8088519276273843,
+            "wheel_friction_util": 0.8088519276273843,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 15.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.11601562500000001,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 24.18046611120978
+        },
+        {
+          "fixed_pose_max_wheel_N": 29.18212705658315,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.2260150524068285,
+            "peak_ankle_Nm": 4.145290305962446,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.8088519276273843,
+            "wheel_friction_util": 0.8088519276273843,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 20.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.11601562500000001,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 24.18046611120978
+        },
+        {
+          "fixed_pose_max_wheel_N": 29.18212705658315,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.2260150524068285,
+            "peak_ankle_Nm": 4.145290305962446,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.8088519276273843,
+            "wheel_friction_util": 0.8088519276273843,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 30.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.11601562500000001,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 24.18046611120978
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221833,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.087440206712119,
+            "peak_ankle_Nm": 3.8682151142899923,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9242249628441336,
+            "wheel_friction_util": 0.9242249628441336,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.241481530158273,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.015173339843750001,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.576359499517174
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221833,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.45717339653694,
+            "peak_ankle_Nm": 3.2729713046177915,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.927243290840895,
+            "wheel_friction_util": 0.927243290840895,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 6.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.35570068359375,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.576359499517174
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221833,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.248927541265939,
+            "peak_ankle_Nm": 3.9420419730273064,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.913869051150849,
+            "wheel_friction_util": 0.913869051150849,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.00819091796875,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.576359499517174
+        },
+        {
+          "fixed_pose_max_wheel_N": 10.589740103647967,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 18.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.553958180211051,
+            "peak_ankle_Nm": 3.3690632107225715,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9869639668296096,
+            "wheel_friction_util": 0.9869639668296096,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 9.821062831215896,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 10.0,
+            "preload": 0.0,
+            "guide_deg": -15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.24277343750000002,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 10.433051193355245
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.352208446251486,
+            "peak_ankle_Nm": 3.1021873746506654,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9241976904002545,
+            "wheel_friction_util": 0.9241976904002545,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 10.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.39920654296875,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.352208446251486,
+            "peak_ankle_Nm": 3.1021873746506654,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9241976904002545,
+            "wheel_friction_util": 0.9241976904002545,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 15.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.39920654296875,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.352208446251486,
+            "peak_ankle_Nm": 3.1021873746506654,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9241976904002545,
+            "wheel_friction_util": 0.9241976904002545,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 20.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.39920654296875,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.352208446251486,
+            "peak_ankle_Nm": 3.1021873746506654,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9241976904002545,
+            "wheel_friction_util": 0.9241976904002545,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 30.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.39920654296875,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.019693730276027,
+            "peak_ankle_Nm": 4.451928939433156,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9319303709177675,
+            "wheel_friction_util": 0.9319303709177675,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.33757324218749996,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.019693730276027,
+            "peak_ankle_Nm": 4.451928939433156,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9319303709177675,
+            "wheel_friction_util": 0.9319303709177675,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 10.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.33757324218749996,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.019693730276027,
+            "peak_ankle_Nm": 4.451928939433156,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9319303709177675,
+            "wheel_friction_util": 0.9319303709177675,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 15.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.33757324218749996,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.019693730276027,
+            "peak_ankle_Nm": 4.451928939433156,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9319303709177675,
+            "wheel_friction_util": 0.9319303709177675,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 20.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.33757324218749996,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.34294286879927,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.019693730276027,
+            "peak_ankle_Nm": 4.451928939433156,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9319303709177675,
+            "wheel_friction_util": 0.9319303709177675,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 8.666382793668467,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 30.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.33757324218749996,
+          "full_max_joint_Nm": 8.667816118219768,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        }
+      ],
+      "published": {
+        "fixed_pose_max_wheel_N": 13.97089668221833,
+        "reached": true,
+        "touch_mm": 397.0,
+        "progress": 1.0,
+        "depth_mm": 6.0,
+        "shift_mm": 0.0,
+        "pitch_change_deg": 0.0,
+        "endpoint": {
+          "peak_joint_Nm": 6.248927541265939,
+          "peak_ankle_Nm": 3.9420419730273064,
+          "cop_margin_mm": 3.0000000000000027,
+          "friction_util": 0.913869051150849,
+          "wheel_friction_util": 0.913869051150849,
+          "L_wheel_N": 29.43,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 2.1214456868533786,
+          "compression_R_mm": 0.0,
+          "mode_L": "spring",
+          "mode_R": "open"
+        },
+        "max_joint_rough_Nm": 8.666382793668467,
+        "spring": {
+          "stiffness": 8.0,
+          "stroke": 5.0,
+          "preload": 0.0,
+          "guide_deg": 15.0,
+          "extension": 0.0,
+          "added_kg": 0.15
+        },
+        "min_mu_at_29N": 0.00819091796875,
+        "full_max_joint_Nm": 8.667816118219768,
+        "full_min_CoP_margin_mm": 2.999999999999989,
+        "maximum_loading_step_N": 11.576359499517174,
+        "smooth_load_checked": true,
+        "smooth_max_load_step_N": 0.3839502797851573,
+        "smooth_peak_joint_Nm": 8.667816118219768
+      }
+    },
+    "扭簧": {
+      "preserved_foot_spring": [
+        4.0223073988129645,
+        5.648974794297757
+      ],
+      "rigid_summary": {
+        "start": {
+          "peak_joint_Nm": 8.033629795406766,
+          "peak_ankle_Nm": 2.217338837260687,
+          "cop_margin_mm": 23.746388450234086,
+          "friction_util": 0.23670652519004073,
+          "wheel_friction_util": null,
+          "L_wheel_N": 0.0,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 0.0,
+          "compression_R_mm": 0.0,
+          "mode_L": "rigid",
+          "mode_R": "rigid"
+        },
+        "end": {
+          "peak_joint_Nm": 6.560656199215385,
+          "peak_ankle_Nm": 4.793652656148148,
+          "cop_margin_mm": 8.311399736676773,
+          "friction_util": 1.0,
+          "wheel_friction_util": 1.0,
+          "L_wheel_N": 29.43,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 0.0,
+          "compression_R_mm": 0.0,
+          "mode_L": "rigid",
+          "mode_R": "rigid"
+        },
+        "peak_joint_Nm": 10.641267581910531,
+        "min_mu_at_29N": 0.34482421875
+      },
+      "screened_passes": 88,
+      "dense_passes": 19,
+      "witnesses": [
+        {
+          "fixed_pose_max_wheel_N": 24.197098507216964,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.625423821391578,
+            "peak_ankle_Nm": 4.864714792728723,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.942659928212736,
+            "wheel_friction_util": 0.942659928212736,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.241481530158273,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5098510742187501,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 19.462883752035882
+        },
+        {
+          "fixed_pose_max_wheel_N": 24.197098507216964,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": -4.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.0962894862547,
+            "peak_ankle_Nm": 4.829071794587353,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.928981700032616,
+            "wheel_friction_util": 0.928981700032616,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5240844726562499,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 19.462883752035882
+        },
+        {
+          "fixed_pose_max_wheel_N": 16.49788027007413,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.373335655019273,
+            "peak_ankle_Nm": 4.864714792728724,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.8619546070944978,
+            "wheel_friction_util": 0.8619546070944978,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.4603027343750001,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 18.499413056251125,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.264901649236129,
+            "peak_ankle_Nm": 4.864714792728723,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.8580666317903527,
+            "wheel_friction_util": 0.8580666317903527,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.241481530158273,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.47883300781250004,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.390354118954983
+        },
+        {
+          "fixed_pose_max_wheel_N": 24.197098507216964,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.987389913135215,
+            "peak_ankle_Nm": 4.829071794587353,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.944166957011709,
+            "wheel_friction_util": 0.944166957011709,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.48192138671875007,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 19.462883752035882
+        },
+        {
+          "fixed_pose_max_wheel_N": 34.55450281832114,
+          "reached": true,
+          "touch_mm": 405.51709550858976,
+          "progress": 0.9788657679687599,
+          "depth_mm": 18.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": -4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.390221818706177,
+            "peak_ankle_Nm": 4.739468552831179,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.453537324928374,
+            "wheel_friction_util": 0.453537324928374,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.725002354268791,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.215513778267006,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 10.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 8.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.22786865234375003,
+          "full_max_joint_Nm": 10.215513778267006,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 21.345109318842383
+        },
+        {
+          "fixed_pose_max_wheel_N": 34.55450281832114,
+          "reached": true,
+          "touch_mm": 405.51709550858976,
+          "progress": 0.9788657679687599,
+          "depth_mm": 18.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": -4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.390221818706177,
+            "peak_ankle_Nm": 4.739468552831179,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.453537324928374,
+            "wheel_friction_util": 0.453537324928374,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.725002354268791,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.215513778267006,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 15.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 8.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.22786865234375003,
+          "full_max_joint_Nm": 10.215513778267006,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 21.345109318842383
+        },
+        {
+          "fixed_pose_max_wheel_N": 34.55450281832114,
+          "reached": true,
+          "touch_mm": 405.51709550858976,
+          "progress": 0.9788657679687599,
+          "depth_mm": 18.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": -4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.390221818706177,
+            "peak_ankle_Nm": 4.739468552831179,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.453537324928374,
+            "wheel_friction_util": 0.453537324928374,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.725002354268791,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.215513778267006,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 20.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 8.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.22786865234375003,
+          "full_max_joint_Nm": 10.215513778267006,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 21.345109318842383
+        },
+        {
+          "fixed_pose_max_wheel_N": 34.55450281832114,
+          "reached": true,
+          "touch_mm": 405.51709550858976,
+          "progress": 0.9788657679687599,
+          "depth_mm": 18.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": -4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.390221818706177,
+            "peak_ankle_Nm": 4.739468552831179,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.453537324928374,
+            "wheel_friction_util": 0.453537324928374,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.725002354268791,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.215513778267006,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 30.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 8.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.22786865234375003,
+          "full_max_joint_Nm": 10.215513778267006,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 21.345109318842383
+        },
+        {
+          "fixed_pose_max_wheel_N": 18.499413056251125,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.347242824375084,
+            "peak_ankle_Nm": 4.829071794587353,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.8362202078471364,
+            "wheel_friction_util": 0.8362202078471364,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.46553955078125003,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.390354118954983
+        },
+        {
+          "fixed_pose_max_wheel_N": 12.750017682203369,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.931679041227753,
+            "peak_ankle_Nm": 4.829071794587352,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9239807662052544,
+            "wheel_friction_util": 0.9239807662052544,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.931679041227753,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5457031250000001,
+          "full_max_joint_Nm": 10.931679041227753,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 9.317824485874086
+        },
+        {
+          "fixed_pose_max_wheel_N": 12.750017682203369,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.931679041227753,
+            "peak_ankle_Nm": 4.829071794587352,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9239807662052544,
+            "wheel_friction_util": 0.9239807662052544,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.931679041227753,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 10.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5457031250000001,
+          "full_max_joint_Nm": 10.931679041227753,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 9.317824485874086
+        },
+        {
+          "fixed_pose_max_wheel_N": 12.750017682203369,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.931679041227753,
+            "peak_ankle_Nm": 4.829071794587352,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9239807662052544,
+            "wheel_friction_util": 0.9239807662052544,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.931679041227753,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 15.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5457031250000001,
+          "full_max_joint_Nm": 10.931679041227753,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 9.317824485874086
+        },
+        {
+          "fixed_pose_max_wheel_N": 12.750017682203369,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.931679041227753,
+            "peak_ankle_Nm": 4.829071794587352,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9239807662052544,
+            "wheel_friction_util": 0.9239807662052544,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.931679041227753,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 20.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5457031250000001,
+          "full_max_joint_Nm": 10.931679041227753,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 9.317824485874086
+        },
+        {
+          "fixed_pose_max_wheel_N": 12.750017682203369,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.931679041227753,
+            "peak_ankle_Nm": 4.829071794587352,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9239807662052544,
+            "wheel_friction_util": 0.9239807662052544,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.1214456868533786,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.931679041227753,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 30.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5457031250000001,
+          "full_max_joint_Nm": 10.931679041227753,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 9.317824485874086
+        },
+        {
+          "fixed_pose_max_wheel_N": 16.49788027007413,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.373335655019273,
+            "peak_ankle_Nm": 4.864714792728724,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.8619546070944978,
+            "wheel_friction_util": 0.8619546070944978,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 10.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.4603027343750001,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 16.49788027007413,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.373335655019273,
+            "peak_ankle_Nm": 4.864714792728724,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.8619546070944978,
+            "wheel_friction_util": 0.8619546070944978,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 15.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.4603027343750001,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 16.49788027007413,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.373335655019273,
+            "peak_ankle_Nm": 4.864714792728724,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.8619546070944978,
+            "wheel_friction_util": 0.8619546070944978,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 20.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.4603027343750001,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        },
+        {
+          "fixed_pose_max_wheel_N": 16.49788027007413,
+          "reached": true,
+          "touch_mm": 397.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 0.0,
+          "endpoint": {
+            "peak_joint_Nm": 6.373335655019273,
+            "peak_ankle_Nm": 4.864714792728724,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.8619546070944978,
+            "wheel_friction_util": 0.8619546070944978,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 3.8801604918391783,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.11056868519225,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 30.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.4603027343750001,
+          "full_max_joint_Nm": 10.11056868519225,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 14.769079023951438
+        }
+      ],
+      "published": {
+        "fixed_pose_max_wheel_N": 34.55450281832114,
+        "reached": true,
+        "touch_mm": 405.51709550858976,
+        "progress": 0.9788657679687599,
+        "depth_mm": 18.0,
+        "shift_mm": -18.0,
+        "pitch_change_deg": -4.0,
+        "endpoint": {
+          "peak_joint_Nm": 8.390221818706177,
+          "peak_ankle_Nm": 4.739468552831179,
+          "cop_margin_mm": 3.0000000000000027,
+          "friction_util": 0.453537324928374,
+          "wheel_friction_util": 0.453537324928374,
+          "L_wheel_N": 29.43,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 4.725002354268791,
+          "compression_R_mm": 0.0,
+          "mode_L": "spring",
+          "mode_R": "open"
+        },
+        "max_joint_rough_Nm": 10.215513778267006,
+        "spring": {
+          "stiffness": 3.0,
+          "stroke": 10.0,
+          "preload": 0.0,
+          "guide_deg": 15.0,
+          "extension": 8.0,
+          "added_kg": 0.15
+        },
+        "min_mu_at_29N": 0.22786865234375003,
+        "full_max_joint_Nm": 10.215513778267006,
+        "full_min_CoP_margin_mm": 2.999999999999989,
+        "maximum_loading_step_N": 21.345109318842383,
+        "smooth_load_checked": true,
+        "smooth_max_load_step_N": 7.599450157714845,
+        "smooth_peak_joint_Nm": 10.215513778267006
+      }
+    },
+    "mechanical_reference": {
+      "ground": [
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        }
+      ],
+      "body": [
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.35118816675460496,
+          "toe_heel_gap_mm": 1.1032832563884307,
+          "body_change_mm": 0.5507023956505479,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 0.6774349650524898,
+          "toe_heel_gap_mm": 2.128175124170663,
+          "body_change_mm": 1.0605927413680278,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 0.9793577229241182,
+          "toe_heel_gap_mm": 3.0765932071341306,
+          "body_change_mm": 1.5309925008069514,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.2575737683999528,
+          "toe_heel_gap_mm": 3.950467304755563,
+          "body_change_mm": 1.9631903872177536,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.5127004295104574,
+          "toe_heel_gap_mm": 4.751736482791276,
+          "body_change_mm": 2.3584431374591133,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.7453550342860955,
+          "toe_heel_gap_mm": 5.482346575675001,
+          "body_change_mm": 2.7179764532210933,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.9561549107573295,
+          "toe_heel_gap_mm": 6.14424807986439,
+          "body_change_mm": 3.0429860864055973,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.145717386954624,
+          "toe_heel_gap_mm": 6.739394399520398,
+          "body_change_mm": 3.33463904723544,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.314659790908441,
+          "toe_heel_gap_mm": 7.269740408122017,
+          "body_change_mm": 3.5940749152076403,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.463599450649246,
+          "toe_heel_gap_mm": 7.737241291803072,
+          "body_change_mm": 3.822407234472095,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.5931536942075,
+          "toe_heel_gap_mm": 8.143851642340392,
+          "body_change_mm": 4.020724976605626,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.7039398496136666,
+          "toe_heel_gap_mm": 8.49152476981752,
+          "body_change_mm": 4.190094055065992,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.7965752448982113,
+          "toe_heel_gap_mm": 8.782212207030504,
+          "body_change_mm": 4.3315588768539355,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.871677208091594,
+          "toe_heel_gap_mm": 9.017863379688013,
+          "body_change_mm": 4.446143918086123,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.9298630672242814,
+          "toe_heel_gap_mm": 9.20042541838469,
+          "body_change_mm": 4.534855311292138,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.9717501503267347,
+          "toe_heel_gap_mm": 9.331843090191455,
+          "body_change_mm": 4.598682433296306,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.997955785429417,
+          "toe_heel_gap_mm": 9.414058829508534,
+          "body_change_mm": 4.6385994835347,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 3.0090973005627943,
+          "toe_heel_gap_mm": 9.44901284956458,
+          "body_change_mm": 4.655567043591448,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 3.005792023757327,
+          "toe_heel_gap_mm": 9.438643317618387,
+          "body_change_mm": 4.650533609619655,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.9886572830434797,
+          "toe_heel_gap_mm": 9.384886578527544,
+          "body_change_mm": 4.624437090144447,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.9583104064517154,
+          "toe_heel_gap_mm": 9.289677412891061,
+          "body_change_mm": 4.578206262530531,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.9153687220124973,
+          "toe_heel_gap_mm": 9.154949317450773,
+          "body_change_mm": 4.512762182138162,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.8604495577562896,
+          "toe_heel_gap_mm": 8.982634796849048,
+          "body_change_mm": 4.429019538890912,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.794170241713555,
+          "toe_heel_gap_mm": 8.77466565718863,
+          "body_change_mm": 4.327887956638948,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.717148101914757,
+          "toe_heel_gap_mm": 8.53297329312456,
+          "body_change_mm": 4.210273231324669,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.6300004663903587,
+          "toe_heel_gap_mm": 8.259488961438242,
+          "body_change_mm": 4.0770785045451055,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.533344663170823,
+          "toe_heel_gap_mm": 7.956144035200542,
+          "body_change_mm": 3.9292053696592673,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.427798020286614,
+          "toe_heel_gap_mm": 7.624870233724198,
+          "body_change_mm": 3.7675549081100974,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.313977865768195,
+          "toe_heel_gap_mm": 7.267599824536526,
+          "body_change_mm": 3.593028654120759,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.1925015276460296,
+          "toe_heel_gap_mm": 6.886265794571173,
+          "body_change_mm": 3.4065294863850766,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 2.0639863339505795,
+          "toe_heel_gap_mm": 6.482801988683046,
+          "body_change_mm": 3.208962445802402,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.92904961271231,
+          "toe_heel_gap_mm": 6.0591432144334405,
+          "body_change_mm": 3.001235478709087,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.7883086919616833,
+          "toe_heel_gap_mm": 5.617225312872832,
+          "body_change_mm": 2.7842601054323017,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.6423808997291631,
+          "toe_heel_gap_mm": 5.158985195767043,
+          "body_change_mm": 2.5589520143372524,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.491883564045213,
+          "toe_heel_gap_mm": 4.686360850368145,
+          "body_change_mm": 2.326231581856831,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.337434012940296,
+          "toe_heel_gap_mm": 4.201291313424755,
+          "body_change_mm": 2.0870243192822406,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.1796495744448745,
+          "toe_heel_gap_mm": 3.705716616657104,
+          "body_change_mm": 1.8422612473554187,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 1.0191475765894131,
+          "toe_heel_gap_mm": 3.2015777063902395,
+          "body_change_mm": 1.59287919993776,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 0.856545347404375,
+          "toe_heel_gap_mm": 2.690816340443897,
+          "body_change_mm": 1.339821058235044,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 0.6924602149202238,
+          "toe_heel_gap_mm": 2.1753749657198997,
+          "body_change_mm": 1.0840359172355425,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 0.527509507167421,
+          "toe_heel_gap_mm": 1.6571965802070436,
+          "body_change_mm": 0.8264791861655244,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 0.3623105521764325,
+          "toe_heel_gap_mm": 1.1382245833394766,
+          "body_change_mm": 0.5681126248846429,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 0.19748067797772045,
+          "toe_heel_gap_mm": 0.6204026187971676,
+          "body_change_mm": 0.309904318231508,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 0.0336372126017468,
+          "toe_heel_gap_mm": 0.10567441392654107,
+          "body_change_mm": 0.052828590387095746,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.1286025159210226,
+          "toe_heel_gap_mm": 0.404016380014876,
+          "body_change_mm": 0.20188224136476166,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.2886211795601268,
+          "toe_heel_gap_mm": 0.9067263426234937,
+          "body_change_mm": 0.45272879023457213,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.44580145028510026,
+          "toe_heel_gap_mm": 1.400512430058942,
+          "body_change_mm": 0.6987427391397737,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.5995260000654817,
+          "toe_heel_gap_mm": 1.8834321077967775,
+          "body_change_mm": 0.9389788520430259,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.7491775008708055,
+          "toe_heel_gap_mm": 2.353543466751341,
+          "body_change_mm": 1.1724975021898625,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.8941386246706099,
+          "toe_heel_gap_mm": 2.8089053193867626,
+          "body_change_mm": 1.3983643653370157,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.033792043434432,
+          "toe_heel_gap_mm": 3.2475772727881544,
+          "body_change_mm": 1.6156500433614247,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.1675204291318073,
+          "toe_heel_gap_mm": 3.6676197760824762,
+          "body_change_mm": 1.8234296170055455,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.2947064537322737,
+          "toe_heel_gap_mm": 4.067094140078811,
+          "body_change_mm": 2.02078212675575,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.414732789205366,
+          "toe_heel_gap_mm": 4.444062527540828,
+          "body_change_mm": 2.2067899811208105,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.526982107520622,
+          "toe_heel_gap_mm": 4.796587913110175,
+          "body_change_mm": 2.380538291875446,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.6308370806475798,
+          "toe_heel_gap_mm": 5.122734012567959,
+          "body_change_mm": 2.5411141361604463,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.7256803805557734,
+          "toe_heel_gap_mm": 5.420565181852563,
+          "body_change_mm": 2.6876057456854108,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.8108946792147413,
+          "toe_heel_gap_mm": 5.688146287045771,
+          "body_change_mm": 2.8191016236631508,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.8858626485940186,
+          "toe_heel_gap_mm": 5.9235425473951056,
+          "body_change_mm": 2.9346895905166677,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.9499669606631438,
+          "toe_heel_gap_mm": 6.124819354359307,
+          "body_change_mm": 3.0334557598404226,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.002590287391653,
+          "toe_heel_gap_mm": 6.290042070645034,
+          "body_change_mm": 3.114483446568691,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.043115300749082,
+          "toe_heel_gap_mm": 6.417275814247256,
+          "body_change_mm": 3.176852009805047,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.0709246727049684,
+          "toe_heel_gap_mm": 6.5045852336128975,
+          "body_change_mm": 3.2196356333005633,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.085401075228848,
+          "toe_heel_gap_mm": 6.550034281217644,
+          "body_change_mm": 3.241902047134166,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.0859271802902586,
+          "toe_heel_gap_mm": 6.551685994079742,
+          "body_change_mm": 3.2427111947493117,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.0718856598587356,
+          "toe_heel_gap_mm": 6.507602291031936,
+          "body_change_mm": 3.2211138501374927,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.0426591859038172,
+          "toe_heel_gap_mm": 6.415843797934294,
+          "body_change_mm": 3.176150190633281,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.9976304303950378,
+          "toe_heel_gap_mm": 6.274469713436127,
+          "body_change_mm": 3.1068483314996342,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.9361820653019368,
+          "toe_heel_gap_mm": 6.081537729385262,
+          "body_change_mm": 3.0122228292383793,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.85769676259405,
+          "toe_heel_gap_mm": 5.835104021537182,
+          "body_change_mm": 2.891273161361117,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.7615571942409118,
+          "toe_heel_gap_mm": 5.533223327835215,
+          "body_change_mm": 2.7429821912035868,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.6471460322120626,
+          "toe_heel_gap_mm": 5.173949133215707,
+          "body_change_mm": 2.566314627263717,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.5138459484770352,
+          "toe_heel_gap_mm": 4.7553339816380555,
+          "body_change_mm": 2.360215487493944,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.3610396150053703,
+          "toe_heel_gap_mm": 4.275429937848466,
+          "body_change_mm": 2.1236085799839897,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.1881097037666022,
+          "toe_heel_gap_mm": 3.732289223255833,
+          "body_change_mm": 1.8553950125350755,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.9944388867302664,
+          "toe_heel_gap_mm": 3.1239650522276436,
+          "body_change_mm": 1.5544517447529294,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.779409835865903,
+          "toe_heel_gap_mm": 2.4485126970995226,
+          "body_change_mm": 1.2196301974784927,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.5424052231430443,
+          "toe_heel_gap_mm": 1.7039908122312901,
+          "body_change_mm": 0.8497549356344821,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.28280772053123193,
+          "toe_heel_gap_mm": 0.8884630495309928,
+          "body_change_mm": 0.44362244189643335,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        }
+      ]
+    }
+  },
+  "450": {
+    "F2": {
+      "preserved_foot_spring": null,
+      "rigid_summary": {
+        "start": {
+          "peak_joint_Nm": 7.425716509339741,
+          "peak_ankle_Nm": 6.981662393674631,
+          "cop_margin_mm": 3.0000000000000027,
+          "friction_util": 0.14721917494322806,
+          "wheel_friction_util": null,
+          "L_wheel_N": 0.0,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 0.0,
+          "compression_R_mm": 0.0,
+          "mode_L": "rigid",
+          "mode_R": "rigid"
+        },
+        "end": {
+          "peak_joint_Nm": 7.883076339545253,
+          "peak_ankle_Nm": 5.562693588545305,
+          "cop_margin_mm": 3.0000000000000027,
+          "friction_util": 0.9999999999999998,
+          "wheel_friction_util": 0.9999999999999998,
+          "L_wheel_N": 29.43,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 0.0,
+          "compression_R_mm": 0.0,
+          "mode_L": "rigid",
+          "mode_R": "rigid"
+        },
+        "peak_joint_Nm": 10.467192682730541,
+        "min_mu_at_29N": 0.0
+      },
+      "screened_passes": 244,
+      "dense_passes": 32,
+      "witnesses": [
+        {
+          "fixed_pose_max_wheel_N": 21.576511869400726,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.662562010165718,
+            "peak_ankle_Nm": 5.724461606828242,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9763902803205893,
+            "wheel_friction_util": 0.9763902803205893,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.547959063698131,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.25606689453125003,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 21.576511869400726
+        },
+        {
+          "fixed_pose_max_wheel_N": 20.85852531260825,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.7154945593657835,
+            "peak_ankle_Nm": 6.237068900505117,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.944667027231834,
+            "wheel_friction_util": 0.944667027231834,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.093763736236252,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": -15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.47198486328125006,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 20.549623153640365
+        },
+        {
+          "fixed_pose_max_wheel_N": 23.088505830234716,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.605905724467,
+            "peak_ankle_Nm": 5.811468895505264,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9338260005880157,
+            "wheel_friction_util": 0.9338260005880157,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.08096923828125,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 21.534037311804802
+        },
+        {
+          "fixed_pose_max_wheel_N": 29.18212705658313,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.724674627489234,
+            "peak_ankle_Nm": 5.76575824266014,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9871065501659176,
+            "wheel_friction_util": 0.9871065501659176,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.276768893409673,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.2070556640625,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 24.180466111209782
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221832,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.703438119257719,
+            "peak_ankle_Nm": 5.720541951358917,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9511453515405179,
+            "wheel_friction_util": 0.9511453515405179,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.547959063698131,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.293798828125,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 13.97089668221832
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.3452373204176045,
+            "peak_ankle_Nm": 5.750284702090205,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9238936050046119,
+            "wheel_friction_util": 0.9238936050046119,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 9.408279012218799,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 10.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.0030883789062500005,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.8731727803601785,
+            "peak_ankle_Nm": 5.775198811029912,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.9240773681158869,
+            "wheel_friction_util": 0.9240773681158869,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.077779286243474,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.38094482421875003,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.8731727803601785,
+            "peak_ankle_Nm": 5.775198811029912,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.9240773681158869,
+            "wheel_friction_util": 0.9240773681158869,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.077779286243474,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 10.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.38094482421875003,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.8731727803601785,
+            "peak_ankle_Nm": 5.775198811029912,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.9240773681158869,
+            "wheel_friction_util": 0.9240773681158869,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.077779286243474,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 15.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.38094482421875003,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.8731727803601785,
+            "peak_ankle_Nm": 5.775198811029912,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.9240773681158869,
+            "wheel_friction_util": 0.9240773681158869,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.077779286243474,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 20.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.38094482421875003,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.838595013086645,
+            "peak_ankle_Nm": 5.714921759127627,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9243351578806949,
+            "wheel_friction_util": 0.9243351578806949,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.401220703125,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221832,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.600991502338401,
+            "peak_ankle_Nm": 5.954498704644269,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9352376641249138,
+            "wheel_friction_util": 0.9352376641249138,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.547959063698131,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.08660888671875,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 13.97089668221832
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.537362426075466,
+            "peak_ankle_Nm": 3.5646950264722115,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9447547304662651,
+            "wheel_friction_util": 0.9447547304662651,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 6.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.47211914062500004,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221832,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 6.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.752580513899318,
+            "peak_ankle_Nm": 5.7569932167064515,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9593135011890529,
+            "wheel_friction_util": 0.9593135011890529,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.276768893409673,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 6.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.28023681640625003,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 13.97089668221832
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.635281559454768,
+            "peak_ankle_Nm": 5.701111896720349,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9884195774930131,
+            "wheel_friction_util": 0.9884195774930131,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.24102783203125006,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 0.0,
+          "shift_mm": 18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.741340973932928,
+            "peak_ankle_Nm": 6.865005635135169,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9762531742436406,
+            "wheel_friction_util": 0.9762531742436406,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 5.944993114249625,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 10.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.18785400390625,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.635281559454768,
+            "peak_ankle_Nm": 5.701111896720349,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9884195774930131,
+            "wheel_friction_util": 0.9884195774930131,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 10.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.24102783203125006,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 0.0,
+          "shift_mm": 18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.741340973932928,
+            "peak_ankle_Nm": 6.865005635135169,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9762531742436406,
+            "wheel_friction_util": 0.9762531742436406,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 5.944993114249625,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 15.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.18785400390625,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.635281559454768,
+            "peak_ankle_Nm": 5.701111896720349,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9884195774930131,
+            "wheel_friction_util": 0.9884195774930131,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 15.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.24102783203125006,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 0.0,
+          "shift_mm": 18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.741340973932928,
+            "peak_ankle_Nm": 6.865005635135169,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9762531742436406,
+            "wheel_friction_util": 0.9762531742436406,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 5.944993114249625,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 20.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.18785400390625,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.635281559454768,
+            "peak_ankle_Nm": 5.701111896720349,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9884195774930131,
+            "wheel_friction_util": 0.9884195774930131,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 20.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.24102783203125006,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 0.0,
+          "shift_mm": 18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.741340973932928,
+            "peak_ankle_Nm": 6.865005635135169,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9762531742436406,
+            "wheel_friction_util": 0.9762531742436406,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 5.944993114249625,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 30.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.18785400390625,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.635281559454768,
+            "peak_ankle_Nm": 5.701111896720349,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9884195774930131,
+            "wheel_friction_util": 0.9884195774930131,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 30.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.24102783203125006,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.631050551319513,
+            "peak_ankle_Nm": 3.5756816608812674,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.838595013086645,
+            "peak_ankle_Nm": 5.714921759127627,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9243351578806949,
+            "wheel_friction_util": 0.9243351578806949,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 10.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.401220703125,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.631050551319513,
+            "peak_ankle_Nm": 3.5756816608812674,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 10.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.838595013086645,
+            "peak_ankle_Nm": 5.714921759127627,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9243351578806949,
+            "wheel_friction_util": 0.9243351578806949,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 15.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.401220703125,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.631050551319513,
+            "peak_ankle_Nm": 3.5756816608812674,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 15.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.838595013086645,
+            "peak_ankle_Nm": 5.714921759127627,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9243351578806949,
+            "wheel_friction_util": 0.9243351578806949,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 20.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.401220703125,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.631050551319513,
+            "peak_ankle_Nm": 3.5756816608812674,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 20.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 12.0,
+          "shift_mm": 0.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.838595013086645,
+            "peak_ankle_Nm": 5.714921759127627,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9243351578806949,
+            "wheel_friction_util": 0.9243351578806949,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 4.162102428603959,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 30.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.401220703125,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 10.81656879317465
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.631050551319513,
+            "peak_ankle_Nm": 3.5756816608812674,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.411580602192732,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 30.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.416878147582949,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.175303052489724
+        }
+      ],
+      "published": {
+        "fixed_pose_max_wheel_N": 11.597379907363818,
+        "reached": true,
+        "touch_mm": 450.0,
+        "progress": 1.0,
+        "depth_mm": 27.0,
+        "shift_mm": 0.0,
+        "pitch_change_deg": 4.0,
+        "endpoint": {
+          "peak_joint_Nm": 7.3452373204176045,
+          "peak_ankle_Nm": 5.750284702090205,
+          "cop_margin_mm": 3.0000000000000027,
+          "friction_util": 0.9238936050046119,
+          "wheel_friction_util": 0.9238936050046119,
+          "L_wheel_N": 29.43,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 9.408279012218799,
+          "compression_R_mm": 0.0,
+          "mode_L": "spring",
+          "mode_R": "open"
+        },
+        "max_joint_rough_Nm": 10.411580602192732,
+        "spring": {
+          "stiffness": 2.0,
+          "stroke": 10.0,
+          "preload": 0.0,
+          "guide_deg": 0.0,
+          "extension": 0.0,
+          "added_kg": 0.15
+        },
+        "min_mu_at_29N": 0.0030883789062500005,
+        "full_max_joint_Nm": 10.416878147582949,
+        "full_min_CoP_margin_mm": 2.999999999999975,
+        "maximum_loading_step_N": 10.81656879317465,
+        "smooth_load_checked": true,
+        "smooth_max_load_step_N": 0.4363069997558604,
+        "smooth_peak_joint_Nm": 10.416878147582949
+      }
+    },
+    "扭簧": {
+      "preserved_foot_spring": [
+        5.8017988434113805,
+        9.113444312033476
+      ],
+      "rigid_summary": {
+        "start": {
+          "peak_joint_Nm": 8.28609176442021,
+          "peak_ankle_Nm": 4.1890156544613095,
+          "cop_margin_mm": 31.939526270245462,
+          "friction_util": 0.25074098060125105,
+          "wheel_friction_util": null,
+          "L_wheel_N": 0.0,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 0.0,
+          "compression_R_mm": 0.0,
+          "mode_L": "rigid",
+          "mode_R": "rigid"
+        },
+        "end": {
+          "peak_joint_Nm": 7.175993215195313,
+          "peak_ankle_Nm": 7.879722843275266,
+          "cop_margin_mm": 5.66925088939213,
+          "friction_util": 1.0,
+          "wheel_friction_util": 1.0,
+          "L_wheel_N": 29.43,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 0.0,
+          "compression_R_mm": 0.0,
+          "mode_L": "rigid",
+          "mode_R": "rigid"
+        },
+        "peak_joint_Nm": 10.474174690956183,
+        "min_mu_at_29N": 0.31756591796875
+      },
+      "screened_passes": 127,
+      "dense_passes": 24,
+      "witnesses": [
+        {
+          "fixed_pose_max_wheel_N": 21.576511869400726,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.191159750461189,
+            "peak_ankle_Nm": 7.950869093359509,
+            "cop_margin_mm": 2.9999999999999956,
+            "friction_util": 0.9686065051571964,
+            "wheel_friction_util": 0.9686065051571964,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.950284961503247,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.51146240234375,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 18.4473240146069
+        },
+        {
+          "fixed_pose_max_wheel_N": 25.897386747819134,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.232777055274816,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.855413906772167,
+            "wheel_friction_util": 0.855413906772167,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.950284961503247,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.09909667968750002,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 21.469761425878172
+        },
+        {
+          "fixed_pose_max_wheel_N": 21.576511869400726,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.50796765206371,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.8447156209563367,
+            "wheel_friction_util": 0.8447156209563367,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.950284961503247,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.26815185546875,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 18.4473240146069
+        },
+        {
+          "fixed_pose_max_wheel_N": 23.088505830234716,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.263855436665194,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.8187106955072557,
+            "wheel_friction_util": 0.8187106955072557,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.11802978515625001,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 20.774504232699403
+        },
+        {
+          "fixed_pose_max_wheel_N": 25.897386747819134,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.903570131775828,
+            "peak_ankle_Nm": 7.950869093359509,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.8689354484325529,
+            "wheel_friction_util": 0.8689354484325529,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.950284961503247,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 5.0,
+            "preload": 10.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.14448242187500004,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 21.469761425878172
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 39.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.040181166589722,
+            "peak_ankle_Nm": 8.059083770770027,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.1309586170096671,
+            "wheel_friction_util": 0.1309586170096671,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 6.781537314533975,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 10.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.07412109375,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.856558220124864
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 39.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.040181166589722,
+            "peak_ankle_Nm": 8.059083770770027,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.1309586170096671,
+            "wheel_friction_util": 0.1309586170096671,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 6.781537314533975,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 15.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.07412109375,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.856558220124864
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 39.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.040181166589722,
+            "peak_ankle_Nm": 8.059083770770027,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.1309586170096671,
+            "wheel_friction_util": 0.1309586170096671,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 6.781537314533975,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 20.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.07412109375,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.856558220124864
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 39.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.040181166589722,
+            "peak_ankle_Nm": 8.059083770770027,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.1309586170096671,
+            "wheel_friction_util": 0.1309586170096671,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 6.781537314533975,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 30.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.07412109375,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999975,
+          "maximum_loading_step_N": 16.856558220124864
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221832,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 39.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.478925512312152,
+            "peak_ankle_Nm": 8.059083770770027,
+            "cop_margin_mm": 3.0000000000000027,
+            "friction_util": 0.38931864255060294,
+            "wheel_friction_util": 0.38931864255060294,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 7.384351995275186,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 2.0,
+            "stroke": 10.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.21323242187500002,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 13.97089668221832
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221832,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 9.526948232935688,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999982,
+            "friction_util": 0.9309453473242733,
+            "wheel_friction_util": 0.9309453473242733,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.950284961503247,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.43720703125000004,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999982,
+          "maximum_loading_step_N": 13.97089668221832
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 9.810309178581377,
+            "peak_ankle_Nm": 7.950869093359512,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9447547304662651,
+            "wheel_friction_util": 0.9447547304662651,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 6.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.47211914062500004,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.597379907363818
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221832,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 8.031797246465162,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.8703756715148293,
+            "wheel_friction_util": 0.8703756715148293,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.950284961503247,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 6.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.04968261718750001,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 13.97089668221832
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.405794968170769,
+            "peak_ankle_Nm": 7.950869093359509,
+            "cop_margin_mm": 4.490029862507572,
+            "friction_util": 0.9778521017943006,
+            "wheel_friction_util": 0.9778521017943006,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.52381591796875,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.597379907363818
+        },
+        {
+          "fixed_pose_max_wheel_N": 13.97089668221832,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.3850771730814575,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 4.793195472145177,
+            "friction_util": 0.9339874866133225,
+            "wheel_friction_util": 0.9339874866133225,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.950284961503247,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 8.0,
+            "stroke": 5.0,
+            "preload": 0.0,
+            "guide_deg": 15.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5363037109375,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 13.97089668221832
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 39.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.56234629698597,
+            "peak_ankle_Nm": 8.059083770770027,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.7931423343418512,
+            "wheel_friction_util": 0.7931423343418512,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 6.781537314533975,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 10.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.31635742187500004,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.597379907363818
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 39.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.56234629698597,
+            "peak_ankle_Nm": 8.059083770770027,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.7931423343418512,
+            "wheel_friction_util": 0.7931423343418512,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 6.781537314533975,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 15.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.31635742187500004,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.597379907363818
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 39.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.56234629698597,
+            "peak_ankle_Nm": 8.059083770770027,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.7931423343418512,
+            "wheel_friction_util": 0.7931423343418512,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 6.781537314533975,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 20.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.31635742187500004,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.597379907363818
+        },
+        {
+          "fixed_pose_max_wheel_N": 11.597379907363818,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 39.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 7.56234629698597,
+            "peak_ankle_Nm": 8.059083770770027,
+            "cop_margin_mm": 3.0000000000000164,
+            "friction_util": 0.7931423343418512,
+            "wheel_friction_util": 0.7931423343418512,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 6.781537314533975,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.416990769576373,
+          "spring": {
+            "stiffness": 3.0,
+            "stroke": 30.0,
+            "preload": 0.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.31635742187500004,
+          "full_max_joint_Nm": 10.420516705773881,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 11.597379907363818
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.540870363706066,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.540870363706066,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 5.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.540870363706066,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 16.856558220124864
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.540870363706066,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.540870363706066,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 10.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.540870363706066,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 16.856558220124864
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.540870363706066,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.540870363706066,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 15.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.540870363706066,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 16.856558220124864
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.540870363706066,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.540870363706066,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 20.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.540870363706066,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 16.856558220124864
+        },
+        {
+          "fixed_pose_max_wheel_N": 17.342942868799266,
+          "reached": true,
+          "touch_mm": 450.0,
+          "progress": 1.0,
+          "depth_mm": 27.0,
+          "shift_mm": -18.0,
+          "pitch_change_deg": 4.0,
+          "endpoint": {
+            "peak_joint_Nm": 10.540870363706066,
+            "peak_ankle_Nm": 7.950869093359511,
+            "cop_margin_mm": 2.999999999999989,
+            "friction_util": 0.9946219232287802,
+            "wheel_friction_util": 0.9946219232287802,
+            "L_wheel_N": 29.43,
+            "R_wheel_N": 0.0,
+            "compression_L_mm": 2.6946655099281216,
+            "compression_R_mm": 0.0,
+            "mode_L": "spring",
+            "mode_R": "open"
+          },
+          "max_joint_rough_Nm": 10.540870363706066,
+          "spring": {
+            "stiffness": 4.0,
+            "stroke": 30.0,
+            "preload": 5.0,
+            "guide_deg": 0.0,
+            "extension": 0.0,
+            "added_kg": 0.15
+          },
+          "min_mu_at_29N": 0.5440917968750001,
+          "full_max_joint_Nm": 10.540870363706066,
+          "full_min_CoP_margin_mm": 2.999999999999989,
+          "maximum_loading_step_N": 16.856558220124864
+        }
+      ],
+      "published": {
+        "fixed_pose_max_wheel_N": 13.97089668221832,
+        "reached": true,
+        "touch_mm": 450.0,
+        "progress": 1.0,
+        "depth_mm": 27.0,
+        "shift_mm": -18.0,
+        "pitch_change_deg": 4.0,
+        "endpoint": {
+          "peak_joint_Nm": 8.031797246465162,
+          "peak_ankle_Nm": 7.950869093359511,
+          "cop_margin_mm": 2.999999999999989,
+          "friction_util": 0.8703756715148293,
+          "wheel_friction_util": 0.8703756715148293,
+          "L_wheel_N": 29.43,
+          "R_wheel_N": 0.0,
+          "compression_L_mm": 2.950284961503247,
+          "compression_R_mm": 0.0,
+          "mode_L": "spring",
+          "mode_R": "open"
+        },
+        "max_joint_rough_Nm": 10.416990769576373,
+        "spring": {
+          "stiffness": 6.0,
+          "stroke": 5.0,
+          "preload": 0.0,
+          "guide_deg": 15.0,
+          "extension": 0.0,
+          "added_kg": 0.15
+        },
+        "min_mu_at_29N": 0.04968261718750001,
+        "full_max_joint_Nm": 10.420516705773881,
+        "full_min_CoP_margin_mm": 2.999999999999989,
+        "maximum_loading_step_N": 13.97089668221832,
+        "smooth_load_checked": true,
+        "smooth_max_load_step_N": 0.38652520043945415,
+        "smooth_peak_joint_Nm": 10.420516705773881
+      }
+    },
+    "mechanical_reference": {
+      "ground": [
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        }
+      ],
+      "body": [
+        {
+          "pitch_deg": 0.0,
+          "toe_heel_gap_mm": 0.0,
+          "body_change_mm": 0.0,
+          "held_at_reference": true
+        },
+        {
+          "pitch_deg": -0.3273012257298252,
+          "toe_heel_gap_mm": 1.0282415338983018,
+          "body_change_mm": 0.5133049573214485,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.6386811324171114,
+          "toe_heel_gap_mm": 2.006434400536797,
+          "body_change_mm": 1.0001107928111113,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -0.9345550957935541,
+          "toe_heel_gap_mm": 2.9358612379115105,
+          "body_change_mm": 1.4612794966368203,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.2153384915908465,
+          "toe_heel_gap_mm": 3.81781216757872,
+          "body_change_mm": 1.8976581444405303,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.4814466955406849,
+          "toe_heel_gap_mm": 4.65358349788452,
+          "body_change_mm": 2.3100792032487396,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.7332950833747636,
+          "toe_heel_gap_mm": 5.444476578702907,
+          "body_change_mm": 2.699360891079383,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -1.9712990308247762,
+          "toe_heel_gap_mm": 6.191796795306061,
+          "body_change_mm": 3.066307583191908,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.195873913622419,
+          "toe_heel_gap_mm": 6.89685268962906,
+          "body_change_mm": 3.4117102583773025,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.407435107499385,
+          "toe_heel_gap_mm": 7.5609551978203555,
+          "body_change_mm": 3.7363469791155586,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.606397988187371,
+          "toe_heel_gap_mm": 8.185416993587033,
+          "body_change_mm": 4.040983399839047,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.79317793141807,
+          "toe_heel_gap_mm": 8.771551927448597,
+          "body_change_mm": 4.326373297932629,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -2.9681903129231766,
+          "toe_heel_gap_mm": 9.320674552603565,
+          "body_change_mm": 4.593259122474794,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -3.1318505084343866,
+          "toe_heel_gap_mm": 9.8340997286884,
+          "body_change_mm": 4.842372556079863,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -3.284573893683394,
+          "toe_heel_gap_mm": 10.313142295267143,
+          "body_change_mm": 5.074435085539304,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -3.4267758444018943,
+          "toe_heel_gap_mm": 10.759116807432308,
+          "body_change_mm": 5.290158577281449,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -3.558871736321582,
+          "toe_heel_gap_mm": 11.173337326421803,
+          "body_change_mm": 5.490245853973618,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -3.6812769451741505,
+          "toe_heel_gap_mm": 11.557117258663089,
+          "body_change_mm": 5.675391268879589,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -3.7944068466912957,
+          "toe_heel_gap_mm": 11.911769237143552,
+          "body_change_mm": 5.846281274859098,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -3.898676816604712,
+          "toe_heel_gap_mm": 12.238605039475141,
+          "body_change_mm": 6.003594985154861,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -3.9945022306460936,
+          "toe_heel_gap_mm": 12.538935537471383,
+          "body_change_mm": 6.148004723357518,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.082298464547136,
+          "toe_heel_gap_mm": 12.81407067348573,
+          "body_change_mm": 6.28017656016984,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.162480894039534,
+          "toe_heel_gap_mm": 13.065319459171725,
+          "body_change_mm": 6.400770834809369,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.235464894854982,
+          "toe_heel_gap_mm": 13.293989992717673,
+          "body_change_mm": 6.510442659093859,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.301665842725175,
+          "toe_heel_gap_mm": 13.501389490981236,
+          "body_change_mm": 6.609842402446706,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.3614991133818055,
+          "toe_heel_gap_mm": 13.68882433330257,
+          "body_change_mm": 6.6996161562401495,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.415380082556572,
+          "toe_heel_gap_mm": 13.857600114108545,
+          "body_change_mm": 6.780406176063773,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.463724125981165,
+          "toe_heel_gap_mm": 14.009021701734756,
+          "body_change_mm": 6.852851300663603,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.506946619387284,
+          "toe_heel_gap_mm": 14.14439330118719,
+          "body_change_mm": 6.917587346444461,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.545462938506619,
+          "toe_heel_gap_mm": 14.265018518840648,
+          "body_change_mm": 6.97524747656489,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.579688459070868,
+          "toe_heel_gap_mm": 14.372200427327364,
+          "body_change_mm": 7.02646254378001,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.610038556811725,
+          "toe_heel_gap_mm": 14.467241629105889,
+          "body_change_mm": 7.071861406303926,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.6369286074608835,
+          "toe_heel_gap_mm": 14.55144431741785,
+          "body_change_mm": 7.11207121606925,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.660773986750039,
+          "toe_heel_gap_mm": 14.626110333538373,
+          "body_change_mm": 7.14771767885772,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.681990070410886,
+          "toe_heel_gap_mm": 14.69254121940475,
+          "body_change_mm": 7.179425285862438,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.700992234175119,
+          "toe_heel_gap_mm": 14.75203826486777,
+          "body_change_mm": 7.207817516319373,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.718195853774433,
+          "toe_heel_gap_mm": 14.805902548950542,
+          "body_change_mm": 7.233517010913597,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.734016304940524,
+          "toe_heel_gap_mm": 14.855434974620813,
+          "body_change_mm": 7.2571457157236585,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.748868963405084,
+          "toe_heel_gap_mm": 14.901936296685038,
+          "body_change_mm": 7.2793249965169124,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.7631692048998096,
+          "toe_heel_gap_mm": 14.94670714249529,
+          "body_change_mm": 7.300675723248092,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.777332405156395,
+          "toe_heel_gap_mm": 14.991048025223797,
+          "body_change_mm": 7.3218183246440365,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.791773939906536,
+          "toe_heel_gap_mm": 15.036259349504755,
+          "body_change_mm": 7.343372812778903,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.806909184881923,
+          "toe_heel_gap_mm": 15.083641409268147,
+          "body_change_mm": 7.36595877755627,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.823153515814257,
+          "toe_heel_gap_mm": 15.134494377597086,
+          "body_change_mm": 7.390195351017841,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.840922308435228,
+          "toe_heel_gap_mm": 15.190118288426936,
+          "body_change_mm": 7.4167011413920685,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.860630938476533,
+          "toe_heel_gap_mm": 15.251813009872901,
+          "body_change_mm": 7.446094136781159,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.882694781669866,
+          "toe_heel_gap_mm": 15.320878208921487,
+          "body_change_mm": 7.478991578360528,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.907529213746921,
+          "toe_heel_gap_mm": 15.398613307151084,
+          "body_change_mm": 7.516009802931498,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.935549610439394,
+          "toe_heel_gap_mm": 15.486317427057728,
+          "body_change_mm": 7.557764054625654,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -4.96717134747898,
+          "toe_heel_gap_mm": 15.585289328453555,
+          "body_change_mm": 7.604868265508047,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.002809800597372,
+          "toe_heel_gap_mm": 15.696827334278106,
+          "body_change_mm": 7.657934804766057,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.042880345526265,
+          "toe_heel_gap_mm": 15.822229245016011,
+          "body_change_mm": 7.717574196101781,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.087798357997355,
+          "toe_heel_gap_mm": 15.962792240749055,
+          "body_change_mm": 7.784394802867699,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.1379792137423355,
+          "toe_heel_gap_mm": 16.11981276968602,
+          "body_change_mm": 7.859002480399145,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.193838288492901,
+          "toe_heel_gap_mm": 16.29458642181019,
+          "body_change_mm": 7.942000194901702,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.255790957980747,
+          "toe_heel_gap_mm": 16.48840778606193,
+          "body_change_mm": 8.033987608148562,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.324252597937569,
+          "toe_heel_gap_mm": 16.70257028923243,
+          "body_change_mm": 8.13556062713101,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.39963858409506,
+          "toe_heel_gap_mm": 16.938366014484764,
+          "body_change_mm": 8.24731091768582,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.482364292184916,
+          "toe_heel_gap_mm": 17.19708549713956,
+          "body_change_mm": 8.369825380996058,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.572845097938831,
+          "toe_heel_gap_mm": 17.480017495065383,
+          "body_change_mm": 8.5036855917271,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.671496377088498,
+          "toe_heel_gap_mm": 17.788448730698182,
+          "body_change_mm": 8.649467196418176,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.778733505365616,
+          "toe_heel_gap_mm": 18.12366360138043,
+          "body_change_mm": 8.807739270601123,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -5.894971858501876,
+          "toe_heel_gap_mm": 18.486943854358135,
+          "body_change_mm": 8.979063632963793,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -6.020626812228974,
+          "toe_heel_gap_mm": 18.879568222404842,
+          "body_change_mm": 9.163994114715024,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -6.156113742278604,
+          "toe_heel_gap_mm": 19.302812015653736,
+          "body_change_mm": 9.36307578214287,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -6.301848024382461,
+          "toe_heel_gap_mm": 19.757946664814963,
+          "body_change_mm": 9.576844110187615,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -6.458245034272243,
+          "toe_heel_gap_mm": 20.246239210533933,
+          "body_change_mm": 9.805824104677619,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -6.6257201476796395,
+          "toe_heel_gap_mm": 20.7689517332086,
+          "body_change_mm": 10.050529370698804,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -6.804688740336347,
+          "toe_heel_gap_mm": 21.32734071713082,
+          "body_change_mm": 10.311461124390178,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -6.9955661879740605,
+          "toe_heel_gap_mm": 21.922656342348045,
+          "body_change_mm": 10.589107145276982,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -7.198767866324475,
+          "toe_heel_gap_mm": 22.55614169715915,
+          "body_change_mm": 10.883940666073244,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -7.414709151119285,
+          "toe_heel_gap_mm": 23.22903190366177,
+          "body_change_mm": 11.196419196705989,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -7.643805418090186,
+          "toe_heel_gap_mm": 23.942553148259996,
+          "body_change_mm": 11.526983279136429,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -7.886472042968873,
+          "toe_heel_gap_mm": 24.69792160852103,
+          "body_change_mm": 11.87605516938043,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -8.143124401487038,
+          "toe_heel_gap_mm": 25.496342267239797,
+          "body_change_mm": 12.244037442962616,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -8.414177869376376,
+          "toe_heel_gap_mm": 26.33900760403208,
+          "body_change_mm": 12.631311519877807,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -8.700047822368585,
+          "toe_heel_gap_mm": 27.227096154231738,
+          "body_change_mm": 13.03823610498175,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -9.001149636195354,
+          "toe_heel_gap_mm": 28.16177092431844,
+          "body_change_mm": 13.465145539592202,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -9.31789868658839,
+          "toe_heel_gap_mm": 29.144177652550475,
+          "body_change_mm": 13.912348059954272,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -9.65071034927937,
+          "toe_heel_gap_mm": 30.17544290292587,
+          "body_change_mm": 14.38012395811186,
+          "held_at_reference": false
+        },
+        {
+          "pitch_deg": -10.0,
+          "toe_heel_gap_mm": 31.25667198004746,
+          "body_change_mm": 14.868723640634132,
+          "held_at_reference": false
+        }
+      ]
+    }
+  }
+}

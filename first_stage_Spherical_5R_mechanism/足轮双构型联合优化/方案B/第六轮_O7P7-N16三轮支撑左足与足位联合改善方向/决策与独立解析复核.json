@@ -1,0 +1,34 @@
+{
+  "row": 6,
+  "s": 0.0166015625,
+  "anchor": "B3_释放后探针4",
+  "reference": "固定原 C1 s=17/1024",
+  "start_gap_left_mm": 11.485242171064266,
+  "start_d_mm": 37.33146438905871,
+  "shape_analytic": {
+    "g_mm_per_lambda": -7.74918681321499,
+    "delta_height_mm_per_lambda": -49.93222830397624,
+    "delta_fold_mm_per_lambda": 25.6460757884965,
+    "delta_sum_mm_per_lambda": -24.28615251547974,
+    "max_matrix_residual": 1.1597715648031917e-16
+  },
+  "body_dot_world_mm_per_lambda": [
+    210.29702090390919,
+    0.0,
+    -100.0
+  ],
+  "two_leg_torque_difference_Nm": 0.0,
+  "original_anchor_matrix_differences": [
+    3.6390190860657867e-10,
+    3.097052059253258e-10
+  ],
+  "first_linear_bound": [
+    0.04389929230945146,
+    "body_world_X"
+  ],
+  "candidate_count": 1,
+  "authorized_finite_steps": 0,
+  "followup_validity": "仅建议另审原窗内有限步，未取得首足共触、载荷交接或整机切换",
+  "task_SHA256": "E756BB1E33EF6424F0B8D773FC8DB4B919303E4AAB05B159082FE89FCB1E5D53",
+  "ledger": 12365
+}

@@ -1,0 +1,72 @@
+{
+  "gate1_B": [
+    "B04",
+    "B05",
+    "B09"
+  ],
+  "B_full": [
+    "B05",
+    "B04"
+  ],
+  "stop": "完成指定复核；等待三方决定",
+  "counts": {
+    "root": {
+      "1": 6,
+      "2": 0,
+      "3": 12
+    },
+    "interval": {
+      "1": 0,
+      "2": 2,
+      "3": 0
+    },
+    "explicit_A": {
+      "1": 6,
+      "2": 456,
+      "3": 22
+    },
+    "explicit_B": {
+      "1": 24,
+      "2": 1080,
+      "3": 36
+    }
+  },
+  "caps": {
+    "root": {
+      "1": 6,
+      "2": 24,
+      "3": 12
+    },
+    "interval": {
+      "1": 0,
+      "2": 48,
+      "3": 16
+    },
+    "explicit_A": {
+      "1": 12,
+      "2": 456,
+      "3": 24
+    },
+    "explicit_B": {
+      "1": 28,
+      "2": 1144,
+      "3": 96
+    }
+  },
+  "global_before": 11961,
+  "global_after": 11979,
+  "ceiling": 24000,
+  "prior_certificates": 1,
+  "full_robot_promotions": 0,
+  "input_pins_match": true,
+  "check_total": 35,
+  "check_pass": 35,
+  "interval_evaluations": 2,
+  "new_robot_poses": 0,
+  "new_contact_solve": 0,
+  "new_CAD": 0,
+  "new_mass_backsub": 0,
+  "measured": 0,
+  "procurement": 0,
+  "new_support_geometry": "18个既有姿态的C包驱动轴占位截面；此前4个未保存调用和1个失败调用均已记账"
+}

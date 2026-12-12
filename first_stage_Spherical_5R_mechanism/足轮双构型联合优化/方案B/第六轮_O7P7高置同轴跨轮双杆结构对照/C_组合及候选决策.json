@@ -1,0 +1,763 @@
+{
+  "decision": "保留G08 A；B05为有条件的结构挑战者，不推荐晋级工装验证",
+  "prioritized_B_next_evidence": "在同一374～376 mm长杆和输出布置下证明两端销轴可达、真实EI及完整驱动/两站/装拆包络",
+  "summaries": {
+    "G08": {
+      "rod_radius_low": {
+        "seed": "G08",
+        "side": "L",
+        "frame": "L/9x9/8/0",
+        "direction": "",
+        "node": "",
+        "version": "足式复合角域，无同版外载",
+        "source_call": "B-explicit-647",
+        "local_eval": "G2-explicit_A-0263",
+        "threeD_wheel_lower_mm": 16.50357598011665,
+        "wheel_axial_split_mm": "16.85253294437072",
+        "nominal_same_rod_radius_mm": 8.845385156825028,
+        "global_limit": "杆2/I研究盒1",
+        "nominal_diameter_for_allowance_1mm_with_zero_crank_radius_mm": 15.690770313650056
+      },
+      "maximum_misalignment": {
+        "seed": "G08",
+        "side": "L",
+        "frame": "L/9x9/8/8",
+        "direction": "",
+        "node": "",
+        "version": "足式复合角域，无同版外载",
+        "source_call": "B-explicit-648",
+        "local_eval": "G2-explicit_A-0264",
+        "host": "sole",
+        "rod": 2,
+        "tilt_deg": -7.790323513842761
+      },
+      "max_speed": {
+        "seed": "G08",
+        "direction": "R",
+        "side": "L",
+        "from_frame": "C-L-balanced-2/L/063/strict_reflect",
+        "to_frame": "C-L-balanced-2/L/064/strict_reflect",
+        "source_from": "G2-explicit_A-0259",
+        "source_to": "G2-explicit_A-0003",
+        "ds": 0.015625,
+        "unwrapped_theta_start_rad": [
+          -0.27126484532905737,
+          0.27751085759609495
+        ],
+        "unwrapped_theta_end_rad": [
+          -0.2747919594635553,
+          0.2832253659553494
+        ],
+        "crank_rad_per_path_s": [
+          -0.22573530460786628,
+          0.36572853499228586
+        ],
+        "torque_start_Nm": [
+          0.032688682059606296,
+          0.0158839572042279
+        ],
+        "torque_end_Nm": [
+          -0.028692482359635767,
+          -0.025670470629920027
+        ],
+        "scope": "实际转速再乘ds/dt"
+      },
+      "min_axis_proxy_at_20mm": {
+        "seed": "G08",
+        "side": "L",
+        "frame": "C-L-balanced-2/L/064",
+        "direction": "L",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "source_call": "B-explicit-385",
+        "local_eval": "G2-explicit_A-0001",
+        "eval_new": "G3-explicit_A-0017",
+        "channel": 2,
+        "end": "外侧",
+        "axial_test_mm": 20,
+        "checked_limit_mm": 60.0,
+        "conservative_clearance_radius_mm": 15.947596714309377,
+        "conditional_cylinder_diameter_mm": 31.895193428618754,
+        "limiting_pair": "主轮轮毂",
+        "scope": "以轴线圆柱为代理，档位从数学曲柄轴原点起，未计接头、壳体连接、同轴对置壳、运行件扫掠及工具"
+      }
+    },
+    "B04": {
+      "rod_radius_low": {
+        "seed": "B04",
+        "side": "R",
+        "frame": "R/450mm内部直线/16",
+        "direction": "",
+        "node": "",
+        "version": "450mm踝内部几何直线，无整机同帧",
+        "source_call": "B-explicit-840",
+        "local_eval": "G2-explicit_B-1080",
+        "threeD_wheel_lower_mm": 18.77420421476559,
+        "wheel_axial_split_mm": "19.52955945477015",
+        "nominal_same_rod_radius_mm": 8.081271363857951,
+        "global_limit": "杆1/CPE_other.1",
+        "nominal_diameter_for_allowance_1mm_with_zero_crank_radius_mm": 14.162542727715902
+      },
+      "maximum_misalignment": {
+        "seed": "B04",
+        "side": "R",
+        "frame": "R/9x9/8/8",
+        "direction": "",
+        "node": "",
+        "version": "足式复合角域，无同版外载",
+        "source_call": "B-explicit-746",
+        "local_eval": "G2-explicit_B-0969",
+        "host": "sole",
+        "rod": 2,
+        "tilt_deg": 11.046409414237605
+      },
+      "max_speed": {
+        "seed": "B04",
+        "direction": "L",
+        "side": "R",
+        "from_frame": "C-L-balanced-2/L/063",
+        "to_frame": "C-L-balanced-2/L/064",
+        "source_from": "G2-explicit_B-0058",
+        "source_to": "G2-explicit_B-0050",
+        "ds": 0.015625,
+        "unwrapped_theta_start_rad": [
+          -0.2916210133860204,
+          0.30684716617324703
+        ],
+        "unwrapped_theta_end_rad": [
+          -0.2952927649195436,
+          0.3135812118798267
+        ],
+        "crank_rad_per_path_s": [
+          -0.23499209814548294,
+          0.4309789252210976
+        ],
+        "torque_start_Nm": [
+          0.02811824242273794,
+          0.01170000392260307
+        ],
+        "torque_end_Nm": [
+          -0.02353572007194108,
+          -0.01956808351466503
+        ],
+        "scope": "实际转速再乘ds/dt"
+      },
+      "min_axis_proxy_at_20mm": {
+        "seed": "B04",
+        "side": "R",
+        "frame": "C-L-balanced-2/L/064",
+        "direction": "L",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "source_call": "B-explicit-386",
+        "local_eval": "G2-explicit_B-0050",
+        "eval_new": "G3-explicit_B-0026",
+        "channel": 1,
+        "end": "外侧",
+        "axial_test_mm": 20,
+        "checked_limit_mm": 60.0,
+        "conservative_clearance_radius_mm": 17.073807579381157,
+        "conditional_cylinder_diameter_mm": 34.147615158762314,
+        "limiting_pair": "CPE_other.1",
+        "scope": "以轴线圆柱为代理，档位从数学曲柄轴原点起，未计接头、壳体连接、同轴对置壳、运行件扫掠及工具"
+      }
+    },
+    "B05": {
+      "rod_radius_low": {
+        "seed": "B05",
+        "side": "L",
+        "frame": "L/9x9/8/0",
+        "direction": "",
+        "node": "",
+        "version": "足式复合角域，无同版外载",
+        "source_call": "B-explicit-647",
+        "local_eval": "G2-explicit_B-0443",
+        "threeD_wheel_lower_mm": 21.36378464568702,
+        "wheel_axial_split_mm": "22.21121024157404",
+        "nominal_same_rod_radius_mm": 10.032221727410775,
+        "global_limit": "杆2/I研究盒1",
+        "nominal_diameter_for_allowance_1mm_with_zero_crank_radius_mm": 18.06444345482155
+      },
+      "maximum_misalignment": {
+        "seed": "B05",
+        "side": "R",
+        "frame": "R/9x9/8/8",
+        "direction": "",
+        "node": "",
+        "version": "足式复合角域，无同版外载",
+        "source_call": "B-explicit-746",
+        "local_eval": "G2-explicit_B-0525",
+        "host": "sole",
+        "rod": 2,
+        "tilt_deg": 12.871665056197536
+      },
+      "max_speed": {
+        "seed": "B05",
+        "direction": "L",
+        "side": "R",
+        "from_frame": "C-L-balanced-2/L/063",
+        "to_frame": "C-L-balanced-2/L/064",
+        "source_from": "G2-explicit_B-0074",
+        "source_to": "G2-explicit_B-0066",
+        "ds": 0.015625,
+        "unwrapped_theta_start_rad": [
+          -0.30248408752082057,
+          0.32980428198682077
+        ],
+        "unwrapped_theta_end_rad": [
+          -0.30628578550753893,
+          0.3372143906611855
+        ],
+        "crank_rad_per_path_s": [
+          -0.24330867114997545,
+          0.47424695515934445
+        ],
+        "torque_start_Nm": [
+          0.02822025758131315,
+          0.011194761755073878
+        ],
+        "torque_end_Nm": [
+          -0.024147776608400753,
+          -0.018483724851083155
+        ],
+        "scope": "实际转速再乘ds/dt"
+      },
+      "min_axis_proxy_at_20mm": {
+        "seed": "B05",
+        "side": "R",
+        "frame": "C-L-balanced-2/L/064",
+        "direction": "L",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "source_call": "B-explicit-386",
+        "local_eval": "G2-explicit_B-0066",
+        "eval_new": "G3-explicit_B-0032",
+        "channel": 1,
+        "end": "外侧",
+        "axial_test_mm": 20,
+        "checked_limit_mm": 60.0,
+        "conservative_clearance_radius_mm": 27.92601498127007,
+        "conditional_cylinder_diameter_mm": 55.85202996254014,
+        "limiting_pair": "CPE_other.1",
+        "scope": "以轴线圆柱为代理，档位从数学曲柄轴原点起，未计接头、壳体连接、同轴对置壳、运行件扫掠及工具"
+      }
+    }
+  },
+  "compare_indices": [
+    {
+      "seed": "B01",
+      "reference": "G08",
+      "node": 0,
+      "f_call": "G2-explicit_B-0005",
+      "ref_call": "G1-explicit_A-0003",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -4.957832861903125,
+      "side_B_minus_ref_mm": -4.711262008315824,
+      "crank_demand_delta_Nm": [
+        -0.2915508100202393,
+        -0.2782005803216634
+      ],
+      "rod_demand_delta_N": [
+        -10.48283196002744,
+        -12.239090202614648
+      ],
+      "EI_delta_Nm2": [
+        0.6383769528325764,
+        0.30234146535839346
+      ]
+    },
+    {
+      "seed": "B01",
+      "reference": "G08",
+      "node": 64,
+      "f_call": "G2-explicit_B-0001",
+      "ref_call": "G1-explicit_A-0001",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -6.997342774856255,
+      "side_B_minus_ref_mm": -6.774946224784982,
+      "crank_demand_delta_Nm": [
+        -1.5944662957985436,
+        -2.05840895561791
+      ],
+      "rod_demand_delta_N": [
+        -65.89147446210757,
+        -83.66154942555306
+      ],
+      "EI_delta_Nm2": [
+        4.37253570595529,
+        2.115238176879487
+      ]
+    },
+    {
+      "seed": "B02",
+      "reference": "G08",
+      "node": 0,
+      "f_call": "G2-explicit_B-0021",
+      "ref_call": "G1-explicit_A-0003",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -5.411665430107689,
+      "side_B_minus_ref_mm": -4.9974566175706965,
+      "crank_demand_delta_Nm": [
+        -0.3616593073269563,
+        -0.34441159216845785
+      ],
+      "rod_demand_delta_N": [
+        -12.886008479811153,
+        -15.185139689046864
+      ],
+      "EI_delta_Nm2": [
+        1.2470677694853185,
+        0.5833002391606041
+      ]
+    },
+    {
+      "seed": "B02",
+      "reference": "G08",
+      "node": 64,
+      "f_call": "G2-explicit_B-0017",
+      "ref_call": "G1-explicit_A-0001",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -8.685628215411487,
+      "side_B_minus_ref_mm": -8.308420774543276,
+      "crank_demand_delta_Nm": [
+        -1.985106518630623,
+        -2.560180420262933
+      ],
+      "rod_demand_delta_N": [
+        -81.19778605737224,
+        -104.1140726939999
+      ],
+      "EI_delta_Nm2": [
+        8.54322075247308,
+        4.0781760293907405
+      ]
+    },
+    {
+      "seed": "B03",
+      "reference": "G08",
+      "node": 0,
+      "f_call": "G2-explicit_B-0037",
+      "ref_call": "G1-explicit_A-0003",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -5.756638619533662,
+      "side_B_minus_ref_mm": -5.177831091149233,
+      "crank_demand_delta_Nm": [
+        -0.4037730332882823,
+        -0.38402561920336764
+      ],
+      "rod_demand_delta_N": [
+        -14.302381037640714,
+        -16.956522913191
+      ],
+      "EI_delta_Nm2": [
+        2.0068087392677323,
+        0.9297458833845994
+      ]
+    },
+    {
+      "seed": "B03",
+      "reference": "G08",
+      "node": 64,
+      "f_call": "G2-explicit_B-0033",
+      "ref_call": "G1-explicit_A-0001",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -9.817486399054314,
+      "side_B_minus_ref_mm": -9.277159873122056,
+      "crank_demand_delta_Nm": [
+        -2.2211945114322003,
+        -2.8628973870997223
+      ],
+      "rod_demand_delta_N": [
+        -90.2560014368105,
+        -116.47458484615407
+      ],
+      "EI_delta_Nm2": [
+        13.750296860964728,
+        6.497579877844392
+      ]
+    },
+    {
+      "seed": "B04",
+      "reference": "B02",
+      "node": 0,
+      "f_call": "G2-explicit_B-0053",
+      "ref_call": "G2-explicit_B-0021",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 7.833328189311725,
+      "side_B_minus_ref_mm": 7.859696416712913,
+      "crank_demand_delta_Nm": [
+        -0.032687838754217324,
+        0.0326878387542231
+      ],
+      "rod_demand_delta_N": [
+        -1.7094581654599068,
+        1.897106362377663
+      ],
+      "EI_delta_Nm2": [
+        -0.020730767110759496,
+        0.02872921707269438
+      ]
+    },
+    {
+      "seed": "B04",
+      "reference": "B02",
+      "node": 64,
+      "f_call": "G2-explicit_B-0049",
+      "ref_call": "G2-explicit_B-0017",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 8.029296548249867,
+      "side_B_minus_ref_mm": 8.073645515886824,
+      "crank_demand_delta_Nm": [
+        -0.6546413381508618,
+        0.45505472670657277
+      ],
+      "rod_demand_delta_N": [
+        -12.801133625629063,
+        18.318215151734194
+      ],
+      "EI_delta_Nm2": [
+        -0.15757895952764933,
+        0.27274426412768005
+      ]
+    },
+    {
+      "seed": "B05",
+      "reference": "B02",
+      "node": 0,
+      "f_call": "G2-explicit_B-0069",
+      "ref_call": "G2-explicit_B-0021",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 13.668801928429513,
+      "side_B_minus_ref_mm": 13.7544687292476,
+      "crank_demand_delta_Nm": [
+        -0.05456142107863249,
+        0.05456142107863293
+      ],
+      "rod_demand_delta_N": [
+        -2.717250372975485,
+        3.2421271939336904
+      ],
+      "EI_delta_Nm2": [
+        -0.02877103296093675,
+        0.05118967058170332
+      ]
+    },
+    {
+      "seed": "B05",
+      "reference": "B02",
+      "node": 64,
+      "f_call": "G2-explicit_B-0065",
+      "ref_call": "G2-explicit_B-0017",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 13.53464486923436,
+      "side_B_minus_ref_mm": 13.657718968679585,
+      "crank_demand_delta_Nm": [
+        -1.1463484975308162,
+        0.7659258565864917
+      ],
+      "rod_demand_delta_N": [
+        -20.623257752490076,
+        31.069956706622918
+      ],
+      "EI_delta_Nm2": [
+        -0.22592972387115395,
+        0.477863937052474
+      ]
+    },
+    {
+      "seed": "B06",
+      "reference": "B02",
+      "node": 0,
+      "f_call": "G2-explicit_B-0085",
+      "ref_call": "G2-explicit_B-0021",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -0.015709464749470214,
+      "side_B_minus_ref_mm": -0.009211968838787499,
+      "crank_demand_delta_Nm": [
+        -0.5322658542805285,
+        -0.27541535344425483
+      ],
+      "rod_demand_delta_N": [
+        -1.7865342435948008,
+        -2.117853832303865
+      ],
+      "EI_delta_Nm2": [
+        0.00818662080287269,
+        -0.014127129949232264
+      ]
+    },
+    {
+      "seed": "B06",
+      "reference": "B02",
+      "node": 64,
+      "f_call": "G2-explicit_B-0081",
+      "ref_call": "G2-explicit_B-0017",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -0.048943498416895714,
+      "side_B_minus_ref_mm": -0.040171195703386786,
+      "crank_demand_delta_Nm": [
+        -4.21362604751529,
+        -2.0413330408198593
+      ],
+      "rod_demand_delta_N": [
+        -17.92402316184723,
+        -12.176084965376617
+      ],
+      "EI_delta_Nm2": [
+        -0.02684423726955032,
+        -0.06076284595657633
+      ]
+    },
+    {
+      "seed": "B07",
+      "reference": "B02",
+      "node": 0,
+      "f_call": "G2-explicit_B-0101",
+      "ref_call": "G2-explicit_B-0021",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 0.025992438724520284,
+      "side_B_minus_ref_mm": 0.01364765513648969,
+      "crank_demand_delta_Nm": [
+        0.758352032964579,
+        0.411910369845947
+      ],
+      "rod_demand_delta_N": [
+        2.6305497343154514,
+        3.0647774671704724
+      ],
+      "EI_delta_Nm2": [
+        -0.007919708274345849,
+        0.020770810843429466
+      ]
+    },
+    {
+      "seed": "B07",
+      "reference": "B02",
+      "node": 64,
+      "f_call": "G2-explicit_B-0097",
+      "ref_call": "G2-explicit_B-0017",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 0.07724071481265948,
+      "side_B_minus_ref_mm": 0.0640010893915548,
+      "crank_demand_delta_Nm": [
+        5.587855517167599,
+        2.8976754294119047
+      ],
+      "rod_demand_delta_N": [
+        24.515680770490235,
+        16.37614038407986
+      ],
+      "EI_delta_Nm2": [
+        0.035959820750656846,
+        0.07573452288414373
+      ]
+    },
+    {
+      "seed": "B08",
+      "reference": "B02",
+      "node": 0,
+      "f_call": "G2-explicit_B-0117",
+      "ref_call": "G2-explicit_B-0021",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -0.07943493512664901,
+      "side_B_minus_ref_mm": -0.04401799322274336,
+      "crank_demand_delta_Nm": [
+        0.7381060030068203,
+        0.40010137336023854
+      ],
+      "rod_demand_delta_N": [
+        2.5717839581257493,
+        2.966693416053495
+      ],
+      "EI_delta_Nm2": [
+        0.1889299288137254,
+        0.11855777359271003
+      ]
+    },
+    {
+      "seed": "B08",
+      "reference": "B02",
+      "node": 64,
+      "f_call": "G2-explicit_B-0113",
+      "ref_call": "G2-explicit_B-0017",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -0.2801854254810001,
+      "side_B_minus_ref_mm": -0.24885146445949324,
+      "crank_demand_delta_Nm": [
+        9.161724472330306,
+        0.9927631055490913
+      ],
+      "rod_demand_delta_N": [
+        30.49473195639291,
+        22.92362361185093
+      ],
+      "EI_delta_Nm2": [
+        1.4922301800054338,
+        0.8621833710705031
+      ]
+    },
+    {
+      "seed": "B09",
+      "reference": "B02",
+      "node": 0,
+      "f_call": "G2-explicit_B-0133",
+      "ref_call": "G2-explicit_B-0021",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 0.0363536405182554,
+      "side_B_minus_ref_mm": 0.02229730122542506,
+      "crank_demand_delta_Nm": [
+        -1.2523096462814112,
+        -0.6288308448048444
+      ],
+      "rod_demand_delta_N": [
+        -4.13068801027039,
+        -4.9261970165477535
+      ],
+      "EI_delta_Nm2": [
+        -0.11154008757486844,
+        -0.0942017868176166
+      ]
+    },
+    {
+      "seed": "B09",
+      "reference": "B02",
+      "node": 64,
+      "f_call": "G2-explicit_B-0129",
+      "ref_call": "G2-explicit_B-0017",
+      "f_stop": "曲柄圆与杆球面无实交或分支退化"
+    },
+    {
+      "seed": "B10",
+      "reference": "B02",
+      "node": 0,
+      "f_call": "G2-explicit_B-0149",
+      "ref_call": "G2-explicit_B-0021",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 0.005626882212999007,
+      "side_B_minus_ref_mm": 0.025000867167527474,
+      "crank_demand_delta_Nm": [
+        -7.042379066514693,
+        -7.021987769703147
+      ],
+      "rod_demand_delta_N": [
+        -407.9589630018331,
+        -409.34278001720844
+      ],
+      "EI_delta_Nm2": [
+        -1.5693659266721351,
+        -0.7633450350354997
+      ]
+    },
+    {
+      "seed": "B10",
+      "reference": "B02",
+      "node": 64,
+      "f_call": "G2-explicit_B-0145",
+      "ref_call": "G2-explicit_B-0017",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 0.1053289832152764,
+      "side_B_minus_ref_mm": 0.111853480218155,
+      "crank_demand_delta_Nm": [
+        -53.26830110842819,
+        -61.691592179395144
+      ],
+      "rod_demand_delta_N": [
+        -4698.896322416922,
+        -2916.7886669843833
+      ],
+      "EI_delta_Nm2": [
+        -10.72852524659938,
+        -5.330399995579204
+      ]
+    },
+    {
+      "seed": "B11",
+      "reference": "B02",
+      "node": 0,
+      "f_call": "G2-explicit_B-0165",
+      "ref_call": "G2-explicit_B-0021",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 3.464232377051884,
+      "side_B_minus_ref_mm": 3.4679867962846966,
+      "crank_demand_delta_Nm": [
+        -0.11298605376989967,
+        0.11298605376989923
+      ],
+      "rod_demand_delta_N": [
+        -6.315571899827816,
+        6.35077225125864
+      ],
+      "EI_delta_Nm2": [
+        -0.08899691874533455,
+        0.09049593287739888
+      ]
+    },
+    {
+      "seed": "B11",
+      "reference": "B02",
+      "node": 64,
+      "f_call": "G2-explicit_B-0161",
+      "ref_call": "G2-explicit_B-0017",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": 4.883115505077921,
+      "side_B_minus_ref_mm": 4.885137064550369,
+      "crank_demand_delta_Nm": [
+        -2.4864608245497335,
+        0.9790124342718904
+      ],
+      "rod_demand_delta_N": [
+        -46.091683777823846,
+        33.72477795169635
+      ],
+      "EI_delta_Nm2": [
+        -0.6498190348163639,
+        0.48111134665979094
+      ]
+    },
+    {
+      "seed": "B12",
+      "reference": "B02",
+      "node": 0,
+      "f_call": "G2-explicit_B-0181",
+      "ref_call": "G2-explicit_B-0021",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -0.0015887309777706804,
+      "side_B_minus_ref_mm": -0.0016298540549222196,
+      "crank_demand_delta_Nm": [
+        0.1558341311491871,
+        0.14234557784171975
+      ],
+      "rod_demand_delta_N": [
+        5.458910135079151,
+        6.28547893111039
+      ],
+      "EI_delta_Nm2": [
+        0.08463940722819707,
+        0.09291365422599063
+      ]
+    },
+    {
+      "seed": "B12",
+      "reference": "B02",
+      "node": 64,
+      "f_call": "G2-explicit_B-0177",
+      "ref_call": "G2-explicit_B-0017",
+      "f_stop": "",
+      "wheel_B_minus_ref_mm": -0.033819718822110545,
+      "side_B_minus_ref_mm": -0.026281741737333775,
+      "crank_demand_delta_Nm": [
+        1.2353401183015755,
+        0.7950778001875722
+      ],
+      "rod_demand_delta_N": [
+        48.46910532857328,
+        31.092856173154246
+      ],
+      "EI_delta_Nm2": [
+        0.7375546313498553,
+        0.4663867527159393
+      ]
+    }
+  ],
+  "additional_script": "b851dfa496f31ccbb5fac799c5686e3322d58bfa4d132832702b09d15b8fabbd"
+}

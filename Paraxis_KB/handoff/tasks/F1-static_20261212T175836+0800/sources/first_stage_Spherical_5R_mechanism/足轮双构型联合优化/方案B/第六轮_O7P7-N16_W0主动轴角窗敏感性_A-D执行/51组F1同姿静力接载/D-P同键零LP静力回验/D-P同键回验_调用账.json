@@ -1,0 +1,21 @@
+{
+  "physical_key": "A/F1/+16mm/W0/51",
+  "original_call_id": "48a640dbe139411e92e36dcb949f1538",
+  "original_D_P_LP": 1,
+  "new_LP": 0,
+  "arithmetic_corrections": 1,
+  "static_review_count": 1,
+  "passed": true,
+  "right_accepted_lower_N": 0.9999999799954811,
+  "right_conservative_interval_N": [
+    0.9999999799954811,
+    0.9999999799954955
+  ],
+  "at_least_1_N": false,
+  "cumulative": 12530,
+  "remaining": 11470,
+  "original_evidence_intact": true,
+  "same_pose_convex_transfer_reviewed": false,
+  "independent_review_pending": true,
+  "complete_acceptance_sha256": "65B150A4E29B227927E9F909214C0AF4475BE0838A54B004595307E71A16D6B5"
+}

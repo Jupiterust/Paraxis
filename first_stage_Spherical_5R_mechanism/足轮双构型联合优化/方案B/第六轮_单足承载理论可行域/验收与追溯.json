@@ -1,0 +1,147 @@
+{
+  "start": "15 kg horizontal E0 verified",
+  "endpoints_15kg_pass": 0,
+  "path": "not launched at closed gate I",
+  "whole_robot_promotions": 0,
+  "C021_ground_peak_Nm": 12.160997454833948,
+  "C021_air_peak_Nm": 12.150563761643435,
+  "C021_left_remaining_N": 4.014317558568334,
+  "C022_ground_peak_Nm": 13.323561233594514,
+  "C022_left_remaining_N": 7.186970737658142,
+  "max_virtual_work_difference_Nm": 4.208027704066808e-08,
+  "model_input_fingerprints": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_单足承载理论可行域专项_正式任务书_v1.0_待三方审核.md": "43f6ded718eb1b76ffa8dfb5bf972f01114c8b2c48f451e89987c12850f79180",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_单足承载理论可行域专项_v1.0_签批记录.md": "3f6599af6d2357cad05005744ecc6d7a53affb9e21cc8baa6ab5ea6610db45bc",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/验收结论与追溯.json": "625c65232e18537e9cf3aa4d87d7915e0e045d88aaeaad73fa1493c569f967c1",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/合并调用账.jsonl": "aab26898d1b91a87ca06b75631fcf1d25139ff5ce071db262e71d17c07a45c8d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/三十三节点连续配载复验.json": "51901e64f526abfb078252cbfe3f4d788ea8a28e244cca871b3a711b85a91853",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/卸载末帧同姿态约束归因.json": "6dad89f53a56385ff7af567fe6aea853bf1aabb9d8f85f1f9917f06feb948779",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/六概念固定筛选.json": "8b2518aace535e32d679e7e5954d2fc67a61e5d4a07e9d1db12dfc200e8d0608",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2A单足卸载/R62A_路径搜索实时摘要.jsonl": "bdcce5ef4d4a39b8086a12c477abc28e36a6893dcf2a81c86f19b6a31495a6f7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2A单足卸载/R62A_路径逐节点原始.jsonl": "97da8c4f92113199c3448d5644024f3971efa337d58bea3f70d19b2b28f5dbaf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/踝轴与坐标字典.json": "dad8c208b52c608f8c0618f7bc97ed288fc7b92a20fdb4b3ea454d9b18162584",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2A单足卸载/r62a_common.py": "f48ca0b43a6c6e5269b885e0a38a8cd7dc8294274ced047b1a5e6e54acf0aec2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_model.py": "62caafd99e79a91d8e459c78d3f193141620e03f4cf3f99bf28aed3870c21daa",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_detailed.py": "c797ce8f5ae32d8a57c3cda466731d630c30cf91f5a9ea72b66ce9b8b9a1304a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/top_model.py": "cd1b8f8b60d1dae581a6a7ad3d42c7af2efac19d97bb8301762bbb4827ad54a9"
+  },
+  "implementation_fingerprints": {
+    "single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "single_endpoint.py": "8a2ee662f460004c8580691620e27b3761ad48f4f7fc29ede350fe56fda2387b",
+    "single_pressure.py": "c5857be54168d197d3106c6627cf03d143ba949400300961fbc3e31ebbc77985",
+    "single_replay.py": "787e53761aa183b33c072c81471ea93b96e0bb6401ea0e548bb7db91db4f50ec",
+    "single_report.py": "61ab3b61e96de6cfce5e158022205d93f8c13ec7a58ecd5705a3c94381bff8aa",
+    "single_verify.py": "bd09c13bc991b530dbb2fcd09d33632b1ebd694dc58b9ebe2bc02b8bd9b85884",
+    "运行原始脚本版本/single_endpoint.py": "59a752600cfb3d11192516b915486a64795913addcfdd9c42ea3d201b49a5713",
+    "运行原始脚本版本/single_pressure.py": "c5857be54168d197d3106c6627cf03d143ba949400300961fbc3e31ebbc77985",
+    "运行原始脚本版本/single_verify.py": "a51490726ddd00847c2cc2fc3a5e9d64e2fb2eb7e5a47cdbe1c629bac93366d9"
+  },
+  "runtime": {
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7"
+  },
+  "calls": {
+    "used": 241,
+    "by_package": {
+      "replay": 6,
+      "endpoint": 79,
+      "path": 0,
+      "mass": 107,
+      "track": 33,
+      "verify": 16
+    },
+    "by_status": {
+      "0": 162,
+      "2": 63,
+      "8": 3,
+      "9": 13
+    },
+    "base": 7253,
+    "cumulative": 7494
+  },
+  "iteration_audit": {
+    "excluded": [
+      {
+        "case_id": "C021_250_250",
+        "stage": "C021端点逐案.jsonl",
+        "seed": "S6",
+        "source": "水平深蹲侧移",
+        "left_floor_mm": 0.0,
+        "outer_iterations_this_record": 160,
+        "cumulative_before": 38,
+        "cumulative_after": 198,
+        "iteration_limit_applied": 160,
+        "included_in_primary_conclusions": false,
+        "number_trials": 1,
+        "solver_status": 0,
+        "objective_samples": 2897,
+        "result_codes": [
+          2
+        ],
+        "best_zero_peak_Nm": null,
+        "critical_axis": null,
+        "min_left_N": null
+      },
+      {
+        "case_id": "C021_250_250",
+        "stage": "C021有限压力端点.jsonl",
+        "seed": "S6",
+        "source": "水平深蹲侧移",
+        "left_floor_mm": 0.0,
+        "outer_iterations_this_record": 79,
+        "cumulative_before": 198,
+        "cumulative_after": 277,
+        "iteration_limit_applied": 160,
+        "included_in_primary_conclusions": false,
+        "number_trials": 2,
+        "solver_status": 8,
+        "objective_samples": 793,
+        "result_codes": [
+          0,
+          0
+        ],
+        "best_zero_peak_Nm": 12.171184778148499,
+        "critical_axis": "R_M1",
+        "min_left_N": 4.028507461672979
+      },
+      {
+        "case_id": "C021_250_250",
+        "stage": "C021有限压力端点.jsonl",
+        "seed": "S6",
+        "source": "水平深蹲侧移",
+        "left_floor_mm": 0.0,
+        "outer_iterations_this_record": 23,
+        "cumulative_before": 277,
+        "cumulative_after": 300,
+        "iteration_limit_applied": 160,
+        "included_in_primary_conclusions": false,
+        "number_trials": 1,
+        "solver_status": 0,
+        "objective_samples": 359,
+        "result_codes": [
+          0
+        ],
+        "best_zero_peak_Nm": null,
+        "critical_axis": null,
+        "min_left_N": 3.8987880236686685
+      }
+    ],
+    "maximum_approved_per_initial_guess": 160,
+    "true_calls_retained": true,
+    "rule": "The rejected start keeps the first in-budget zero attempt and eligible fixed results. Trajectories from its over-budget sequence are excluded.",
+    "replay_and_mass_stale_flags": {
+      "关口I与独立复核.json": "before audit; includes excluded 3.899 N",
+      "质量与部件分账.json": "partial event before audit; only other events quoted",
+      "质量分账_审计后余载.json": "accepted representative pose"
+    }
+  },
+  "CAD_verified_here": false
+}

@@ -1,0 +1,1810 @@
+{
+  "rod_and_other_shapes": [
+    {
+      "rod": 1,
+      "s_eye_from_plate_mm": [
+        48,
+        327.45399894397144
+      ],
+      "piece": "均匀管",
+      "pair": "I研究盒1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 11.63746198415477,
+      "sampling_already_deducted_mm": 0.5458085916874443,
+      "center_lower_mm": 11.091653392467325,
+      "radius_mm": 9.0,
+      "after_outer_envelope_mm": 2.0916533924673253,
+      "after_run_only_mm": 1.0916533924673253,
+      "available_after_run_and_ref_assembly_mm": 0.8416533924673253
+    },
+    {
+      "rod": 1,
+      "s_eye_from_plate_mm": [
+        0,
+        0
+      ],
+      "piece": "足板端眼圈包围球",
+      "pair": "A板",
+      "sample_index": 0,
+      "signed_center_sample_mm": 12.000000000000004,
+      "sampling_already_deducted_mm": 0.0,
+      "center_lower_mm": 12.000000000000004,
+      "radius_mm": 11.884864324004713,
+      "after_outer_envelope_mm": 0.1151356759952904,
+      "after_run_only_mm": -0.8848643240047096,
+      "available_after_run_and_ref_assembly_mm": -1.1348643240047096
+    },
+    {
+      "rod": 1,
+      "s_eye_from_plate_mm": [
+        11,
+        36.5
+      ],
+      "piece": "足板端颈",
+      "pair": "I研究盒1",
+      "sample_index": 256,
+      "signed_center_sample_mm": 11.488229441695365,
+      "sampling_already_deducted_mm": 0.0498046875,
+      "center_lower_mm": 11.438424754195365,
+      "radius_mm": 6.25,
+      "after_outer_envelope_mm": 5.188424754195365,
+      "after_run_only_mm": 4.188424754195365,
+      "available_after_run_and_ref_assembly_mm": 3.938424754195365
+    },
+    {
+      "rod": 1,
+      "s_eye_from_plate_mm": [
+        36.5,
+        43
+      ],
+      "piece": "足板端原厂尾段",
+      "pair": "I研究盒1",
+      "sample_index": 176,
+      "signed_center_sample_mm": 10.765221281040972,
+      "sampling_already_deducted_mm": 0.012695312499999995,
+      "center_lower_mm": 10.752525968540972,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 2.752525968540972,
+      "after_run_only_mm": 1.7525259685409722,
+      "available_after_run_and_ref_assembly_mm": 1.5025259685409722
+    },
+    {
+      "rod": 1,
+      "s_eye_from_plate_mm": [
+        43,
+        48
+      ],
+      "piece": "足板端转接加粗段",
+      "pair": "I研究盒1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 10.902431633507225,
+      "sampling_already_deducted_mm": 0.009765625000000009,
+      "center_lower_mm": 10.892666008507225,
+      "radius_mm": 9,
+      "after_outer_envelope_mm": 1.8926660085072253,
+      "after_run_only_mm": 0.8926660085072253,
+      "available_after_run_and_ref_assembly_mm": 0.6426660085072253
+    },
+    {
+      "rod": 1,
+      "s_eye_from_plate_mm": [
+        375.45399894397144,
+        375.45399894397144
+      ],
+      "piece": "曲柄端眼圈包围球",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 26.046520805433687,
+      "sampling_already_deducted_mm": 0.0,
+      "center_lower_mm": 26.046520805433687,
+      "radius_mm": 11.884864324004713,
+      "after_outer_envelope_mm": 14.161656481428974,
+      "after_run_only_mm": 13.161656481428974,
+      "available_after_run_and_ref_assembly_mm": 12.911656481428974
+    },
+    {
+      "rod": 1,
+      "s_eye_from_plate_mm": [
+        338.95399894397144,
+        364.45399894397144
+      ],
+      "piece": "曲柄端颈",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 22.434991950507285,
+      "sampling_already_deducted_mm": 0.04980468749999986,
+      "center_lower_mm": 22.385187263007285,
+      "radius_mm": 6.25,
+      "after_outer_envelope_mm": 16.135187263007285,
+      "after_run_only_mm": 15.135187263007285,
+      "available_after_run_and_ref_assembly_mm": 14.885187263007285
+    },
+    {
+      "rod": 1,
+      "s_eye_from_plate_mm": [
+        332.45399894397144,
+        338.95399894397144
+      ],
+      "piece": "曲柄端原厂尾段",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 21.803502683065563,
+      "sampling_already_deducted_mm": 0.0126953125000001,
+      "center_lower_mm": 21.790807370565563,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 13.790807370565563,
+      "after_run_only_mm": 12.790807370565563,
+      "available_after_run_and_ref_assembly_mm": 12.540807370565563
+    },
+    {
+      "rod": 1,
+      "s_eye_from_plate_mm": [
+        327.45399894397144,
+        332.45399894397144
+      ],
+      "piece": "曲柄端转接加粗段",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 21.320552596044656,
+      "sampling_already_deducted_mm": 0.009765624999999894,
+      "center_lower_mm": 21.310786971044656,
+      "radius_mm": 9,
+      "after_outer_envelope_mm": 12.310786971044656,
+      "after_run_only_mm": 11.310786971044656,
+      "available_after_run_and_ref_assembly_mm": 11.060786971044656
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        -6,
+        -10
+      ],
+      "piece": "sole:-1:隔套",
+      "pair": "A板",
+      "sample_index": 20,
+      "signed_center_sample_mm": 11.99999999999999,
+      "sampling_already_deducted_mm": 0.007812500000000003,
+      "center_lower_mm": 11.99218749999999,
+      "radius_mm": 5,
+      "after_outer_envelope_mm": 6.992187499999989,
+      "after_run_only_mm": 5.992187499999989,
+      "available_after_run_and_ref_assembly_mm": 5.742187499999989
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        -10,
+        -14
+      ],
+      "piece": "sole:-1:耳环",
+      "pair": "A板",
+      "sample_index": 228,
+      "signed_center_sample_mm": 11.99999999999999,
+      "sampling_already_deducted_mm": 0.007812500000000005,
+      "center_lower_mm": 11.99218749999999,
+      "radius_mm": 7,
+      "after_outer_envelope_mm": 4.992187499999989,
+      "after_run_only_mm": 3.9921874999999893,
+      "available_after_run_and_ref_assembly_mm": 3.7421874999999893
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        -14,
+        -17
+      ],
+      "piece": "sole:-1:销头/尾端外廓",
+      "pair": "A板",
+      "sample_index": 2,
+      "signed_center_sample_mm": 11.99999999999999,
+      "sampling_already_deducted_mm": 0.005859375,
+      "center_lower_mm": 11.99414062499999,
+      "radius_mm": 6,
+      "after_outer_envelope_mm": 5.994140624999989,
+      "after_run_only_mm": 4.994140624999989,
+      "available_after_run_and_ref_assembly_mm": 4.744140624999989
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        -17,
+        -29
+      ],
+      "piece": "sole:-1:工具入口12mm",
+      "pair": "A板",
+      "sample_index": 3,
+      "signed_center_sample_mm": 11.99999999999999,
+      "sampling_already_deducted_mm": 0.023437499999999997,
+      "center_lower_mm": 11.97656249999999,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 3.9765624999999893,
+      "after_run_only_mm": 2.9765624999999893,
+      "available_after_run_and_ref_assembly_mm": 2.7265624999999893
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        6,
+        10
+      ],
+      "piece": "sole:1:隔套",
+      "pair": "A板",
+      "sample_index": 97,
+      "signed_center_sample_mm": 11.99999999999999,
+      "sampling_already_deducted_mm": 0.0078125,
+      "center_lower_mm": 11.99218749999999,
+      "radius_mm": 5,
+      "after_outer_envelope_mm": 6.992187499999989,
+      "after_run_only_mm": 5.992187499999989,
+      "available_after_run_and_ref_assembly_mm": 5.742187499999989
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        10,
+        14
+      ],
+      "piece": "sole:1:耳环",
+      "pair": "A板",
+      "sample_index": 2,
+      "signed_center_sample_mm": 11.99999999999999,
+      "sampling_already_deducted_mm": 0.007812500000000002,
+      "center_lower_mm": 11.99218749999999,
+      "radius_mm": 7,
+      "after_outer_envelope_mm": 4.992187499999989,
+      "after_run_only_mm": 3.9921874999999893,
+      "available_after_run_and_ref_assembly_mm": 3.7421874999999893
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        14,
+        17
+      ],
+      "piece": "sole:1:销头/尾端外廓",
+      "pair": "A板",
+      "sample_index": 79,
+      "signed_center_sample_mm": 11.99999999999999,
+      "sampling_already_deducted_mm": 0.005859375,
+      "center_lower_mm": 11.99414062499999,
+      "radius_mm": 6,
+      "after_outer_envelope_mm": 5.994140624999989,
+      "after_run_only_mm": 4.994140624999989,
+      "available_after_run_and_ref_assembly_mm": 4.744140624999989
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        17,
+        29
+      ],
+      "piece": "sole:1:工具入口12mm",
+      "pair": "A板",
+      "sample_index": 8,
+      "signed_center_sample_mm": 11.99999999999999,
+      "sampling_already_deducted_mm": 0.023437499999999997,
+      "center_lower_mm": 11.97656249999999,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 3.9765624999999893,
+      "after_run_only_mm": 2.9765624999999893,
+      "available_after_run_and_ref_assembly_mm": 2.7265624999999893
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        -6,
+        -10
+      ],
+      "piece": "crank:-1:隔套",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 32.039183689100035,
+      "sampling_already_deducted_mm": 0.007812500000000007,
+      "center_lower_mm": 32.031371189100035,
+      "radius_mm": 5,
+      "after_outer_envelope_mm": 27.031371189100035,
+      "after_run_only_mm": 26.031371189100035,
+      "available_after_run_and_ref_assembly_mm": 25.781371189100035
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        -10,
+        -14
+      ],
+      "piece": "crank:-1:耳环",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 36.035455222146624,
+      "sampling_already_deducted_mm": 0.007812500000000007,
+      "center_lower_mm": 36.027642722146624,
+      "radius_mm": 7,
+      "after_outer_envelope_mm": 29.027642722146624,
+      "after_run_only_mm": 28.027642722146624,
+      "available_after_run_and_ref_assembly_mm": 27.777642722146624
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        -14,
+        -17
+      ],
+      "piece": "crank:-1:销头/尾端外廓",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 40.03237443075356,
+      "sampling_already_deducted_mm": 0.005859375000000005,
+      "center_lower_mm": 40.02651505575356,
+      "radius_mm": 6,
+      "after_outer_envelope_mm": 34.02651505575356,
+      "after_run_only_mm": 33.02651505575356,
+      "available_after_run_and_ref_assembly_mm": 32.77651505575356
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        -17,
+        -29
+      ],
+      "piece": "crank:-1:工具入口12mm",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 43.03039359145605,
+      "sampling_already_deducted_mm": 0.023437499999999993,
+      "center_lower_mm": 43.00695609145605,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 35.00695609145605,
+      "after_run_only_mm": 34.00695609145605,
+      "available_after_run_and_ref_assembly_mm": 33.75695609145605
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        6,
+        10
+      ],
+      "piece": "crank:1:隔套",
+      "pair": "CPE_other.1",
+      "sample_index": 256,
+      "signed_center_sample_mm": 16.067611917312103,
+      "sampling_already_deducted_mm": 0.007812500000000007,
+      "center_lower_mm": 16.059799417312103,
+      "radius_mm": 5,
+      "after_outer_envelope_mm": 11.059799417312103,
+      "after_run_only_mm": 10.059799417312103,
+      "available_after_run_and_ref_assembly_mm": 9.809799417312103
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        10,
+        14
+      ],
+      "piece": "crank:1:耳环",
+      "pair": "CPE_other.1",
+      "sample_index": 256,
+      "signed_center_sample_mm": 12.082574366862032,
+      "sampling_already_deducted_mm": 0.007812499999999993,
+      "center_lower_mm": 12.074761866862032,
+      "radius_mm": 7,
+      "after_outer_envelope_mm": 5.074761866862032,
+      "after_run_only_mm": 4.074761866862032,
+      "available_after_run_and_ref_assembly_mm": 3.8247618668620316
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        14,
+        17
+      ],
+      "piece": "crank:1:销头/尾端外廓",
+      "pair": "CPE_other.1",
+      "sample_index": 256,
+      "signed_center_sample_mm": 9.098989891151524,
+      "sampling_already_deducted_mm": 0.005859375000000005,
+      "center_lower_mm": 9.093130516151524,
+      "radius_mm": 6,
+      "after_outer_envelope_mm": 3.0931305161515237,
+      "after_run_only_mm": 2.0931305161515237,
+      "available_after_run_and_ref_assembly_mm": 1.8431305161515237
+    },
+    {
+      "rod": 1,
+      "s_along_pin_mm": [
+        17,
+        29
+      ],
+      "piece": "crank:1:工具入口12mm",
+      "pair": "CPE_other.1",
+      "sample_index": 256,
+      "signed_center_sample_mm": -2.538859186179086,
+      "sampling_already_deducted_mm": 0.0234375,
+      "center_lower_mm": -2.562296686179086,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": -10.562296686179085,
+      "after_run_only_mm": -11.562296686179085,
+      "available_after_run_and_ref_assembly_mm": -11.812296686179085
+    },
+    {
+      "rod": 1,
+      "s_outward_from_shaft_mm": [
+        19,
+        25
+      ],
+      "piece": "定位站所在圆柱",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 46.39274758971889,
+      "sampling_already_deducted_mm": 0.01171875000000001,
+      "center_lower_mm": 46.38102883971889,
+      "radius_mm": 12,
+      "after_outer_envelope_mm": 34.38102883971889,
+      "after_run_only_mm": 33.38102883971889,
+      "available_after_run_and_ref_assembly_mm": 33.13102883971889
+    },
+    {
+      "rod": 1,
+      "s_outward_from_shaft_mm": [
+        39,
+        45
+      ],
+      "piece": "浮动站所在圆柱",
+      "pair": "CPE_other.1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 66.00694410957874,
+      "sampling_already_deducted_mm": 0.01171875000000001,
+      "center_lower_mm": 65.99522535957874,
+      "radius_mm": 12,
+      "after_outer_envelope_mm": 53.99522535957874,
+      "after_run_only_mm": 52.99522535957874,
+      "available_after_run_and_ref_assembly_mm": 52.74522535957874
+    },
+    {
+      "rod": 2,
+      "s_eye_from_plate_mm": [
+        48,
+        327.45399894397144
+      ],
+      "piece": "均匀管",
+      "pair": "CPE.2",
+      "sample_index": 216,
+      "signed_center_sample_mm": 20.862522815371257,
+      "sampling_already_deducted_mm": 0.5458085916874443,
+      "center_lower_mm": 20.316714223683814,
+      "radius_mm": 9.0,
+      "after_outer_envelope_mm": 11.316714223683814,
+      "after_run_only_mm": 10.316714223683814,
+      "available_after_run_and_ref_assembly_mm": 10.066714223683814
+    },
+    {
+      "rod": 2,
+      "s_eye_from_plate_mm": [
+        0,
+        0
+      ],
+      "piece": "足板端眼圈包围球",
+      "pair": "A板",
+      "sample_index": 0,
+      "signed_center_sample_mm": 11.999999999999996,
+      "sampling_already_deducted_mm": 0.0,
+      "center_lower_mm": 11.999999999999996,
+      "radius_mm": 11.884864324004713,
+      "after_outer_envelope_mm": 0.1151356759952833,
+      "after_run_only_mm": -0.8848643240047167,
+      "available_after_run_and_ref_assembly_mm": -1.1348643240047167
+    },
+    {
+      "rod": 2,
+      "s_eye_from_plate_mm": [
+        11,
+        36.5
+      ],
+      "piece": "足板端颈",
+      "pair": "A板",
+      "sample_index": 0,
+      "signed_center_sample_mm": 21.619386884888307,
+      "sampling_already_deducted_mm": 0.04980468749999999,
+      "center_lower_mm": 21.569582197388307,
+      "radius_mm": 6.25,
+      "after_outer_envelope_mm": 15.319582197388307,
+      "after_run_only_mm": 14.319582197388307,
+      "available_after_run_and_ref_assembly_mm": 14.069582197388307
+    },
+    {
+      "rod": 2,
+      "s_eye_from_plate_mm": [
+        36.5,
+        43
+      ],
+      "piece": "足板端原厂尾段",
+      "pair": "I研究盒1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 24.692838984332436,
+      "sampling_already_deducted_mm": 0.012695312500000003,
+      "center_lower_mm": 24.680143671832436,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 16.680143671832436,
+      "after_run_only_mm": 15.680143671832436,
+      "available_after_run_and_ref_assembly_mm": 15.430143671832436
+    },
+    {
+      "rod": 2,
+      "s_eye_from_plate_mm": [
+        43,
+        48
+      ],
+      "piece": "足板端转接加粗段",
+      "pair": "I研究盒1",
+      "sample_index": 0,
+      "signed_center_sample_mm": 25.082262171588177,
+      "sampling_already_deducted_mm": 0.009765624999999998,
+      "center_lower_mm": 25.072496546588177,
+      "radius_mm": 9,
+      "after_outer_envelope_mm": 16.072496546588177,
+      "after_run_only_mm": 15.072496546588177,
+      "available_after_run_and_ref_assembly_mm": 14.822496546588177
+    },
+    {
+      "rod": 2,
+      "s_eye_from_plate_mm": [
+        375.45399894397144,
+        375.45399894397144
+      ],
+      "piece": "曲柄端眼圈包围球",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 27.32033937482324,
+      "sampling_already_deducted_mm": 0.0,
+      "center_lower_mm": 27.32033937482324,
+      "radius_mm": 11.884864324004713,
+      "after_outer_envelope_mm": 15.435475050818528,
+      "after_run_only_mm": 14.435475050818528,
+      "available_after_run_and_ref_assembly_mm": 14.185475050818528
+    },
+    {
+      "rod": 2,
+      "s_eye_from_plate_mm": [
+        338.95399894397144,
+        364.45399894397144
+      ],
+      "piece": "曲柄端颈",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 24.687095920285334,
+      "sampling_already_deducted_mm": 0.04980468750000001,
+      "center_lower_mm": 24.637291232785334,
+      "radius_mm": 6.25,
+      "after_outer_envelope_mm": 18.387291232785334,
+      "after_run_only_mm": 17.387291232785334,
+      "available_after_run_and_ref_assembly_mm": 17.137291232785334
+    },
+    {
+      "rod": 2,
+      "s_eye_from_plate_mm": [
+        332.45399894397144,
+        338.95399894397144
+      ],
+      "piece": "曲柄端原厂尾段",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 24.224795690174155,
+      "sampling_already_deducted_mm": 0.012695312499999927,
+      "center_lower_mm": 24.212100377674155,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 16.212100377674155,
+      "after_run_only_mm": 15.212100377674155,
+      "available_after_run_and_ref_assembly_mm": 14.962100377674155
+    },
+    {
+      "rod": 2,
+      "s_eye_from_plate_mm": [
+        327.45399894397144,
+        332.45399894397144
+      ],
+      "piece": "曲柄端转接加粗段",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 23.870701598353236,
+      "sampling_already_deducted_mm": 0.009765625,
+      "center_lower_mm": 23.860935973353236,
+      "radius_mm": 9,
+      "after_outer_envelope_mm": 14.860935973353236,
+      "after_run_only_mm": 13.860935973353236,
+      "available_after_run_and_ref_assembly_mm": 13.610935973353236
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        -6,
+        -10
+      ],
+      "piece": "sole:-1:隔套",
+      "pair": "A板",
+      "sample_index": 0,
+      "signed_center_sample_mm": 11.999999999999996,
+      "sampling_already_deducted_mm": 0.007812500000000003,
+      "center_lower_mm": 11.992187499999996,
+      "radius_mm": 5,
+      "after_outer_envelope_mm": 6.9921874999999964,
+      "after_run_only_mm": 5.9921874999999964,
+      "available_after_run_and_ref_assembly_mm": 5.7421874999999964
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        -10,
+        -14
+      ],
+      "piece": "sole:-1:耳环",
+      "pair": "A板",
+      "sample_index": 10,
+      "signed_center_sample_mm": 11.999999999999996,
+      "sampling_already_deducted_mm": 0.0078124999999999965,
+      "center_lower_mm": 11.992187499999996,
+      "radius_mm": 7,
+      "after_outer_envelope_mm": 4.9921874999999964,
+      "after_run_only_mm": 3.9921874999999964,
+      "available_after_run_and_ref_assembly_mm": 3.7421874999999964
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        -14,
+        -17
+      ],
+      "piece": "sole:-1:销头/尾端外廓",
+      "pair": "A板",
+      "sample_index": 0,
+      "signed_center_sample_mm": 11.999999999999996,
+      "sampling_already_deducted_mm": 0.005859375,
+      "center_lower_mm": 11.994140624999996,
+      "radius_mm": 6,
+      "after_outer_envelope_mm": 5.9941406249999964,
+      "after_run_only_mm": 4.9941406249999964,
+      "available_after_run_and_ref_assembly_mm": 4.7441406249999964
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        -17,
+        -29
+      ],
+      "piece": "sole:-1:工具入口12mm",
+      "pair": "A板",
+      "sample_index": 4,
+      "signed_center_sample_mm": 11.999999999999996,
+      "sampling_already_deducted_mm": 0.023437499999999997,
+      "center_lower_mm": 11.976562499999996,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 3.9765624999999964,
+      "after_run_only_mm": 2.9765624999999964,
+      "available_after_run_and_ref_assembly_mm": 2.7265624999999964
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        6,
+        10
+      ],
+      "piece": "sole:1:隔套",
+      "pair": "A板",
+      "sample_index": 12,
+      "signed_center_sample_mm": 11.999999999999996,
+      "sampling_already_deducted_mm": 0.007812500000000003,
+      "center_lower_mm": 11.992187499999996,
+      "radius_mm": 5,
+      "after_outer_envelope_mm": 6.9921874999999964,
+      "after_run_only_mm": 5.9921874999999964,
+      "available_after_run_and_ref_assembly_mm": 5.7421874999999964
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        10,
+        14
+      ],
+      "piece": "sole:1:耳环",
+      "pair": "A板",
+      "sample_index": 0,
+      "signed_center_sample_mm": 11.999999999999996,
+      "sampling_already_deducted_mm": 0.007812500000000003,
+      "center_lower_mm": 11.992187499999996,
+      "radius_mm": 7,
+      "after_outer_envelope_mm": 4.9921874999999964,
+      "after_run_only_mm": 3.9921874999999964,
+      "available_after_run_and_ref_assembly_mm": 3.7421874999999964
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        14,
+        17
+      ],
+      "piece": "sole:1:销头/尾端外廓",
+      "pair": "A板",
+      "sample_index": 2,
+      "signed_center_sample_mm": 11.999999999999996,
+      "sampling_already_deducted_mm": 0.005859375,
+      "center_lower_mm": 11.994140624999996,
+      "radius_mm": 6,
+      "after_outer_envelope_mm": 5.9941406249999964,
+      "after_run_only_mm": 4.9941406249999964,
+      "available_after_run_and_ref_assembly_mm": 4.7441406249999964
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        17,
+        29
+      ],
+      "piece": "sole:1:工具入口12mm",
+      "pair": "A板",
+      "sample_index": 0,
+      "signed_center_sample_mm": 11.999999999999996,
+      "sampling_already_deducted_mm": 0.023437499999999997,
+      "center_lower_mm": 11.976562499999996,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 3.9765624999999964,
+      "after_run_only_mm": 2.9765624999999964,
+      "available_after_run_and_ref_assembly_mm": 2.7265624999999964
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        -6,
+        -10
+      ],
+      "piece": "crank:-1:隔套",
+      "pair": "CPE.2",
+      "sample_index": 256,
+      "signed_center_sample_mm": 17.879803517897606,
+      "sampling_already_deducted_mm": 0.007812500000000007,
+      "center_lower_mm": 17.871991017897606,
+      "radius_mm": 5,
+      "after_outer_envelope_mm": 12.871991017897606,
+      "after_run_only_mm": 11.871991017897606,
+      "available_after_run_and_ref_assembly_mm": 11.621991017897606
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        -10,
+        -14
+      ],
+      "piece": "crank:-1:耳环",
+      "pair": "CPE.2",
+      "sample_index": 256,
+      "signed_center_sample_mm": 14.254506067870302,
+      "sampling_already_deducted_mm": 0.007812499999999993,
+      "center_lower_mm": 14.246693567870302,
+      "radius_mm": 7,
+      "after_outer_envelope_mm": 7.246693567870302,
+      "after_run_only_mm": 6.246693567870302,
+      "available_after_run_and_ref_assembly_mm": 5.996693567870302
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        -14,
+        -17
+      ],
+      "piece": "crank:-1:销头/尾端外廓",
+      "pair": "CPE.2",
+      "sample_index": 256,
+      "signed_center_sample_mm": 11.642137513730997,
+      "sampling_already_deducted_mm": 0.005859375000000005,
+      "center_lower_mm": 11.636278138730997,
+      "radius_mm": 6,
+      "after_outer_envelope_mm": 5.636278138730997,
+      "after_run_only_mm": 4.636278138730997,
+      "available_after_run_and_ref_assembly_mm": 4.386278138730997
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        -17,
+        -29
+      ],
+      "piece": "crank:-1:工具入口12mm",
+      "pair": "CPE.2",
+      "sample_index": 256,
+      "signed_center_sample_mm": 3.759355309311865,
+      "sampling_already_deducted_mm": 0.0234375,
+      "center_lower_mm": 3.735917809311865,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": -4.264082190688136,
+      "after_run_only_mm": -5.264082190688136,
+      "available_after_run_and_ref_assembly_mm": -5.514082190688136
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        6,
+        10
+      ],
+      "piece": "crank:1:隔套",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 33.11834628474722,
+      "sampling_already_deducted_mm": 0.007812500000000007,
+      "center_lower_mm": 33.11053378474722,
+      "radius_mm": 5,
+      "after_outer_envelope_mm": 28.11053378474722,
+      "after_run_only_mm": 27.11053378474722,
+      "available_after_run_and_ref_assembly_mm": 26.86053378474722
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        10,
+        14
+      ],
+      "piece": "crank:1:耳环",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 37.01447449467908,
+      "sampling_already_deducted_mm": 0.007812500000000007,
+      "center_lower_mm": 37.00666199467908,
+      "radius_mm": 7,
+      "after_outer_envelope_mm": 30.006661994679078,
+      "after_run_only_mm": 29.006661994679078,
+      "available_after_run_and_ref_assembly_mm": 28.756661994679078
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        14,
+        17
+      ],
+      "piece": "crank:1:销头/尾端外廓",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 40.928083447477356,
+      "sampling_already_deducted_mm": 0.005859374999999978,
+      "center_lower_mm": 40.922224072477356,
+      "radius_mm": 6,
+      "after_outer_envelope_mm": 34.922224072477356,
+      "after_run_only_mm": 33.922224072477356,
+      "available_after_run_and_ref_assembly_mm": 33.672224072477356
+    },
+    {
+      "rod": 2,
+      "s_along_pin_mm": [
+        17,
+        29
+      ],
+      "piece": "crank:1:工具入口12mm",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 43.87228705456966,
+      "sampling_already_deducted_mm": 0.02343750000000002,
+      "center_lower_mm": 43.84884955456966,
+      "radius_mm": 8,
+      "after_outer_envelope_mm": 35.84884955456966,
+      "after_run_only_mm": 34.84884955456966,
+      "available_after_run_and_ref_assembly_mm": 34.59884955456966
+    },
+    {
+      "rod": 2,
+      "s_outward_from_shaft_mm": [
+        19,
+        25
+      ],
+      "piece": "定位站所在圆柱",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 46.39274758971898,
+      "sampling_already_deducted_mm": 0.01171875000000001,
+      "center_lower_mm": 46.38102883971898,
+      "radius_mm": 12,
+      "after_outer_envelope_mm": 34.38102883971898,
+      "after_run_only_mm": 33.38102883971898,
+      "available_after_run_and_ref_assembly_mm": 33.13102883971898
+    },
+    {
+      "rod": 2,
+      "s_outward_from_shaft_mm": [
+        39,
+        45
+      ],
+      "piece": "浮动站所在圆柱",
+      "pair": "CPE.2",
+      "sample_index": 0,
+      "signed_center_sample_mm": 66.00694410957878,
+      "sampling_already_deducted_mm": 0.011718749999999983,
+      "center_lower_mm": 65.99522535957878,
+      "radius_mm": 12,
+      "after_outer_envelope_mm": 53.99522535957878,
+      "after_run_only_mm": 52.99522535957878,
+      "available_after_run_and_ref_assembly_mm": 52.74522535957878
+    }
+  ],
+  "rod_pairs": [
+    {
+      "piece": "杆1 均匀管",
+      "pair": "杆2 均匀管",
+      "after_outer_envelope_mm": 49.69539332558142,
+      "after_run_only_mm": 48.69539332558142,
+      "available_after_run_and_ref_assembly_mm": 48.44539332558142
+    },
+    {
+      "piece": "杆1 均匀管",
+      "pair": "杆2 足板端眼圈包围球",
+      "after_outer_envelope_mm": 53.62249626519092,
+      "after_run_only_mm": 52.62249626519092,
+      "available_after_run_and_ref_assembly_mm": 52.37249626519092
+    },
+    {
+      "piece": "杆1 均匀管",
+      "pair": "杆2 足板端颈",
+      "after_outer_envelope_mm": 51.05021670629425,
+      "after_run_only_mm": 50.05021670629425,
+      "available_after_run_and_ref_assembly_mm": 49.80021670629425
+    },
+    {
+      "piece": "杆1 均匀管",
+      "pair": "杆2 足板端原厂尾段",
+      "after_outer_envelope_mm": 49.347540398543444,
+      "after_run_only_mm": 48.347540398543444,
+      "available_after_run_and_ref_assembly_mm": 48.097540398543444
+    },
+    {
+      "piece": "杆1 均匀管",
+      "pair": "杆2 足板端转接加粗段",
+      "after_outer_envelope_mm": 48.90902204772311,
+      "after_run_only_mm": 47.90902204772311,
+      "available_after_run_and_ref_assembly_mm": 47.65902204772311
+    },
+    {
+      "piece": "杆1 均匀管",
+      "pair": "杆2 曲柄端眼圈包围球",
+      "after_outer_envelope_mm": 108.76961350555673,
+      "after_run_only_mm": 107.76961350555673,
+      "available_after_run_and_ref_assembly_mm": 107.51961350555673
+    },
+    {
+      "piece": "杆1 均匀管",
+      "pair": "杆2 曲柄端颈",
+      "after_outer_envelope_mm": 100.26793087936832,
+      "after_run_only_mm": 99.26793087936832,
+      "available_after_run_and_ref_assembly_mm": 99.01793087936832
+    },
+    {
+      "piece": "杆1 均匀管",
+      "pair": "杆2 曲柄端原厂尾段",
+      "after_outer_envelope_mm": 97.04682738070089,
+      "after_run_only_mm": 96.04682738070089,
+      "available_after_run_and_ref_assembly_mm": 95.79682738070089
+    },
+    {
+      "piece": "杆1 均匀管",
+      "pair": "杆2 曲柄端转接加粗段",
+      "after_outer_envelope_mm": 95.15443118663559,
+      "after_run_only_mm": 94.15443118663559,
+      "available_after_run_and_ref_assembly_mm": 93.90443118663559
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "杆2 均匀管",
+      "after_outer_envelope_mm": 63.892160072799186,
+      "after_run_only_mm": 62.892160072799186,
+      "available_after_run_and_ref_assembly_mm": 62.642160072799186
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "杆2 足板端眼圈包围球",
+      "after_outer_envelope_mm": 36.230271350791554,
+      "after_run_only_mm": 35.230271350791554,
+      "available_after_run_and_ref_assembly_mm": 34.980271350791554
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "杆2 足板端颈",
+      "after_outer_envelope_mm": 45.22958787537834,
+      "after_run_only_mm": 44.22958787537834,
+      "available_after_run_and_ref_assembly_mm": 43.97958787537834
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "杆2 足板端原厂尾段",
+      "after_outer_envelope_mm": 56.97848182430775,
+      "after_run_only_mm": 55.97848182430775,
+      "available_after_run_and_ref_assembly_mm": 55.72848182430775
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "杆2 足板端转接加粗段",
+      "after_outer_envelope_mm": 60.346182980861556,
+      "after_run_only_mm": 59.346182980861556,
+      "available_after_run_and_ref_assembly_mm": 59.096182980861556
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "杆2 曲柄端眼圈包围球",
+      "after_outer_envelope_mm": 369.42539190674506,
+      "after_run_only_mm": 368.42539190674506,
+      "available_after_run_and_ref_assembly_mm": 368.17539190674506
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "杆2 曲柄端颈",
+      "after_outer_envelope_mm": 339.00766638743903,
+      "after_run_only_mm": 338.00766638743903,
+      "available_after_run_and_ref_assembly_mm": 337.75766638743903
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "杆2 曲柄端原厂尾段",
+      "after_outer_envelope_mm": 330.84705066459856,
+      "after_run_only_mm": 329.84705066459856,
+      "available_after_run_and_ref_assembly_mm": 329.59705066459856
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "杆2 曲柄端转接加粗段",
+      "after_outer_envelope_mm": 324.91807866925876,
+      "after_run_only_mm": 323.91807866925876,
+      "available_after_run_and_ref_assembly_mm": 323.66807866925876
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "杆2 均匀管",
+      "after_outer_envelope_mm": 53.98803748579296,
+      "after_run_only_mm": 52.98803748579296,
+      "available_after_run_and_ref_assembly_mm": 52.73803748579296
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "杆2 足板端眼圈包围球",
+      "after_outer_envelope_mm": 42.199070054041854,
+      "after_run_only_mm": 41.199070054041854,
+      "available_after_run_and_ref_assembly_mm": 40.949070054041854
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "杆2 足板端颈",
+      "after_outer_envelope_mm": 49.17675158200709,
+      "after_run_only_mm": 48.17675158200709,
+      "available_after_run_and_ref_assembly_mm": 47.92675158200709
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "杆2 足板端原厂尾段",
+      "after_outer_envelope_mm": 51.6518460558015,
+      "after_run_only_mm": 50.6518460558015,
+      "available_after_run_and_ref_assembly_mm": 50.4018460558015
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "杆2 足板端转接加粗段",
+      "after_outer_envelope_mm": 52.31761798026399,
+      "after_run_only_mm": 51.31761798026399,
+      "available_after_run_and_ref_assembly_mm": 51.06761798026399
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "杆2 曲柄端眼圈包围球",
+      "after_outer_envelope_mm": 340.50623792798876,
+      "after_run_only_mm": 339.50623792798876,
+      "available_after_run_and_ref_assembly_mm": 339.25623792798876
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "杆2 曲柄端颈",
+      "after_outer_envelope_mm": 310.3015363819226,
+      "after_run_only_mm": 309.3015363819226,
+      "available_after_run_and_ref_assembly_mm": 309.0515363819226
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "杆2 曲柄端原厂尾段",
+      "after_outer_envelope_mm": 302.184985768473,
+      "after_run_only_mm": 301.184985768473,
+      "available_after_run_and_ref_assembly_mm": 300.934985768473
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "杆2 曲柄端转接加粗段",
+      "after_outer_envelope_mm": 296.29138953515763,
+      "after_run_only_mm": 295.29138953515763,
+      "available_after_run_and_ref_assembly_mm": 295.04138953515763
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "杆2 均匀管",
+      "after_outer_envelope_mm": 51.17046839303059,
+      "after_run_only_mm": 50.17046839303059,
+      "available_after_run_and_ref_assembly_mm": 49.92046839303059
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "杆2 足板端眼圈包围球",
+      "after_outer_envelope_mm": 48.40925413033332,
+      "after_run_only_mm": 47.40925413033332,
+      "available_after_run_and_ref_assembly_mm": 47.15925413033332
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "杆2 足板端颈",
+      "after_outer_envelope_mm": 50.1795549760251,
+      "after_run_only_mm": 49.1795549760251,
+      "available_after_run_and_ref_assembly_mm": 48.9295549760251
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "杆2 足板端原厂尾段",
+      "after_outer_envelope_mm": 49.824726563930824,
+      "after_run_only_mm": 48.824726563930824,
+      "available_after_run_and_ref_assembly_mm": 48.574726563930824
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "杆2 足板端转接加粗段",
+      "after_outer_envelope_mm": 49.95389523468792,
+      "after_run_only_mm": 48.95389523468792,
+      "available_after_run_and_ref_assembly_mm": 48.70389523468792
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "杆2 曲柄端眼圈包围球",
+      "after_outer_envelope_mm": 332.6439282928451,
+      "after_run_only_mm": 331.6439282928451,
+      "available_after_run_and_ref_assembly_mm": 331.3939282928451
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "杆2 曲柄端颈",
+      "after_outer_envelope_mm": 302.48667401073396,
+      "after_run_only_mm": 301.48667401073396,
+      "available_after_run_and_ref_assembly_mm": 301.23667401073396
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "杆2 曲柄端原厂尾段",
+      "after_outer_envelope_mm": 294.38003060946824,
+      "after_run_only_mm": 293.38003060946824,
+      "available_after_run_and_ref_assembly_mm": 293.13003060946824
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "杆2 曲柄端转接加粗段",
+      "after_outer_envelope_mm": 288.4944103218046,
+      "after_run_only_mm": 287.4944103218046,
+      "available_after_run_and_ref_assembly_mm": 287.2444103218046
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "杆2 均匀管",
+      "after_outer_envelope_mm": 49.763352446606135,
+      "after_run_only_mm": 48.763352446606135,
+      "available_after_run_and_ref_assembly_mm": 48.513352446606135
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "杆2 足板端眼圈包围球",
+      "after_outer_envelope_mm": 50.76066234849624,
+      "after_run_only_mm": 49.76066234849624,
+      "available_after_run_and_ref_assembly_mm": 49.51066234849624
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "杆2 足板端颈",
+      "after_outer_envelope_mm": 50.23688466543011,
+      "after_run_only_mm": 49.23688466543011,
+      "available_after_run_and_ref_assembly_mm": 48.98688466543011
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "杆2 足板端原厂尾段",
+      "after_outer_envelope_mm": 48.90803297870191,
+      "after_run_only_mm": 47.90803297870191,
+      "available_after_run_and_ref_assembly_mm": 47.65803297870191
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "杆2 足板端转接加粗段",
+      "after_outer_envelope_mm": 48.88205914955326,
+      "after_run_only_mm": 47.88205914955326,
+      "available_after_run_and_ref_assembly_mm": 47.63205914955326
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "杆2 曲柄端眼圈包围球",
+      "after_outer_envelope_mm": 326.9517174545779,
+      "after_run_only_mm": 325.9517174545779,
+      "available_after_run_and_ref_assembly_mm": 325.7017174545779
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "杆2 曲柄端颈",
+      "after_outer_envelope_mm": 296.83331682821347,
+      "after_run_only_mm": 295.83331682821347,
+      "available_after_run_and_ref_assembly_mm": 295.58331682821347
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "杆2 曲柄端原厂尾段",
+      "after_outer_envelope_mm": 288.73480917583,
+      "after_run_only_mm": 287.73480917583,
+      "available_after_run_and_ref_assembly_mm": 287.48480917583
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "杆2 曲柄端转接加粗段",
+      "after_outer_envelope_mm": 282.8557442511629,
+      "after_run_only_mm": 281.8557442511629,
+      "available_after_run_and_ref_assembly_mm": 281.6057442511629
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "杆2 均匀管",
+      "after_outer_envelope_mm": 102.2999014557397,
+      "after_run_only_mm": 101.2999014557397,
+      "available_after_run_and_ref_assembly_mm": 101.0499014557397
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "杆2 足板端眼圈包围球",
+      "after_outer_envelope_mm": 352.80332697976536,
+      "after_run_only_mm": 351.80332697976536,
+      "available_after_run_and_ref_assembly_mm": 351.55332697976536
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "杆2 足板端颈",
+      "after_outer_envelope_mm": 324.02327307165285,
+      "after_run_only_mm": 323.02327307165285,
+      "available_after_run_and_ref_assembly_mm": 322.77327307165285
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "杆2 足板端原厂尾段",
+      "after_outer_envelope_mm": 316.19074409422217,
+      "after_run_only_mm": 315.19074409422217,
+      "available_after_run_and_ref_assembly_mm": 314.94074409422217
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "杆2 足板端转接加粗段",
+      "after_outer_envelope_mm": 310.5226613941306,
+      "after_run_only_mm": 309.5226613941306,
+      "available_after_run_and_ref_assembly_mm": 309.2726613941306
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "杆2 曲柄端眼圈包围球",
+      "after_outer_envelope_mm": 97.2003184570864,
+      "after_run_only_mm": 96.2003184570864,
+      "available_after_run_and_ref_assembly_mm": 95.9503184570864
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "杆2 曲柄端颈",
+      "after_outer_envelope_mm": 101.43265920595353,
+      "after_run_only_mm": 100.43265920595353,
+      "available_after_run_and_ref_assembly_mm": 100.18265920595353
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "杆2 曲柄端原厂尾段",
+      "after_outer_envelope_mm": 101.04976931116474,
+      "after_run_only_mm": 100.04976931116474,
+      "available_after_run_and_ref_assembly_mm": 99.79976931116474
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "杆2 曲柄端转接加粗段",
+      "after_outer_envelope_mm": 101.19363516949883,
+      "after_run_only_mm": 100.19363516949883,
+      "available_after_run_and_ref_assembly_mm": 99.94363516949883
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "杆2 均匀管",
+      "after_outer_envelope_mm": 98.37994131744493,
+      "after_run_only_mm": 97.37994131744493,
+      "available_after_run_and_ref_assembly_mm": 97.12994131744493
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "杆2 足板端眼圈包围球",
+      "after_outer_envelope_mm": 322.4521847763014,
+      "after_run_only_mm": 321.4521847763014,
+      "available_after_run_and_ref_assembly_mm": 321.2021847763014
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "杆2 足板端颈",
+      "after_outer_envelope_mm": 293.9204138566319,
+      "after_run_only_mm": 292.9204138566319,
+      "available_after_run_and_ref_assembly_mm": 292.6704138566319
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "杆2 足板端原厂尾段",
+      "after_outer_envelope_mm": 286.1435302055075,
+      "after_run_only_mm": 285.1435302055075,
+      "available_after_run_and_ref_assembly_mm": 284.8935302055075
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "杆2 足板端转接加粗段",
+      "after_outer_envelope_mm": 280.5211015261409,
+      "after_run_only_mm": 279.5211015261409,
+      "available_after_run_and_ref_assembly_mm": 279.2711015261409
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "杆2 曲柄端眼圈包围球",
+      "after_outer_envelope_mm": 103.21397472902677,
+      "after_run_only_mm": 102.21397472902677,
+      "available_after_run_and_ref_assembly_mm": 101.96397472902677
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "杆2 曲柄端颈",
+      "after_outer_envelope_mm": 102.52825340902679,
+      "after_run_only_mm": 101.52825340902679,
+      "available_after_run_and_ref_assembly_mm": 101.27825340902679
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "杆2 曲柄端原厂尾段",
+      "after_outer_envelope_mm": 99.94848569399745,
+      "after_run_only_mm": 98.94848569399745,
+      "available_after_run_and_ref_assembly_mm": 98.69848569399745
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "杆2 曲柄端转接加粗段",
+      "after_outer_envelope_mm": 98.55897432409625,
+      "after_run_only_mm": 97.55897432409625,
+      "available_after_run_and_ref_assembly_mm": 97.30897432409625
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "杆2 均匀管",
+      "after_outer_envelope_mm": 95.5725649875766,
+      "after_run_only_mm": 94.5725649875766,
+      "available_after_run_and_ref_assembly_mm": 94.3225649875766
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "杆2 足板端眼圈包围球",
+      "after_outer_envelope_mm": 314.305412542121,
+      "after_run_only_mm": 313.305412542121,
+      "available_after_run_and_ref_assembly_mm": 313.055412542121
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "杆2 足板端颈",
+      "after_outer_envelope_mm": 285.82541142892535,
+      "after_run_only_mm": 284.82541142892535,
+      "available_after_run_and_ref_assembly_mm": 284.57541142892535
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "杆2 足板端原厂尾段",
+      "after_outer_envelope_mm": 278.0602487849808,
+      "after_run_only_mm": 277.0602487849808,
+      "available_after_run_and_ref_assembly_mm": 276.8102487849808
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "杆2 足板端转接加粗段",
+      "after_outer_envelope_mm": 272.4474660204749,
+      "after_run_only_mm": 271.4474660204749,
+      "available_after_run_and_ref_assembly_mm": 271.1974660204749
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "杆2 曲柄端眼圈包围球",
+      "after_outer_envelope_mm": 106.08764456524173,
+      "after_run_only_mm": 105.08764456524173,
+      "available_after_run_and_ref_assembly_mm": 104.83764456524173
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "杆2 曲柄端颈",
+      "after_outer_envelope_mm": 100.77517462305278,
+      "after_run_only_mm": 99.77517462305278,
+      "available_after_run_and_ref_assembly_mm": 99.52517462305278
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "杆2 曲柄端原厂尾段",
+      "after_outer_envelope_mm": 97.97029861191821,
+      "after_run_only_mm": 96.97029861191821,
+      "available_after_run_and_ref_assembly_mm": 96.72029861191821
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "杆2 曲柄端转接加粗段",
+      "after_outer_envelope_mm": 96.29732258999285,
+      "after_run_only_mm": 95.29732258999285,
+      "available_after_run_and_ref_assembly_mm": 95.04732258999285
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "杆2 均匀管",
+      "after_outer_envelope_mm": 93.75919887557004,
+      "after_run_only_mm": 92.75919887557004,
+      "available_after_run_and_ref_assembly_mm": 92.50919887557004
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "杆2 足板端眼圈包围球",
+      "after_outer_envelope_mm": 308.3875697979997,
+      "after_run_only_mm": 307.3875697979997,
+      "available_after_run_and_ref_assembly_mm": 307.1375697979997
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "杆2 足板端颈",
+      "after_outer_envelope_mm": 279.9492297567602,
+      "after_run_only_mm": 278.9492297567602,
+      "available_after_run_and_ref_assembly_mm": 278.6992297567602
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "杆2 足板端原厂尾段",
+      "after_outer_envelope_mm": 272.1935282501321,
+      "after_run_only_mm": 271.1935282501321,
+      "available_after_run_and_ref_assembly_mm": 270.9435282501321
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "杆2 足板端转接加粗段",
+      "after_outer_envelope_mm": 266.58853881060725,
+      "after_run_only_mm": 265.58853881060725,
+      "available_after_run_and_ref_assembly_mm": 265.33853881060725
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "杆2 曲柄端眼圈包围球",
+      "after_outer_envelope_mm": 107.05481525278105,
+      "after_run_only_mm": 106.05481525278105,
+      "available_after_run_and_ref_assembly_mm": 105.80481525278105
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "杆2 曲柄端颈",
+      "after_outer_envelope_mm": 99.91426669417635,
+      "after_run_only_mm": 98.91426669417635,
+      "available_after_run_and_ref_assembly_mm": 98.66426669417635
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "杆2 曲柄端原厂尾段",
+      "after_outer_envelope_mm": 96.96779773710901,
+      "after_run_only_mm": 95.96779773710901,
+      "available_after_run_and_ref_assembly_mm": 95.71779773710901
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "杆2 曲柄端转接加粗段",
+      "after_outer_envelope_mm": 95.156525245198,
+      "after_run_only_mm": 94.156525245198,
+      "available_after_run_and_ref_assembly_mm": 93.906525245198
+    },
+    {
+      "piece": "杆1 均匀管",
+      "pair": "异侧曲柄2",
+      "after_outer_envelope_mm": 115.6544779555075,
+      "after_run_only_mm": 114.6544779555075,
+      "available_after_run_and_ref_assembly_mm": 114.4044779555075
+    },
+    {
+      "piece": "杆1 足板端眼圈包围球",
+      "pair": "异侧曲柄2",
+      "after_outer_envelope_mm": 376.3102566363142,
+      "after_run_only_mm": 375.3102566363142,
+      "available_after_run_and_ref_assembly_mm": 375.0602566363142
+    },
+    {
+      "piece": "杆1 足板端颈",
+      "pair": "异侧曲柄2",
+      "after_outer_envelope_mm": 347.39110265214583,
+      "after_run_only_mm": 346.39110265214583,
+      "available_after_run_and_ref_assembly_mm": 346.14110265214583
+    },
+    {
+      "piece": "杆1 足板端原厂尾段",
+      "pair": "异侧曲柄2",
+      "after_outer_envelope_mm": 339.52879301588047,
+      "after_run_only_mm": 338.52879301588047,
+      "available_after_run_and_ref_assembly_mm": 338.27879301588047
+    },
+    {
+      "piece": "杆1 足板端转接加粗段",
+      "pair": "异侧曲柄2",
+      "after_outer_envelope_mm": 333.8365821767126,
+      "after_run_only_mm": 332.8365821767126,
+      "available_after_run_and_ref_assembly_mm": 332.5865821767126
+    },
+    {
+      "piece": "杆1 曲柄端眼圈包围球",
+      "pair": "异侧曲柄2",
+      "after_outer_envelope_mm": 103.98712154181237,
+      "after_run_only_mm": 102.98712154181237,
+      "available_after_run_and_ref_assembly_mm": 102.73712154181237
+    },
+    {
+      "piece": "杆1 曲柄端颈",
+      "pair": "异侧曲柄2",
+      "after_outer_envelope_mm": 110.09865862596656,
+      "after_run_only_mm": 109.09865862596656,
+      "available_after_run_and_ref_assembly_mm": 108.84865862596656
+    },
+    {
+      "piece": "杆1 曲柄端原厂尾段",
+      "pair": "异侧曲柄2",
+      "after_outer_envelope_mm": 112.97250897896916,
+      "after_run_only_mm": 111.97250897896916,
+      "available_after_run_and_ref_assembly_mm": 111.72250897896916
+    },
+    {
+      "piece": "杆1 曲柄端转接加粗段",
+      "pair": "异侧曲柄2",
+      "after_outer_envelope_mm": 113.93967968733685,
+      "after_run_only_mm": 112.93967968733685,
+      "available_after_run_and_ref_assembly_mm": 112.68967968733685
+    },
+    {
+      "piece": "杆2 均匀管",
+      "pair": "异侧曲柄1",
+      "after_outer_envelope_mm": 109.18476598308459,
+      "after_run_only_mm": 108.18476598308459,
+      "available_after_run_and_ref_assembly_mm": 107.93476598308459
+    },
+    {
+      "piece": "杆2 足板端眼圈包围球",
+      "pair": "异侧曲柄1",
+      "after_outer_envelope_mm": 359.6881917397814,
+      "after_run_only_mm": 358.6881917397814,
+      "available_after_run_and_ref_assembly_mm": 358.4381917397814
+    },
+    {
+      "piece": "杆2 足板端颈",
+      "pair": "异侧曲柄1",
+      "after_outer_envelope_mm": 330.9081378301951,
+      "after_run_only_mm": 329.9081378301951,
+      "available_after_run_and_ref_assembly_mm": 329.6581378301951
+    },
+    {
+      "piece": "杆2 足板端原厂尾段",
+      "pair": "异侧曲柄1",
+      "after_outer_envelope_mm": 323.0756088524106,
+      "after_run_only_mm": 322.0756088524106,
+      "available_after_run_and_ref_assembly_mm": 321.8256088524106
+    },
+    {
+      "piece": "杆2 足板端转接加粗段",
+      "pair": "异侧曲柄1",
+      "after_outer_envelope_mm": 317.40752615202393,
+      "after_run_only_mm": 316.40752615202393,
+      "available_after_run_and_ref_assembly_mm": 316.15752615202393
+    },
+    {
+      "piece": "杆2 曲柄端眼圈包围球",
+      "pair": "异侧曲柄1",
+      "after_outer_envelope_mm": 103.98712154181237,
+      "after_run_only_mm": 102.98712154181237,
+      "available_after_run_and_ref_assembly_mm": 102.73712154181237
+    },
+    {
+      "piece": "杆2 曲柄端颈",
+      "pair": "异侧曲柄1",
+      "after_outer_envelope_mm": 108.31752363414131,
+      "after_run_only_mm": 107.31752363414131,
+      "available_after_run_and_ref_assembly_mm": 107.06752363414131
+    },
+    {
+      "piece": "杆2 曲柄端原厂尾段",
+      "pair": "异侧曲柄1",
+      "after_outer_envelope_mm": 107.93463380188624,
+      "after_run_only_mm": 106.93463380188624,
+      "available_after_run_and_ref_assembly_mm": 106.68463380188624
+    },
+    {
+      "piece": "杆2 曲柄端转接加粗段",
+      "pair": "异侧曲柄1",
+      "after_outer_envelope_mm": 108.07849968128282,
+      "after_run_only_mm": 107.07849968128282,
+      "available_after_run_and_ref_assembly_mm": 106.82849968128282
+    }
+  ],
+  "local_I": [],
+  "pins": [
+    {
+      "rod": 1,
+      "end": "sole",
+      "fixed_pin_host": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "rod_host_direction": [
+        -0.4429972550827109,
+        0.06122451701937118,
+        0.8944299807726307
+      ],
+      "free_rotation_deg": -0.5763555148761107,
+      "tilt_signed_deg": 3.5101016632060147,
+      "alpha1_catalog_gap_deg": 4.489898336793985,
+      "alpha2_catalog_comparator_gap_deg": 10.489898336793985,
+      "local_outer_ring_pin_projection_half_mm": 5.165027775443027,
+      "flat_ear_inner_face_distance_mm": 10.0,
+      "governing_pair": "α1平耳基准：眼壳／销轴安装件；α2假设：内圈肩／垫套及眼壳扫掠待图",
+      "installed_ang_capacity": "未知；14°目录图示能力仅作比较",
+      "sf": "",
+      "scope": "角度与名义空间。无同版外载，不计算接头承载"
+    },
+    {
+      "rod": 2,
+      "end": "sole",
+      "fixed_pin_host": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "rod_host_direction": [
+        -0.4308620881659113,
+        0.22276803221810515,
+        0.8744897168080272
+      ],
+      "free_rotation_deg": -0.45737768915965615,
+      "tilt_signed_deg": 12.871665056197536,
+      "alpha1_catalog_gap_deg": -4.871665056197536,
+      "alpha2_catalog_comparator_gap_deg": 1.1283349438024644,
+      "local_outer_ring_pin_projection_half_mm": 6.837370017409437,
+      "flat_ear_inner_face_distance_mm": 10.0,
+      "governing_pair": "α1平耳基准：眼壳／销轴安装件；α2假设：内圈肩／垫套及眼壳扫掠待图",
+      "installed_ang_capacity": "未知；14°目录图示能力仅作比较",
+      "sf": "",
+      "scope": "角度与名义空间。无同版外载，不计算接头承载"
+    },
+    {
+      "rod": 1,
+      "end": "crank",
+      "fixed_pin_host": [
+        2.4713556644722238e-17,
+        1.0,
+        -4.3758498458440313e-17
+      ],
+      "rod_host_direction": [
+        0.7121885919078758,
+        0.10256359694442181,
+        -0.694455267197319
+      ],
+      "free_rotation_deg": -20.327658772948414,
+      "tilt_signed_deg": 5.886813015249187,
+      "alpha1_catalog_gap_deg": 2.113186984750813,
+      "alpha2_catalog_comparator_gap_deg": 8.113186984750813,
+      "local_outer_ring_pin_projection_half_mm": 5.604468587435286,
+      "flat_ear_inner_face_distance_mm": 10.0,
+      "governing_pair": "α1平耳基准：眼壳／销轴安装件；α2假设：内圈肩／垫套及眼壳扫掠待图",
+      "installed_ang_capacity": "未知；14°目录图示能力仅作比较",
+      "sf": "",
+      "scope": "角度与名义空间。无同版外载，不计算接头承载"
+    },
+    {
+      "rod": 2,
+      "end": "crank",
+      "fixed_pin_host": [
+        -2.4687334445301163e-17,
+        1.0,
+        4.773813602558609e-17
+      ],
+      "rod_host_direction": [
+        0.13377047105387396,
+        -0.05991125957780578,
+        -0.9891997280882285
+      ],
+      "free_rotation_deg": 17.693175358362595,
+      "tilt_signed_deg": -3.4347191526559993,
+      "alpha1_catalog_gap_deg": 4.565280847344001,
+      "alpha2_catalog_comparator_gap_deg": 10.565280847344,
+      "local_outer_ring_pin_projection_half_mm": 5.150940537548441,
+      "flat_ear_inner_face_distance_mm": 10.0,
+      "governing_pair": "α1平耳基准：眼壳／销轴安装件；α2假设：内圈肩／垫套及眼壳扫掠待图",
+      "installed_ang_capacity": "未知；14°目录图示能力仅作比较",
+      "sf": "",
+      "scope": "角度与名义空间。无同版外载，不计算接头承载"
+    }
+  ],
+  "axes": [],
+  "beams": [],
+  "old_min": {
+    "pair": "杆1/I研究盒1",
+    "kind": "杆",
+    "rod": 1,
+    "t_sample": 0.890625,
+    "point_local_m": [
+      -0.018179224875631755,
+      -0.025703890323827035,
+      0.0019694443764766145
+    ],
+    "signed_sample_mm": 10.765530319098218,
+    "lower_bound_mm": 10.032221727410775,
+    "positive_intrusion": false
+  },
+  "archive_source_radius_mm": 10.032221727410775,
+  "first_pin": {
+    "rod": 2,
+    "end": "sole",
+    "fixed_pin_host": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rod_host_direction": [
+      -0.4308620881659113,
+      0.22276803221810515,
+      0.8744897168080272
+    ],
+    "free_rotation_deg": -0.45737768915965615,
+    "tilt_signed_deg": 12.871665056197536,
+    "alpha1_catalog_gap_deg": -4.871665056197536,
+    "alpha2_catalog_comparator_gap_deg": 1.1283349438024644,
+    "local_outer_ring_pin_projection_half_mm": 6.837370017409437,
+    "flat_ear_inner_face_distance_mm": 10.0,
+    "governing_pair": "α1平耳基准：眼壳／销轴安装件；α2假设：内圈肩／垫套及眼壳扫掠待图",
+    "installed_ang_capacity": "未知；14°目录图示能力仅作比较",
+    "sf": "",
+    "scope": "角度与名义空间。无同版外载，不计算接头承载"
+  },
+  "minimum_proxy": {
+    "rod": 1,
+    "s_along_pin_mm": [
+      17,
+      29
+    ],
+    "piece": "crank:1:工具入口12mm",
+    "pair": "CPE_other.1",
+    "sample_index": 256,
+    "signed_center_sample_mm": -2.538859186179086,
+    "sampling_already_deducted_mm": 0.0234375,
+    "center_lower_mm": -2.562296686179086,
+    "radius_mm": 8,
+    "after_outer_envelope_mm": -10.562296686179085,
+    "after_run_only_mm": -11.562296686179085,
+    "available_after_run_and_ref_assembly_mm": -11.812296686179085
+  },
+  "min_tube": {
+    "rod": 1,
+    "s_eye_from_plate_mm": [
+      48,
+      327.45399894397144
+    ],
+    "piece": "均匀管",
+    "pair": "I研究盒1",
+    "sample_index": 0,
+    "signed_center_sample_mm": 11.63746198415477,
+    "sampling_already_deducted_mm": 0.5458085916874443,
+    "center_lower_mm": 11.091653392467325,
+    "radius_mm": 9.0,
+    "after_outer_envelope_mm": 2.0916533924673253,
+    "after_run_only_mm": 1.0916533924673253,
+    "available_after_run_and_ref_assembly_mm": 0.8416533924673253
+  },
+  "minimum_tool": {
+    "rod": 1,
+    "s_along_pin_mm": [
+      17,
+      29
+    ],
+    "piece": "crank:1:工具入口12mm",
+    "pair": "CPE_other.1",
+    "sample_index": 256,
+    "signed_center_sample_mm": -2.538859186179086,
+    "sampling_already_deducted_mm": 0.0234375,
+    "center_lower_mm": -2.562296686179086,
+    "radius_mm": 8,
+    "after_outer_envelope_mm": -10.562296686179085,
+    "after_run_only_mm": -11.562296686179085,
+    "available_after_run_and_ref_assembly_mm": -11.812296686179085
+  },
+  "historical_axis_sections": [],
+  "evidence_limits": "远离已建代理之外的接口、眼圈倒角与注油嘴、端部扭钟、工具装拆、座/CPE承力桥与材料许用未证；外包络负下界属于待定"
+}

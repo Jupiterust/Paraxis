@@ -1,0 +1,209 @@
+{
+  "schema": "O7P7_H_strict_v1",
+  "entry": "strict_model.model(c,t)['H']",
+  "exact_parameter_rule": "H0 and H1 both directly evaluate common function at rational 0 and 1/2",
+  "branches": "verified closed geometry; mirror local Roll uses r_L, -r_R; normal split from exact y pivots",
+  "units_origin": [
+    {
+      "i": 0,
+      "target": "Fx",
+      "unit": "N",
+      "source": "0",
+      "frame": "world; Mx/My/Mz about O_world; Roll about left Roll axis +X",
+      "H0": [
+        -5e-324,
+        5e-324
+      ],
+      "H1": [
+        -5e-324,
+        5e-324
+      ],
+      "old_E0": 0.0,
+      "old_mid": 0.0,
+      "E0_delta_bounds": [
+        -1e-323,
+        1e-323
+      ],
+      "mid_delta_bounds": [
+        -1e-323,
+        1e-323
+      ]
+    },
+    {
+      "i": 1,
+      "target": "Fy",
+      "unit": "N",
+      "source": "0",
+      "frame": "world; Mx/My/Mz about O_world; Roll about left Roll axis +X",
+      "H0": [
+        -5e-324,
+        5e-324
+      ],
+      "H1": [
+        -5e-324,
+        5e-324
+      ],
+      "old_E0": 0.0,
+      "old_mid": 0.0,
+      "E0_delta_bounds": [
+        -1e-323,
+        1e-323
+      ],
+      "mid_delta_bounds": [
+        -1e-323,
+        1e-323
+      ]
+    },
+    {
+      "i": 2,
+      "target": "Fz",
+      "unit": "N",
+      "source": "147.15",
+      "frame": "world; Mx/My/Mz about O_world; Roll about left Roll axis +X",
+      "H0": [
+        147.14999999999995,
+        147.15
+      ],
+      "H1": [
+        147.14999999999995,
+        147.15
+      ],
+      "old_E0": 147.15,
+      "old_mid": 147.15,
+      "E0_delta_bounds": [
+        -5.684341886080803e-14,
+        5e-324
+      ],
+      "mid_delta_bounds": [
+        -5.684341886080803e-14,
+        5e-324
+      ]
+    },
+    {
+      "i": 3,
+      "target": "Mx",
+      "unit": "N·m",
+      "source": "147.15*CoM_y",
+      "frame": "world; Mx/My/Mz about O_world; Roll about left Roll axis +X",
+      "H0": [
+        -5e-324,
+        5e-324
+      ],
+      "H1": [
+        -0.11753268032460666,
+        -0.11753268032460663
+      ],
+      "old_E0": 2.0059029437469177e-15,
+      "old_mid": -0.1175326847326398,
+      "E0_delta_bounds": [
+        -2.005902943746918e-15,
+        -2.0059029437469173e-15
+      ],
+      "mid_delta_bounds": [
+        4.408033132952126e-09,
+        4.408033160707704e-09
+      ]
+    },
+    {
+      "i": 4,
+      "target": "My",
+      "unit": "N·m",
+      "source": "-147.15*CoM_x",
+      "frame": "world; Mx/My/Mz about O_world; Roll about left Roll axis +X",
+      "H0": [
+        4.363002606347349,
+        4.363002606347351
+      ],
+      "H1": [
+        4.440368612930846,
+        4.440368612930848
+      ],
+      "old_E0": 4.36300260634735,
+      "old_mid": 4.44036861293085,
+      "E0_delta_bounds": [
+        -8.881784197001254e-16,
+        8.881784197001254e-16
+      ],
+      "mid_delta_bounds": [
+        -4.440892098500627e-15,
+        -2.6645352591003753e-15
+      ]
+    },
+    {
+      "i": 5,
+      "target": "Mz",
+      "unit": "N·m",
+      "source": "0",
+      "frame": "world; Mx/My/Mz about O_world; Roll about left Roll axis +X",
+      "H0": [
+        -5e-324,
+        5e-324
+      ],
+      "H1": [
+        -5e-324,
+        5e-324
+      ],
+      "old_E0": -0.0,
+      "old_mid": 0.0,
+      "E0_delta_bounds": [
+        -1e-323,
+        1e-323
+      ],
+      "mid_delta_bounds": [
+        -1e-323,
+        1e-323
+      ]
+    },
+    {
+      "i": 6,
+      "target": "physical_L_Fz",
+      "unit": "N",
+      "source": "(spring_L-spring_R-147.15*(yR-CoM_y))/(yL-yR)",
+      "frame": "world; Mx/My/Mz about O_world; Roll about left Roll axis +X",
+      "H0": [
+        73.57499999999997,
+        73.575
+      ],
+      "H1": [
+        74.14835707677652,
+        74.14835707677655
+      ],
+      "old_E0": 73.57499999999999,
+      "old_mid": 74.1483570819069,
+      "E0_delta_bounds": [
+        -1.4210854715202007e-14,
+        1.4210854715202007e-14
+      ],
+      "mid_delta_bounds": [
+        -5.130374347572798e-09,
+        -5.130345925863366e-09
+      ]
+    },
+    {
+      "i": 7,
+      "target": "physical_L_Roll_holding_reaction",
+      "unit": "N·m",
+      "source": "spring_L",
+      "frame": "world; Mx/My/Mz about O_world; Roll about left Roll axis +X",
+      "H0": [
+        -1.5476713930766146,
+        -1.5476713930766142
+      ],
+      "H1": [
+        -1.5605749142190033,
+        -1.5605749142190029
+      ],
+      "old_E0": -1.5476713930766144,
+      "old_mid": -1.5605749126557713,
+      "E0_delta_bounds": [
+        -2.2204460492503136e-16,
+        2.2204460492503136e-16
+      ],
+      "mid_delta_bounds": [
+        -1.5632319882996628e-09,
+        -1.5632315442104525e-09
+      ]
+    }
+  ],
+  "display_only": true
+}

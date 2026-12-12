@@ -1,0 +1,154 @@
+{
+  "archive_patch.py": {
+    "bytes": 2860,
+    "sha256": "463937B4F24C004BE0085CC3F5BCF95E0370CB539423E57808CA2CE1C02E0F1C"
+  },
+  "check_archives.py": {
+    "bytes": 8703,
+    "sha256": "0B5955C94604FDA3B9EE201E2C887AE1938C4872127C31D7F88A3B0AC83E5472"
+  },
+  "close_review.py": {
+    "bytes": 6623,
+    "sha256": "A2D25C26ABB4646BB92E03BE24FC3C7A9C2DF7DBB4C268085C1E77F95D3AB8C7"
+  },
+  "test_archive_patch.py": {
+    "bytes": 3822,
+    "sha256": "6F81FE02C726728A7E11234F0563ECDDCF70C909902D719BF9D240C4FE660000"
+  },
+  "原档证据及计数字段裁定.json": {
+    "bytes": 11372,
+    "sha256": "E9DA87D2F049342D8AECF4CD25091B1CF289670309E50BC82CA9A0D27D0EF67D"
+  },
+  "合成归档验收/broken_auxiliary/raw_and_counters.json": {
+    "bytes": 344,
+    "sha256": "345EAA49508F5E59390D61FDD373E224E8D550A8FE1A717A611E38DE26C0F53A"
+  },
+  "合成归档验收/frontend_crossover_nonzero/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/frontend_crossover_nonzero/raw_and_counters.json": {
+    "bytes": 390,
+    "sha256": "F7D5D435690B1121FCBEF9B6A084D4C8E7E811F159B3A045B469AFE60FEDFB7B"
+  },
+  "合成归档验收/frontend_null/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/frontend_null/raw_and_counters.json": {
+    "bytes": 404,
+    "sha256": "6D6DA22118AF6C4F0ABF7A3804242A4A65A2503696E135E248F096BCEFE23F7F"
+  },
+  "合成归档验收/invalid_bool/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/invalid_bool/raw_and_counters.json": {
+    "bytes": 404,
+    "sha256": "6D6DA22118AF6C4F0ABF7A3804242A4A65A2503696E135E248F096BCEFE23F7F"
+  },
+  "合成归档验收/limit_500/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/limit_500/raw_and_counters.json": {
+    "bytes": 345,
+    "sha256": "516E5C4814D5009E43D1135DB82FE8CAF05DFE978AEEE18E39F5EBDB58A87B07"
+  },
+  "合成归档验收/limit_501/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/limit_501/raw_and_counters.json": {
+    "bytes": 388,
+    "sha256": "AF4D0CBA030A42A497A4A6C667BCD42B998F1F2D840EB8564D421F213D53ABAA"
+  },
+  "合成归档验收/missing_crossover_nit/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/missing_crossover_nit/raw_and_counters.json": {
+    "bytes": 401,
+    "sha256": "6F8D9CA5059E9A058A52307EE26D7F50B8207D3A1846ED9A05D603F6DF51901F"
+  },
+  "合成归档验收/missing_frontend_legacy_card_zero/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/missing_frontend_legacy_card_zero/raw_and_counters.json": {
+    "bytes": 404,
+    "sha256": "6D6DA22118AF6C4F0ABF7A3804242A4A65A2503696E135E248F096BCEFE23F7F"
+  },
+  "合成归档验收/missing_ipm_nit/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/missing_ipm_nit/raw_and_counters.json": {
+    "bytes": 394,
+    "sha256": "F62567DF02041F4B2B12A7E27BF6BC16D5607A14B1042E4E350363DBEFE3192C"
+  },
+  "合成归档验收/missing_simplex_nit/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/missing_simplex_nit/raw_and_counters.json": {
+    "bytes": 399,
+    "sha256": "48BCAE932E3158BE51BDF79D306D5C508270DB2B5BBBF9C429952FC35C05F32F"
+  },
+  "合成归档验收/native_crossover_nonzero/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/native_crossover_nonzero/raw_and_counters.json": {
+    "bytes": 387,
+    "sha256": "A053E4473948311E5DAE24D1CA055DE7D86EF51F469F2214F203E44801F2638B"
+  },
+  "合成归档验收/native_simplex_nonzero/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/native_simplex_nonzero/raw_and_counters.json": {
+    "bytes": 385,
+    "sha256": "F6ADE45026BBD4D7973CE4E17A99E0117DC4E1ACAAB62B486C6326546A179877"
+  },
+  "合成归档验收/no_vector/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/no_vector/raw_and_counters.json": {
+    "bytes": 370,
+    "sha256": "6A693945E390B1931BD360018A98832A346350CA68021E4CE08A5C1BE6561B86"
+  },
+  "合成归档验收/nonoptimal/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/nonoptimal/raw_and_counters.json": {
+    "bytes": 399,
+    "sha256": "89BBD1A5D3478A35CEEA3A4B470682452607807499BDFEB19A5BF16F4A79B6A8"
+  },
+  "合成归档验收/normal/auxiliary_options.json": {
+    "bytes": 145,
+    "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+  },
+  "合成归档验收/normal/raw_and_counters.json": {
+    "bytes": 344,
+    "sha256": "345EAA49508F5E59390D61FDD373E224E8D550A8FE1A717A611E38DE26C0F53A"
+  },
+  "合成归档验收/ObjSense双向测试.json": {
+    "bytes": 184,
+    "sha256": "3C099B985EB38E2654937CEB6FD4BA4A2B05D114A7882478DD5532DA3C355E9A"
+  },
+  "序列化及关口合成结果.json": {
+    "bytes": 4454,
+    "sha256": "61424D5F3F6A5B3FD2DE595A72599DA12A1606EFCAB436B8B45FDB4750535E39"
+  },
+  "日志证据拒绝合成对照.json": {
+    "bytes": 200,
+    "sha256": "DEFA251E76F0DF6294D756593ED4A38A9749B2BFDF687B0769651565DF821ABB"
+  },
+  "联合审核报告.md": {
+    "bytes": 3709,
+    "sha256": "E8CE71ABBB0F4416402600193A1A53137460D409C9EB96783E7A83F7190E36D7"
+  }
+}

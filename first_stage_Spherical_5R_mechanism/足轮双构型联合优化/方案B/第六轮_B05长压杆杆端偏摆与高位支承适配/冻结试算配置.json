@@ -1,0 +1,110 @@
+{
+  "task": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_B05长压杆截面杆端偏摆与高位支承联合适配_正式执行任务书_v1.1_待三方签批.md",
+  "bytes": 13666,
+  "sha256": "F7F3758B66CB408715FC422DE5F9889A6171591AEC0F4B5F76EC5B3525A16C38",
+  "sections": [
+    [
+      "T01",
+      12,
+      1
+    ],
+    [
+      "T02",
+      12,
+      1.5
+    ],
+    [
+      "T03",
+      15,
+      1
+    ],
+    [
+      "T04",
+      15,
+      1.5
+    ],
+    [
+      "T05",
+      18,
+      1
+    ],
+    [
+      "T06",
+      18,
+      1.5
+    ]
+  ],
+  "sf": [
+    1,
+    1.5,
+    2
+  ],
+  "assumption": {
+    "name": "REF-40GPa-PAIR-01",
+    "E_eff_GPa": 40,
+    "density_kg_m3": 1600,
+    "run_allowance_mm": 1,
+    "assembly_offset_reference_mm": 0.25,
+    "load_eccentricity_reference_mm": 0.25,
+    "initial_bow_reference_mm": 0.25,
+    "design_allowables": null
+  },
+  "stack": {
+    "bearing": "THK PHS 8 名义尺寸／α2 比较用隔套假设",
+    "eye_outer_d_mm": 22,
+    "eye_head_thickness_mm": 9,
+    "ball_width_mm": 12,
+    "pin_d_mm": 8,
+    "neck_d_mm": 12.5,
+    "collar_d_mm": 16,
+    "adapter_d_mm": 18,
+    "stack_width_mm": 20,
+    "ear_thickness_mm": 4,
+    "ear_rim_d_mm": 14,
+    "spacer_each_mm": 4,
+    "spacer_outer_d_mm": 10,
+    "pin_head_d_mm": 12,
+    "pin_head_thickness_mm": 3,
+    "tool_proxy_d_mm": 16,
+    "tool_insertion_mm": 12,
+    "thread_nominal_mm": 8,
+    "thread_pitch_mm": 1.25,
+    "thread_engagement_mm": 12,
+    "bond_overlap_mm": 25,
+    "bond_radial_gap_mm": 0.1,
+    "body_from_end_mm": 48,
+    "crank_radius_mm": 24,
+    "crank_hub_axial_offset_mm": 0,
+    "other_crank_body_proxy_r_mm": 5,
+    "shaft_d_mm": 12,
+    "stations_outward_mm": [
+      22,
+      42
+    ],
+    "station_radial_envelope_OD_mm": 24,
+    "station_width_mm": 6,
+    "location": "近站双向定位，远站仅径向（假设，轴向留置及承载待图）"
+  },
+  "candidates": [
+    "T04",
+    "T05"
+  ],
+  "control": [
+    [
+      "064L",
+      "G2-explicit_B-0065"
+    ],
+    [
+      "064R",
+      "G2-explicit_B-0068"
+    ],
+    [
+      "space",
+      "G2-explicit_B-0443"
+    ],
+    [
+      "angle",
+      "G2-explicit_B-0525"
+    ]
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "frame_id": "C-L-balanced-2/L/064",
+    "leg": "L",
+    "four_individual_tension_domains_N": [
+      [
+        -427.94027700068733,
+        252.03206625251744
+      ],
+      [
+        -1055.950472058167,
+        7.9954532537498295
+      ],
+      [
+        -922.88016183955,
+        7.0713181581703415
+      ],
+      [
+        -516.6557402286315,
+        232.2842136422905
+      ]
+    ],
+    "combined_tension_interval_N": [
+      -427.94027700068733,
+      7.0713181581703415
+    ],
+    "required_Pitch_Nm": -15.84121141270917,
+    "limit_axis_one_based": 3,
+    "available_most_negative_Pitch_Nm": -0.036165315635478035,
+    "forced_Pitch_shortfall_Nm": 15.805046097073692
+  },
+  {
+    "frame_id": "C-R-balanced-2/R/064",
+    "leg": "R",
+    "four_individual_tension_domains_N": [
+      [
+        -1055.996273639372,
+        8.028488128944819
+      ],
+      [
+        -427.9496842499607,
+        252.06255800611214
+      ],
+      [
+        -516.6736920408422,
+        232.32992887387877
+      ],
+      [
+        -922.8981289942662,
+        7.0900554373061215
+      ]
+    ],
+    "combined_tension_interval_N": [
+      -427.9496842499607,
+      7.0900554373061215
+    ],
+    "required_Pitch_Nm": -15.840562574927098,
+    "limit_axis_one_based": 4,
+    "available_most_negative_Pitch_Nm": -0.03626975439089158,
+    "forced_Pitch_shortfall_Nm": 15.804292820536206
+  }
+]

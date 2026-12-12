@@ -1,0 +1,62 @@
+[
+  {
+    "frame_id": "C-L-balanced-2/L/064",
+    "side": "R",
+    "required_RPY_Nm": [
+      -0.0,
+      0.03692851094450643,
+      -0.006728690120244109
+    ],
+    "foot_ground_gap_mm": 0.0
+  },
+  {
+    "frame_id": "C-R-balanced-2/R/064",
+    "side": "L",
+    "required_RPY_Nm": [
+      -0.0,
+      0.03692850440011166,
+      0.006729031405923851
+    ],
+    "foot_ground_gap_mm": 0.0
+  },
+  {
+    "frame_id": "C-L-balanced-2/L/080",
+    "side": "R",
+    "required_RPY_Nm": [
+      -0.0,
+      0.03692072591278969,
+      -0.006748063816966807
+    ],
+    "foot_ground_gap_mm": 4.999999999999997
+  },
+  {
+    "frame_id": "C-R-balanced-2/R/080",
+    "side": "L",
+    "required_RPY_Nm": [
+      -0.0,
+      0.03692072607413784,
+      0.006748062575591943
+    ],
+    "foot_ground_gap_mm": 4.999999999999997
+  },
+  {
+    "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+    "side": "L",
+    "required_RPY_Nm": [
+      -0.0,
+      0.03755268000000001,
+      -2.57684924638485e-18
+    ],
+    "foot_ground_gap_mm": 21.779030974820575
+  },
+  {
+    "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+    "side": "R",
+    "required_RPY_Nm": [
+      -0.0,
+      0.03755268000000001,
+      -2.57684924638485e-18
+    ],
+    "foot_ground_gap_mm": 21.779030974820575
+  }
+]

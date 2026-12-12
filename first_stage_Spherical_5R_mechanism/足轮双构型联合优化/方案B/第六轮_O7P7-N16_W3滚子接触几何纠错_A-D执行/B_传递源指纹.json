@@ -1,0 +1,39 @@
+{
+  "certificates.py": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\certificates.py",
+    "sha256": "A7AE90241CBAAEAAD36369D0D3424BCC99D871061312D72B5412DB99DC7AC762",
+    "size": 8195,
+    "expected_matches": [],
+    "expected_status": "执行现场指纹，送签未给单独预期指纹"
+  },
+  "run_b.py": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\run_b.py",
+    "sha256": "73F8EC2B2EACF4BC702E3226DBB35BFDF19C419A87091AD171410C80D23DBFCE",
+    "size": 4322,
+    "expected_matches": [],
+    "expected_status": "执行现场指纹，送签未给单独预期指纹"
+  },
+  "lp_worker.py": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\lp_worker.py",
+    "sha256": "DF7C69308CAFF55E986B27D298D15CA9D605519BA1170ADA12AF0CC2688D9E6A",
+    "size": 946,
+    "expected_matches": [],
+    "expected_status": "执行现场指纹，送签未给单独预期指纹"
+  },
+  "run_c.py": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\run_c.py",
+    "sha256": "654648FBC2DED8F60A8C6776FC16AD54D376B2DE8DB7E815C8899F6801609EA3",
+    "size": 6536,
+    "expected_matches": [],
+    "expected_status": "执行现场指纹，送签未给单独预期指纹"
+  },
+  "statics.py": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\\statics.py",
+    "sha256": "BB2E27BDBC149D04CA668CB822174893EB7B78BA6387E2F59120D380B47B62EF",
+    "size": 5975,
+    "expected_matches": [
+      "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\\交付指纹清单.json"
+    ],
+    "expected_status": "上游文档匹配"
+  }
+}

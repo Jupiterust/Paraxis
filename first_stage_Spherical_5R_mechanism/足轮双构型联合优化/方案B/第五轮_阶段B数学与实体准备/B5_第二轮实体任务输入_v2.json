@@ -1,0 +1,5798 @@
+{
+  "schema": "paraxis.cad-study-brief/2.0",
+  "state": "draft_for_review_unassigned",
+  "requests": {
+    "cad_adapter_schema": "paraxis.pose-exchange/2.0",
+    "geometry_change_authority": null,
+    "preserve_geometry": {
+      "candidate": "N0372",
+      "link_lengths_mm": {
+        "OC": 403.83882922679186,
+        "OD": 150.0,
+        "CP": 166.6050466202107,
+        "PE": 369.58466863264107,
+        "DP": 429.526671629102,
+        "CE": 536.1897152528518
+      },
+      "CPE_is_single_rigid_collinear_link": true,
+      "main_wheel_ratio": 0.5896550372429191,
+      "centered_main_hub": true,
+      "main_wheel_radius_mm": 96.4348582457751,
+      "aux_radius_mm": 62.08052624575794,
+      "aux_offset_mm": [
+        -44.62213074788451,
+        -37.95314810615709
+      ],
+      "track_O_mm": 400.0
+    },
+    "proposed_concept_reporting_tolerance": {
+      "closed_centers_mm": 0.05,
+      "unit_axis_agreement_deg": 0.05,
+      "ground_height_residual_mm": 0.1,
+      "old_pose_repeatability_mm": 0.05,
+      "classify_positive_boolean_volume_mm3": 1e-06,
+      "desired_reported_mechanical_gap_mm": 0.5,
+      "gap_meaning": "research target subject to manufacturing stackup, not a product spec"
+    },
+    "must_return": {
+      "assembly": [
+        "source working copy hash",
+        "study snapshot path",
+        "native and analytical method flags",
+        "failed shape"
+      ],
+      "shape": [
+        "axial extents",
+        "face geometry",
+        "min gaps",
+        "Boolean volume",
+        "actual main and auxiliary tread profile"
+      ],
+      "kinematics": [
+        "O,C,D,P,E,W,A",
+        "both ankle axis points and axes",
+        "wheel spin axes and axle support sides",
+        "same hand / mirrored physical mapping",
+        "encoder and stops if evidenced or null"
+      ],
+      "load": [
+        "contact effective sole polygon",
+        "heel load branch and strength assumptions",
+        "force application coordinates",
+        "material and measured / budget / placeholder mass categories",
+        "CoM and inertia frame",
+        "support topology"
+      ]
+    },
+    "named_benchmark_wrenches": {
+      "left_main_touch_normal_N": 0.0,
+      "after_touch_reference_N": 29.43,
+      "weight_15kg_N": 147.15,
+      "actual_end_CoP_edge_target_mm": 5.0,
+      "retain_terminal_min_caster_normal_N": 10.0,
+      "rated_joint_continuous_Nm": 11.16,
+      "model_exploration_transient_cap_Nm": 30.47,
+      "research_wrench_not_lab_authorization": true
+    },
+    "ghost_overlap_vs_new_boolean_must_be_separated": true
+  },
+  "original_poses": [
+    {
+      "pose_id": "800_parallel",
+      "body_origin_world_mm": [
+        38.0,
+        0.0,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            38.0,
+            -200.0,
+            800.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -254.7408499838628,
+              -199.99999999999997,
+              521.8119435669614
+            ],
+            "D": [
+              127.4638842411629,
+              -200.0,
+              679.5997781709527
+            ],
+            "P": [
+              -175.58768836900498,
+              -199.99999999999997,
+              375.21037957225235
+            ],
+            "E": [
+              2.0816681711721685e-14,
+              -199.99999999999994,
+              50.00000000000038
+            ],
+            "W": [
+              -104.53162459933529,
+              -199.99999999999994,
+              243.605654411331
+            ],
+            "A": [
+              -309.3368768275578,
+              -199.99999999999997,
+              543.0451688643986
+            ]
+          },
+          "leg_plane_normal_world": [
+            -7.020013412031913e-18,
+            -1.0,
+            -8.150224735302905e-17
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -104.53162459933529,
+              -199.99999999999994,
+              147.17079616555586
+            ],
+            "auxiliary_point": [
+              -309.3368768275578,
+              -199.99999999999997,
+              480.96464261864077
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -46.4601347536753,
+              "output_axis_unit_math_body": [
+                -0.724895252257832,
+                7.037884268043641e-17,
+                -0.6888591098722976
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043641e-17,
+                -0.985032554724513,
+                -0.17236840236220619
+              ],
+              "active_j1_relative_deg": 23.5398652463247,
+              "active_j5_relative_deg": 23.5398652463247,
+              "active_j1_cad_reference_deg": 70.67965027112689,
+              "active_j5_cad_reference_deg": 35.17307560318966,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 36.61434780353489,
+              "output_axis_unit_math_body": [
+                0.5964258949410862,
+                0.0,
+                -0.8026681455269821
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.05233655186863516,
+                -0.9986295035389761
+              ],
+              "active_j1_relative_deg": -28.385652196465074,
+              "active_j5_relative_deg": -28.385652196465127,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            38.0,
+            200.0,
+            800.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -254.7408499838628,
+              200.00000000000003,
+              521.8119435669614
+            ],
+            "D": [
+              127.4638842411629,
+              200.0,
+              679.5997781709527
+            ],
+            "P": [
+              -175.58768836900498,
+              200.00000000000003,
+              375.21037957225235
+            ],
+            "E": [
+              2.0816681711721685e-14,
+              200.00000000000006,
+              50.00000000000038
+            ],
+            "W": [
+              -104.53162459933529,
+              200.00000000000006,
+              243.605654411331
+            ],
+            "A": [
+              -309.3368768275578,
+              200.00000000000003,
+              543.0451688643986
+            ]
+          },
+          "leg_plane_normal_world": [
+            -7.020013412031913e-18,
+            -1.0,
+            -8.150224735302905e-17
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -104.53162459933529,
+              200.00000000000006,
+              147.17079616555586
+            ],
+            "auxiliary_point": [
+              -309.3368768275578,
+              200.00000000000003,
+              480.96464261864077
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -46.4601347536753,
+              "output_axis_unit_math_body": [
+                -0.724895252257832,
+                7.037884268043641e-17,
+                -0.6888591098722976
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043641e-17,
+                -0.985032554724513,
+                -0.17236840236220619
+              ],
+              "active_j1_relative_deg": 23.5398652463247,
+              "active_j5_relative_deg": 23.5398652463247,
+              "active_j1_cad_reference_deg": 70.67965027112689,
+              "active_j5_cad_reference_deg": 35.17307560318966,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 36.61434780353489,
+              "output_axis_unit_math_body": [
+                0.5964258949410862,
+                0.0,
+                -0.8026681455269821
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.05233655186863516,
+                -0.9986295035389761
+              ],
+              "active_j1_relative_deg": -28.385652196465074,
+              "active_j5_relative_deg": -28.385652196465127,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "lateral_transfer_half",
+      "body_origin_world_mm": [
+        51.92446453504759,
+        117.3005886511967,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          0.9995387509215318,
+          -0.0025452991172726608,
+          0.030262300947353306
+        ],
+        [
+          -0.0016408746267060769,
+          0.9904996313243101,
+          0.13750559216579417
+        ],
+        [
+          -0.030324790793738413,
+          -0.13749182447989367,
+          0.9900385877653994
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            52.433524358502126,
+            -80.79933761366533,
+            827.4983648959789
+          ],
+          "points_world_mm": {
+            "C": [
+              -220.2854244833485,
+              -119.64255284144507,
+              532.1995678028811
+            ],
+            "D": [
+              131.86341316603966,
+              -102.26326116643203,
+              702.0782997160277
+            ],
+            "P": [
+              -151.83826413732405,
+              -144.61124554346526,
+              382.3703577514351
+            ],
+            "E": [
+              -3.0531133177191805e-13,
+              -200.00000000000006,
+              49.9999999999996
+            ],
+            "W": [
+              -90.39301430554755,
+              -167.0257263384687,
+              247.86816369155352
+            ],
+            "A": [
+              -273.20686421314645,
+              -114.48552921057112,
+              556.7821292610604
+            ]
+          },
+          "leg_plane_normal_world": [
+            -0.025126313493104187,
+            -0.9878834774373548,
+            0.15314993756618292
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -90.76853466909101,
+              -181.7899440454424,
+              152.57095101017237
+            ],
+            "auxiliary_point": [
+              -273.20686421314645,
+              -114.48552921057112,
+              494.70160301530245
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 89.59974073591185,
+              "phi_deg": -40.74461471627864,
+              "output_axis_unit_math_body": [
+                -0.6526726191557419,
+                0.006985785199589215,
+                -0.7576078477745126
+              ],
+              "output_axis_unit_original_cad": [
+                -0.006985785199589215,
+                -0.962946050735084,
+                -0.26960360193968186
+              ],
+              "active_j1_relative_deg": 29.69604225028595,
+              "active_j5_relative_deg": 28.809363646107204,
+              "active_j1_cad_reference_deg": 76.83582727508815,
+              "active_j5_cad_reference_deg": 40.442574002972165,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -109.55397836238586,
+                -30.440656966564585
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 91.61134970657878,
+              "phi_deg": 33.717480898108036,
+              "output_axis_unit_math_body": [
+                0.5548787245999238,
+                -0.028119650691178777,
+                -0.8314558835147947
+              ],
+              "output_axis_unit_original_cad": [
+                0.028119650691178777,
+                0.001799895513937223,
+                -0.9996029439838325
+              ],
+              "active_j1_relative_deg": -33.33767516759852,
+              "active_j5_relative_deg": -29.313892781335806,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                27.05515606570655,
+                103.03137367944383
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            51.41540471159306,
+            315.40051491605874,
+            772.5016351040213
+          ],
+          "points_world_mm": {
+            "C": [
+              -256.4168088672851,
+              259.82178613322884,
+              517.0879839784822
+            ],
+            "D": [
+              141.8644372656902,
+              301.4656170994603,
+              653.6538705778476
+            ],
+            "P": [
+              -176.742892750871,
+              241.23394085363242,
+              371.9542502779431
+            ],
+            "E": [
+              0.0,
+              200.00000000000006,
+              50.00000000000027
+            ],
+            "W": [
+              -105.21934588493565,
+              224.54756860290186,
+              241.66720138993037
+            ],
+            "A": [
+              -311.03313762598634,
+              260.33951787101194,
+              538.2626053545152
+            ]
+          },
+          "leg_plane_normal_world": [
+            0.05036230870766891,
+            -0.986782090068598,
+            0.15402838888167167
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -104.46224403200323,
+              209.71317026012508,
+              146.38315599158025
+            ],
+            "auxiliary_point": [
+              -311.03313762598634,
+              260.33951787101194,
+              476.18207910875725
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 92.71796514192532,
+              "phi_deg": -48.01709806998772,
+              "output_axis_unit_math_body": [
+                -0.7425082515370407,
+                -0.04741965118540053,
+                -0.66815632383512
+              ],
+              "output_axis_unit_original_cad": [
+                0.04741965118540053,
+                -0.9882393061881639,
+                -0.14537692521920917
+              ],
+              "active_j1_relative_deg": 18.83887379156232,
+              "active_j5_relative_deg": 24.87809671661689,
+              "active_j1_cad_reference_deg": 65.97865881636451,
+              "active_j5_cad_reference_deg": 36.51130707348185,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -106.85597186155005,
+                -32.895194786604605
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 89.11842572657382,
+              "phi_deg": 38.826850243441655,
+              "output_axis_unit_math_body": [
+                0.6268947469133062,
+                0.015385766583064094,
+                -0.7789520232203992
+              ],
+              "output_axis_unit_original_cad": [
+                -0.015385766583064094,
+                0.09083972891362958,
+                -0.9957466654915547
+              ],
+              "active_j1_relative_deg": -25.08616455341658,
+              "active_j5_relative_deg": -27.285994869620055,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                26.112845113061706,
+                103.91301479685823
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "ideal_single_24Nm",
+      "body_origin_world_mm": [
+        65.8489290700952,
+        234.6011773023934,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          0.9981554341440608,
+          -0.01336001127052609,
+          0.05922195021723759
+        ],
+        [
+          -0.0032772162916629224,
+          0.9622062469399513,
+          0.2723020348861007
+        ],
+        [
+          -0.060621688710058304,
+          -0.2719938389901231,
+          0.9603876105038819
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            68.5209313242004,
+            42.15992791440315,
+            854.3987677980247
+          ],
+          "points_world_mm": {
+            "C": [
+              -164.33968178479947,
+              -42.99486365405783,
+              535.6349111161564
+            ],
+            "D": [
+              131.96671916162444,
+              -0.5923785738891698,
+              725.3760089699028
+            ],
+            "P": [
+              -113.27600121346374,
+              -91.77955182770722,
+              384.7382700480698
+            ],
+            "E": [
+              -1.6653345369377348e-13,
+              -200.0,
+              50.00000000000004
+            ],
+            "W": [
+              -67.43596060149416,
+              -135.57373317345397,
+              249.27783951549753
+            ],
+            "A": [
+              -214.09246630224249,
+              -31.598373548122172,
+              564.3813274088944
+            ]
+          },
+          "leg_plane_normal_world": [
+            -0.0501815258191031,
+            -0.9551561885328582,
+            0.29181924195270237
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -68.91241112434723,
+              -163.67652261531737,
+              157.04045444673815
+            ],
+            "auxiliary_point": [
+              -214.09246630224249,
+              -31.598373548122172,
+              502.30080116313644
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 88.8824491977541,
+              "phi_deg": -31.81056628795966,
+              "output_axis_unit_math_body": [
+                -0.5270122559000304,
+                0.019503704328863964,
+                -0.8496338550508761
+              ],
+              "output_axis_unit_original_cad": [
+                -0.019503704328863964,
+                -0.90924380260906,
+                -0.41580682165456234
+              ],
+              "active_j1_relative_deg": 39.40689864637127,
+              "active_j5_relative_deg": 36.93011077507244,
+              "active_j1_cad_reference_deg": 86.54668367117347,
+              "active_j5_cad_reference_deg": 48.5633211319374,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -108.74067706303211,
+                -31.217464934330938
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 92.63300970329712,
+              "phi_deg": 28.409621152368008,
+              "output_axis_unit_math_body": [
+                0.47526962653997923,
+                -0.04593851549296016,
+                -0.8786401054372897
+              ],
+              "output_axis_unit_original_cad": [
+                0.04593851549296016,
+                -0.09061837229011097,
+                -0.9948255944625639
+              ],
+              "active_j1_relative_deg": -39.99954867723678,
+              "active_j5_relative_deg": -33.413115132374365,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                28.409169829604778,
+                101.82273628474236
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            63.17692681598998,
+            427.04242669038365,
+            745.6012322019753
+          ],
+          "points_world_mm": {
+            "C": [
+              -247.1530631601646,
+              319.70426423316354,
+              510.52759226552223
+            ],
+            "D": [
+              151.13856294457946,
+              398.91634059936473,
+              627.3993969760272
+            ],
+            "P": [
+              -170.35758119030027,
+              282.50971544589424,
+              367.4323056595328
+            ],
+            "E": [
+              -2.498001805406602e-13,
+              200.0,
+              50.00000000000004
+            ],
+            "W": [
+              -101.41801449775632,
+              249.12004184862127,
+              238.975177696804
+            ],
+            "A": [
+              -301.1855318519668,
+              321.1347514670827,
+              533.1112597487323
+            ]
+          },
+          "leg_plane_normal_world": [
+            0.10047044959777127,
+            -0.9484883024708264,
+            0.30045903020816644
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -98.36588652969888,
+              220.30651820125863,
+              146.99611891290354
+            ],
+            "auxiliary_point": [
+              -301.1855318519668,
+              321.1347514670827,
+              471.0307335029744
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 94.9999976364618,
+              "phi_deg": -47.19458548314402,
+              "output_axis_unit_math_body": [
+                -0.7308738365718774,
+                -0.08715570165310889,
+                -0.6769248988507209
+              ],
+              "output_axis_unit_original_cad": [
+                0.08715570165310889,
+                -0.9834046433097755,
+                -0.15912005274674698
+              ],
+              "active_j1_relative_deg": 16.781302040649,
+              "active_j5_relative_deg": 27.974969274128643,
+              "active_j1_cad_reference_deg": 63.92108706545119,
+              "active_j5_cad_reference_deg": 39.608179630993604,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -103.97588752379302,
+                -35.169554757272664
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 88.50559225694674,
+              "phi_deg": 39.34066844719445,
+              "output_axis_unit_math_body": [
+                0.6337143681702494,
+                0.026079378333216285,
+                -0.7731273928663597
+              ],
+              "output_axis_unit_original_cad": [
+                -0.026079378333216285,
+                0.09974350644009264,
+                -0.9946713522308703
+              ],
+              "active_j1_relative_deg": -23.83092251454487,
+              "active_j5_relative_deg": -27.562143306147945,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                26.902811753342394,
+                103.17159096173931
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "ideal_single_22Nm",
+      "body_origin_world_mm": [
+        -65.59667992277386,
+        238.14808972714533,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          0.9793841047833992,
+          0.17165427791973323,
+          -0.10649687398921498
+        ],
+        [
+          -0.1418548383765418,
+          0.9597498099307575,
+          0.24239947847930707
+        ],
+        [
+          0.14381926201585427,
+          -0.222295099383072,
+          0.9643136982660182
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            -99.92753550672052,
+            46.1981277409938,
+            844.4590198766144
+          ],
+          "points_world_mm": {
+            "C": [
+              -260.66505697280166,
+              -9.863393473552238,
+              478.25367444413973
+            ],
+            "D": [
+              -11.852126692703038,
+              -8.118003140147199,
+              735.865832759068
+            ],
+            "P": [
+              -179.67112379238992,
+              -68.94270307875263,
+              345.1865503155164
+            ],
+            "E": [
+              -1.1102230246251565e-13,
+              -199.9999999999999,
+              50.00000000000004
+            ],
+            "W": [
+              -106.96259309557672,
+              -121.97840127614698,
+              225.73173809036362
+            ],
+            "A": [
+              -314.03845821204277,
+              9.074470706572122,
+              493.2274296210928
+            ]
+          },
+          "leg_plane_normal_world": [
+            -0.25863038080019773,
+            -0.9314073115445375,
+            0.2561069037111683
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -113.57053636637549,
+              -145.7756313527181,
+              132.51313044524062
+            ],
+            "auxiliary_point": [
+              -314.03845821204277,
+              9.074470706572122,
+              431.1469033753349
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 89.99867540786268,
+              "phi_deg": -30.035907992918023,
+              "output_axis_unit_math_body": [
+                -0.5005426507612231,
+                2.31184940402665e-05,
+                -0.8657118771476243
+              ],
+              "output_axis_unit_original_cad": [
+                -2.31184940402665e-05,
+                -0.8961011531203361,
+                -0.4438498877345124
+              ],
+              "active_j1_relative_deg": 39.96555903845963,
+              "active_j5_relative_deg": 39.96262491695974,
+              "active_j1_cad_reference_deg": 87.10534406326182,
+              "active_j5_cad_reference_deg": 51.5958352738247,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -109.99853290987777,
+                -30.001467031377647
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 94.92265918210944,
+              "phi_deg": 31.617510109104426,
+              "output_axis_unit_math_body": [
+                0.5223124623395777,
+                -0.08581094842849481,
+                -0.8484257025895487
+              ],
+              "output_axis_unit_original_cad": [
+                0.08581094842849481,
+                -0.03471521823887911,
+                -0.9957064500908033
+              ],
+              "active_j1_relative_deg": -39.99449895434312,
+              "active_j5_relative_deg": -27.59348488453546,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                31.612009063447537,
+                99.21099499363987
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            -31.265824338827215,
+            430.09805171329685,
+            755.5409801233857
+          ],
+          "points_world_mm": {
+            "C": [
+              -299.8912079906344,
+              372.8990764247927,
+              459.47598645623424
+            ],
+            "D": [
+              69.62101828614402,
+              383.7366091451993,
+              654.6823581410817
+            ],
+            "P": [
+              -206.70891212225953,
+              319.17581790469984,
+              332.24347178327616
+            ],
+            "E": [
+              -1.942890293094024e-13,
+              200.0,
+              50.00000000000004
+            ],
+            "W": [
+              -123.05884657409301,
+              270.9482650762652,
+              218.0264084123025
+            ],
+            "A": [
+              -355.9095053230912,
+              384.6984382718556,
+              471.8977990302404
+            ]
+          },
+          "leg_plane_normal_world": [
+            -0.13188323574050936,
+            -0.9441214940917962,
+            0.3020619415359831
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -127.0887569436977,
+              242.09907148585842,
+              126.09618630619136
+            ],
+            "auxiliary_point": [
+              -355.9095053230912,
+              384.6984382718556,
+              409.81727278448244
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 94.9995345182307,
+              "phi_deg": -47.699571218417624,
+              "output_axis_unit_math_body": [
+                -0.7368120815987784,
+                -0.08714764947029359,
+                -0.6704574882883164
+              ],
+              "output_axis_unit_original_cad": [
+                0.08714764947029359,
+                -0.9847695566387142,
+                -0.15044669324844986
+              ],
+              "active_j1_relative_deg": 16.27692676144377,
+              "active_j5_relative_deg": 27.46953473430911,
+              "active_j1_cad_reference_deg": 63.41671178624597,
+              "active_j5_cad_reference_deg": 39.10274509117407,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -103.9764979798614,
+                -35.16910595272674
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 91.81747869283814,
+              "phi_deg": 37.312309651319545,
+              "output_axis_unit_math_body": [
+                0.6058543493976731,
+                -0.031715667821734905,
+                -0.7949431575468423
+              ],
+              "output_axis_unit_original_cad": [
+                0.031715667821734905,
+                0.0644649584911978,
+                -0.9974158538650515
+              ],
+              "active_j1_relative_deg": -30.01266413763259,
+              "active_j5_relative_deg": -25.472867426187793,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                27.324973788952164,
+                102.78517707750734
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "800_staggered",
+      "body_origin_world_mm": [
+        0.0,
+        0.0,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            0.0,
+            -200.0,
+            800.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -208.1576481563823,
+              -199.99999999999997,
+              453.9419217742927
+            ],
+            "D": [
+              113.50424955165948,
+              -200.0,
+              701.9347904009041
+            ],
+            "P": [
+              -98.59608391416951,
+              -199.99999999999997,
+              328.4289535195261
+            ],
+            "E": [
+              144.4474206900899,
+              -199.99999999999994,
+              50.0
+            ],
+            "W": [
+              -0.24229315367366167,
+              -199.99999999999994,
+              215.75553284649584
+            ],
+            "A": [
+              -266.0939646953339,
+              -199.99999999999997,
+              462.5998216089868
+            ]
+          },
+          "leg_plane_normal_world": [
+            1.2623712423526507e-17,
+            -1.0,
+            -7.90495020620267e-17
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -0.24229315367366167,
+              -199.99999999999994,
+              119.32067460072062
+            ],
+            "auxiliary_point": [
+              -266.0939646953339,
+              -199.99999999999997,
+              400.5192953632289
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -31.02736014507374,
+              "output_axis_unit_math_body": [
+                -0.5154473346580624,
+                7.03788426804364e-17,
+                -0.8569212596230177
+              ],
+              "output_axis_unit_original_cad": [
+                -7.03788426804364e-17,
+                -0.903647037536329,
+                -0.42827798396814215
+              ],
+              "active_j1_relative_deg": 38.97263985492626,
+              "active_j5_relative_deg": 38.97263985492626,
+              "active_j1_cad_reference_deg": 86.11242487972845,
+              "active_j5_cad_reference_deg": 50.605850211791214,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 49.1736960794761,
+              "output_axis_unit_math_body": [
+                0.7566949970110634,
+                0.0,
+                -0.6537680639939725
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.2682369575351862,
+                -0.9633529647082978
+              ],
+              "active_j1_relative_deg": -15.826303920523898,
+              "active_j5_relative_deg": -15.826303920523898,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            0.0,
+            200.0,
+            800.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -325.68656598843705,
+              200.00000000000003,
+              561.2238271394622
+            ],
+            "D": [
+              64.69892188677284,
+              200.0,
+              664.6705889073286
+            ],
+            "P": [
+              -275.4404755960893,
+              200.00000000000003,
+              402.3761895756426
+            ],
+            "E": [
+              -163.97815771040268,
+              200.00000000000006,
+              50.000000000000114
+            ],
+            "W": [
+              -230.33438848275952,
+              200.00000000000006,
+              259.778122308075
+            ],
+            "A": [
+              -375.33005337141066,
+              200.00000000000003,
+              592.3220612389368
+            ]
+          },
+          "leg_plane_normal_world": [
+            -1.9375557719262907e-17,
+            -1.0,
+            -7.713348195868766e-17
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -230.33438848275952,
+              200.00000000000006,
+              163.3432640622999
+            ],
+            "auxiliary_point": [
+              -375.33005337141066,
+              200.00000000000003,
+              530.2415349931789
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -53.753100396829716,
+              "output_axis_unit_math_body": [
+                -0.8064766001129987,
+                7.03788426804364e-17,
+                -0.5912660090603706
+              ],
+              "output_axis_unit_original_cad": [
+                -7.03788426804364e-17,
+                -0.9989446088235123,
+                -0.04593112781589545
+              ],
+              "active_j1_relative_deg": 16.246899603170277,
+              "active_j5_relative_deg": 16.246899603170277,
+              "active_j1_cad_reference_deg": 63.38668462797247,
+              "active_j5_cad_reference_deg": 27.880109960035234,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 25.551750169446663,
+              "output_axis_unit_math_body": [
+                0.431326145911819,
+                0.0,
+                -0.902196073951143
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                -0.14025432948158514,
+                -0.9901155099591518
+              ],
+              "active_j1_relative_deg": -39.44824983055334,
+              "active_j5_relative_deg": -39.44824983055334,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "394_touch",
+      "body_origin_world_mm": [
+        0.0,
+        0.0,
+        394.0
+      ],
+      "R_world_from_body": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            0.0,
+            -200.0,
+            394.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -331.3592377713098,
+              -199.99999999999997,
+              163.1605416422865
+            ],
+            "D": [
+              148.00815465702362,
+              -200.0,
+              418.3636236020541
+            ],
+            "P": [
+              -168.5067711987428,
+              -199.99999999999994,
+              127.9992605144102
+            ],
+            "E": [
+              192.75344339387507,
+              -199.9999999999999,
+              50.0
+            ],
+            "W": [
+              -22.31355523936651,
+              -199.99999999999991,
+              96.4348582457751
+            ],
+            "A": [
+              -382.98615748804826,
+              -199.99999999999997,
+              135.4795524220538
+            ]
+          },
+          "leg_plane_normal_world": [
+            1.0434555362391643e-16,
+            -1.0,
+            -2.5690521029098963e-16
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -22.31355523936651,
+              -199.9999999999999,
+              0.0
+            ],
+            "auxiliary_point": [
+              -382.98615748804826,
+              -199.99999999999997,
+              73.39902617629588
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -55.13722955870365,
+              "output_axis_unit_math_body": [
+                -0.8205234707265401,
+                7.037884268043641e-17,
+                -0.5716128357436288
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043641e-17,
+                -0.9997626142733198,
+                -0.021787957714693877
+              ],
+              "active_j1_relative_deg": 14.862770441296343,
+              "active_j5_relative_deg": 14.862770441296343,
+              "active_j1_cad_reference_deg": 62.002555466098535,
+              "active_j5_cad_reference_deg": 26.495980798161302,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 99.34763108594328,
+              "output_axis_unit_math_body": [
+                0.9867210310468243,
+                0.0,
+                0.1624241573470272
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.9116424178447039,
+                -0.410984308686186
+              ],
+              "active_j1_relative_deg": 34.34763108594328,
+              "active_j5_relative_deg": 34.34763108594328,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            0.0,
+            200.0,
+            394.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -385.8658618517866,
+              200.00000000000003,
+              513.1357907962336
+            ],
+            "D": [
+              123.31451840778777,
+              200.0,
+              308.59783638656825
+            ],
+            "P": [
+              -301.9111772001056,
+              200.00000000000006,
+              369.2300838754884
+            ],
+            "E": [
+              -115.6721350066181,
+              200.00000000000014,
+              49.99999999999983
+            ],
+            "W": [
+              -226.54476978609563,
+              200.00000000000009,
+              240.04543882575152
+            ],
+            "A": [
+              -441.13376465727094,
+              200.00000000000003,
+              532.5531779307769
+            ]
+          },
+          "leg_plane_normal_world": [
+            -1.7555373790883264e-16,
+            -1.0,
+            -3.61035064381794e-16
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -226.54476978609563,
+              200.0000000000001,
+              143.6105805799764
+            ],
+            "auxiliary_point": [
+              -441.13376465727094,
+              200.00000000000003,
+              470.47265168501895
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -107.15803274709312,
+              "output_axis_unit_math_body": [
+                -0.9554947021577466,
+                7.037884268043641e-17,
+                0.29500826115293655
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043641e-17,
+                -0.632403253491513,
+                0.7746393515522879
+              ],
+              "active_j1_relative_deg": -37.15803274709312,
+              "active_j5_relative_deg": -37.15803274709312,
+              "active_j1_cad_reference_deg": 9.981752277709077,
+              "active_j5_cad_reference_deg": -25.52482239022816,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 55.29524458985773,
+              "output_axis_unit_math_body": [
+                0.8220967893852518,
+                0.0,
+                -0.5693477574228784
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.36943750519103236,
+                -0.9292555782766255
+              ],
+              "active_j1_relative_deg": -9.70475541014227,
+              "active_j5_relative_deg": -9.70475541014227,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "450_four_wheels",
+      "body_origin_world_mm": [
+        0.0,
+        0.0,
+        450.00000000000006
+      ],
+      "R_world_from_body": [
+        [
+          0.94527852163754,
+          -0.0,
+          -0.3262644886142936
+        ],
+        [
+          0.0,
+          0.9999999999999999,
+          -0.0
+        ],
+        [
+          0.3262644886142936,
+          0.0,
+          0.94527852163754
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            0.0,
+            -199.99999999999997,
+            450.00000000000006
+          ],
+          "points_world_mm": {
+            "C": [
+              -200.73981945379475,
+              -199.99999999999994,
+              99.58692250870007
+            ],
+            "D": [
+              145.02834882003683,
+              -199.99999999999997,
+              488.29853833416786
+            ],
+            "P": [
+              -34.143052752620456,
+              -199.99999999999994,
+              97.92593363544671
+            ],
+            "E": [
+              335.4232483023544,
+              -199.9999999999999,
+              94.24131522335739
+            ],
+            "W": [
+              115.41143423223517,
+              -199.99999999999991,
+              96.43485824577527
+            ],
+            "A": [
+              -245.73811101043495,
+              -199.99999999999994,
+              62.08052624575856
+            ]
+          },
+          "leg_plane_normal_world": [
+            9.657698375499485e-17,
+            -0.9999999999999999,
+            -1.2589382530298196e-16
+          ],
+          "sole_world_pitch_deg": 3.394559340912656,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              115.41143423223517,
+              -199.99999999999991,
+              2.2737367544323206e-13
+            ],
+            "auxiliary_point": [
+              -245.73811101043495,
+              -199.99999999999994,
+              6.252776074688882e-13
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -48.84913983752207,
+              "output_axis_unit_math_body": [
+                -0.7529795584063564,
+                7.037884268043642e-17,
+                -0.658043907822395
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043642e-17,
+                -0.9913614026011356,
+                -0.13115856599059542
+              ],
+              "active_j1_relative_deg": 21.15086016247793,
+              "active_j5_relative_deg": 21.15086016247793,
+              "active_j1_cad_reference_deg": 68.29064518728012,
+              "active_j5_cad_reference_deg": 32.78407051934289,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 85.75055889639152,
+              "output_axis_unit_math_body": [
+                0.9972509079494006,
+                0.0,
+                -0.0740987624329594
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.7894725232704677,
+                -0.6137859032276328
+              ],
+              "active_j1_relative_deg": 20.750558896391528,
+              "active_j5_relative_deg": 20.750558896391528,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            0.0,
+            199.99999999999997,
+            450.00000000000006
+          ],
+          "points_world_mm": {
+            "C": [
+              -200.73981945379475,
+              200.0,
+              99.58692250870007
+            ],
+            "D": [
+              145.02834882003683,
+              199.99999999999997,
+              488.29853833416786
+            ],
+            "P": [
+              -34.143052752620456,
+              200.0,
+              97.92593363544671
+            ],
+            "E": [
+              335.4232483023544,
+              200.00000000000006,
+              94.24131522335739
+            ],
+            "W": [
+              115.41143423223517,
+              200.00000000000003,
+              96.43485824577527
+            ],
+            "A": [
+              -245.73811101043495,
+              200.0,
+              62.08052624575856
+            ]
+          },
+          "leg_plane_normal_world": [
+            9.657698375499485e-17,
+            -0.9999999999999999,
+            -1.2589382530298196e-16
+          ],
+          "sole_world_pitch_deg": 3.394559340912656,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              115.41143423223517,
+              200.00000000000003,
+              2.2737367544323206e-13
+            ],
+            "auxiliary_point": [
+              -245.73811101043495,
+              200.0,
+              6.252776074688882e-13
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -48.84913983752207,
+              "output_axis_unit_math_body": [
+                -0.7529795584063564,
+                7.037884268043642e-17,
+                -0.658043907822395
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043642e-17,
+                -0.9913614026011356,
+                -0.13115856599059542
+              ],
+              "active_j1_relative_deg": 21.15086016247793,
+              "active_j5_relative_deg": 21.15086016247793,
+              "active_j1_cad_reference_deg": 68.29064518728012,
+              "active_j5_cad_reference_deg": 32.78407051934289,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 85.75055889639152,
+              "output_axis_unit_math_body": [
+                0.9972509079494006,
+                0.0,
+                -0.0740987624329594
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.7894725232704677,
+                -0.6137859032276328
+              ],
+              "active_j1_relative_deg": 20.750558896391528,
+              "active_j5_relative_deg": 20.750558896391528,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "representative_candidates": [
+    {
+      "id": "N0372",
+      "geometric_note": "historical sample, local concept risk witness",
+      "parameters_mm": {
+        "OC_mm": 403.83882922679186,
+        "OD_mm": 150.0,
+        "CP_mm": 166.60504662021071,
+        "PE_mm": 369.58466863264107,
+        "CE_mm": 536.1897152528518,
+        "DP_mm": 429.526671629102,
+        "wheel_diameter_mm": 192.8697164915502,
+        "cp_ce": 0.31072033252567055,
+        "wheel_ratio": 0.5896550372429191
+      },
+      "auxiliary_radius_mm": 62.08052624575794,
+      "auxiliary_along_CE_mm": -44.62213074788451,
+      "auxiliary_normal_cross_tangent_mm": -37.95314810615709,
+      "declared_track_mm": 400.0,
+      "wheel_pref_check_main_DP": true,
+      "baseline_mass_models": {
+        "15kg": {
+          "status": "end_ideal",
+          "mass_kg": 15.0,
+          "peak_Nm": 22.125325900325784,
+          "continuous": false,
+          "short": true,
+          "angles_deg": [
+            [
+              [
+                -30.018925360341765,
+                90.01709219152413
+              ],
+              [
+                30.700397261008376,
+                94.28911645190523
+              ]
+            ],
+            [
+              [
+                -49.386515276745,
+                94.99999917959519
+              ],
+              [
+                35.70048162736753,
+                91.63292060307869
+              ]
+            ]
+          ],
+          "actuator_relative_deg": [
+            39.962139177341186,
+            40.00000032060899,
+            -39.99994554428691,
+            -29.220830127459184,
+            14.5893702129585,
+            25.783040975958997,
+            -31.38283297014311,
+            -27.305071082982664
+          ],
+          "CoP_rel_mm": [
+            -84.99999923413141,
+            12.2549640881415
+          ],
+          "external_M_E_Nm": [
+            1.803317965570022,
+            12.507749887302436,
+            -0.0
+          ],
+          "ankle_intrinsic_XYZ_deg": [
+            [
+              -15.972822548515156,
+              -1.8423036015962664,
+              -16.808339863424745
+            ],
+            [
+              -18.88102605364425,
+              -5.125588663684598,
+              -9.832497131227631
+            ]
+          ],
+          "wheel_DP_projection_mark_mm": 46.12706165070466,
+          "x": [
+            -0.06325853580052529,
+            0.24254649285514315,
+            -0.23214533979041507,
+            0.1717419287147353,
+            -0.17999999999763142,
+            0.2956244996980669,
+            0.17098344092554238
+          ]
+        },
+        "fixed_components": {
+          "status": "end_ideal",
+          "mass_kg": 15.0,
+          "peak_Nm": 22.125325900325784,
+          "continuous": false,
+          "short": true,
+          "angles_deg": [
+            [
+              [
+                -30.018925360341765,
+                90.01709219152413
+              ],
+              [
+                30.700397261008376,
+                94.28911645190523
+              ]
+            ],
+            [
+              [
+                -49.386515276745,
+                94.99999917959519
+              ],
+              [
+                35.70048162736753,
+                91.63292060307869
+              ]
+            ]
+          ],
+          "actuator_relative_deg": [
+            39.962139177341186,
+            40.00000032060899,
+            -39.99994554428691,
+            -29.220830127459184,
+            14.5893702129585,
+            25.783040975958997,
+            -31.38283297014311,
+            -27.305071082982664
+          ],
+          "CoP_rel_mm": [
+            -84.99999923413141,
+            12.2549640881415
+          ],
+          "external_M_E_Nm": [
+            1.803317965570022,
+            12.507749887302436,
+            -0.0
+          ],
+          "ankle_intrinsic_XYZ_deg": [
+            [
+              -15.972822548515156,
+              -1.8423036015962664,
+              -16.808339863424745
+            ],
+            [
+              -18.88102605364425,
+              -5.125588663684598,
+              -9.832497131227631
+            ]
+          ],
+          "wheel_DP_projection_mark_mm": 46.12706165070466,
+          "x": [
+            -0.06325853580052529,
+            0.24254649285514315,
+            -0.23214533979041507,
+            0.1717419287147353,
+            -0.17999999999763142,
+            0.2956244996980669,
+            0.17098344092554238
+          ]
+        }
+      },
+      "geometry_source": [
+        "baseline"
+      ],
+      "representative_positions": {
+        "standing": {
+          "body_pitch_deg": 0.0,
+          "body_origin_height_mm": 800.0,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                800.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -278.9052929944402,
+                  -199.99999999999997,
+                  507.9424071677789
+                ],
+                [
+                  95.62748908173306,
+                  -200.0,
+                  684.4345063095259
+                ],
+                [
+                  -192.2437476120381,
+                  -199.99999999999997,
+                  365.65039013500063
+                ],
+                [
+                  1.1102230246251565e-13,
+                  -199.99999999999994,
+                  50.0
+                ],
+                [
+                  -114.44738206655622,
+                  -199.99999999999994,
+                  237.91436001415013
+                ],
+                [
+                  -334.53057562325523,
+                  -199.99999999999997,
+                  526.3109655247551
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -43.68040805310011,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 39.60688643530011,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  26.319591946899884,
+                  26.319591946899884
+                ],
+                [
+                  -25.393113564699867,
+                  -25.393113564699892
+                ]
+              ],
+              "wheel_axis_world": [
+                -2.91216775784652e-18,
+                -1.0,
+                -8.188719644480554e-17
+              ],
+              "main_thin_contact_mm": [
+                -114.44738206655622,
+                -199.99999999999994,
+                141.47950176837503
+              ],
+              "aux_point_contact_mm": [
+                -334.53057562325523,
+                -199.99999999999997,
+                464.23043927899715
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                800.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -278.9052929944402,
+                  200.00000000000003,
+                  507.9424071677789
+                ],
+                [
+                  95.62748908173306,
+                  200.0,
+                  684.4345063095259
+                ],
+                [
+                  -192.2437476120381,
+                  200.00000000000003,
+                  365.65039013500063
+                ],
+                [
+                  1.1102230246251565e-13,
+                  200.00000000000006,
+                  50.0
+                ],
+                [
+                  -114.44738206655622,
+                  200.00000000000006,
+                  237.91436001415013
+                ],
+                [
+                  -334.53057562325523,
+                  200.00000000000003,
+                  526.3109655247551
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -43.68040805310011,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 39.60688643530011,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  26.319591946899884,
+                  26.319591946899884
+                ],
+                [
+                  -25.393113564699867,
+                  -25.393113564699892
+                ]
+              ],
+              "wheel_axis_world": [
+                -2.91216775784652e-18,
+                -1.0,
+                -8.188719644480554e-17
+              ],
+              "main_thin_contact_mm": [
+                -114.44738206655622,
+                200.00000000000006,
+                141.47950176837503
+              ],
+              "aux_point_contact_mm": [
+                -334.53057562325523,
+                200.00000000000003,
+                464.23043927899715
+              ]
+            }
+          ]
+        },
+        "wheel_endpoint": {
+          "body_pitch_deg": 19.042201256379485,
+          "body_origin_height_mm": 450.0,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -200.73981945379407,
+                  -199.99999999999997,
+                  99.58692250869956
+                ],
+                [
+                  145.02834882003685,
+                  -200.0,
+                  488.2985383341678
+                ],
+                [
+                  -34.14305275261979,
+                  -199.99999999999997,
+                  97.92593363544626
+                ],
+                [
+                  335.42324830235503,
+                  -199.99999999999991,
+                  94.24131522335705
+                ],
+                [
+                  115.41143423223582,
+                  -199.99999999999994,
+                  96.43485824577488
+                ],
+                [
+                  -245.7381110104343,
+                  -199.99999999999997,
+                  62.080526245757994
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -48.84913983752194,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 85.75055889639152,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  21.15086016247805,
+                  21.15086016247805
+                ],
+                [
+                  20.750558896391553,
+                  20.750558896391528
+                ]
+              ],
+              "wheel_axis_world": [
+                9.657698375499473e-17,
+                -1.0,
+                -1.2589382530298154e-16
+              ],
+              "main_thin_contact_mm": [
+                115.41143423223582,
+                -199.99999999999994,
+                -1.7053025658242404e-13
+              ],
+              "aux_point_contact_mm": [
+                -245.7381110104343,
+                -199.99999999999997,
+                5.684341886080802e-14
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -200.73981945379407,
+                  200.00000000000003,
+                  99.58692250869956
+                ],
+                [
+                  145.02834882003685,
+                  200.0,
+                  488.2985383341678
+                ],
+                [
+                  -34.14305275261979,
+                  200.00000000000003,
+                  97.92593363544626
+                ],
+                [
+                  335.42324830235503,
+                  200.00000000000009,
+                  94.24131522335705
+                ],
+                [
+                  115.41143423223582,
+                  200.00000000000006,
+                  96.43485824577488
+                ],
+                [
+                  -245.7381110104343,
+                  200.00000000000003,
+                  62.080526245757994
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -48.84913983752194,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 85.75055889639152,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  21.15086016247805,
+                  21.15086016247805
+                ],
+                [
+                  20.750558896391553,
+                  20.750558896391528
+                ]
+              ],
+              "wheel_axis_world": [
+                9.657698375499473e-17,
+                -1.0,
+                -1.2589382530298154e-16
+              ],
+              "main_thin_contact_mm": [
+                115.41143423223582,
+                200.00000000000006,
+                -1.7053025658242404e-13
+              ],
+              "aux_point_contact_mm": [
+                -245.7381110104343,
+                200.00000000000003,
+                5.684341886080802e-14
+              ]
+            }
+          ]
+        },
+        "deepest_DP_projection": {
+          "body_pitch_deg": 19.042201256379485,
+          "body_origin_height_mm": 450.0000000000002,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                450.0000000000002
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -200.73981945379407,
+                  -199.99999999999997,
+                  99.58692250869979
+                ],
+                [
+                  145.02834882003685,
+                  -200.0,
+                  488.29853833416803
+                ],
+                [
+                  -34.14305275261979,
+                  -199.99999999999997,
+                  97.92593363544648
+                ],
+                [
+                  335.42324830235503,
+                  -199.99999999999991,
+                  94.24131522335728
+                ],
+                [
+                  115.41143423223582,
+                  -199.99999999999994,
+                  96.4348582457751
+                ],
+                [
+                  -245.7381110104343,
+                  -199.99999999999997,
+                  62.08052624575822
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -48.84913983752194,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 85.75055889639152,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  21.15086016247805,
+                  21.15086016247805
+                ],
+                [
+                  20.750558896391553,
+                  20.750558896391528
+                ]
+              ],
+              "wheel_axis_world": [
+                9.657698375499473e-17,
+                -1.0,
+                -1.2589382530298154e-16
+              ],
+              "main_thin_contact_mm": [
+                115.41143423223582,
+                -199.99999999999994,
+                5.684341886080802e-14
+              ],
+              "aux_point_contact_mm": [
+                -245.7381110104343,
+                -199.99999999999997,
+                2.8421709430404007e-13
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                450.0000000000002
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -200.73981945379407,
+                  200.00000000000003,
+                  99.58692250869979
+                ],
+                [
+                  145.02834882003685,
+                  200.0,
+                  488.29853833416803
+                ],
+                [
+                  -34.14305275261979,
+                  200.00000000000003,
+                  97.92593363544648
+                ],
+                [
+                  335.42324830235503,
+                  200.00000000000009,
+                  94.24131522335728
+                ],
+                [
+                  115.41143423223582,
+                  200.00000000000006,
+                  96.4348582457751
+                ],
+                [
+                  -245.7381110104343,
+                  200.00000000000003,
+                  62.08052624575822
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -48.84913983752194,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 85.75055889639152,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  21.15086016247805,
+                  21.15086016247805
+                ],
+                [
+                  20.750558896391553,
+                  20.750558896391528
+                ]
+              ],
+              "wheel_axis_world": [
+                9.657698375499473e-17,
+                -1.0,
+                -1.2589382530298154e-16
+              ],
+              "main_thin_contact_mm": [
+                115.41143423223582,
+                200.00000000000006,
+                5.684341886080802e-14
+              ],
+              "aux_point_contact_mm": [
+                -245.7381110104343,
+                200.00000000000003,
+                2.8421709430404007e-13
+              ]
+            }
+          ],
+          "normalized_historical_path_s": 1.0,
+          "planar_proxy_clearance_mm": 33.10877587508992
+        },
+        "single_foot_ideal_15kg": {
+          "body_pose_benchmark": [
+            -0.06325853580052529,
+            0.24254649285514315,
+            -0.23214533979041507,
+            0.1717419287147353,
+            -0.17999999999763142,
+            0.2956244996980669,
+            0.17098344092554238
+          ],
+          "R_world_from_body": [
+            [
+              0.9693699433800284,
+              0.21290988483171613,
+              -0.12243893911801987
+            ],
+            [
+              -0.1763957920602156,
+              0.9504130650856554,
+              0.2561240524783627
+            ],
+            [
+              0.17089890992879384,
+              -0.2266812446044782,
+              0.9588582668620608
+            ]
+          ],
+          "O_world_mm": [
+            [
+              -105.84051276686851,
+              52.46387983801207,
+              845.3362489208956
+            ],
+            [
+              -20.67655883418206,
+              432.62910587227424,
+              754.6637510791045
+            ]
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              [
+                -258.899763395492,
+                -1.5708821600298808,
+                475.5540018022906
+              ],
+              [
+                -18.452701863947055,
+                -4.610872352482254,
+                737.6058299669675
+              ],
+              [
+                -178.45434282242746,
+                -63.22684363804083,
+                343.32572085465307
+              ],
+              [
+                -4.440892098500626e-13,
+                -199.9999999999999,
+                49.99999999999982
+              ],
+              [
+                -106.23821376834051,
+                -118.575611030037,
+                224.6239410206875
+              ],
+              [
+                -311.8189127822145,
+                18.98479710278035,
+                489.99712064412756
+              ]
+            ],
+            [
+              [
+                -292.1466010200575,
+                385.9742092864202,
+                459.3450472836485
+              ],
+              [
+                78.13846156554926,
+                381.94635968972887,
+                653.8329473393923
+              ],
+              [
+                -201.37071200486085,
+                328.1882411357451,
+                332.1532180739369
+              ],
+              [
+                2.7755575615628914e-14,
+                200.00000000000009,
+                49.999999999999936
+              ],
+              [
+                -119.88088611518324,
+                276.3135799834138,
+                217.97267818240417
+              ],
+              [
+                -347.62252731418783,
+                400.08429148806675,
+                471.79105811926127
+              ]
+            ]
+          ],
+          "wheel_axis_world": [
+            [
+              -0.2890216658058524,
+              -0.9228773871479168,
+              0.2544873375746707
+            ],
+            [
+              -0.17008551988548173,
+              -0.9372311418881573,
+              0.3044153455401133
+            ]
+          ],
+          "phi_deg": [
+            [
+              -30.018925360341765,
+              30.700397261008376
+            ],
+            [
+              -49.386515276745,
+              35.70048162736753
+            ]
+          ],
+          "theta_deg": [
+            [
+              90.01709219152413,
+              94.28911645190523
+            ],
+            [
+              94.99999917959519,
+              91.63292060307869
+            ]
+          ],
+          "active_relative_deg": [
+            [
+              [
+                39.96213917734116,
+                40.000000320608976
+              ],
+              [
+                -39.99994554428689,
+                -29.22083012745919
+              ]
+            ],
+            [
+              [
+                14.589370212958503,
+                25.783040975958965
+              ],
+              [
+                -31.382832970143077,
+                -27.305071082982664
+              ]
+            ]
+          ],
+          "scope": "fixed-foot ideal endpoint, real ankle and continuous support unverified"
+        }
+      }
+    },
+    {
+      "id": "H1851",
+      "geometric_note": "historical sample, local concept risk witness",
+      "parameters_mm": {
+        "OC_mm": 369.68189998716116,
+        "OD_mm": 150.0,
+        "CP_mm": 198.9050465473236,
+        "PE_mm": 328.82842360912394,
+        "CE_mm": 527.7334701564475,
+        "DP_mm": 408.00243398162706,
+        "wheel_diameter_mm": 236.28353478386998,
+        "cp_ce": 0.37690436137840155,
+        "wheel_ratio": 0.5178673251159488
+      },
+      "auxiliary_radius_mm": 71.01354846917093,
+      "auxiliary_along_CE_mm": -47.2803149074316,
+      "auxiliary_normal_cross_tangent_mm": -70.15247088180799,
+      "declared_track_mm": 400.0,
+      "wheel_pref_check_main_DP": true,
+      "baseline_mass_models": {
+        "15kg": {
+          "status": "no_endpoint_found",
+          "mass_kg": 15.0,
+          "local_seeds": 3
+        },
+        "fixed_components": {
+          "status": "no_endpoint_found",
+          "mass_kg": 14.937048529372085,
+          "local_seeds": 3
+        }
+      },
+      "geometry_source": [
+        "R3_165_250"
+      ],
+      "representative_positions": {
+        "standing": {
+          "body_pitch_deg": 0.0,
+          "body_origin_height_mm": 800.0,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                800.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -240.86787138310572,
+                  -199.99999999999997,
+                  519.5586055634991
+                ],
+                [
+                  84.74189127394024,
+                  -200.0,
+                  676.2308121408414
+                ],
+                [
+                  -150.08372014288125,
+                  -199.99999999999997,
+                  342.57991920385575
+                ],
+                [
+                  1.6653345369377348e-13,
+                  -199.99999999999994,
+                  50.0
+                ],
+                [
+                  -116.13027112356428,
+                  -199.99999999999997,
+                  276.38954651515496
+                ],
+                [
+                  -324.86672254755865,
+                  -199.99999999999997,
+                  529.6080011483539
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -40.65890032798052,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 34.39853749796748,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  29.341099672019478,
+                  29.341099672019478
+                ],
+                [
+                  -30.6014625020325,
+                  -30.601462502032525
+                ]
+              ],
+              "wheel_axis_world": [
+                -4.216112031035069e-18,
+                -1.0,
+                -7.709618577926044e-17
+              ],
+              "main_thin_contact_mm": [
+                -116.13027112356428,
+                -199.99999999999997,
+                158.24777912321997
+              ],
+              "aux_point_contact_mm": [
+                -324.86672254755865,
+                -199.99999999999997,
+                458.59445267918295
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                800.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -240.86787138310572,
+                  200.00000000000003,
+                  519.5586055634991
+                ],
+                [
+                  84.74189127394024,
+                  200.0,
+                  676.2308121408414
+                ],
+                [
+                  -150.08372014288125,
+                  200.00000000000003,
+                  342.57991920385575
+                ],
+                [
+                  1.6653345369377348e-13,
+                  200.00000000000006,
+                  50.0
+                ],
+                [
+                  -116.13027112356428,
+                  200.00000000000003,
+                  276.38954651515496
+                ],
+                [
+                  -324.86672254755865,
+                  200.00000000000003,
+                  529.6080011483539
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -40.65890032798052,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 34.39853749796748,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  29.341099672019478,
+                  29.341099672019478
+                ],
+                [
+                  -30.6014625020325,
+                  -30.601462502032525
+                ]
+              ],
+              "wheel_axis_world": [
+                -4.216112031035069e-18,
+                -1.0,
+                -7.709618577926044e-17
+              ],
+              "main_thin_contact_mm": [
+                -116.13027112356428,
+                200.00000000000003,
+                158.24777912321997
+              ],
+              "aux_point_contact_mm": [
+                -324.86672254755865,
+                200.00000000000003,
+                458.59445267918295
+              ]
+            }
+          ]
+        },
+        "wheel_endpoint": {
+          "body_pitch_deg": 15.218282638117671,
+          "body_origin_height_mm": 450.0,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -197.69250979205796,
+                  -199.99999999999997,
+                  137.6182163597971
+                ],
+                [
+                  138.56182783952153,
+                  -200.0,
+                  507.45102145106557
+                ],
+                [
+                  0.706803479856138,
+                  -199.99999999999994,
+                  123.4432371631321
+                ],
+                [
+                  328.6991523960233,
+                  -199.9999999999999,
+                  100.00926127945587
+                ],
+                [
+                  74.90853226862185,
+                  -199.99999999999994,
+                  118.14176739193488
+                ],
+                [
+                  -249.8520301478684,
+                  -199.99999999999997,
+                  71.01354846917081
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -47.54617919936082,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 97.30177354673873,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  22.45382080063918,
+                  22.45382080063918
+                ],
+                [
+                  32.30177354673875,
+                  32.30177354673872
+                ]
+              ],
+              "wheel_axis_world": [
+                1.3060192593685847e-16,
+                -1.0,
+                -1.5511631226884814e-16
+              ],
+              "main_thin_contact_mm": [
+                74.90853226862185,
+                -199.99999999999991,
+                -1.1368683772161603e-13
+              ],
+              "aux_point_contact_mm": [
+                -249.8520301478684,
+                -199.99999999999997,
+                -5.684341886080802e-14
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -197.69250979205796,
+                  200.00000000000003,
+                  137.6182163597971
+                ],
+                [
+                  138.56182783952153,
+                  200.0,
+                  507.45102145106557
+                ],
+                [
+                  0.706803479856138,
+                  200.00000000000006,
+                  123.4432371631321
+                ],
+                [
+                  328.6991523960233,
+                  200.0000000000001,
+                  100.00926127945587
+                ],
+                [
+                  74.90853226862185,
+                  200.00000000000006,
+                  118.14176739193488
+                ],
+                [
+                  -249.8520301478684,
+                  200.00000000000003,
+                  71.01354846917081
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -47.54617919936082,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 97.30177354673873,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  22.45382080063918,
+                  22.45382080063918
+                ],
+                [
+                  32.30177354673875,
+                  32.30177354673872
+                ]
+              ],
+              "wheel_axis_world": [
+                1.3060192593685847e-16,
+                -1.0,
+                -1.5511631226884814e-16
+              ],
+              "main_thin_contact_mm": [
+                74.90853226862185,
+                200.00000000000009,
+                -1.1368683772161603e-13
+              ],
+              "aux_point_contact_mm": [
+                -249.8520301478684,
+                200.00000000000003,
+                -5.684341886080802e-14
+              ]
+            }
+          ]
+        },
+        "deepest_DP_projection": {
+          "body_pitch_deg": 15.218282638117671,
+          "body_origin_height_mm": 450.0,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -197.69250979205796,
+                  -199.99999999999997,
+                  137.6182163597971
+                ],
+                [
+                  138.56182783952153,
+                  -200.0,
+                  507.45102145106557
+                ],
+                [
+                  0.706803479856138,
+                  -199.99999999999994,
+                  123.4432371631321
+                ],
+                [
+                  328.6991523960233,
+                  -199.9999999999999,
+                  100.00926127945587
+                ],
+                [
+                  74.90853226862185,
+                  -199.99999999999994,
+                  118.14176739193488
+                ],
+                [
+                  -249.8520301478684,
+                  -199.99999999999997,
+                  71.01354846917081
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -47.54617919936082,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 97.30177354673873,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  22.45382080063918,
+                  22.45382080063918
+                ],
+                [
+                  32.30177354673875,
+                  32.30177354673872
+                ]
+              ],
+              "wheel_axis_world": [
+                1.3060192593685847e-16,
+                -1.0,
+                -1.5511631226884814e-16
+              ],
+              "main_thin_contact_mm": [
+                74.90853226862185,
+                -199.99999999999991,
+                -1.1368683772161603e-13
+              ],
+              "aux_point_contact_mm": [
+                -249.8520301478684,
+                -199.99999999999997,
+                -5.684341886080802e-14
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -197.69250979205796,
+                  200.00000000000003,
+                  137.6182163597971
+                ],
+                [
+                  138.56182783952153,
+                  200.0,
+                  507.45102145106557
+                ],
+                [
+                  0.706803479856138,
+                  200.00000000000006,
+                  123.4432371631321
+                ],
+                [
+                  328.6991523960233,
+                  200.0000000000001,
+                  100.00926127945587
+                ],
+                [
+                  74.90853226862185,
+                  200.00000000000006,
+                  118.14176739193488
+                ],
+                [
+                  -249.8520301478684,
+                  200.00000000000003,
+                  71.01354846917081
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -47.54617919936082,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 97.30177354673873,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  22.45382080063918,
+                  22.45382080063918
+                ],
+                [
+                  32.30177354673875,
+                  32.30177354673872
+                ]
+              ],
+              "wheel_axis_world": [
+                1.3060192593685847e-16,
+                -1.0,
+                -1.5511631226884814e-16
+              ],
+              "main_thin_contact_mm": [
+                74.90853226862185,
+                200.00000000000009,
+                -1.1368683772161603e-13
+              ],
+              "aux_point_contact_mm": [
+                -249.8520301478684,
+                200.00000000000003,
+                -5.684341886080802e-14
+              ]
+            }
+          ],
+          "normalized_historical_path_s": 1.0,
+          "planar_proxy_clearance_mm": -53.51259738488905
+        }
+      }
+    },
+    {
+      "id": "H4008",
+      "geometric_note": "historical sample, local concept risk witness",
+      "parameters_mm": {
+        "OC_mm": 364.2923794426024,
+        "OD_mm": 150.0,
+        "CP_mm": 205.0819199322446,
+        "PE_mm": 336.74408361612626,
+        "CE_mm": 541.8260035483709,
+        "DP_mm": 407.73723741836255,
+        "wheel_diameter_mm": 200.0,
+        "cp_ce": 0.3785014351271093,
+        "wheel_ratio": 0.5531229859776794
+      },
+      "auxiliary_radius_mm": 73.32477132044733,
+      "auxiliary_along_CE_mm": -58.20795061811805,
+      "auxiliary_normal_cross_tangent_mm": -51.81952315613175,
+      "declared_track_mm": 400.0,
+      "wheel_pref_check_main_DP": true,
+      "baseline_mass_models": {
+        "15kg": {
+          "status": "end_ideal",
+          "mass_kg": 15.0,
+          "peak_Nm": 19.182590324398728,
+          "continuous": false,
+          "short": true,
+          "angles_deg": [
+            [
+              [
+                -30.00005621790477,
+                90.0000541700286
+              ],
+              [
+                29.430493565258367,
+                93.38250187384027
+              ]
+            ],
+            [
+              [
+                -46.77952281450769,
+                94.99999992569143
+              ],
+              [
+                35.68979709035407,
+                90.39956510699204
+              ]
+            ]
+          ],
+          "actuator_relative_deg": [
+            39.999883785674044,
+            40.00000377841821,
+            -39.999947188610555,
+            -31.52328789285351,
+            17.19636169172502,
+            28.3900341612288,
+            -29.811261447255102,
+            -28.814453890326103
+          ],
+          "CoP_rel_mm": [
+            -68.17785658991892,
+            -44.872113046205556
+          ],
+          "external_M_E_Nm": [
+            -6.602931434749149,
+            10.032371597206568,
+            0.0
+          ],
+          "ankle_intrinsic_XYZ_deg": [
+            [
+              -12.41899168729804,
+              -3.5081727892083445,
+              -14.526292387755845
+            ],
+            [
+              -13.745061926526493,
+              -4.5703891692664556,
+              -7.371226344133009
+            ]
+          ],
+          "wheel_DP_projection_mark_mm": -12.385502969217054,
+          "x": [
+            -0.045059884349976494,
+            0.17494921553041276,
+            -0.1665222645937751,
+            0.0874183079668134,
+            -0.17999995300886512,
+            0.2544286433382956,
+            0.1282464810524208
+          ]
+        },
+        "fixed_components": {
+          "status": "end_ideal",
+          "mass_kg": 14.942462866018548,
+          "peak_Nm": 19.107089579975455,
+          "continuous": false,
+          "short": true,
+          "angles_deg": [
+            [
+              [
+                -30.00005621790477,
+                90.0000541700286
+              ],
+              [
+                29.430493565258367,
+                93.38250187384027
+              ]
+            ],
+            [
+              [
+                -46.77952281450769,
+                94.99999992569143
+              ],
+              [
+                35.68979709035407,
+                90.39956510699204
+              ]
+            ]
+          ],
+          "actuator_relative_deg": [
+            39.999883785674044,
+            40.00000377841821,
+            -39.999947188610555,
+            -31.52328789285351,
+            17.19636169172502,
+            28.3900341612288,
+            -29.811261447255102,
+            -28.814453890326103
+          ],
+          "CoP_rel_mm": [
+            -68.25098087049018,
+            -44.99998340024963
+          ],
+          "external_M_E_Nm": [
+            -6.596347798920173,
+            10.004608300293357,
+            0.0
+          ],
+          "ankle_intrinsic_XYZ_deg": [
+            [
+              -12.41899168729804,
+              -3.5081727892083445,
+              -14.526292387755845
+            ],
+            [
+              -13.745061926526493,
+              -4.5703891692664556,
+              -7.371226344133009
+            ]
+          ],
+          "wheel_DP_projection_mark_mm": -12.385502969217054,
+          "x": [
+            -0.045059884349976494,
+            0.17494921553041276,
+            -0.1665222645937751,
+            0.0874183079668134,
+            -0.17999995300886512,
+            0.2544286433382956,
+            0.1282464810524208
+          ]
+        }
+      },
+      "geometry_source": [
+        "R3_200"
+      ],
+      "representative_positions": {
+        "standing": {
+          "body_pitch_deg": 0.0,
+          "body_origin_height_mm": 800.0,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                800.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -247.01383299511494,
+                  -199.99999999999997,
+                  532.2443202674974
+                ],
+                [
+                  87.79265070101742,
+                  -200.0,
+                  678.3757816761433
+                ],
+                [
+                  -153.51874271021583,
+                  -199.99999999999997,
+                  349.7141529643523
+                ],
+                [
+                  -2.7755575615628914e-14,
+                  -199.99999999999994,
+                  50.0
+                ],
+                [
+                  -110.38480411106516,
+                  -199.99999999999994,
+                  265.50390187036294
+                ],
+                [
+                  -319.6715486753698,
+                  -199.99999999999997,
+                  560.4273798497604
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -42.69260277599096,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 35.823079727590084,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  27.30739722400903,
+                  27.30739722400903
+                ],
+                [
+                  -29.17692027240988,
+                  -29.17692027240993
+                ]
+              ],
+              "wheel_axis_world": [
+                -4.7378576298747846e-18,
+                -1.0,
+                -7.893822633261434e-17
+              ],
+              "main_thin_contact_mm": [
+                -110.38480411106516,
+                -199.99999999999994,
+                165.50390187036294
+              ],
+              "aux_point_contact_mm": [
+                -319.6715486753698,
+                -199.99999999999997,
+                487.10260852931316
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                800.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -247.01383299511494,
+                  200.00000000000003,
+                  532.2443202674974
+                ],
+                [
+                  87.79265070101742,
+                  200.0,
+                  678.3757816761433
+                ],
+                [
+                  -153.51874271021583,
+                  200.00000000000003,
+                  349.7141529643523
+                ],
+                [
+                  -2.7755575615628914e-14,
+                  200.00000000000006,
+                  50.0
+                ],
+                [
+                  -110.38480411106516,
+                  200.00000000000006,
+                  265.50390187036294
+                ],
+                [
+                  -319.6715486753698,
+                  200.00000000000003,
+                  560.4273798497604
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -42.69260277599096,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 35.823079727590084,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  27.30739722400903,
+                  27.30739722400903
+                ],
+                [
+                  -29.17692027240988,
+                  -29.17692027240993
+                ]
+              ],
+              "wheel_axis_world": [
+                -4.7378576298747846e-18,
+                -1.0,
+                -7.893822633261434e-17
+              ],
+              "main_thin_contact_mm": [
+                -110.38480411106516,
+                200.00000000000006,
+                165.50390187036294
+              ],
+              "aux_point_contact_mm": [
+                -319.6715486753698,
+                200.00000000000003,
+                487.10260852931316
+              ]
+            }
+          ]
+        },
+        "wheel_endpoint": {
+          "body_pitch_deg": 15.061161648482084,
+          "body_origin_height_mm": 450.0,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -156.31457947376944,
+                  -199.99999999999997,
+                  120.94880343039068
+                ],
+                [
+                  139.98066093250313,
+                  -200.0,
+                  503.9018976001736
+                ],
+                [
+                  48.265709665236685,
+                  -199.99999999999994,
+                  106.6135608828705
+                ],
+                [
+                  384.1861165679865,
+                  -199.99999999999991,
+                  83.07512260086855
+                ],
+                [
+                  142.6487794438607,
+                  -199.99999999999994,
+                  99.99999999999983
+                ],
+                [
+                  -218.00234212472984,
+                  -199.99999999999997,
+                  73.32477132044733
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -40.47104785923015,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 95.99887445255091,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  29.52895214076985,
+                  29.52895214076985
+                ],
+                [
+                  30.99887445255093,
+                  30.998874452550904
+                ]
+              ],
+              "wheel_axis_world": [
+                1.1225270420816993e-16,
+                -1.0,
+                -1.211155269771844e-16
+              ],
+              "main_thin_contact_mm": [
+                142.6487794438607,
+                -199.99999999999994,
+                -1.7053025658242404e-13
+              ],
+              "aux_point_contact_mm": [
+                -218.00234212472984,
+                -199.99999999999997,
+                0.0
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -156.31457947376944,
+                  200.00000000000003,
+                  120.94880343039068
+                ],
+                [
+                  139.98066093250313,
+                  200.0,
+                  503.9018976001736
+                ],
+                [
+                  48.265709665236685,
+                  200.00000000000006,
+                  106.6135608828705
+                ],
+                [
+                  384.1861165679865,
+                  200.00000000000009,
+                  83.07512260086855
+                ],
+                [
+                  142.6487794438607,
+                  200.00000000000006,
+                  99.99999999999983
+                ],
+                [
+                  -218.00234212472984,
+                  200.00000000000003,
+                  73.32477132044733
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -40.47104785923015,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 95.99887445255091,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  29.52895214076985,
+                  29.52895214076985
+                ],
+                [
+                  30.99887445255093,
+                  30.998874452550904
+                ]
+              ],
+              "wheel_axis_world": [
+                1.1225270420816993e-16,
+                -1.0,
+                -1.211155269771844e-16
+              ],
+              "main_thin_contact_mm": [
+                142.6487794438607,
+                200.00000000000006,
+                -1.7053025658242404e-13
+              ],
+              "aux_point_contact_mm": [
+                -218.00234212472984,
+                200.00000000000003,
+                0.0
+              ]
+            }
+          ]
+        },
+        "deepest_DP_projection": {
+          "body_pitch_deg": 15.061161648482084,
+          "body_origin_height_mm": 450.00000000000006,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                450.00000000000006
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -156.31457947376944,
+                  -199.99999999999997,
+                  120.94880343039074
+                ],
+                [
+                  139.98066093250313,
+                  -200.0,
+                  503.90189760017364
+                ],
+                [
+                  48.265709665236685,
+                  -199.99999999999994,
+                  106.61356088287056
+                ],
+                [
+                  384.1861165679865,
+                  -199.99999999999991,
+                  83.07512260086861
+                ],
+                [
+                  142.6487794438607,
+                  -199.99999999999994,
+                  99.99999999999989
+                ],
+                [
+                  -218.00234212472984,
+                  -199.99999999999997,
+                  73.32477132044738
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -40.47104785923015,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 95.99887445255091,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  29.52895214076985,
+                  29.52895214076985
+                ],
+                [
+                  30.99887445255093,
+                  30.998874452550904
+                ]
+              ],
+              "wheel_axis_world": [
+                1.1225270420816993e-16,
+                -1.0,
+                -1.211155269771844e-16
+              ],
+              "main_thin_contact_mm": [
+                142.6487794438607,
+                -199.99999999999994,
+                -1.1368683772161603e-13
+              ],
+              "aux_point_contact_mm": [
+                -218.00234212472984,
+                -199.99999999999997,
+                5.684341886080802e-14
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                450.00000000000006
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -156.31457947376944,
+                  200.00000000000003,
+                  120.94880343039074
+                ],
+                [
+                  139.98066093250313,
+                  200.0,
+                  503.90189760017364
+                ],
+                [
+                  48.265709665236685,
+                  200.00000000000006,
+                  106.61356088287056
+                ],
+                [
+                  384.1861165679865,
+                  200.00000000000009,
+                  83.07512260086861
+                ],
+                [
+                  142.6487794438607,
+                  200.00000000000006,
+                  99.99999999999989
+                ],
+                [
+                  -218.00234212472984,
+                  200.00000000000003,
+                  73.32477132044738
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -40.47104785923015,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 95.99887445255091,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  29.52895214076985,
+                  29.52895214076985
+                ],
+                [
+                  30.99887445255093,
+                  30.998874452550904
+                ]
+              ],
+              "wheel_axis_world": [
+                1.1225270420816993e-16,
+                -1.0,
+                -1.211155269771844e-16
+              ],
+              "main_thin_contact_mm": [
+                142.6487794438607,
+                200.00000000000006,
+                -1.1368683772161603e-13
+              ],
+              "aux_point_contact_mm": [
+                -218.00234212472984,
+                200.00000000000003,
+                5.684341886080802e-14
+              ]
+            }
+          ],
+          "normalized_historical_path_s": 1.0,
+          "planar_proxy_clearance_mm": -13.548012484811508
+        },
+        "single_foot_ideal_15kg": {
+          "body_pose_benchmark": [
+            -0.045059884349976494,
+            0.17494921553041276,
+            -0.1665222645937751,
+            0.0874183079668134,
+            -0.17999995300886512,
+            0.2544286433382956,
+            0.1282464810524208
+          ],
+          "R_world_from_body": [
+            [
+              0.9800868472081489,
+              0.19079070059723624,
+              -0.05503344887617184
+            ],
+            [
+              -0.17834589442453896,
+              0.967643546372049,
+              0.178490081255053
+            ],
+            [
+              0.08730700929193297,
+              -0.16512079133210322,
+              0.9824014507309923
+            ]
+          ],
+          "O_world_mm": [
+            [
+              -83.21802446942375,
+              -18.579493743997034,
+              833.0241582664207
+            ],
+            [
+              -6.901744230529243,
+              368.4779248048226,
+              766.9758417335794
+            ]
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              [
+                -244.37518052634616,
+                -42.40591777783744,
+                507.1873735269483
+              ],
+              [
+                -5.617806176089327,
+                -63.54329272130693,
+                712.7891263399688
+              ],
+              [
+                -151.87882398767778,
+                -102.05550406646562,
+                334.1412965250045
+              ],
+              [
+                -1.942890293094024e-13,
+                -199.99999999999991,
+                49.999999999999936
+              ],
+              [
+                -109.20565097477922,
+                -129.5748271089719,
+                254.30652833042987
+              ],
+              [
+                -315.02101984148044,
+                -19.044322026406952,
+                530.3569597704937
+              ]
+            ],
+            [
+              [
+                -258.4746061382,
+                340.5616310167357,
+                504.9821139218735
+              ],
+              [
+                85.36795059000404,
+                330.11456101458816,
+                655.1073665655332
+              ],
+              [
+                -160.64159677097706,
+                287.358851953094,
+                332.7707308452784
+              ],
+              [
+                -3.122502256758253e-13,
+                199.99999999999994,
+                49.999999999999936
+              ],
+              [
+                -115.50636019163434,
+                262.81376195486604,
+                253.32104850297011
+              ],
+              [
+                -331.30070397235784,
+                355.6474904147407,
+                528.2674057552055
+              ]
+            ]
+          ],
+          "wheel_axis_world": [
+            [
+              -0.25035422518833406,
+              -0.9486824533634837,
+              0.19319514644677477
+            ],
+            [
+              -0.12788960647763986,
+              -0.9657639997866608,
+              0.22570809748669798
+            ]
+          ],
+          "phi_deg": [
+            [
+              -30.00005621790477,
+              29.430493565258367
+            ],
+            [
+              -46.77952281450769,
+              35.68979709035407
+            ]
+          ],
+          "theta_deg": [
+            [
+              90.0000541700286,
+              93.38250187384027
+            ],
+            [
+              94.99999992569143,
+              90.39956510699204
+            ]
+          ],
+          "active_relative_deg": [
+            [
+              [
+                39.99988378567403,
+                40.000003778418204
+              ],
+              [
+                -39.999947188610534,
+                -31.523287892853496
+              ]
+            ],
+            [
+              [
+                17.19636169172501,
+                28.390034161228776
+              ],
+              [
+                -29.81126144725507,
+                -28.814453890326096
+              ]
+            ]
+          ],
+          "scope": "fixed-foot ideal endpoint, real ankle and continuous support unverified"
+        }
+      }
+    },
+    {
+      "id": "H2624",
+      "geometric_note": "historical sample, local concept risk witness",
+      "parameters_mm": {
+        "OC_mm": 403.94354467839,
+        "OD_mm": 150.0,
+        "CP_mm": 146.016388819345,
+        "PE_mm": 390.3318935814564,
+        "CE_mm": 536.3482824008014,
+        "DP_mm": 411.8887703880644,
+        "wheel_diameter_mm": 217.02460011467338,
+        "cp_ce": 0.27224173845723276,
+        "wheel_ratio": 0.5193052163906394
+      },
+      "auxiliary_radius_mm": 70.48549341969192,
+      "auxiliary_along_CE_mm": -73.26485141739249,
+      "auxiliary_normal_cross_tangent_mm": -6.972786054079553,
+      "declared_track_mm": 400.0,
+      "wheel_pref_check_main_DP": true,
+      "baseline_mass_models": {
+        "15kg": {
+          "status": "end_ideal",
+          "mass_kg": 15.0,
+          "peak_Nm": 23.148166288513263,
+          "continuous": false,
+          "short": true,
+          "angles_deg": [
+            [
+              [
+                -30.000297071194872,
+                90.00026823329843
+              ],
+              [
+                29.17637053742567,
+                93.19770246953348
+              ]
+            ],
+            [
+              [
+                -37.949870907537345,
+                95.00000000165087
+              ],
+              [
+                42.7072016119276,
+                91.1885046392449
+              ]
+            ]
+          ],
+          "actuator_relative_deg": [
+            39.99940584404369,
+            40.00000001115764,
+            -39.999946063222886,
+            -31.99033557205012,
+            26.026013498569007,
+            37.219686141810506,
+            -23.799549928069645,
+            -20.833073820239186
+          ],
+          "CoP_rel_mm": [
+            -84.99999999899332,
+            -6.9745430492487435
+          ],
+          "external_M_E_Nm": [
+            -1.0263040096969527,
+            12.507749999851866,
+            0.0
+          ],
+          "ankle_intrinsic_XYZ_deg": [
+            [
+              -17.507706959842086,
+              3.4310253296065403,
+              7.457581793675805
+            ],
+            [
+              -16.709119304079067,
+              -11.440604683097128,
+              13.693571901573412
+            ]
+          ],
+          "wheel_DP_projection_mark_mm": 16.999771976214237,
+          "x": [
+            -0.06276804060286682,
+            0.2320994588598242,
+            -0.26062393972955955,
+            -0.04822705178274137,
+            0.17999999992658589,
+            -0.12998639002156318,
+            -0.2363619844425232
+          ]
+        },
+        "fixed_components": {
+          "status": "no_endpoint_found",
+          "mass_kg": 14.983303372596625,
+          "local_seeds": 3
+        }
+      },
+      "geometry_source": [
+        "R3_165_250"
+      ],
+      "representative_positions": {
+        "standing": {
+          "body_pitch_deg": 0.0,
+          "body_origin_height_mm": 800.0,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -200.0,
+                800.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -279.11652416709666,
+                  -199.99999999999997,
+                  507.99939516463155
+                ],
+                [
+                  85.74163224306736,
+                  -200.0,
+                  676.9212751922795
+                ],
+                [
+                  -203.129356395706,
+                  -199.99999999999997,
+                  383.3128436126512
+                ],
+                [
+                  1.1102230246251565e-13,
+                  -199.99999999999994,
+                  50.000000000000114
+                ],
+                [
+                  -134.16985718629934,
+                  -199.99999999999994,
+                  270.1579201518806
+                ],
+                [
+                  -323.1978855556176,
+                  -199.99999999999997,
+                  566.9331866318635
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -43.70765870064497,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 34.86263398826122,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  26.29234129935503,
+                  26.29234129935503
+                ],
+                [
+                  -30.137366011738767,
+                  -30.137366011738767
+                ]
+              ],
+              "wheel_axis_world": [
+                -6.1003187093797434e-18,
+                -1.0,
+                -7.887555133607732e-17
+              ],
+              "main_thin_contact_mm": [
+                -134.16985718629934,
+                -199.99999999999994,
+                161.64562009454392
+              ],
+              "aux_point_contact_mm": [
+                -323.1978855556176,
+                -199.99999999999997,
+                496.4476932121716
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                200.0,
+                800.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -279.11652416709666,
+                  200.00000000000003,
+                  507.99939516463155
+                ],
+                [
+                  85.74163224306736,
+                  200.0,
+                  676.9212751922795
+                ],
+                [
+                  -203.129356395706,
+                  200.00000000000003,
+                  383.3128436126512
+                ],
+                [
+                  1.1102230246251565e-13,
+                  200.00000000000006,
+                  50.000000000000114
+                ],
+                [
+                  -134.16985718629934,
+                  200.00000000000006,
+                  270.1579201518806
+                ],
+                [
+                  -323.1978855556176,
+                  200.00000000000003,
+                  566.9331866318635
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -43.70765870064497,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 34.86263398826122,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  26.29234129935503,
+                  26.29234129935503
+                ],
+                [
+                  -30.137366011738767,
+                  -30.137366011738767
+                ]
+              ],
+              "wheel_axis_world": [
+                -6.1003187093797434e-18,
+                -1.0,
+                -7.887555133607732e-17
+              ],
+              "main_thin_contact_mm": [
+                -134.16985718629934,
+                200.00000000000006,
+                161.64562009454392
+              ],
+              "aux_point_contact_mm": [
+                -323.1978855556176,
+                200.00000000000003,
+                496.4476932121716
+              ]
+            }
+          ]
+        },
+        "wheel_endpoint": {
+          "body_pitch_deg": 16.87662455625832,
+          "body_origin_height_mm": 450.0,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -199.99999999999997,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -170.71652240006443,
+                  -199.99999999999994,
+                  83.90403407443739
+                ],
+                [
+                  148.63646811966254,
+                  -199.99999999999997,
+                  470.17920575524545
+                ],
+                [
+                  -25.271144588113845,
+                  -199.99999999999994,
+                  96.80472696207227
+                ],
+                [
+                  363.534318915361,
+                  -199.99999999999991,
+                  131.29093720230395
+                ],
+                [
+                  106.72272635612373,
+                  -199.99999999999991,
+                  108.5123000573364
+                ],
+                [
+                  -243.07881206302017,
+                  -199.99999999999994,
+                  70.48549341969209
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -41.87703204820551,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 80.85470497220729,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  28.122967951794482,
+                  28.122967951794482
+                ],
+                [
+                  15.854704972207305,
+                  15.85470497220728
+                ]
+              ],
+              "wheel_axis_world": [
+                7.576291601218367e-17,
+                -0.9999999999999999,
+                -1.0289211984236527e-16
+              ],
+              "main_thin_contact_mm": [
+                106.72272635612373,
+                -199.99999999999991,
+                -2.8421709430404007e-13
+              ],
+              "aux_point_contact_mm": [
+                -243.07881206302017,
+                -199.99999999999994,
+                2.2737367544323206e-13
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                199.99999999999997,
+                450.0
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -170.71652240006443,
+                  200.0,
+                  83.90403407443739
+                ],
+                [
+                  148.63646811966254,
+                  199.99999999999997,
+                  470.17920575524545
+                ],
+                [
+                  -25.271144588113845,
+                  200.0,
+                  96.80472696207227
+                ],
+                [
+                  363.534318915361,
+                  200.00000000000003,
+                  131.29093720230395
+                ],
+                [
+                  106.72272635612373,
+                  200.00000000000003,
+                  108.5123000573364
+                ],
+                [
+                  -243.07881206302017,
+                  200.0,
+                  70.48549341969209
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -41.87703204820551,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 80.85470497220729,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  28.122967951794482,
+                  28.122967951794482
+                ],
+                [
+                  15.854704972207305,
+                  15.85470497220728
+                ]
+              ],
+              "wheel_axis_world": [
+                7.576291601218367e-17,
+                -0.9999999999999999,
+                -1.0289211984236527e-16
+              ],
+              "main_thin_contact_mm": [
+                106.72272635612373,
+                200.00000000000003,
+                -2.8421709430404007e-13
+              ],
+              "aux_point_contact_mm": [
+                -243.07881206302017,
+                200.0,
+                2.2737367544323206e-13
+              ]
+            }
+          ]
+        },
+        "deepest_DP_projection": {
+          "body_pitch_deg": 16.87662455625832,
+          "body_origin_height_mm": 450.0000000000001,
+          "legs": [
+            {
+              "leg": "L",
+              "O_world_mm": [
+                0.0,
+                -199.99999999999997,
+                450.0000000000001
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -170.71652240006443,
+                  -199.99999999999994,
+                  83.9040340744375
+                ],
+                [
+                  148.63646811966254,
+                  -199.99999999999997,
+                  470.17920575524556
+                ],
+                [
+                  -25.271144588113845,
+                  -199.99999999999994,
+                  96.80472696207238
+                ],
+                [
+                  363.534318915361,
+                  -199.99999999999991,
+                  131.29093720230406
+                ],
+                [
+                  106.72272635612373,
+                  -199.99999999999991,
+                  108.51230005733652
+                ],
+                [
+                  -243.07881206302017,
+                  -199.99999999999994,
+                  70.4854934196922
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -41.87703204820551,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 80.85470497220729,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  28.122967951794482,
+                  28.122967951794482
+                ],
+                [
+                  15.854704972207305,
+                  15.85470497220728
+                ]
+              ],
+              "wheel_axis_world": [
+                7.576291601218367e-17,
+                -0.9999999999999999,
+                -1.0289211984236527e-16
+              ],
+              "main_thin_contact_mm": [
+                106.72272635612373,
+                -199.99999999999991,
+                -1.7053025658242404e-13
+              ],
+              "aux_point_contact_mm": [
+                -243.07881206302017,
+                -199.99999999999994,
+                3.410605131648481e-13
+              ]
+            },
+            {
+              "leg": "R",
+              "O_world_mm": [
+                0.0,
+                199.99999999999997,
+                450.0000000000001
+              ],
+              "C_D_P_E_W_A_world_mm": [
+                [
+                  -170.71652240006443,
+                  200.0,
+                  83.9040340744375
+                ],
+                [
+                  148.63646811966254,
+                  199.99999999999997,
+                  470.17920575524556
+                ],
+                [
+                  -25.271144588113845,
+                  200.0,
+                  96.80472696207238
+                ],
+                [
+                  363.534318915361,
+                  200.00000000000003,
+                  131.29093720230406
+                ],
+                [
+                  106.72272635612373,
+                  200.00000000000003,
+                  108.51230005733652
+                ],
+                [
+                  -243.07881206302017,
+                  200.0,
+                  70.4854934196922
+                ]
+              ],
+              "output_angles": [
+                {
+                  "phi_deg": -41.87703204820551,
+                  "theta_deg": 90.0
+                },
+                {
+                  "phi_deg": 80.85470497220729,
+                  "theta_deg": 90.0
+                }
+              ],
+              "active_relative_deg": [
+                [
+                  28.122967951794482,
+                  28.122967951794482
+                ],
+                [
+                  15.854704972207305,
+                  15.85470497220728
+                ]
+              ],
+              "wheel_axis_world": [
+                7.576291601218367e-17,
+                -0.9999999999999999,
+                -1.0289211984236527e-16
+              ],
+              "main_thin_contact_mm": [
+                106.72272635612373,
+                200.00000000000003,
+                -1.7053025658242404e-13
+              ],
+              "aux_point_contact_mm": [
+                -243.07881206302017,
+                200.0,
+                3.410605131648481e-13
+              ]
+            }
+          ],
+          "normalized_historical_path_s": 1.0,
+          "planar_proxy_clearance_mm": -0.8038882800876195
+        },
+        "single_foot_ideal_15kg": {
+          "body_pose_benchmark": [
+            -0.06276804060286682,
+            0.2320994588598242,
+            -0.26062393972955955,
+            -0.04822705178274137,
+            0.17999999992658589,
+            -0.12998639002156318,
+            -0.2363619844425232
+          ],
+          "R_world_from_body": [
+            [
+              0.9826997788410623,
+              -0.18520543059510508,
+              -0.0003051947062835056
+            ],
+            [
+              0.1788214158690824,
+              0.9483946940675095,
+              0.26185951479977093
+            ],
+            [
+              -0.0482083591538201,
+              -0.2573838626306562,
+              0.9651059534398384
+            ]
+          ],
+          "O_world_mm": [
+            [
+              -25.726954483845805,
+              42.42052004632227,
+              851.4767725261313
+            ],
+            [
+              -99.80912672188784,
+              421.77839767332614,
+              748.5232274738688
+            ]
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              [
+                -224.09923813815215,
+                -85.30330388287216,
+                523.5965365160571
+              ],
+              [
+                47.610587565546,
+                13.299093781611242,
+                723.9089573905624
+              ],
+              [
+                -163.09007196048032,
+                -116.52853182909998,
+                394.6637920876014
+              ],
+              [
+                -4.787836793695988e-13,
+                -200.0,
+                50.00000000000004
+              ],
+              [
+                -107.72333478384186,
+                -144.86589647926868,
+                277.6553846387287
+              ],
+              [
+                -260.98128536519346,
+                -71.28095395687052,
+                585.7209801229307
+              ]
+            ],
+            [
+              [
+                -336.37927639366137,
+                261.0439961063773,
+                463.27000010469084
+              ],
+              [
+                0.7569412774651313,
+                408.1595666775491,
+                638.0651204402157
+              ],
+              [
+                -244.80279740726502,
+                244.42527248400066,
+                350.76065682396904
+              ],
+              [
+                -1.5265566588595902e-13,
+                200.00000000000014,
+                50.00000000000004
+              ],
+              [
+                -161.69576347672444,
+                229.34353049900577,
+                248.65673327256482
+              ],
+              [
+                -387.5129129839787,
+                266.7177096079044,
+                515.8962139407679
+              ]
+            ]
+          ],
+          "wheel_axis_world": [
+            [
+              0.12955950917177755,
+              -0.9479463334168047,
+              0.2908815610257961
+            ],
+            [
+              0.23202553852531288,
+              -0.9170522260658652,
+              0.324313681702884
+            ]
+          ],
+          "phi_deg": [
+            [
+              -30.000297071194872,
+              29.17637053742567
+            ],
+            [
+              -37.949870907537345,
+              42.7072016119276
+            ]
+          ],
+          "theta_deg": [
+            [
+              90.00026823329843,
+              93.19770246953348
+            ],
+            [
+              95.00000000165087,
+              91.1885046392449
+            ]
+          ],
+          "active_relative_deg": [
+            [
+              [
+                39.999405844043714,
+                40.000000011157596
+              ],
+              [
+                -39.99994606322286,
+                -31.990335572050107
+              ]
+            ],
+            [
+              [
+                26.026013498569,
+                37.21968614181049
+              ],
+              [
+                -23.79954992806959,
+                -20.833073820239218
+              ]
+            ]
+          ],
+          "scope": "fixed-foot ideal endpoint, real ankle and continuous support unverified"
+        }
+      }
+    }
+  ],
+  "candidate_C2_contact_and_collision_frames": [
+    {
+      "reference": "first_left_main_zero_load",
+      "sample": 159,
+      "pitch_deg": 0.0,
+      "height_mm": 394.0,
+      "legs": [
+        {
+          "leg": "L",
+          "O_world_mm": [
+            0.0,
+            -200.0,
+            394.0
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -331.3592377713098,
+              -199.99999999999997,
+              163.1605416422865
+            ],
+            [
+              148.00815465702362,
+              -200.0,
+              418.3636236020541
+            ],
+            [
+              -168.5067711987428,
+              -199.99999999999994,
+              127.9992605144102
+            ],
+            [
+              192.75344339387507,
+              -199.9999999999999,
+              50.0
+            ],
+            [
+              -22.31355523936651,
+              -199.99999999999991,
+              96.4348582457751
+            ],
+            [
+              -382.98615748804826,
+              -199.99999999999997,
+              135.4795524220538
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -55.13722955870365,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 99.34763108594328,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              14.862770441296343,
+              14.862770441296343
+            ],
+            [
+              34.347631085943306,
+              34.34763108594328
+            ]
+          ],
+          "wheel_axis_world": [
+            1.0434555362391643e-16,
+            -1.0,
+            -2.5690521029098963e-16
+          ],
+          "main_thin_contact_mm": [
+            -22.31355523936651,
+            -199.9999999999999,
+            0.0
+          ],
+          "aux_point_contact_mm": [
+            -382.98615748804826,
+            -199.99999999999997,
+            73.39902617629588
+          ],
+          "contact_mode": "EW",
+          "foot_pitch_world_deg": 0.0,
+          "foot_lowest_height_mm": -1.3877787807814457e-14,
+          "normal_by_contact_N": {
+            "E": 57.049259745571554,
+            "W": 0.0,
+            "A": 0.0
+          }
+        },
+        {
+          "leg": "R",
+          "O_world_mm": [
+            0.0,
+            200.0,
+            394.0
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -385.8658618517866,
+              200.00000000000003,
+              513.1357907962336
+            ],
+            [
+              123.31451840778777,
+              200.0,
+              308.59783638656825
+            ],
+            [
+              -301.9111772001056,
+              200.00000000000006,
+              369.2300838754884
+            ],
+            [
+              -115.6721350066181,
+              200.00000000000014,
+              49.99999999999983
+            ],
+            [
+              -226.54476978609563,
+              200.00000000000009,
+              240.04543882575152
+            ],
+            [
+              -441.13376465727094,
+              200.00000000000003,
+              532.5531779307769
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -107.15803274709312,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 55.29524458985773,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              -37.15803274709312,
+              -37.15803274709312
+            ],
+            [
+              -9.704755410142251,
+              -9.704755410142276
+            ]
+          ],
+          "wheel_axis_world": [
+            -1.7555373790883264e-16,
+            -1.0,
+            -3.61035064381794e-16
+          ],
+          "main_thin_contact_mm": [
+            -226.54476978609563,
+            200.0000000000001,
+            143.6105805799764
+          ],
+          "aux_point_contact_mm": [
+            -441.13376465727094,
+            200.00000000000003,
+            470.47265168501895
+          ],
+          "contact_mode": "E",
+          "foot_pitch_world_deg": 0.0,
+          "foot_lowest_height_mm": -1.8041124150158794e-13,
+          "normal_by_contact_N": {
+            "E": 90.10074025442844,
+            "W": 0.0,
+            "A": 0.0
+          }
+        }
+      ],
+      "archived_broad_phase_collision_candidates": [
+        "L.C_axis/L.aux",
+        "L.CPE/L.DP",
+        "L.OD/L.DP",
+        "L.OC/L.CPE",
+        "R.C_axis/R.aux",
+        "R.CPE/R.DP",
+        "R.OD/R.DP",
+        "R.OC/R.CPE"
+      ],
+      "expected_use": "analytical reference pose for selected native Boolean checks"
+    },
+    {
+      "reference": "left_main_29N_handover",
+      "sample": 207,
+      "pitch_deg": 0.0,
+      "height_mm": 397.0,
+      "legs": [
+        {
+          "leg": "L",
+          "O_world_mm": [
+            0.0,
+            -200.0,
+            397.0
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -329.24900562680074,
+              -199.99999999999997,
+              163.16054164228643
+            ],
+            [
+              148.14825935391553,
+              -200.0,
+              420.4966646655429
+            ],
+            [
+              -166.3965390542338,
+              -199.99999999999994,
+              127.99926051441014
+            ],
+            [
+              194.86367553838397,
+              -199.9999999999999,
+              49.999999999999886
+            ],
+            [
+              -20.203323094857563,
+              -199.99999999999991,
+              96.43485824577505
+            ],
+            [
+              -380.8759253435393,
+              -199.99999999999997,
+              135.47955242205376
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -54.61684199571617,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 99.01218033199679,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              15.38315800428383,
+              15.38315800428383
+            ],
+            [
+              34.01218033199681,
+              34.01218033199678
+            ]
+          ],
+          "wheel_axis_world": [
+            1.0141751167080315e-16,
+            -1.0,
+            -2.4854492803797365e-16
+          ],
+          "main_thin_contact_mm": [
+            -20.203323094857563,
+            -199.9999999999999,
+            0.0
+          ],
+          "aux_point_contact_mm": [
+            -380.8759253435393,
+            -199.99999999999997,
+            73.39902617629582
+          ],
+          "contact_mode": "EW",
+          "foot_pitch_world_deg": 0.0,
+          "foot_lowest_height_mm": -6.938893903907228e-14,
+          "normal_by_contact_N": {
+            "E": 45.73136980689913,
+            "W": 29.43,
+            "A": 0.0
+          }
+        },
+        {
+          "leg": "R",
+          "O_world_mm": [
+            0.0,
+            200.0,
+            397.0
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -387.4207054634947,
+              200.00000000000003,
+              510.97805477123234
+            ],
+            [
+              123.561145028372,
+              200.0,
+              311.9550504775409
+            ],
+            [
+              -302.32720725411014,
+              200.00000000000006,
+              367.7428003056782
+            ],
+            [
+              -113.56190286210877,
+              200.00000000000014,
+              49.999999999999886
+            ],
+            [
+              -225.93848301627327,
+              200.00000000000009,
+              239.16002271693284
+            ],
+            [
+              -442.84088760657414,
+              200.00000000000003,
+              529.9564481404589
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -106.3937310343096,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 55.46105150032526,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              -36.3937310343096,
+              -36.3937310343096
+            ],
+            [
+              -9.538948499674712,
+              -9.538948499674738
+            ]
+          ],
+          "wheel_axis_world": [
+            -1.669693501289081e-16,
+            -1.0,
+            -3.5058842703295715e-16
+          ],
+          "main_thin_contact_mm": [
+            -225.93848301627327,
+            200.0000000000001,
+            142.72516447115777
+          ],
+          "aux_point_contact_mm": [
+            -442.84088760657414,
+            200.00000000000003,
+            467.87592189470087
+          ],
+          "contact_mode": "E",
+          "foot_pitch_world_deg": 0.0,
+          "foot_lowest_height_mm": -6.938893903907228e-14,
+          "normal_by_contact_N": {
+            "E": 71.98863019310086,
+            "W": 0.0,
+            "A": 0.0
+          }
+        }
+      ],
+      "archived_broad_phase_collision_candidates": [
+        "L.C_axis/L.aux",
+        "L.CPE/L.DP",
+        "L.OD/L.DP",
+        "L.OC/L.CPE",
+        "R.C_axis/R.aux",
+        "R.CPE/R.DP",
+        "R.OD/R.DP",
+        "R.OC/R.CPE"
+      ],
+      "expected_use": "analytical reference pose for selected native Boolean checks"
+    },
+    {
+      "reference": "first_left_aux_support",
+      "sample": 490,
+      "pitch_deg": 1.0000000000000002,
+      "height_mm": 445.00000000000006,
+      "legs": [
+        {
+          "leg": "L",
+          "O_world_mm": [
+            0.0,
+            -200.0,
+            445.00000000000006
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -209.22620746277207,
+              -199.99999999999997,
+              99.58692250869979
+            ],
+            [
+              144.72232883364217,
+              -200.0,
+              484.4391624780135
+            ],
+            [
+              -42.629440761597714,
+              -199.99999999999997,
+              97.92593363544637
+            ],
+            [
+              326.9368602933772,
+              -199.99999999999991,
+              94.24131522335682
+            ],
+            [
+              106.92504622325791,
+              -199.99999999999994,
+              96.43485824577488
+            ],
+            [
+              -254.2244990194123,
+              -199.99999999999997,
+              62.08052624575828
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -32.20444313450439,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 104.24385564219494,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              37.795556865495605,
+              37.795556865495605
+            ],
+            [
+              39.24385564219497,
+              39.243855642194944
+            ]
+          ],
+          "wheel_axis_world": [
+            9.937924221919997e-17,
+            -1.0,
+            -1.3178637809506266e-16
+          ],
+          "main_thin_contact_mm": [
+            106.92504622325791,
+            -199.99999999999994,
+            -2.2737367544323206e-13
+          ],
+          "aux_point_contact_mm": [
+            -254.2244990194123,
+            -199.99999999999997,
+            3.410605131648481e-13
+          ],
+          "contact_mode": "WA",
+          "foot_pitch_world_deg": 0.28814453238908927,
+          "foot_lowest_height_mm": 43.7893330456849,
+          "normal_by_contact_N": {
+            "E": 0.0,
+            "W": 65.74747333922424,
+            "A": 1.2319498885434257
+          }
+        },
+        {
+          "leg": "R",
+          "O_world_mm": [
+            0.0,
+            200.0,
+            445.00000000000006
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -400.26789814521527,
+              200.00000000000003,
+              498.58553634776405
+            ],
+            [
+              120.50860158534765,
+              200.0,
+              355.6821577514104
+            ],
+            [
+              -309.00365687635133,
+              200.00000000000006,
+              359.2008893275804
+            ],
+            [
+              -106.54961930897593,
+              200.0000000000001,
+              49.99999999999966
+            ],
+            [
+              -227.07543549910648,
+              200.00000000000006,
+              234.07481520598816
+            ],
+            [
+              -456.4636211951281,
+              200.00000000000003,
+              515.1269000928332
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -98.62508811909596,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 52.455119048384624,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              -28.625088119095963,
+              -28.625088119095963
+            ],
+            [
+              -12.544880951615337,
+              -12.544880951615388
+            ]
+          ],
+          "wheel_axis_world": [
+            -9.219868326545734e-17,
+            -1.0,
+            -2.272287918179784e-16
+          ],
+          "main_thin_contact_mm": [
+            -227.07543549910648,
+            200.00000000000009,
+            137.639956960213
+          ],
+          "aux_point_contact_mm": [
+            -456.4636211951281,
+            200.00000000000003,
+            453.04637384707536
+          ],
+          "contact_mode": "E",
+          "foot_pitch_world_deg": 0.0,
+          "foot_lowest_height_mm": -3.469446951953614e-13,
+          "normal_by_contact_N": {
+            "E": 80.17057677223234,
+            "W": 0.0,
+            "A": 0.0
+          }
+        }
+      ],
+      "archived_broad_phase_collision_candidates": [
+        "L.C_axis/L.aux",
+        "L.OD/L.DP",
+        "L.OC/L.CPE",
+        "R.C_axis/R.aux",
+        "R.CPE/R.DP",
+        "R.OD/R.DP",
+        "R.OC/R.CPE"
+      ],
+      "expected_use": "analytical reference pose for selected native Boolean checks"
+    },
+    {
+      "reference": "peak_joint_quasistatic",
+      "sample": 159,
+      "pitch_deg": 0.0,
+      "height_mm": 394.0,
+      "legs": [
+        {
+          "leg": "L",
+          "O_world_mm": [
+            0.0,
+            -200.0,
+            394.0
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -331.3592377713098,
+              -199.99999999999997,
+              163.1605416422865
+            ],
+            [
+              148.00815465702362,
+              -200.0,
+              418.3636236020541
+            ],
+            [
+              -168.5067711987428,
+              -199.99999999999994,
+              127.9992605144102
+            ],
+            [
+              192.75344339387507,
+              -199.9999999999999,
+              50.0
+            ],
+            [
+              -22.31355523936651,
+              -199.99999999999991,
+              96.4348582457751
+            ],
+            [
+              -382.98615748804826,
+              -199.99999999999997,
+              135.4795524220538
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -55.13722955870365,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 99.34763108594328,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              14.862770441296343,
+              14.862770441296343
+            ],
+            [
+              34.347631085943306,
+              34.34763108594328
+            ]
+          ],
+          "wheel_axis_world": [
+            1.0434555362391643e-16,
+            -1.0,
+            -2.5690521029098963e-16
+          ],
+          "main_thin_contact_mm": [
+            -22.31355523936651,
+            -199.9999999999999,
+            0.0
+          ],
+          "aux_point_contact_mm": [
+            -382.98615748804826,
+            -199.99999999999997,
+            73.39902617629588
+          ],
+          "contact_mode": "EW",
+          "foot_pitch_world_deg": 0.0,
+          "foot_lowest_height_mm": -1.3877787807814457e-14,
+          "normal_by_contact_N": {
+            "E": 57.049259745571554,
+            "W": 0.0,
+            "A": 0.0
+          }
+        },
+        {
+          "leg": "R",
+          "O_world_mm": [
+            0.0,
+            200.0,
+            394.0
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -385.8658618517866,
+              200.00000000000003,
+              513.1357907962336
+            ],
+            [
+              123.31451840778777,
+              200.0,
+              308.59783638656825
+            ],
+            [
+              -301.9111772001056,
+              200.00000000000006,
+              369.2300838754884
+            ],
+            [
+              -115.6721350066181,
+              200.00000000000014,
+              49.99999999999983
+            ],
+            [
+              -226.54476978609563,
+              200.00000000000009,
+              240.04543882575152
+            ],
+            [
+              -441.13376465727094,
+              200.00000000000003,
+              532.5531779307769
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -107.15803274709312,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 55.29524458985773,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              -37.15803274709312,
+              -37.15803274709312
+            ],
+            [
+              -9.704755410142251,
+              -9.704755410142276
+            ]
+          ],
+          "wheel_axis_world": [
+            -1.7555373790883264e-16,
+            -1.0,
+            -3.61035064381794e-16
+          ],
+          "main_thin_contact_mm": [
+            -226.54476978609563,
+            200.0000000000001,
+            143.6105805799764
+          ],
+          "aux_point_contact_mm": [
+            -441.13376465727094,
+            200.00000000000003,
+            470.47265168501895
+          ],
+          "contact_mode": "E",
+          "foot_pitch_world_deg": 0.0,
+          "foot_lowest_height_mm": -1.8041124150158794e-13,
+          "normal_by_contact_N": {
+            "E": 90.10074025442844,
+            "W": 0.0,
+            "A": 0.0
+          }
+        }
+      ],
+      "archived_broad_phase_collision_candidates": [
+        "L.C_axis/L.aux",
+        "L.CPE/L.DP",
+        "L.OD/L.DP",
+        "L.OC/L.CPE",
+        "R.C_axis/R.aux",
+        "R.CPE/R.DP",
+        "R.OD/R.DP",
+        "R.OC/R.CPE"
+      ],
+      "expected_use": "analytical reference pose for selected native Boolean checks"
+    },
+    {
+      "reference": "most_simultaneous_archived_envelope_marks",
+      "sample": 134,
+      "pitch_deg": -2.0426591859038172,
+      "height_mm": 462.3417222222222,
+      "legs": [
+        {
+          "leg": "L",
+          "O_world_mm": [
+            0.0,
+            -200.0,
+            462.3417222222222
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -351.40376321608244,
+              -199.99999999999997,
+              263.3412317986016
+            ],
+            [
+              149.39585839285476,
+              -200.0,
+              448.8926518059413
+            ],
+            [
+              -198.55432993951112,
+              -199.99999999999994,
+              197.05177331270392
+            ],
+            [
+              140.51587408008155,
+              -199.99999999999991,
+              49.99999999999994
+            ],
+            [
+              -61.340871165689606,
+              -199.99999999999994,
+              137.5434998169469
+            ],
+            [
+              -407.44264812142626,
+              -199.99999999999997,
+              246.27608069423644
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -58.434396582480815,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 86.89858473180546,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              11.565603417519185,
+              11.565603417519185
+            ],
+            [
+              21.898584731805478,
+              21.898584731805453
+            ]
+          ],
+          "wheel_axis_world": [
+            4.3395214004589695e-17,
+            -1.0,
+            -2.0089014806385208e-16
+          ],
+          "main_thin_contact_mm": [
+            -61.340871165689606,
+            -199.99999999999991,
+            41.1086415711718
+          ],
+          "aux_point_contact_mm": [
+            -407.44264812142626,
+            -199.99999999999997,
+            184.1955544484785
+          ],
+          "contact_mode": "E",
+          "foot_pitch_world_deg": 0.0,
+          "foot_lowest_height_mm": -6.938893903907228e-14,
+          "normal_by_contact_N": {
+            "E": 74.61844631153058,
+            "W": 0.0,
+            "A": 0.0
+          }
+        },
+        {
+          "leg": "R",
+          "O_world_mm": [
+            0.0,
+            200.0,
+            462.3417222222222
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -397.3150596994149,
+              200.00000000000003,
+              534.6365583263063
+            ],
+            [
+              102.34554437613347,
+              200.0,
+              352.6813850608178
+            ],
+            [
+              -326.0341513928812,
+              200.00000000000006,
+              384.05012576905983
+            ],
+            [
+              -167.90970432041115,
+              200.00000000000009,
+              50.0
+            ],
+            [
+              -262.04503632968334,
+              200.00000000000006,
+              248.86817047712793
+            ],
+            [
+              -450.71041217144483,
+              200.00000000000003,
+              558.7303819754676
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -98.26996720239585,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 45.066579263823535,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              -28.269967202395865,
+              -28.269967202395865
+            ],
+            [
+              -19.933420736176448,
+              -19.933420736176473
+            ]
+          ],
+          "wheel_axis_world": [
+            -9.332698796359916e-17,
+            -1.0,
+            -1.708589711350893e-16
+          ],
+          "main_thin_contact_mm": [
+            -262.04503632968334,
+            200.00000000000009,
+            152.4333122313529
+          ],
+          "aux_point_contact_mm": [
+            -450.71041217144483,
+            200.00000000000003,
+            496.64985572970966
+          ],
+          "contact_mode": "E",
+          "foot_pitch_world_deg": 0.0,
+          "foot_lowest_height_mm": -1.3877787807814457e-14,
+          "normal_by_contact_N": {
+            "E": 72.53155368846944,
+            "W": 0.0,
+            "A": 0.0
+          }
+        }
+      ],
+      "archived_broad_phase_collision_candidates": [
+        "L.C_axis/L.aux",
+        "L.CPE/L.DP",
+        "L.OD/L.DP",
+        "L.OC/L.CPE",
+        "R.C_axis/R.aux",
+        "R.CPE/R.DP",
+        "R.OD/R.DP",
+        "R.OC/R.CPE"
+      ],
+      "expected_use": "analytical reference pose for selected native Boolean checks"
+    },
+    {
+      "reference": "four_wheel_end",
+      "sample": 1089,
+      "pitch_deg": 19.04220125637949,
+      "height_mm": 450.00000000000006,
+      "legs": [
+        {
+          "leg": "L",
+          "O_world_mm": [
+            0.0,
+            -199.99999999999997,
+            450.00000000000006
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -200.73981945379475,
+              -199.99999999999994,
+              99.58692250870007
+            ],
+            [
+              145.02834882003683,
+              -199.99999999999997,
+              488.29853833416786
+            ],
+            [
+              -34.143052752620456,
+              -199.99999999999994,
+              97.92593363544671
+            ],
+            [
+              335.4232483023544,
+              -199.9999999999999,
+              94.24131522335739
+            ],
+            [
+              115.41143423223517,
+              -199.99999999999991,
+              96.43485824577527
+            ],
+            [
+              -245.73811101043495,
+              -199.99999999999994,
+              62.08052624575856
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -48.84913983752207,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 85.75055889639152,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              21.150860162477922,
+              21.150860162477922
+            ],
+            [
+              20.750558896391553,
+              20.750558896391528
+            ]
+          ],
+          "wheel_axis_world": [
+            9.657698375499485e-17,
+            -0.9999999999999999,
+            -1.2589382530298196e-16
+          ],
+          "main_thin_contact_mm": [
+            115.41143423223517,
+            -199.99999999999991,
+            2.2737367544323206e-13
+          ],
+          "aux_point_contact_mm": [
+            -245.73811101043495,
+            -199.99999999999994,
+            6.252776074688882e-13
+          ],
+          "contact_mode": "WA",
+          "foot_pitch_world_deg": 3.394559340912656,
+          "foot_lowest_height_mm": 38.999999999999986,
+          "normal_by_contact_N": {
+            "E": 0.0,
+            "W": 40.362279983250346,
+            "A": 33.21272001674967
+          }
+        },
+        {
+          "leg": "R",
+          "O_world_mm": [
+            0.0,
+            199.99999999999997,
+            450.00000000000006
+          ],
+          "C_D_P_E_W_A_world_mm": [
+            [
+              -200.73981945379475,
+              200.0,
+              99.58692250870007
+            ],
+            [
+              145.02834882003683,
+              199.99999999999997,
+              488.29853833416786
+            ],
+            [
+              -34.143052752620456,
+              200.0,
+              97.92593363544671
+            ],
+            [
+              335.4232483023544,
+              200.00000000000006,
+              94.24131522335739
+            ],
+            [
+              115.41143423223517,
+              200.00000000000003,
+              96.43485824577527
+            ],
+            [
+              -245.73811101043495,
+              200.0,
+              62.08052624575856
+            ]
+          ],
+          "output_angles": [
+            {
+              "phi_deg": -48.84913983752207,
+              "theta_deg": 90.0
+            },
+            {
+              "phi_deg": 85.75055889639152,
+              "theta_deg": 90.0
+            }
+          ],
+          "active_relative_deg": [
+            [
+              21.150860162477922,
+              21.150860162477922
+            ],
+            [
+              20.750558896391553,
+              20.750558896391528
+            ]
+          ],
+          "wheel_axis_world": [
+            9.657698375499485e-17,
+            -0.9999999999999999,
+            -1.2589382530298196e-16
+          ],
+          "main_thin_contact_mm": [
+            115.41143423223517,
+            200.00000000000003,
+            2.2737367544323206e-13
+          ],
+          "aux_point_contact_mm": [
+            -245.73811101043495,
+            200.0,
+            6.252776074688882e-13
+          ],
+          "contact_mode": "WA",
+          "foot_pitch_world_deg": 3.394559340912656,
+          "foot_lowest_height_mm": 38.999999999999986,
+          "normal_by_contact_N": {
+            "E": 0.0,
+            "W": 63.574999999999974,
+            "A": 10.0
+          }
+        }
+      ],
+      "archived_broad_phase_collision_candidates": [
+        "L.C_axis/L.aux",
+        "L.OD/L.DP",
+        "R.C_axis/R.aux",
+        "R.OD/R.DP"
+      ],
+      "expected_use": "analytical reference pose for selected native Boolean checks"
+    }
+  ],
+  "common_frame": {
+    "math_world": [
+      "X forward",
+      "Y lateral",
+      "Z up"
+    ],
+    "R_world_from_body": "active, column vector",
+    "R_original_CAD_from_math_body": [
+      [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        0.832782966460542,
+        0.0,
+        0.5535996123311323
+      ],
+      [
+        -0.5535996123311323,
+        0.0,
+        0.832782966460542
+      ]
+    ],
+    "leg_order": [
+      "L (Y negative)",
+      "R (Y positive)"
+    ],
+    "mirror": "same-hand copies in historical CAD; Y reflection only for symmetric point positions; do not reflect an axial vector as a polar vector",
+    "actuator_order": [
+      "G1.J1/M1",
+      "G1.J5/M2",
+      "G2.J1/M3",
+      "G2.J5/M4"
+    ],
+    "positive_active_rotation": "original CAD +X = body -Y; exact hardware channel signs null",
+    "theta_definition": "polar angle from mathematical body +Y",
+    "phi_definition": "atan2(body X, -body Z)",
+    "standing_math_phi0_deg": [
+      -70.0,
+      65.0
+    ]
+  }
+}

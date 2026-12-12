@@ -1,0 +1,4018 @@
+{
+  "control064": {
+    "frame": "C-L-balanced-2/L/064",
+    "side": "L",
+    "direction": "L",
+    "node": "64",
+    "version": "归档起步节点_v1.0",
+    "force_key": "064_L_A_replay",
+    "dataset": "foot",
+    "source_call": "B-explicit-385",
+    "old_eval": "G2-explicit_B-0065",
+    "call": "B-explicit-0230",
+    "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+    "source_line": "2",
+    "group": "foot",
+    "cache_reuse": "B-explicit-0230",
+    "archive_pack": "B",
+    "middle_file_line": 229,
+    "load_available": true,
+    "load_class": "足式同版",
+    "branch": [
+      1.0,
+      1.0
+    ],
+    "q_rad": "[-0.019811541391559384, 0.18299681866933812]",
+    "theta1_rad": 0.3487381400559397,
+    "theta2_rad": 0.31833928008182655,
+    "theta1_deg": 19.981223580447544,
+    "theta2_deg": 18.239497201921694,
+    "tau1_Nm": 7.123128153314676,
+    "tau2_Nm": -8.440992964926227,
+    "tau1_is_zero": false,
+    "tau2_is_zero": false,
+    "Q_legacy_pair_Nm": [
+      15.841211412709177,
+      3.098890934966669
+    ],
+    "J_physical_2x2_rad_rad": [
+      [
+        1.6178600257881781,
+        2.3905869667190274
+      ],
+      [
+        -0.5114311945090844,
+        1.6502284089675832
+      ]
+    ],
+    "speed_multiplier_max": 3.1250153779267915,
+    "axis1_nat": [
+      -1.0,
+      4.265837287093634e-17,
+      5.498303682719619e-17
+    ],
+    "axis2_nat": [
+      1.0,
+      -4.265837287093634e-17,
+      -5.498303682719619e-17
+    ],
+    "U1_native_mm": [
+      -59.99999999999997,
+      13.85003410853472,
+      250.74806180794258
+    ],
+    "U2_native_mm": [
+      60.00000000000003,
+      2.5704858820706638,
+      239.8062909765315
+    ],
+    "tilt_max_channel1_deg": 7.006029826256852,
+    "tilt_max_channel2_deg": 13.330766930749707,
+    "dwell_s": null,
+    "duty": null,
+    "omega_actual_rpm": null,
+    "post_id": "S-0003",
+    "sequence": "foot/L/L",
+    "p": 1.0,
+    "theta1_unwrapped_rad": 0.3487381400559397,
+    "theta2_unwrapped_rad": 0.31833928008182655,
+    "previous_call": "B-explicit-0236",
+    "next_call": null
+  },
+  "control064_support": [
+    {
+      "frame": "C-L-balanced-2/L/064",
+      "side": "L",
+      "direction": "L",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_L_A_replay",
+      "dataset": "foot",
+      "source_call": "B-explicit-385",
+      "old_eval": "G2-explicit_B-0065",
+      "call": "B-explicit-0230",
+      "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+      "source_line": "2",
+      "group": "foot",
+      "cache_reuse": "B-explicit-0230",
+      "archive_pack": "B",
+      "middle_file_line": 229,
+      "channel": 1,
+      "near_outward_mm": 12.0,
+      "far_outward_mm": 30.0,
+      "span_mm": 18.0,
+      "near_ref_native_mm": [
+        -71.99999999999997,
+        24.00000000000005,
+        229.0
+      ],
+      "far_ref_native_mm": [
+        -89.99999999999997,
+        24.00000000000005,
+        229.0
+      ],
+      "near_on_shaft_native_N": [
+        84.37349232219917,
+        59.443676274484574,
+        1042.2789222091014
+      ],
+      "far_on_shaft_native_N": [
+        -2.1792054094962385e-14,
+        -52.32373948359832,
+        -355.74623801780217
+      ],
+      "near_radial_only_native_N": [
+        5.984343087136959e-14,
+        59.443676274484574,
+        1042.2789222091014
+      ],
+      "near_axial_on_shaft_N": -84.3734923221991,
+      "far_axial_on_shaft_N": 0.0,
+      "near_combined_N": 1047.376622107366,
+      "far_radial_N": 359.57358019933304,
+      "rotor_drive_on_shaft_Nm": 7.123128153314676,
+      "housing_reaction_couple_native_Nm": [
+        7.123128153314672,
+        -3.038610567715615e-16,
+        -3.9165121757853864e-16
+      ],
+      "force_balance_residual_N": 6.355287432313019e-14,
+      "moment_balance_residual_Nm": 4.189529226675416e-15,
+      "torque_cancel_residual_Nm": 3.552713678800501e-15,
+      "layout": "近双向定位／远浮动。站位沿物理外向轴，从O起12／30 mm",
+      "post_id": "S-0003"
+    },
+    {
+      "frame": "C-L-balanced-2/L/064",
+      "side": "L",
+      "direction": "L",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_L_A_replay",
+      "dataset": "foot",
+      "source_call": "B-explicit-385",
+      "old_eval": "G2-explicit_B-0065",
+      "call": "B-explicit-0230",
+      "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+      "source_line": "2",
+      "group": "foot",
+      "cache_reuse": "B-explicit-0230",
+      "archive_pack": "B",
+      "middle_file_line": 229,
+      "channel": 2,
+      "near_outward_mm": 12.0,
+      "far_outward_mm": 30.0,
+      "span_mm": 18.0,
+      "near_ref_native_mm": [
+        72.00000000000003,
+        24.00000000000005,
+        229.0
+      ],
+      "far_ref_native_mm": [
+        90.00000000000003,
+        24.00000000000005,
+        229.0
+      ],
+      "near_on_shaft_native_N": [
+        -27.74150914806762,
+        51.839609755385965,
+        630.3515621841392
+      ],
+      "far_on_shaft_native_N": [
+        -1.5043910654831974e-14,
+        -40.552079300193796,
+        -242.14786420758463
+      ],
+      "near_radial_only_native_N": [
+        3.6870036560080254e-14,
+        51.839609755385965,
+        630.3515621841392
+      ],
+      "near_axial_on_shaft_N": -27.741509148067657,
+      "far_axial_on_shaft_N": 0.0,
+      "near_combined_N": 633.0876940972613,
+      "far_radial_N": 245.51997734576315,
+      "rotor_drive_on_shaft_Nm": -8.440992964926227,
+      "housing_reaction_couple_native_Nm": [
+        8.440992964926231,
+        -3.6007902529877363e-16,
+        -4.641114270486429e-16
+      ],
+      "force_balance_residual_N": 5.684341886080802e-14,
+      "moment_balance_residual_Nm": 3.76822190084106e-15,
+      "torque_cancel_residual_Nm": 3.552713678800501e-15,
+      "layout": "近双向定位／远浮动。站位沿物理外向轴，从O起12／30 mm",
+      "post_id": "S-0003"
+    }
+  ],
+  "control064_clamp": {
+    "frame": "C-L-balanced-2/L/064",
+    "side": "L",
+    "direction": "L",
+    "node": "64",
+    "version": "归档起步节点_v1.0",
+    "force_key": "064_L_A_replay",
+    "dataset": "foot",
+    "source_call": "B-explicit-385",
+    "old_eval": "G2-explicit_B-0065",
+    "call": "B-explicit-0230",
+    "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+    "source_line": "2",
+    "group": "foot",
+    "cache_reuse": "B-explicit-0230",
+    "archive_pack": "B",
+    "middle_file_line": 229,
+    "along_u_axis_native": [
+      -1.05228936486694e-16,
+      -2.220446049250313e-16,
+      -1.0
+    ],
+    "axial_F_along_u_N": 1074.7363821678537,
+    "transverse_F_native_N": [
+      -56.631983174131385,
+      -18.407467246078312,
+      -6.927791673660977e-14
+    ],
+    "transverse_F_norm_N": 59.54843716379588,
+    "torsion_about_u_Nm": -0.8472109690478504,
+    "bending_native_Nm": [
+      -10.229552053787588,
+      -19.43491627887772,
+      5.329070518200751e-15
+    ],
+    "bending_norm_Nm": 21.962688951677478,
+    "pure_friction_muN_lower_N": 1083.9724385034465,
+    "clamp_area_assumed_mm2": 100.53096491487338,
+    "mean_pressure_coeff_MPa_over_mu": 10.78247323519994,
+    "full_mech_axial_stop_demand_N": 1074.7363821678537,
+    "full_mech_anti_rotation_demand_Nm": 0.8472109690478504,
+    "force_total_residual_N": 0.0,
+    "moment_total_residual_Nm": 2.5121479338940403e-15,
+    "post_id": "S-0003"
+  },
+  "control064_6d": [
+    {
+      "frame": "C-L-balanced-2/L/064",
+      "side": "L",
+      "direction": "L",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_L_A_replay",
+      "dataset": "foot",
+      "source_call": "B-explicit-385",
+      "old_eval": "G2-explicit_B-0065",
+      "call": "B-explicit-0230",
+      "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+      "source_line": "2",
+      "group": "foot",
+      "cache_reuse": "B-explicit-0230",
+      "archive_pack": "B",
+      "middle_file_line": 229,
+      "reference": "O1",
+      "channel": 1,
+      "coordinate": "对应物理足原生 CPE 右手系",
+      "applied_to": "杆经曲柄作用于驱动总成的外载",
+      "ref_native_mm": [
+        -59.99999999999997,
+        24.00000000000005,
+        229.0
+      ],
+      "ref_computational_m": [
+        -0.16595471859786798,
+        0.06000000000000001,
+        0.256852660905562
+      ],
+      "Fx_N": -84.37349232219914,
+      "Fy_N": -7.1199367908863564,
+      "Fz_N": -686.5326841912995,
+      "Mx_Nm": 7.123128153314672,
+      "My_Nm": -1.8349599259751552,
+      "Mz_Nm": -0.8563880692141337,
+      "F_comp_N": [
+        -319.9029064112588,
+        84.3734923221991,
+        607.486584569936
+      ],
+      "M_comp_Nm": [
+        1.2077795712079036,
+        -7.123128153314672,
+        1.6253451825381304
+      ],
+      "coverage": "同帧世界DP／地面／邻腿代理及本足轮、CPE、I、A板",
+      "ax_native": [
+        -1.0,
+        4.265837287093634e-17,
+        5.498303682719619e-17
+      ],
+      "signed_axial_N": 84.3734923221991,
+      "force_radial_native_N": [
+        -3.8051376776407194e-14,
+        -7.1199367908863564,
+        -686.5326841912995
+      ],
+      "radial_N": 686.5696031450974,
+      "overturn_native_Nm": [
+        -1.2536322147344603e-16,
+        -1.8349599259751548,
+        -0.8563880692141332
+      ],
+      "overturn_Nm": 2.0249638157327787,
+      "signed_axial_external_moment_Nm": -7.123128153314672,
+      "actuator_hold_on_crank_Nm": 7.123128153314676,
+      "stator_reaction_to_housing_native_Nm": [
+        7.123128153314672,
+        -3.038610567715615e-16,
+        -3.9165121757853864e-16
+      ],
+      "O_world_source_m": [
+        -0.17101046553387414,
+        -0.10958803222951306,
+        0.3104340473917872
+      ],
+      "F_world_source_N": [
+        -331.8745863020686,
+        -26.40905137397687,
+        606.3485195346141
+      ],
+      "post_id": "S-0003"
+    },
+    {
+      "frame": "C-L-balanced-2/L/064",
+      "side": "L",
+      "direction": "L",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_L_A_replay",
+      "dataset": "foot",
+      "source_call": "B-explicit-385",
+      "old_eval": "G2-explicit_B-0065",
+      "call": "B-explicit-0230",
+      "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+      "source_line": "2",
+      "group": "foot",
+      "cache_reuse": "B-explicit-0230",
+      "archive_pack": "B",
+      "middle_file_line": 229,
+      "reference": "O2",
+      "channel": 2,
+      "coordinate": "对应物理足原生 CPE 右手系",
+      "applied_to": "杆经曲柄作用于驱动总成的外载",
+      "ref_native_mm": [
+        60.00000000000003,
+        24.00000000000005,
+        229.0
+      ],
+      "ref_computational_m": [
+        -0.16595471859786798,
+        -0.059999999999999984,
+        0.256852660905562
+      ],
+      "Fx_N": 27.741509148067635,
+      "Fy_N": -11.287530455192126,
+      "Fz_N": -388.20369797655445,
+      "Mx_Nm": 8.440992964926231,
+      "My_Nm": 0.29978281998212924,
+      "Mz_Nm": 0.5944870619411823,
+      "F_comp_N": [
+        -174.50119919433345,
+        -27.741509148067657,
+        346.9565548396345
+      ],
+      "M_comp_Nm": [
+        0.018648295995080853,
+        -8.440992964926231,
+        -0.6655350081163104
+      ],
+      "coverage": "同帧世界DP／地面／邻腿代理及本足轮、CPE、I、A板",
+      "ax_native": [
+        1.0,
+        -4.265837287093634e-17,
+        -5.498303682719619e-17
+      ],
+      "signed_axial_N": 27.741509148067657,
+      "force_radial_native_N": [
+        -2.1826125905248276e-14,
+        -11.287530455192126,
+        -388.20369797655445
+      ],
+      "radial_N": 388.36776316585383,
+      "overturn_native_Nm": [
+        4.547495133510218e-17,
+        0.2997828199821296,
+        0.5944870619411828
+      ],
+      "overturn_Nm": 0.665796219553624,
+      "signed_axial_external_moment_Nm": 8.440992964926231,
+      "actuator_hold_on_crank_Nm": -8.440992964926227,
+      "stator_reaction_to_housing_native_Nm": [
+        8.440992964926231,
+        -3.6007902529877363e-16,
+        -4.641114270486429e-16
+      ],
+      "O_world_source_m": [
+        -0.17101046553387414,
+        -0.22758436301127638,
+        0.28859678744369166
+      ],
+      "F_world_source_N": [
+        -181.3402492027159,
+        -89.7750037261162,
+        332.64887422225524
+      ],
+      "post_id": "S-0003"
+    },
+    {
+      "frame": "C-L-balanced-2/L/064",
+      "side": "L",
+      "direction": "L",
+      "node": "64",
+      "version": "归档起步节点_v1.0",
+      "force_key": "064_L_A_replay",
+      "dataset": "foot",
+      "source_call": "B-explicit-385",
+      "old_eval": "G2-explicit_B-0065",
+      "call": "B-explicit-0230",
+      "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+      "source_line": "2",
+      "group": "foot",
+      "cache_reuse": "B-explicit-0230",
+      "archive_pack": "B",
+      "middle_file_line": 229,
+      "reference": "F",
+      "channel": "",
+      "coordinate": "对应物理足原生 CPE 右手系",
+      "applied_to": "驱动总成经支座作用于 CPE；CPE反力整体反号",
+      "ref_native_mm": [
+        2.4097426455452926e-14,
+        4.163336342344337e-14,
+        228.99999999999997
+      ],
+      "ref_computational_m": [
+        -0.14483628546964725,
+        1.531785276606859e-17,
+        0.26825493182888555
+      ],
+      "Fx_N": -56.6319831741315,
+      "Fy_N": -18.407467246078454,
+      "Fz_N": -1074.736382167854,
+      "Mx_Nm": -10.229552053787588,
+      "My_Nm": -19.43491627887772,
+      "Mz_Nm": 0.8472109690478558,
+      "F_comp_N": [
+        -494.40410560559224,
+        56.63198317413144,
+        954.4431394095704
+      ],
+      "M_comp_Nm": [
+        17.503962866097613,
+        10.229552053787588,
+        8.487933857855925
+      ],
+      "coverage": "同帧世界DP／地面／邻腿代理及本足轮、CPE、I、A板",
+      "post_id": "S-0003"
+    }
+  ],
+  "cards": [
+    [
+      {
+        "group": "foot",
+        "side": "L",
+        "channel": 1,
+        "theta_min_deg": -17.91817523935243,
+        "theta_max_deg": 19.981223580447544,
+        "range_deg": 37.89939881979997,
+        "min_call": "B-explicit-0232",
+        "max_call": "B-explicit-0230",
+        "min_frame": "C-L-balanced-2/L/064/strict_reflect",
+        "max_frame": "C-L-balanced-2/L/064",
+        "min_both_deg": [
+          -17.91817523935243,
+          -20.829020259783885
+        ],
+        "max_both_deg": [
+          19.981223580447544,
+          18.239497201921694
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "foot",
+        "side": "L",
+        "channel": 2,
+        "theta_min_deg": -20.829020259783885,
+        "theta_max_deg": 18.239497201921694,
+        "range_deg": 39.06851746170558,
+        "min_call": "B-explicit-0232",
+        "max_call": "B-explicit-0230",
+        "min_frame": "C-L-balanced-2/L/064/strict_reflect",
+        "max_frame": "C-L-balanced-2/L/064",
+        "min_both_deg": [
+          -17.91817523935243,
+          -20.829020259783885
+        ],
+        "max_both_deg": [
+          19.981223580447544,
+          18.239497201921694
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "grid",
+        "side": "L",
+        "channel": 1,
+        "theta_min_deg": -18.37328818523057,
+        "theta_max_deg": 21.227329781231404,
+        "range_deg": 39.600617966461975,
+        "min_call": "C-explicit-0693",
+        "max_call": "C-explicit-0696",
+        "min_frame": "L/9x9/0/0",
+        "max_frame": "L/9x9/8/8",
+        "min_both_deg": [
+          -18.37328818523057,
+          -19.561624469842265
+        ],
+        "max_both_deg": [
+          21.227329781231404,
+          17.855790063779462
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "grid",
+        "side": "L",
+        "channel": 2,
+        "theta_min_deg": -21.227329781231404,
+        "theta_max_deg": 18.37328818523057,
+        "range_deg": 39.600617966461975,
+        "min_call": "C-explicit-0695",
+        "max_call": "C-explicit-0694",
+        "min_frame": "L/9x9/8/0",
+        "max_frame": "L/9x9/0/8",
+        "min_both_deg": [
+          -17.85579006377959,
+          -21.227329781231404
+        ],
+        "max_both_deg": [
+          19.561624469842265,
+          18.37328818523057
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "stow",
+        "side": "L",
+        "channel": 1,
+        "theta_min_deg": -60.12965793490099,
+        "theta_max_deg": 1.0177774980683254e-13,
+        "range_deg": 60.12965793490109,
+        "min_call": "C-explicit-0871",
+        "max_call": "C-explicit-0855",
+        "min_frame": "L/450mm内部直线/16",
+        "max_frame": "L/450mm内部直线/00",
+        "min_both_deg": [
+          -60.12965793490099,
+          60.12965793490099
+        ],
+        "max_both_deg": [
+          1.0177774980683254e-13,
+          -1.0177774980683254e-13
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "stow",
+        "side": "L",
+        "channel": 2,
+        "theta_min_deg": -1.0177774980683254e-13,
+        "theta_max_deg": 60.12965793490099,
+        "range_deg": 60.12965793490109,
+        "min_call": "C-explicit-0855",
+        "max_call": "C-explicit-0871",
+        "min_frame": "L/450mm内部直线/00",
+        "max_frame": "L/450mm内部直线/16",
+        "min_both_deg": [
+          1.0177774980683254e-13,
+          -1.0177774980683254e-13
+        ],
+        "max_both_deg": [
+          -60.12965793490099,
+          60.12965793490099
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "wheel",
+        "side": "L",
+        "channel": 1,
+        "theta_min_deg": -60.12965793490099,
+        "theta_max_deg": -60.12965793490099,
+        "range_deg": 0.0,
+        "min_call": "B-explicit-0234",
+        "max_call": "B-explicit-0234",
+        "min_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "max_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "min_both_deg": [
+          -60.12965793490099,
+          60.12965793490099
+        ],
+        "max_both_deg": [
+          -60.12965793490099,
+          60.12965793490099
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "wheel",
+        "side": "L",
+        "channel": 2,
+        "theta_min_deg": 60.12965793490099,
+        "theta_max_deg": 60.12965793490099,
+        "range_deg": 0.0,
+        "min_call": "B-explicit-0234",
+        "max_call": "B-explicit-0234",
+        "min_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "max_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "min_both_deg": [
+          -60.12965793490099,
+          60.12965793490099
+        ],
+        "max_both_deg": [
+          -60.12965793490099,
+          60.12965793490099
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "lift",
+        "side": "L",
+        "channel": 1,
+        "theta_min_deg": -18.566544140375093,
+        "theta_max_deg": -18.566544140375093,
+        "range_deg": 0.0,
+        "min_call": "B-explicit-0241",
+        "max_call": "B-explicit-0241",
+        "min_frame": "R/lift/8/5mm短段末",
+        "max_frame": "R/lift/8/5mm短段末",
+        "min_both_deg": [
+          -18.566544140375093,
+          -21.644230456225976
+        ],
+        "max_both_deg": [
+          -18.566544140375093,
+          -21.644230456225976
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "lift",
+        "side": "L",
+        "channel": 2,
+        "theta_min_deg": -21.644230456225976,
+        "theta_max_deg": -21.644230456225976,
+        "range_deg": 0.0,
+        "min_call": "B-explicit-0241",
+        "max_call": "B-explicit-0241",
+        "min_frame": "R/lift/8/5mm短段末",
+        "max_frame": "R/lift/8/5mm短段末",
+        "min_both_deg": [
+          -18.566544140375093,
+          -21.644230456225976
+        ],
+        "max_both_deg": [
+          -18.566544140375093,
+          -21.644230456225976
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "all_standard_and_wheel",
+        "side": "L",
+        "channel": 1,
+        "theta_min_deg": -60.12965793490099,
+        "theta_max_deg": 21.227329781231404,
+        "range_deg": 81.3569877161324,
+        "min_call": "B-explicit-0234",
+        "max_call": "C-explicit-0696",
+        "min_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "max_frame": "L/9x9/8/8",
+        "min_both_deg": [
+          -60.12965793490099,
+          60.12965793490099
+        ],
+        "max_both_deg": [
+          21.227329781231404,
+          17.855790063779462
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "all_standard_and_wheel",
+        "side": "L",
+        "channel": 2,
+        "theta_min_deg": -21.227329781231404,
+        "theta_max_deg": 60.12965793490099,
+        "range_deg": 81.3569877161324,
+        "min_call": "C-explicit-0695",
+        "max_call": "B-explicit-0234",
+        "min_frame": "L/9x9/8/0",
+        "max_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "min_both_deg": [
+          -17.85579006377959,
+          -21.227329781231404
+        ],
+        "max_both_deg": [
+          -60.12965793490099,
+          60.12965793490099
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "foot",
+        "side": "R",
+        "channel": 1,
+        "theta_min_deg": -19.981223580447544,
+        "theta_max_deg": 17.91817523935243,
+        "range_deg": 37.89939881979997,
+        "min_call": "B-explicit-0233",
+        "max_call": "B-explicit-0231",
+        "min_frame": "C-L-balanced-2/L/064/strict_reflect",
+        "max_frame": "C-L-balanced-2/L/064",
+        "min_both_deg": [
+          -19.981223580447544,
+          -18.239497201921694
+        ],
+        "max_both_deg": [
+          17.91817523935243,
+          20.829020259783885
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "foot",
+        "side": "R",
+        "channel": 2,
+        "theta_min_deg": -18.239497201921694,
+        "theta_max_deg": 20.829020259783885,
+        "range_deg": 39.06851746170558,
+        "min_call": "B-explicit-0233",
+        "max_call": "B-explicit-0231",
+        "min_frame": "C-L-balanced-2/L/064/strict_reflect",
+        "max_frame": "C-L-balanced-2/L/064",
+        "min_both_deg": [
+          -19.981223580447544,
+          -18.239497201921694
+        ],
+        "max_both_deg": [
+          17.91817523935243,
+          20.829020259783885
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "grid",
+        "side": "R",
+        "channel": 1,
+        "theta_min_deg": -21.227329781231404,
+        "theta_max_deg": 18.37328818523057,
+        "range_deg": 39.600617966461975,
+        "min_call": "C-explicit-0777",
+        "max_call": "C-explicit-0774",
+        "min_frame": "R/9x9/8/8",
+        "max_frame": "R/9x9/0/0",
+        "min_both_deg": [
+          -21.227329781231404,
+          -17.85579006377959
+        ],
+        "max_both_deg": [
+          18.37328818523057,
+          19.561624469842137
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "grid",
+        "side": "R",
+        "channel": 2,
+        "theta_min_deg": -18.37328818523057,
+        "theta_max_deg": 21.2273297812313,
+        "range_deg": 39.60061796646187,
+        "min_call": "C-explicit-0775",
+        "max_call": "C-explicit-0776",
+        "min_frame": "R/9x9/0/8",
+        "max_frame": "R/9x9/8/0",
+        "min_both_deg": [
+          -19.561624469842265,
+          -18.37328818523057
+        ],
+        "max_both_deg": [
+          17.855790063779462,
+          21.2273297812313
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "stow",
+        "side": "R",
+        "channel": 1,
+        "theta_min_deg": -1.0177774980683254e-13,
+        "theta_max_deg": 60.12965793490099,
+        "range_deg": 60.12965793490109,
+        "min_call": "C-explicit-0872",
+        "max_call": "C-explicit-0888",
+        "min_frame": "R/450mm内部直线/00",
+        "max_frame": "R/450mm内部直线/16",
+        "min_both_deg": [
+          -1.0177774980683254e-13,
+          1.0177774980683254e-13
+        ],
+        "max_both_deg": [
+          60.12965793490099,
+          -60.12965793490099
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "stow",
+        "side": "R",
+        "channel": 2,
+        "theta_min_deg": -60.12965793490099,
+        "theta_max_deg": 1.0177774980683254e-13,
+        "range_deg": 60.12965793490109,
+        "min_call": "C-explicit-0888",
+        "max_call": "C-explicit-0872",
+        "min_frame": "R/450mm内部直线/16",
+        "max_frame": "R/450mm内部直线/00",
+        "min_both_deg": [
+          60.12965793490099,
+          -60.12965793490099
+        ],
+        "max_both_deg": [
+          -1.0177774980683254e-13,
+          1.0177774980683254e-13
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "wheel",
+        "side": "R",
+        "channel": 1,
+        "theta_min_deg": 60.12965793490099,
+        "theta_max_deg": 60.12965793490099,
+        "range_deg": 0.0,
+        "min_call": "B-explicit-0235",
+        "max_call": "B-explicit-0235",
+        "min_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "max_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "min_both_deg": [
+          60.12965793490099,
+          -60.12965793490099
+        ],
+        "max_both_deg": [
+          60.12965793490099,
+          -60.12965793490099
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "wheel",
+        "side": "R",
+        "channel": 2,
+        "theta_min_deg": -60.12965793490099,
+        "theta_max_deg": -60.12965793490099,
+        "range_deg": 0.0,
+        "min_call": "B-explicit-0235",
+        "max_call": "B-explicit-0235",
+        "min_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "max_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "min_both_deg": [
+          60.12965793490099,
+          -60.12965793490099
+        ],
+        "max_both_deg": [
+          60.12965793490099,
+          -60.12965793490099
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "lift",
+        "side": "R",
+        "channel": 1,
+        "theta_min_deg": 18.553376009075276,
+        "theta_max_deg": 18.553376009075276,
+        "range_deg": 0.0,
+        "min_call": "B-explicit-0240",
+        "max_call": "B-explicit-0240",
+        "min_frame": "L/lift/8/5mm短段末",
+        "max_frame": "L/lift/8/5mm短段末",
+        "min_both_deg": [
+          18.553376009075276,
+          21.609218468122425
+        ],
+        "max_both_deg": [
+          18.553376009075276,
+          21.609218468122425
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "lift",
+        "side": "R",
+        "channel": 2,
+        "theta_min_deg": 21.609218468122425,
+        "theta_max_deg": 21.609218468122425,
+        "range_deg": 0.0,
+        "min_call": "B-explicit-0240",
+        "max_call": "B-explicit-0240",
+        "min_frame": "L/lift/8/5mm短段末",
+        "max_frame": "L/lift/8/5mm短段末",
+        "min_both_deg": [
+          18.553376009075276,
+          21.609218468122425
+        ],
+        "max_both_deg": [
+          18.553376009075276,
+          21.609218468122425
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "all_standard_and_wheel",
+        "side": "R",
+        "channel": 1,
+        "theta_min_deg": -21.227329781231404,
+        "theta_max_deg": 60.12965793490099,
+        "range_deg": 81.3569877161324,
+        "min_call": "C-explicit-0777",
+        "max_call": "B-explicit-0235",
+        "min_frame": "R/9x9/8/8",
+        "max_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "min_both_deg": [
+          -21.227329781231404,
+          -17.85579006377959
+        ],
+        "max_both_deg": [
+          60.12965793490099,
+          -60.12965793490099
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      },
+      {
+        "group": "all_standard_and_wheel",
+        "side": "R",
+        "channel": 2,
+        "theta_min_deg": -60.12965793490099,
+        "theta_max_deg": 21.2273297812313,
+        "range_deg": 81.3569877161323,
+        "min_call": "B-explicit-0235",
+        "max_call": "C-explicit-0776",
+        "min_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "max_frame": "R/9x9/8/0",
+        "min_both_deg": [
+          60.12965793490099,
+          -60.12965793490099
+        ],
+        "max_both_deg": [
+          17.855790063779462,
+          21.2273297812313
+        ],
+        "zero_note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留"
+      }
+    ],
+    [
+      {
+        "demand": "minimum_signed",
+        "control_channel": 1,
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "L",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-387",
+        "old_eval": "G2-explicit_B-0067",
+        "call": "B-explicit-0232",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "4",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0232",
+        "archive_pack": "B",
+        "middle_file_line": 231,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.010137642411459202, -0.18257824481341983]",
+        "theta1_rad": -0.3127311538760229,
+        "theta2_rad": -0.3635349834978334,
+        "theta1_deg": -17.91817523935243,
+        "theta2_deg": -20.829020259783885,
+        "tau1_Nm": -0.022948129649624456,
+        "tau2_Nm": 0.015334567153015344,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03692851094450643,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            0.5046821511052253,
+            1.661832338489005
+          ],
+          [
+            -1.6529321797066963,
+            2.486926665685855
+          ]
+        ],
+        "speed_multiplier_max": 3.2236973151076564,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          2.631425597805631,
+          239.92629983195968
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          14.172936161333084,
+          250.8958629953415
+        ],
+        "tilt_max_channel1_deg": 13.35635418862619,
+        "tilt_max_channel2_deg": 7.002300992940096,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0005",
+        "sequence": "foot/R/L",
+        "p": 1.0,
+        "theta1_unwrapped_rad": -0.3127311538760229,
+        "theta2_unwrapped_rad": -0.3635349834978334,
+        "previous_call": "B-explicit-0238",
+        "next_call": null
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 1,
+        "frame": "C-L-balanced-2/L/064",
+        "side": "L",
+        "direction": "L",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_L_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-385",
+        "old_eval": "G2-explicit_B-0065",
+        "call": "B-explicit-0230",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "2",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0230",
+        "archive_pack": "B",
+        "middle_file_line": 229,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.019811541391559384, 0.18299681866933812]",
+        "theta1_rad": 0.3487381400559397,
+        "theta2_rad": 0.31833928008182655,
+        "theta1_deg": 19.981223580447544,
+        "theta2_deg": 18.239497201921694,
+        "tau1_Nm": 7.123128153314676,
+        "tau2_Nm": -8.440992964926227,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          15.841211412709177,
+          3.098890934966669
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.6178600257881781,
+            2.3905869667190274
+          ],
+          [
+            -0.5114311945090844,
+            1.6502284089675832
+          ]
+        ],
+        "speed_multiplier_max": 3.1250153779267915,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          13.85003410853472,
+          250.74806180794258
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          2.5704858820706638,
+          239.8062909765315
+        ],
+        "tilt_max_channel1_deg": 7.006029826256852,
+        "tilt_max_channel2_deg": 13.330766930749707,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0003",
+        "sequence": "foot/L/L",
+        "p": 1.0,
+        "theta1_unwrapped_rad": 0.3487381400559397,
+        "theta2_unwrapped_rad": 0.31833928008182655,
+        "previous_call": "B-explicit-0236",
+        "next_call": null
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 1,
+        "frame": "C-L-balanced-2/L/064",
+        "side": "L",
+        "direction": "L",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_L_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-385",
+        "old_eval": "G2-explicit_B-0065",
+        "call": "B-explicit-0230",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "2",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0230",
+        "archive_pack": "B",
+        "middle_file_line": 229,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.019811541391559384, 0.18299681866933812]",
+        "theta1_rad": 0.3487381400559397,
+        "theta2_rad": 0.31833928008182655,
+        "theta1_deg": 19.981223580447544,
+        "theta2_deg": 18.239497201921694,
+        "tau1_Nm": 7.123128153314676,
+        "tau2_Nm": -8.440992964926227,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          15.841211412709177,
+          3.098890934966669
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.6178600257881781,
+            2.3905869667190274
+          ],
+          [
+            -0.5114311945090844,
+            1.6502284089675832
+          ]
+        ],
+        "speed_multiplier_max": 3.1250153779267915,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          13.85003410853472,
+          250.74806180794258
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          2.5704858820706638,
+          239.8062909765315
+        ],
+        "tilt_max_channel1_deg": 7.006029826256852,
+        "tilt_max_channel2_deg": 13.330766930749707,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0003",
+        "sequence": "foot/L/L",
+        "p": 1.0,
+        "theta1_unwrapped_rad": 0.3487381400559397,
+        "theta2_unwrapped_rad": 0.31833928008182655,
+        "previous_call": "B-explicit-0236",
+        "next_call": null
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 2,
+        "frame": "C-L-balanced-2/L/064",
+        "side": "L",
+        "direction": "L",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_L_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-385",
+        "old_eval": "G2-explicit_B-0065",
+        "call": "B-explicit-0230",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "2",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0230",
+        "archive_pack": "B",
+        "middle_file_line": 229,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.019811541391559384, 0.18299681866933812]",
+        "theta1_rad": 0.3487381400559397,
+        "theta2_rad": 0.31833928008182655,
+        "theta1_deg": 19.981223580447544,
+        "theta2_deg": 18.239497201921694,
+        "tau1_Nm": 7.123128153314676,
+        "tau2_Nm": -8.440992964926227,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          15.841211412709177,
+          3.098890934966669
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.6178600257881781,
+            2.3905869667190274
+          ],
+          [
+            -0.5114311945090844,
+            1.6502284089675832
+          ]
+        ],
+        "speed_multiplier_max": 3.1250153779267915,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          13.85003410853472,
+          250.74806180794258
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          2.5704858820706638,
+          239.8062909765315
+        ],
+        "tilt_max_channel1_deg": 7.006029826256852,
+        "tilt_max_channel2_deg": 13.330766930749707,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0003",
+        "sequence": "foot/L/L",
+        "p": 1.0,
+        "theta1_unwrapped_rad": 0.3487381400559397,
+        "theta2_unwrapped_rad": 0.31833928008182655,
+        "previous_call": "B-explicit-0236",
+        "next_call": null
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 2,
+        "frame": "C-L-balanced-2/L/008/strict_reflect",
+        "side": "L",
+        "direction": "R",
+        "node": "8",
+        "version": "归档起步节点_v1.0",
+        "force_key": "008_R_B",
+        "dataset": "foot",
+        "source_call": "B-explicit-423",
+        "old_eval": "G2-explicit_B-0223",
+        "call": "C-explicit-0475",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "40",
+        "group": "foot",
+        "cache_reuse": "",
+        "archive_pack": "C",
+        "middle_file_line": 715,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.012508869020655846, -0.024169817298684847]",
+        "theta1_rad": -0.04697184985869729,
+        "theta2_rad": -0.038277732103460416,
+        "theta1_deg": -2.691288752825527,
+        "theta2_deg": -2.1931524988607007,
+        "tau1_Nm": 0.02807122269398198,
+        "tau2_Nm": 0.720322137324879,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.5957041930587841,
+          1.3427897279730323
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            0.7475617548477035,
+            1.735098629168695
+          ],
+          [
+            -0.8561296864301139,
+            1.7965342461409852
+          ]
+        ],
+        "speed_multiplier_max": 2.4999629002287382,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          6.251309720528328,
+          245.15499902084142
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          7.69130427547049,
+          246.60756779810066
+        ],
+        "tilt_max_channel1_deg": 6.487079475113011,
+        "tilt_max_channel2_deg": 5.648249704711051,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0041",
+        "sequence": "foot/R/L",
+        "p": 0.125,
+        "theta1_unwrapped_rad": -0.04697184985869729,
+        "theta2_unwrapped_rad": -0.038277732103460416,
+        "previous_call": "C-explicit-0471",
+        "next_call": "C-explicit-0479"
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 2,
+        "frame": "C-L-balanced-2/L/064",
+        "side": "L",
+        "direction": "L",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_L_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-385",
+        "old_eval": "G2-explicit_B-0065",
+        "call": "B-explicit-0230",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "2",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0230",
+        "archive_pack": "B",
+        "middle_file_line": 229,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.019811541391559384, 0.18299681866933812]",
+        "theta1_rad": 0.3487381400559397,
+        "theta2_rad": 0.31833928008182655,
+        "theta1_deg": 19.981223580447544,
+        "theta2_deg": 18.239497201921694,
+        "tau1_Nm": 7.123128153314676,
+        "tau2_Nm": -8.440992964926227,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          15.841211412709177,
+          3.098890934966669
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.6178600257881781,
+            2.3905869667190274
+          ],
+          [
+            -0.5114311945090844,
+            1.6502284089675832
+          ]
+        ],
+        "speed_multiplier_max": 3.1250153779267915,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          13.85003410853472,
+          250.74806180794258
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          2.5704858820706638,
+          239.8062909765315
+        ],
+        "tilt_max_channel1_deg": 7.006029826256852,
+        "tilt_max_channel2_deg": 13.330766930749707,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0003",
+        "sequence": "foot/L/L",
+        "p": 1.0,
+        "theta1_unwrapped_rad": 0.3487381400559397,
+        "theta2_unwrapped_rad": 0.31833928008182655,
+        "previous_call": "B-explicit-0236",
+        "next_call": null
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 1,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "L",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-215",
+        "old_eval": "G2-explicit_B-0079",
+        "call": "B-explicit-0234",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "216",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0234",
+        "archive_pack": "B",
+        "middle_file_line": 233,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, 1.3016751634414614e-16]",
+        "theta1_rad": -1.0494605090619564,
+        "theta2_rad": 1.0494605090619564,
+        "theta1_deg": -60.12965793490099,
+        "theta2_deg": 60.12965793490099,
+        "tau1_Nm": -0.014241133173221095,
+        "tau2_Nm": 0.014241133173221112,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.3184582835940941,
+            0.39002549324534636
+          ],
+          [
+            -1.3184582835940934,
+            0.3900254932453459
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101286,
+        "tilt_max_channel2_deg": 5.452758061101279,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0007"
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 1,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "L",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-215",
+        "old_eval": "G2-explicit_B-0079",
+        "call": "B-explicit-0234",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "216",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0234",
+        "archive_pack": "B",
+        "middle_file_line": 233,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, 1.3016751634414614e-16]",
+        "theta1_rad": -1.0494605090619564,
+        "theta2_rad": 1.0494605090619564,
+        "theta1_deg": -60.12965793490099,
+        "theta2_deg": 60.12965793490099,
+        "tau1_Nm": -0.014241133173221095,
+        "tau2_Nm": 0.014241133173221112,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.3184582835940941,
+            0.39002549324534636
+          ],
+          [
+            -1.3184582835940934,
+            0.3900254932453459
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101286,
+        "tilt_max_channel2_deg": 5.452758061101279,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0007"
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 1,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "L",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-215",
+        "old_eval": "G2-explicit_B-0079",
+        "call": "B-explicit-0234",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "216",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0234",
+        "archive_pack": "B",
+        "middle_file_line": 233,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, 1.3016751634414614e-16]",
+        "theta1_rad": -1.0494605090619564,
+        "theta2_rad": 1.0494605090619564,
+        "theta1_deg": -60.12965793490099,
+        "theta2_deg": 60.12965793490099,
+        "tau1_Nm": -0.014241133173221095,
+        "tau2_Nm": 0.014241133173221112,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.3184582835940941,
+            0.39002549324534636
+          ],
+          [
+            -1.3184582835940934,
+            0.3900254932453459
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101286,
+        "tilt_max_channel2_deg": 5.452758061101279,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0007"
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 2,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "L",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-215",
+        "old_eval": "G2-explicit_B-0079",
+        "call": "B-explicit-0234",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "216",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0234",
+        "archive_pack": "B",
+        "middle_file_line": 233,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, 1.3016751634414614e-16]",
+        "theta1_rad": -1.0494605090619564,
+        "theta2_rad": 1.0494605090619564,
+        "theta1_deg": -60.12965793490099,
+        "theta2_deg": 60.12965793490099,
+        "tau1_Nm": -0.014241133173221095,
+        "tau2_Nm": 0.014241133173221112,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.3184582835940941,
+            0.39002549324534636
+          ],
+          [
+            -1.3184582835940934,
+            0.3900254932453459
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101286,
+        "tilt_max_channel2_deg": 5.452758061101279,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0007"
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 2,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "L",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-215",
+        "old_eval": "G2-explicit_B-0079",
+        "call": "B-explicit-0234",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "216",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0234",
+        "archive_pack": "B",
+        "middle_file_line": 233,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, 1.3016751634414614e-16]",
+        "theta1_rad": -1.0494605090619564,
+        "theta2_rad": 1.0494605090619564,
+        "theta1_deg": -60.12965793490099,
+        "theta2_deg": 60.12965793490099,
+        "tau1_Nm": -0.014241133173221095,
+        "tau2_Nm": 0.014241133173221112,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.3184582835940941,
+            0.39002549324534636
+          ],
+          [
+            -1.3184582835940934,
+            0.3900254932453459
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101286,
+        "tilt_max_channel2_deg": 5.452758061101279,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0007"
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 2,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "L",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-215",
+        "old_eval": "G2-explicit_B-0079",
+        "call": "B-explicit-0234",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "216",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0234",
+        "archive_pack": "B",
+        "middle_file_line": 233,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, 1.3016751634414614e-16]",
+        "theta1_rad": -1.0494605090619564,
+        "theta2_rad": 1.0494605090619564,
+        "theta1_deg": -60.12965793490099,
+        "theta2_deg": 60.12965793490099,
+        "tau1_Nm": -0.014241133173221095,
+        "tau2_Nm": 0.014241133173221112,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            1.3184582835940941,
+            0.39002549324534636
+          ],
+          [
+            -1.3184582835940934,
+            0.3900254932453459
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101286,
+        "tilt_max_channel2_deg": 5.452758061101279,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0007"
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 1,
+        "frame": "R/lift/8/5mm短段末",
+        "side": "L",
+        "direction": "R",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "R_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-214",
+        "old_eval": "G2-explicit_B-0078",
+        "call": "B-explicit-0241",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "215",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0241",
+        "archive_pack": "B",
+        "middle_file_line": 240,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.011330458206800564, -0.1890317552142845]",
+        "theta1_rad": -0.3240473259664056,
+        "theta2_rad": -0.37776308552157767,
+        "theta1_deg": -18.566544140375093,
+        "theta2_deg": -21.644230456225976,
+        "tau1_Nm": -0.02677035688025229,
+        "tau2_Nm": 0.017446034100761027,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04335862906456425,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            0.49793135041111825,
+            1.6598704149825905
+          ],
+          [
+            -1.7212409960199921,
+            2.547015735921213
+          ]
+        ],
+        "speed_multiplier_max": 3.300062985810482,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          2.5091525172831473,
+          239.68379494723675
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          14.485456896002697,
+          251.03346249508184
+        ],
+        "tilt_max_channel1_deg": 13.632856768578899,
+        "tilt_max_channel2_deg": 7.059871131981331,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0460"
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 1,
+        "frame": "R/lift/8/5mm短段末",
+        "side": "L",
+        "direction": "R",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "R_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-214",
+        "old_eval": "G2-explicit_B-0078",
+        "call": "B-explicit-0241",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "215",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0241",
+        "archive_pack": "B",
+        "middle_file_line": 240,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.011330458206800564, -0.1890317552142845]",
+        "theta1_rad": -0.3240473259664056,
+        "theta2_rad": -0.37776308552157767,
+        "theta1_deg": -18.566544140375093,
+        "theta2_deg": -21.644230456225976,
+        "tau1_Nm": -0.02677035688025229,
+        "tau2_Nm": 0.017446034100761027,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04335862906456425,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            0.49793135041111825,
+            1.6598704149825905
+          ],
+          [
+            -1.7212409960199921,
+            2.547015735921213
+          ]
+        ],
+        "speed_multiplier_max": 3.300062985810482,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          2.5091525172831473,
+          239.68379494723675
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          14.485456896002697,
+          251.03346249508184
+        ],
+        "tilt_max_channel1_deg": 13.632856768578899,
+        "tilt_max_channel2_deg": 7.059871131981331,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0460"
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 1,
+        "frame": "R/lift/8/5mm短段末",
+        "side": "L",
+        "direction": "R",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "R_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-214",
+        "old_eval": "G2-explicit_B-0078",
+        "call": "B-explicit-0241",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "215",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0241",
+        "archive_pack": "B",
+        "middle_file_line": 240,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.011330458206800564, -0.1890317552142845]",
+        "theta1_rad": -0.3240473259664056,
+        "theta2_rad": -0.37776308552157767,
+        "theta1_deg": -18.566544140375093,
+        "theta2_deg": -21.644230456225976,
+        "tau1_Nm": -0.02677035688025229,
+        "tau2_Nm": 0.017446034100761027,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04335862906456425,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            0.49793135041111825,
+            1.6598704149825905
+          ],
+          [
+            -1.7212409960199921,
+            2.547015735921213
+          ]
+        ],
+        "speed_multiplier_max": 3.300062985810482,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          2.5091525172831473,
+          239.68379494723675
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          14.485456896002697,
+          251.03346249508184
+        ],
+        "tilt_max_channel1_deg": 13.632856768578899,
+        "tilt_max_channel2_deg": 7.059871131981331,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0460"
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 2,
+        "frame": "R/lift/8/5mm短段末",
+        "side": "L",
+        "direction": "R",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "R_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-214",
+        "old_eval": "G2-explicit_B-0078",
+        "call": "B-explicit-0241",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "215",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0241",
+        "archive_pack": "B",
+        "middle_file_line": 240,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.011330458206800564, -0.1890317552142845]",
+        "theta1_rad": -0.3240473259664056,
+        "theta2_rad": -0.37776308552157767,
+        "theta1_deg": -18.566544140375093,
+        "theta2_deg": -21.644230456225976,
+        "tau1_Nm": -0.02677035688025229,
+        "tau2_Nm": 0.017446034100761027,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04335862906456425,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            0.49793135041111825,
+            1.6598704149825905
+          ],
+          [
+            -1.7212409960199921,
+            2.547015735921213
+          ]
+        ],
+        "speed_multiplier_max": 3.300062985810482,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          2.5091525172831473,
+          239.68379494723675
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          14.485456896002697,
+          251.03346249508184
+        ],
+        "tilt_max_channel1_deg": 13.632856768578899,
+        "tilt_max_channel2_deg": 7.059871131981331,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0460"
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 2,
+        "frame": "R/lift/8/5mm短段末",
+        "side": "L",
+        "direction": "R",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "R_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-214",
+        "old_eval": "G2-explicit_B-0078",
+        "call": "B-explicit-0241",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "215",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0241",
+        "archive_pack": "B",
+        "middle_file_line": 240,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.011330458206800564, -0.1890317552142845]",
+        "theta1_rad": -0.3240473259664056,
+        "theta2_rad": -0.37776308552157767,
+        "theta1_deg": -18.566544140375093,
+        "theta2_deg": -21.644230456225976,
+        "tau1_Nm": -0.02677035688025229,
+        "tau2_Nm": 0.017446034100761027,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04335862906456425,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            0.49793135041111825,
+            1.6598704149825905
+          ],
+          [
+            -1.7212409960199921,
+            2.547015735921213
+          ]
+        ],
+        "speed_multiplier_max": 3.300062985810482,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          2.5091525172831473,
+          239.68379494723675
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          14.485456896002697,
+          251.03346249508184
+        ],
+        "tilt_max_channel1_deg": 13.632856768578899,
+        "tilt_max_channel2_deg": 7.059871131981331,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0460"
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 2,
+        "frame": "R/lift/8/5mm短段末",
+        "side": "L",
+        "direction": "R",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "R_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-214",
+        "old_eval": "G2-explicit_B-0078",
+        "call": "B-explicit-0241",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "215",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0241",
+        "archive_pack": "B",
+        "middle_file_line": 240,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.011330458206800564, -0.1890317552142845]",
+        "theta1_rad": -0.3240473259664056,
+        "theta2_rad": -0.37776308552157767,
+        "theta1_deg": -18.566544140375093,
+        "theta2_deg": -21.644230456225976,
+        "tau1_Nm": -0.02677035688025229,
+        "tau2_Nm": 0.017446034100761027,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04335862906456425,
+          0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            0.49793135041111825,
+            1.6598704149825905
+          ],
+          [
+            -1.7212409960199921,
+            2.547015735921213
+          ]
+        ],
+        "speed_multiplier_max": 3.300062985810482,
+        "axis1_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          -59.99999999999997,
+          2.5091525172831473,
+          239.68379494723675
+        ],
+        "U2_native_mm": [
+          60.00000000000003,
+          14.485456896002697,
+          251.03346249508184
+        ],
+        "tilt_max_channel1_deg": 13.632856768578899,
+        "tilt_max_channel2_deg": 7.059871131981331,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0460"
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 1,
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-388",
+        "old_eval": "G2-explicit_B-0068",
+        "call": "B-explicit-0233",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "5",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0233",
+        "archive_pack": "B",
+        "middle_file_line": 232,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.019811541391559384, 0.18299681866933823]",
+        "theta1_rad": -0.3487381400559397,
+        "theta2_rad": -0.31833928008182655,
+        "theta1_deg": -19.981223580447544,
+        "theta2_deg": -18.239497201921694,
+        "tau1_Nm": -7.123128153314681,
+        "tau2_Nm": 8.440992964926235,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          15.841211412709187,
+          3.0988909349666676
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.6178600257881781,
+            -2.390586966719027
+          ],
+          [
+            0.5114311945090843,
+            -1.6502284089675832
+          ]
+        ],
+        "speed_multiplier_max": 3.125015377926791,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          13.85003410853472,
+          250.74806180794258
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          2.5704858820706638,
+          239.8062909765315
+        ],
+        "tilt_max_channel1_deg": 7.006029826256853,
+        "tilt_max_channel2_deg": 13.330766930749713,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0006",
+        "sequence": "foot/R/R",
+        "p": 1.0,
+        "theta1_unwrapped_rad": -0.3487381400559397,
+        "theta2_unwrapped_rad": -0.31833928008182655,
+        "previous_call": "B-explicit-0239",
+        "next_call": null
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 1,
+        "frame": "C-L-balanced-2/L/064",
+        "side": "R",
+        "direction": "L",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_L_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-386",
+        "old_eval": "G2-explicit_B-0066",
+        "call": "B-explicit-0231",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "3",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0231",
+        "archive_pack": "B",
+        "middle_file_line": 230,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.010137642411459646, -0.18257824481341967]",
+        "theta1_rad": 0.3127311538760229,
+        "theta2_rad": 0.3635349834978334,
+        "theta1_deg": 17.91817523935243,
+        "theta2_deg": 20.829020259783885,
+        "tau1_Nm": 0.022948129649624442,
+        "tau2_Nm": -0.015334567153015332,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03692851094450643,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -0.5046821511052259,
+            -1.6618323384890044
+          ],
+          [
+            1.6529321797066971,
+            -2.4869266656858544
+          ]
+        ],
+        "speed_multiplier_max": 3.2236973151076556,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          2.631425597805631,
+          239.92629983195968
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          14.172936161333084,
+          250.8958629953415
+        ],
+        "tilt_max_channel1_deg": 13.356354188626181,
+        "tilt_max_channel2_deg": 7.002300992940098,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0004",
+        "sequence": "foot/L/R",
+        "p": 1.0,
+        "theta1_unwrapped_rad": 0.3127311538760229,
+        "theta2_unwrapped_rad": 0.3635349834978334,
+        "previous_call": "B-explicit-0237",
+        "next_call": null
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 1,
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-388",
+        "old_eval": "G2-explicit_B-0068",
+        "call": "B-explicit-0233",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "5",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0233",
+        "archive_pack": "B",
+        "middle_file_line": 232,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.019811541391559384, 0.18299681866933823]",
+        "theta1_rad": -0.3487381400559397,
+        "theta2_rad": -0.31833928008182655,
+        "theta1_deg": -19.981223580447544,
+        "theta2_deg": -18.239497201921694,
+        "tau1_Nm": -7.123128153314681,
+        "tau2_Nm": 8.440992964926235,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          15.841211412709187,
+          3.0988909349666676
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.6178600257881781,
+            -2.390586966719027
+          ],
+          [
+            0.5114311945090843,
+            -1.6502284089675832
+          ]
+        ],
+        "speed_multiplier_max": 3.125015377926791,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          13.85003410853472,
+          250.74806180794258
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          2.5704858820706638,
+          239.8062909765315
+        ],
+        "tilt_max_channel1_deg": 7.006029826256853,
+        "tilt_max_channel2_deg": 13.330766930749713,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0006",
+        "sequence": "foot/R/R",
+        "p": 1.0,
+        "theta1_unwrapped_rad": -0.3487381400559397,
+        "theta2_unwrapped_rad": -0.31833928008182655,
+        "previous_call": "B-explicit-0239",
+        "next_call": null
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 2,
+        "frame": "C-L-balanced-2/L/008",
+        "side": "R",
+        "direction": "L",
+        "node": "8",
+        "version": "归档起步节点_v1.0",
+        "force_key": "008_L_B",
+        "dataset": "foot",
+        "source_call": "B-explicit-422",
+        "old_eval": "G2-explicit_B-0222",
+        "call": "C-explicit-0474",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "39",
+        "group": "foot",
+        "cache_reuse": "",
+        "archive_pack": "C",
+        "middle_file_line": 714,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.012508869020655846, -0.024169817298684726]",
+        "theta1_rad": 0.04697184985869729,
+        "theta2_rad": 0.038277732103460416,
+        "theta1_deg": 2.691288752825527,
+        "theta2_deg": 2.1931524988607007,
+        "tau1_Nm": -0.02807122225475601,
+        "tau2_Nm": -0.7203221377490857,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.5957041937503087,
+          1.3427897279730339
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -0.7475617548477035,
+            -1.7350986291686947
+          ],
+          [
+            0.8561296864301139,
+            -1.7965342461409857
+          ]
+        ],
+        "speed_multiplier_max": 2.4999629002287382,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          6.251309720528328,
+          245.15499902084142
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          7.69130427547049,
+          246.60756779810066
+        ],
+        "tilt_max_channel1_deg": 6.487079475113006,
+        "tilt_max_channel2_deg": 5.64824970471105,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0040",
+        "sequence": "foot/L/R",
+        "p": 0.125,
+        "theta1_unwrapped_rad": 0.04697184985869729,
+        "theta2_unwrapped_rad": 0.038277732103460416,
+        "previous_call": "C-explicit-0470",
+        "next_call": "C-explicit-0478"
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 2,
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-388",
+        "old_eval": "G2-explicit_B-0068",
+        "call": "B-explicit-0233",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "5",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0233",
+        "archive_pack": "B",
+        "middle_file_line": 232,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.019811541391559384, 0.18299681866933823]",
+        "theta1_rad": -0.3487381400559397,
+        "theta2_rad": -0.31833928008182655,
+        "theta1_deg": -19.981223580447544,
+        "theta2_deg": -18.239497201921694,
+        "tau1_Nm": -7.123128153314681,
+        "tau2_Nm": 8.440992964926235,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          15.841211412709187,
+          3.0988909349666676
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.6178600257881781,
+            -2.390586966719027
+          ],
+          [
+            0.5114311945090843,
+            -1.6502284089675832
+          ]
+        ],
+        "speed_multiplier_max": 3.125015377926791,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          13.85003410853472,
+          250.74806180794258
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          2.5704858820706638,
+          239.8062909765315
+        ],
+        "tilt_max_channel1_deg": 7.006029826256853,
+        "tilt_max_channel2_deg": 13.330766930749713,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0006",
+        "sequence": "foot/R/R",
+        "p": 1.0,
+        "theta1_unwrapped_rad": -0.3487381400559397,
+        "theta2_unwrapped_rad": -0.31833928008182655,
+        "previous_call": "B-explicit-0239",
+        "next_call": null
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 2,
+        "frame": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "direction": "R",
+        "node": "64",
+        "version": "归档起步节点_v1.0",
+        "force_key": "064_R_A_replay",
+        "dataset": "foot",
+        "source_call": "B-explicit-388",
+        "old_eval": "G2-explicit_B-0068",
+        "call": "B-explicit-0233",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_260足侧驱动和承力完整回放.csv",
+        "source_line": "5",
+        "group": "foot",
+        "cache_reuse": "B-explicit-0233",
+        "archive_pack": "B",
+        "middle_file_line": 232,
+        "load_available": true,
+        "load_class": "足式同版",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.019811541391559384, 0.18299681866933823]",
+        "theta1_rad": -0.3487381400559397,
+        "theta2_rad": -0.31833928008182655,
+        "theta1_deg": -19.981223580447544,
+        "theta2_deg": -18.239497201921694,
+        "tau1_Nm": -7.123128153314681,
+        "tau2_Nm": 8.440992964926235,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          15.841211412709187,
+          3.0988909349666676
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.6178600257881781,
+            -2.390586966719027
+          ],
+          [
+            0.5114311945090843,
+            -1.6502284089675832
+          ]
+        ],
+        "speed_multiplier_max": 3.125015377926791,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          13.85003410853472,
+          250.74806180794258
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          2.5704858820706638,
+          239.8062909765315
+        ],
+        "tilt_max_channel1_deg": 7.006029826256853,
+        "tilt_max_channel2_deg": 13.330766930749713,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0006",
+        "sequence": "foot/R/R",
+        "p": 1.0,
+        "theta1_unwrapped_rad": -0.3487381400559397,
+        "theta2_unwrapped_rad": -0.31833928008182655,
+        "previous_call": "B-explicit-0239",
+        "next_call": null
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 1,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "R",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-216",
+        "old_eval": "G2-explicit_B-0080",
+        "call": "B-explicit-0235",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "217",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0235",
+        "archive_pack": "B",
+        "middle_file_line": 234,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, -1.3016751634414614e-16]",
+        "theta1_rad": 1.0494605090619564,
+        "theta2_rad": -1.0494605090619564,
+        "theta1_deg": 60.12965793490099,
+        "theta2_deg": -60.12965793490099,
+        "tau1_Nm": 0.014241133173221104,
+        "tau2_Nm": -0.014241133173221102,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.3184582835940934,
+            -0.3900254932453461
+          ],
+          [
+            1.3184582835940941,
+            -0.3900254932453462
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101284,
+        "tilt_max_channel2_deg": 5.452758061101281,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0008"
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 1,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "R",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-216",
+        "old_eval": "G2-explicit_B-0080",
+        "call": "B-explicit-0235",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "217",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0235",
+        "archive_pack": "B",
+        "middle_file_line": 234,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, -1.3016751634414614e-16]",
+        "theta1_rad": 1.0494605090619564,
+        "theta2_rad": -1.0494605090619564,
+        "theta1_deg": 60.12965793490099,
+        "theta2_deg": -60.12965793490099,
+        "tau1_Nm": 0.014241133173221104,
+        "tau2_Nm": -0.014241133173221102,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.3184582835940934,
+            -0.3900254932453461
+          ],
+          [
+            1.3184582835940941,
+            -0.3900254932453462
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101284,
+        "tilt_max_channel2_deg": 5.452758061101281,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0008"
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 1,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "R",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-216",
+        "old_eval": "G2-explicit_B-0080",
+        "call": "B-explicit-0235",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "217",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0235",
+        "archive_pack": "B",
+        "middle_file_line": 234,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, -1.3016751634414614e-16]",
+        "theta1_rad": 1.0494605090619564,
+        "theta2_rad": -1.0494605090619564,
+        "theta1_deg": 60.12965793490099,
+        "theta2_deg": -60.12965793490099,
+        "tau1_Nm": 0.014241133173221104,
+        "tau2_Nm": -0.014241133173221102,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.3184582835940934,
+            -0.3900254932453461
+          ],
+          [
+            1.3184582835940941,
+            -0.3900254932453462
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101284,
+        "tilt_max_channel2_deg": 5.452758061101281,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0008"
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 2,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "R",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-216",
+        "old_eval": "G2-explicit_B-0080",
+        "call": "B-explicit-0235",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "217",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0235",
+        "archive_pack": "B",
+        "middle_file_line": 234,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, -1.3016751634414614e-16]",
+        "theta1_rad": 1.0494605090619564,
+        "theta2_rad": -1.0494605090619564,
+        "theta1_deg": 60.12965793490099,
+        "theta2_deg": -60.12965793490099,
+        "tau1_Nm": 0.014241133173221104,
+        "tau2_Nm": -0.014241133173221102,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.3184582835940934,
+            -0.3900254932453461
+          ],
+          [
+            1.3184582835940941,
+            -0.3900254932453462
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101284,
+        "tilt_max_channel2_deg": 5.452758061101281,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0008"
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 2,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "R",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-216",
+        "old_eval": "G2-explicit_B-0080",
+        "call": "B-explicit-0235",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "217",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0235",
+        "archive_pack": "B",
+        "middle_file_line": 234,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, -1.3016751634414614e-16]",
+        "theta1_rad": 1.0494605090619564,
+        "theta2_rad": -1.0494605090619564,
+        "theta1_deg": 60.12965793490099,
+        "theta2_deg": -60.12965793490099,
+        "tau1_Nm": 0.014241133173221104,
+        "tau2_Nm": -0.014241133173221102,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.3184582835940934,
+            -0.3900254932453461
+          ],
+          [
+            1.3184582835940941,
+            -0.3900254932453462
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101284,
+        "tilt_max_channel2_deg": 5.452758061101281,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0008"
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 2,
+        "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+        "side": "R",
+        "direction": "",
+        "node": "",
+        "version": "450 mm A板孤立配载",
+        "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "dataset": "priority",
+        "source_call": "B-explicit-216",
+        "old_eval": "G2-explicit_B-0080",
+        "call": "B-explicit-0235",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "217",
+        "group": "wheel",
+        "cache_reuse": "B-explicit-0235",
+        "archive_pack": "B",
+        "middle_file_line": 234,
+        "load_available": true,
+        "load_class": "450 mm A板同版孤立",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-1.0155370397523231, -1.3016751634414614e-16]",
+        "theta1_rad": 1.0494605090619564,
+        "theta2_rad": -1.0494605090619564,
+        "theta1_deg": 60.12965793490099,
+        "theta2_deg": -60.12965793490099,
+        "tau1_Nm": 0.014241133173221104,
+        "tau2_Nm": -0.014241133173221102,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.03755268000000001,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -1.3184582835940934,
+            -0.3900254932453461
+          ],
+          [
+            1.3184582835940941,
+            -0.3900254932453462
+          ]
+        ],
+        "speed_multiplier_max": 1.8645815860819197,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          0.8318962331137353,
+          222.73589848048513
+        ],
+        "tilt_max_channel1_deg": 5.452758061101284,
+        "tilt_max_channel2_deg": 5.452758061101281,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0008"
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 1,
+        "frame": "L/lift/8/5mm短段末",
+        "side": "R",
+        "direction": "L",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "L_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-211",
+        "old_eval": "G2-explicit_B-0077",
+        "call": "B-explicit-0240",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "212",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0240",
+        "archive_pack": "B",
+        "middle_file_line": 239,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.01143458586582491, -0.18886204347604557]",
+        "theta1_rad": 0.3238174987188889,
+        "theta2_rad": 0.37715201105150165,
+        "theta1_deg": 18.553376009075276,
+        "theta2_deg": 21.609218468122425,
+        "tau1_Nm": 0.026771575143964915,
+        "tau2_Nm": -0.01746821136326004,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04336003623262789,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -0.4982089688445022,
+            -1.6597600294658679
+          ],
+          [
+            1.7186761003450022,
+            -2.5437286866846245
+          ]
+        ],
+        "speed_multiplier_max": 3.296244461452067,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          2.511608512026628,
+          239.688733847355
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          14.471994586844797,
+          251.02764428727875
+        ],
+        "tilt_max_channel1_deg": 13.624957581900471,
+        "tilt_max_channel2_deg": 7.058355007409211,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0459"
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 1,
+        "frame": "L/lift/8/5mm短段末",
+        "side": "R",
+        "direction": "L",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "L_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-211",
+        "old_eval": "G2-explicit_B-0077",
+        "call": "B-explicit-0240",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "212",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0240",
+        "archive_pack": "B",
+        "middle_file_line": 239,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.01143458586582491, -0.18886204347604557]",
+        "theta1_rad": 0.3238174987188889,
+        "theta2_rad": 0.37715201105150165,
+        "theta1_deg": 18.553376009075276,
+        "theta2_deg": 21.609218468122425,
+        "tau1_Nm": 0.026771575143964915,
+        "tau2_Nm": -0.01746821136326004,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04336003623262789,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -0.4982089688445022,
+            -1.6597600294658679
+          ],
+          [
+            1.7186761003450022,
+            -2.5437286866846245
+          ]
+        ],
+        "speed_multiplier_max": 3.296244461452067,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          2.511608512026628,
+          239.688733847355
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          14.471994586844797,
+          251.02764428727875
+        ],
+        "tilt_max_channel1_deg": 13.624957581900471,
+        "tilt_max_channel2_deg": 7.058355007409211,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0459"
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 1,
+        "frame": "L/lift/8/5mm短段末",
+        "side": "R",
+        "direction": "L",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "L_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-211",
+        "old_eval": "G2-explicit_B-0077",
+        "call": "B-explicit-0240",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "212",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0240",
+        "archive_pack": "B",
+        "middle_file_line": 239,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.01143458586582491, -0.18886204347604557]",
+        "theta1_rad": 0.3238174987188889,
+        "theta2_rad": 0.37715201105150165,
+        "theta1_deg": 18.553376009075276,
+        "theta2_deg": 21.609218468122425,
+        "tau1_Nm": 0.026771575143964915,
+        "tau2_Nm": -0.01746821136326004,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04336003623262789,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -0.4982089688445022,
+            -1.6597600294658679
+          ],
+          [
+            1.7186761003450022,
+            -2.5437286866846245
+          ]
+        ],
+        "speed_multiplier_max": 3.296244461452067,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          2.511608512026628,
+          239.688733847355
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          14.471994586844797,
+          251.02764428727875
+        ],
+        "tilt_max_channel1_deg": 13.624957581900471,
+        "tilt_max_channel2_deg": 7.058355007409211,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0459"
+      },
+      {
+        "demand": "minimum_signed",
+        "control_channel": 2,
+        "frame": "L/lift/8/5mm短段末",
+        "side": "R",
+        "direction": "L",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "L_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-211",
+        "old_eval": "G2-explicit_B-0077",
+        "call": "B-explicit-0240",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "212",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0240",
+        "archive_pack": "B",
+        "middle_file_line": 239,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.01143458586582491, -0.18886204347604557]",
+        "theta1_rad": 0.3238174987188889,
+        "theta2_rad": 0.37715201105150165,
+        "theta1_deg": 18.553376009075276,
+        "theta2_deg": 21.609218468122425,
+        "tau1_Nm": 0.026771575143964915,
+        "tau2_Nm": -0.01746821136326004,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04336003623262789,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -0.4982089688445022,
+            -1.6597600294658679
+          ],
+          [
+            1.7186761003450022,
+            -2.5437286866846245
+          ]
+        ],
+        "speed_multiplier_max": 3.296244461452067,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          2.511608512026628,
+          239.688733847355
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          14.471994586844797,
+          251.02764428727875
+        ],
+        "tilt_max_channel1_deg": 13.624957581900471,
+        "tilt_max_channel2_deg": 7.058355007409211,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0459"
+      },
+      {
+        "demand": "maximum_signed",
+        "control_channel": 2,
+        "frame": "L/lift/8/5mm短段末",
+        "side": "R",
+        "direction": "L",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "L_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-211",
+        "old_eval": "G2-explicit_B-0077",
+        "call": "B-explicit-0240",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "212",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0240",
+        "archive_pack": "B",
+        "middle_file_line": 239,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.01143458586582491, -0.18886204347604557]",
+        "theta1_rad": 0.3238174987188889,
+        "theta2_rad": 0.37715201105150165,
+        "theta1_deg": 18.553376009075276,
+        "theta2_deg": 21.609218468122425,
+        "tau1_Nm": 0.026771575143964915,
+        "tau2_Nm": -0.01746821136326004,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04336003623262789,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -0.4982089688445022,
+            -1.6597600294658679
+          ],
+          [
+            1.7186761003450022,
+            -2.5437286866846245
+          ]
+        ],
+        "speed_multiplier_max": 3.296244461452067,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          2.511608512026628,
+          239.688733847355
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          14.471994586844797,
+          251.02764428727875
+        ],
+        "tilt_max_channel1_deg": 13.624957581900471,
+        "tilt_max_channel2_deg": 7.058355007409211,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0459"
+      },
+      {
+        "demand": "maximum_magnitude",
+        "control_channel": 2,
+        "frame": "L/lift/8/5mm短段末",
+        "side": "R",
+        "direction": "L",
+        "node": "",
+        "version": "原布置AA2原足板",
+        "force_key": "L_archive_warp_lift_linear/8/None/highs-ipm",
+        "dataset": "priority",
+        "source_call": "B-explicit-211",
+        "old_eval": "G2-explicit_B-0077",
+        "call": "B-explicit-0240",
+        "source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\B_优先端点与淘汰见证.csv",
+        "source_line": "212",
+        "group": "lift",
+        "cache_reuse": "B-explicit-0240",
+        "archive_pack": "B",
+        "middle_file_line": 239,
+        "load_available": true,
+        "load_class": "旧AA2离地参考",
+        "branch": [
+          1.0,
+          1.0
+        ],
+        "q_rad": "[-0.01143458586582491, -0.18886204347604557]",
+        "theta1_rad": 0.3238174987188889,
+        "theta2_rad": 0.37715201105150165,
+        "theta1_deg": 18.553376009075276,
+        "theta2_deg": 21.609218468122425,
+        "tau1_Nm": 0.026771575143964915,
+        "tau2_Nm": -0.01746821136326004,
+        "tau1_is_zero": false,
+        "tau2_is_zero": false,
+        "Q_legacy_pair_Nm": [
+          -0.04336003623262789,
+          -0.0
+        ],
+        "J_physical_2x2_rad_rad": [
+          [
+            -0.4982089688445022,
+            -1.6597600294658679
+          ],
+          [
+            1.7186761003450022,
+            -2.5437286866846245
+          ]
+        ],
+        "speed_multiplier_max": 3.296244461452067,
+        "axis1_nat": [
+          1.0,
+          -4.265837287093634e-17,
+          -5.498303682719619e-17
+        ],
+        "axis2_nat": [
+          -1.0,
+          4.265837287093634e-17,
+          5.498303682719619e-17
+        ],
+        "U1_native_mm": [
+          60.00000000000006,
+          2.511608512026628,
+          239.688733847355
+        ],
+        "U2_native_mm": [
+          -59.99999999999994,
+          14.471994586844797,
+          251.02764428727875
+        ],
+        "tilt_max_channel1_deg": 13.624957581900471,
+        "tilt_max_channel2_deg": 7.058355007409211,
+        "dwell_s": null,
+        "duty": null,
+        "omega_actual_rpm": null,
+        "post_id": "S-0459"
+      }
+    ],
+    [
+      {
+        "path_class": "foot",
+        "physical_side": "L",
+        "channel": 1,
+        "M_in_uniform": -3.6752026861189777,
+        "P_in_uniform": 4.221168962266197,
+        "min_from": "B-explicit-0228",
+        "min_to": "C-explicit-0447",
+        "max_from": "B-explicit-0236",
+        "max_to": "B-explicit-0230",
+        "min_pair_coeffs": [
+          -3.6752026861189777,
+          -2.9216622665523935
+        ],
+        "max_pair_coeffs": [
+          4.221168962266197,
+          2.5823141694301146
+        ]
+      },
+      {
+        "path_class": "foot",
+        "physical_side": "L",
+        "channel": 2,
+        "M_in_uniform": -5.263330608829138,
+        "P_in_uniform": 3.539084489289637,
+        "min_from": "B-explicit-0238",
+        "min_to": "B-explicit-0232",
+        "max_from": "B-explicit-0226",
+        "max_to": "C-explicit-0445",
+        "min_pair_coeffs": [
+          -2.323839753878036,
+          -5.263330608829138
+        ],
+        "max_pair_coeffs": [
+          3.0606120880747234,
+          3.539084489289637
+        ]
+      },
+      {
+        "path_class": "foot",
+        "physical_side": "R",
+        "channel": 1,
+        "M_in_uniform": -4.221168962266197,
+        "P_in_uniform": 3.6752026861189777,
+        "min_from": "B-explicit-0239",
+        "min_to": "B-explicit-0233",
+        "max_from": "B-explicit-0227",
+        "max_to": "C-explicit-0446",
+        "min_pair_coeffs": [
+          -4.221168962266197,
+          -2.5823141694287575
+        ],
+        "max_pair_coeffs": [
+          3.6752026861189777,
+          2.9216622665523935
+        ]
+      },
+      {
+        "path_class": "foot",
+        "physical_side": "R",
+        "channel": 2,
+        "M_in_uniform": -3.539084489289637,
+        "P_in_uniform": 5.263330608829138,
+        "min_from": "B-explicit-0229",
+        "min_to": "C-explicit-0448",
+        "max_from": "B-explicit-0237",
+        "max_to": "B-explicit-0231",
+        "min_pair_coeffs": [
+          -3.0606120880747234,
+          -3.539084489289637
+        ],
+        "max_pair_coeffs": [
+          2.323839753878036,
+          5.263330608829138
+        ]
+      },
+      {
+        "path_class": "stow",
+        "physical_side": "L",
+        "channel": 1,
+        "M_in_uniform": -12.45816420479716,
+        "P_in_uniform": -7.844605166781794,
+        "min_from": "C-explicit-0870",
+        "min_to": "C-explicit-0871",
+        "max_from": "C-explicit-0855",
+        "max_to": "C-explicit-0856",
+        "min_pair_coeffs": [
+          -12.45816420479716,
+          12.45816420479716
+        ],
+        "max_pair_coeffs": [
+          -7.844605166781794,
+          7.844605166781794
+        ]
+      },
+      {
+        "path_class": "stow",
+        "physical_side": "L",
+        "channel": 2,
+        "M_in_uniform": 7.844605166781794,
+        "P_in_uniform": 12.45816420479716,
+        "min_from": "C-explicit-0855",
+        "min_to": "C-explicit-0856",
+        "max_from": "C-explicit-0870",
+        "max_to": "C-explicit-0871",
+        "min_pair_coeffs": [
+          -7.844605166781794,
+          7.844605166781794
+        ],
+        "max_pair_coeffs": [
+          -12.45816420479716,
+          12.45816420479716
+        ]
+      },
+      {
+        "path_class": "stow",
+        "physical_side": "R",
+        "channel": 1,
+        "M_in_uniform": 7.844605166781794,
+        "P_in_uniform": 12.45816420479716,
+        "min_from": "C-explicit-0872",
+        "min_to": "C-explicit-0873",
+        "max_from": "C-explicit-0887",
+        "max_to": "C-explicit-0888",
+        "min_pair_coeffs": [
+          7.844605166781794,
+          -7.844605166781794
+        ],
+        "max_pair_coeffs": [
+          12.45816420479716,
+          -12.45816420479716
+        ]
+      },
+      {
+        "path_class": "stow",
+        "physical_side": "R",
+        "channel": 2,
+        "M_in_uniform": -12.45816420479716,
+        "P_in_uniform": -7.844605166781794,
+        "min_from": "C-explicit-0887",
+        "min_to": "C-explicit-0888",
+        "max_from": "C-explicit-0872",
+        "max_to": "C-explicit-0873",
+        "min_pair_coeffs": [
+          12.45816420479716,
+          -12.45816420479716
+        ],
+        "max_pair_coeffs": [
+          7.844605166781794,
+          -7.844605166781794
+        ]
+      }
+    ]
+  ],
+  "mirrors": [
+    {
+      "pair": "共享 E0",
+      "left": "B-explicit-0226",
+      "right": "B-explicit-0227",
+      "left_version": "归档起步节点_v1.0",
+      "right_version": "归档起步节点_v1.0",
+      "force_keys": [
+        "000_L_A_replay",
+        "000_L_A_replay"
+      ],
+      "force_error_N": 3.72686540922787e-11,
+      "moment_error_Nm": 3.26988818655784e-13,
+      "torque_antiparity_error_Nm": 3.239630785856207e-13,
+      "convention": "在计算系力按S、矩按det(S)S、物理外向扭矩换号；原生系独立换基"
+    },
+    {
+      "pair": "064 强侧",
+      "left": "B-explicit-0230",
+      "right": "B-explicit-0233",
+      "left_version": "归档起步节点_v1.0",
+      "right_version": "归档起步节点_v1.0",
+      "force_keys": [
+        "064_L_A_replay",
+        "064_R_A_replay"
+      ],
+      "force_error_N": 9.19322587244316e-13,
+      "moment_error_Nm": 1.9860273225978185e-14,
+      "torque_antiparity_error_Nm": 7.105427357601002e-15,
+      "convention": "在计算系力按S、矩按det(S)S、物理外向扭矩换号；原生系独立换基"
+    },
+    {
+      "pair": "064 弱侧",
+      "left": "B-explicit-0232",
+      "right": "B-explicit-0231",
+      "left_version": "归档起步节点_v1.0",
+      "right_version": "归档起步节点_v1.0",
+      "force_keys": [
+        "064_R_A_replay",
+        "064_L_A_replay"
+      ],
+      "force_error_N": 2.5957399543172163e-15,
+      "moment_error_Nm": 8.973736445856391e-17,
+      "torque_antiparity_error_Nm": 1.3877787807814457e-17,
+      "convention": "在计算系力按S、矩按det(S)S、物理外向扭矩换号；原生系独立换基"
+    },
+    {
+      "pair": "450 隔离配载",
+      "left": "B-explicit-0234",
+      "right": "B-explicit-0235",
+      "left_version": "450 mm A板孤立配载",
+      "right_version": "450 mm A板孤立配载",
+      "force_keys": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv"
+      ],
+      "force_error_N": 3.7244476670305176e-16,
+      "moment_error_Nm": 4.654751537338637e-17,
+      "torque_antiparity_error_Nm": 1.0408340855860843e-17,
+      "convention": "在计算系力按S、矩按det(S)S、物理外向扭矩换号；原生系独立换基"
+    }
+  ],
+  "n_reversals": 0,
+  "n_intervals": {
+    "foot": 256,
+    "stow": 32
+  },
+  "mass_original_kg": {
+    "removed": 0.65,
+    "kept": 0.22000000000000003
+  }
+}

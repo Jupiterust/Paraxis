@@ -1,0 +1,191 @@
+{
+  "selected": null,
+  "physical_target": null,
+  "status": "未裁决指标取舍，A包停",
+  "Q1_unchanged": true,
+  "results": {
+    "原路线延续": {
+      "qualifies": false,
+      "scale_mm": 0.1382133375220247,
+      "scale_is_only_A_bound": true,
+      "control": [
+        {
+          "direction": "原路线延续",
+          "row": "L/中心线代理/30/杆轴中心线/1/A板",
+          "unit": "mm",
+          "nominal_margin": 11.845846469296765,
+          "margin_lower": 11.845796469296765,
+          "margin_rate_lower": -21.426652235007893,
+          "margin_rate_upper": 21.426652235007893,
+          "consumption_upper": 21.426652235007893,
+          "quarter_limit_mm": 0.13821333752202472,
+          "category": "内部",
+          "source": "原中心线筛查净空下界；位移Hausdorff界"
+        },
+        {
+          "direction": "原路线延续",
+          "row": "L/中心线代理/96/杆轴中心线/2/A板",
+          "unit": "mm",
+          "nominal_margin": 11.845846469296765,
+          "margin_lower": 11.845796469296765,
+          "margin_rate_lower": -21.426652235007893,
+          "margin_rate_upper": 21.426652235007893,
+          "consumption_upper": 21.426652235007893,
+          "quarter_limit_mm": 0.13821333752202472,
+          "category": "内部",
+          "source": "原中心线筛查净空下界；位移Hausdorff界"
+        }
+      ],
+      "step_hard_cap_controls": false,
+      "margins_below_or_missing": [],
+      "nominal_first_order_lower_mm": [
+        0.13821326839364903,
+        0.37547685937828623,
+        0.11391404621983466,
+        0.11388318678488814
+      ],
+      "resolution_mm": {
+        "full_sole_drop_mm": 5e-05,
+        "D_mm": 0.0001,
+        "mB_mm": 5e-05,
+        "mL_mm": 5e-05
+      },
+      "input_bounds_pass": true,
+      "max_positive_roll_consumption_deg_per_mm": [
+        2.2904573536690045e-06,
+        2.2933775404379336e-06
+      ],
+      "same_a_b_and_division_by_original_linear_system": false,
+      "linear_equation_residual": 0.00022238213565417553
+    },
+    "升降偏航协调": {
+      "qualifies": true,
+      "scale_mm": 0.13648674433183777,
+      "scale_is_only_A_bound": true,
+      "control": [
+        {
+          "direction": "升降偏航协调",
+          "row": "L/中心线代理/30/杆轴中心线/1/A板",
+          "unit": "mm",
+          "nominal_margin": 11.845846469296765,
+          "margin_lower": 11.845796469296765,
+          "margin_rate_lower": -21.6977050175955,
+          "margin_rate_upper": 21.6977050175955,
+          "consumption_upper": 21.6977050175955,
+          "quarter_limit_mm": 0.1364867443318378,
+          "category": "内部",
+          "source": "原中心线筛查净空下界；位移Hausdorff界"
+        },
+        {
+          "direction": "升降偏航协调",
+          "row": "L/中心线代理/96/杆轴中心线/2/A板",
+          "unit": "mm",
+          "nominal_margin": 11.845846469296765,
+          "margin_lower": 11.845796469296765,
+          "margin_rate_lower": -21.6977050175955,
+          "margin_rate_upper": 21.6977050175955,
+          "consumption_upper": 21.6977050175955,
+          "quarter_limit_mm": 0.1364867443318378,
+          "category": "内部",
+          "source": "原中心线筛查净空下界；位移Hausdorff界"
+        }
+      ],
+      "step_hard_cap_controls": false,
+      "margins_below_or_missing": [],
+      "nominal_first_order_lower_mm": [
+        0.13648662197336378,
+        0.3707856786573713,
+        0.08032858621405603,
+        0.08032825672201116
+      ],
+      "resolution_mm": {
+        "full_sole_drop_mm": 5e-05,
+        "D_mm": 0.0001,
+        "mB_mm": 5e-05,
+        "mL_mm": 5e-05
+      },
+      "input_bounds_pass": true,
+      "max_positive_roll_consumption_deg_per_mm": [
+        2.248852924034846e-06,
+        2.2517219504149112e-06
+      ],
+      "same_a_b_and_division_by_original_linear_system": true,
+      "linear_equation_residual": 8.881784197001252e-16
+    },
+    "横滚协同": {
+      "qualifies": true,
+      "scale_mm": 0.1386826215613197,
+      "scale_is_only_A_bound": true,
+      "control": [
+        {
+          "direction": "横滚协同",
+          "row": "L/中心线代理/30/杆轴中心线/1/A板",
+          "unit": "mm",
+          "nominal_margin": 11.845846469296765,
+          "margin_lower": 11.845796469296765,
+          "margin_rate_lower": -21.354147217463446,
+          "margin_rate_upper": 21.354147217463446,
+          "consumption_upper": 21.354147217463446,
+          "quarter_limit_mm": 0.13868262156131972,
+          "category": "内部",
+          "source": "原中心线筛查净空下界；位移Hausdorff界"
+        },
+        {
+          "direction": "横滚协同",
+          "row": "L/中心线代理/96/杆轴中心线/2/A板",
+          "unit": "mm",
+          "nominal_margin": 11.845846469296765,
+          "margin_lower": 11.845796469296765,
+          "margin_rate_lower": -21.354147217463446,
+          "margin_rate_upper": 21.354147217463446,
+          "consumption_upper": 21.354147217463446,
+          "quarter_limit_mm": 0.13868262156131972,
+          "category": "内部",
+          "source": "原中心线筛查净空下界；位移Hausdorff界"
+        }
+      ],
+      "step_hard_cap_controls": false,
+      "margins_below_or_missing": [],
+      "nominal_first_order_lower_mm": [
+        0.13868248692501559,
+        0.37675107193852114,
+        0.08002486981925705,
+        0.08002452763975625
+      ],
+      "resolution_mm": {
+        "full_sole_drop_mm": 5e-05,
+        "D_mm": 0.0001,
+        "mB_mm": 5e-05,
+        "mL_mm": 5e-05
+      },
+      "input_bounds_pass": true,
+      "max_positive_roll_consumption_deg_per_mm": [
+        0.04560683000927933,
+        0.04560683880886353
+      ],
+      "same_a_b_and_division_by_original_linear_system": true,
+      "linear_equation_residual": 4.440892098500626e-16
+    }
+  },
+  "directional_comparisons": {
+    "kappa_升降减横滚": [
+      0.085932711359058,
+      0.08593536266097401
+    ],
+    "rB_升降减横滚": [
+      0.011506757579817894,
+      0.011511033307838203
+    ],
+    "rL_升降减横滚": [
+      0.011501876127879673,
+      0.011515914759801071
+    ],
+    "Roll最大正消耗_横滚减升降": [
+      0.04560457828732891,
+      0.045604589955939495
+    ]
+  },
+  "B": "未执行",
+  "C": "未执行",
+  "D": "未执行"
+}

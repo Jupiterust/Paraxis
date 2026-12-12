@@ -1,0 +1,6 @@
+{"call": 1, "package": "replay", "key": "baseline/E0", "solver": "highs-ipm", "status": 0, "iterations": 17, "timestamp": "2026-12-01T12:35:51+08:00"}
+{"call": 2, "package": "replay", "key": "baseline/ground", "solver": "highs-ipm", "status": 0, "iterations": 19, "timestamp": "2026-12-01T12:35:51+08:00"}
+{"call": 3, "package": "replay", "key": "baseline/air", "solver": "highs-ipm", "status": 0, "iterations": 26, "timestamp": "2026-12-01T12:35:51+08:00"}
+{"call": 4, "package": "replay", "key": "baseline/partial", "solver": "highs-ipm", "status": 0, "iterations": 38, "timestamp": "2026-12-01T12:35:52+08:00"}
+{"call": 5, "package": "replay", "key": "formal/ground", "solver": "highs-ipm", "status": 2, "iterations": 9, "timestamp": "2026-12-01T12:35:52+08:00"}
+{"call": 6, "package": "replay", "key": "formal/air", "solver": "highs-ipm", "status": 2, "iterations": 10, "timestamp": "2026-12-01T12:35:52+08:00"}

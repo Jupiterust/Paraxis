@@ -1,0 +1,80 @@
+{
+  "active": {
+    "entry_d_replacement.py": {
+      "bytes": 16570,
+      "sha256": "26662D46223CB01D72970E2CDC08590F6630B4AB3074049624232B288D119083"
+    },
+    "d_handoff.py": {
+      "bytes": 5793,
+      "sha256": "A392ED1048C45D2DA633B86982D26B0F9BEBB4F954CCE9CF024EDD466BE8F10C"
+    },
+    "independent_geometry.py": {
+      "bytes": 11310,
+      "sha256": "1307E6D1AAEA32E9C9D9967FC48D363FA15B9789A499F35DDD36D125C7D5890A"
+    },
+    "meter_d.py": {
+      "bytes": 5791,
+      "sha256": "C0FAC49FE50331E3F4101341BDA665E4B3986A75DC3E28A5B4A33583D6C453EA"
+    },
+    "release_registry.py": {
+      "bytes": 3014,
+      "sha256": "D7596610F1B0D74E3A0D4E2CC2FAB375DB4DA7D9114D24D1FE440304704D5A70"
+    },
+    "supervise_replacement.py": {
+      "bytes": 2768,
+      "sha256": "2B36E345BACE98A9BD1D97C7AC5F32E4DD9C7580BE9DCE66858DE22C1702F3B3"
+    }
+  },
+  "frozen": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D-F0单次替代显式几何评价_JP原始执行授权登记.md": {
+      "bytes": 1342,
+      "expected_sha256": "369066A518814F99F6D67AD6CC4A2346FD498C7416B15C706E0EA2DE90FF4406",
+      "observed_sha256": "369066A518814F99F6D67AD6CC4A2346FD498C7416B15C706E0EA2DE90FF4406"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_D-F0接口补正与替代实案槽_审核意见_v1.0.md": {
+      "bytes": 2165,
+      "expected_sha256": "37FEEC58F34AF3DED3B6D2FD0C03A62F9733842C97EA18E295B158C0C37A381D",
+      "observed_sha256": "37FEEC58F34AF3DED3B6D2FD0C03A62F9733842C97EA18E295B158C0C37A381D"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\D-F0接口补正验收\\交付指纹.json": {
+      "bytes": 1916,
+      "expected_sha256": "BC80B03AFB556251D74B85DBE3E6624AF1DB0016E02AEE7FA079D4A657941DDC",
+      "observed_sha256": "BC80B03AFB556251D74B85DBE3E6624AF1DB0016E02AEE7FA079D4A657941DDC"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\D-F0接口补正验收\\D-F0接口补正持久流水.jsonl": {
+      "bytes": 1753736,
+      "expected_sha256": "3F48C7534810E872B3CCECF6CF0380392968589442A183E8BC94BC0A3E8D5C29",
+      "observed_sha256": "3F48C7534810E872B3CCECF6CF0380392968589442A183E8BC94BC0A3E8D5C29"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\D-F0接口补正验收\\尾段持久回执.json": {
+      "bytes": 389,
+      "expected_sha256": "803E068ABA0CBB0A6BB06084C965D0022757D54EB37FB014A45B2F05EE41D85A",
+      "observed_sha256": "803E068ABA0CBB0A6BB06084C965D0022757D54EB37FB014A45B2F05EE41D85A"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\d_sources.py": {
+      "bytes": 11499,
+      "expected_sha256": "942ADFB0306E5C869066D7ACB1DED42CCC03BE5E4379C8FB7B53FD118A252C36",
+      "observed_sha256": "942ADFB0306E5C869066D7ACB1DED42CCC03BE5E4379C8FB7B53FD118A252C36"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\解析雅可比与底层计量补正_待三方审核\\B包受监督恢复\\closed_error.py": {
+      "bytes": 5467,
+      "expected_sha256": "86F2FDDEB6591032DCA0A46085C0A6173DE8506D78E1AD696C505F44B95DA7F0",
+      "observed_sha256": "86F2FDDEB6591032DCA0A46085C0A6173DE8506D78E1AD696C505F44B95DA7F0"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\supervisor.py": {
+      "bytes": 4772,
+      "expected_sha256": "B4099835215FFCB17E3F1398EE44704259D7D2C94684AF06884AB39B96BE727C",
+      "observed_sha256": "B4099835215FFCB17E3F1398EE44704259D7D2C94684AF06884AB39B96BE727C"
+    }
+  },
+  "reviewed_repair_entries": 14,
+  "reviewed_candidate_sha256": "D2F058D0D67D84F7EEFEA13888125FD17961E9141262546817D729481E6743A1",
+  "reviewed_meter_sha256": "0584CDE6D4BD70674353CA702724C6FBE7469366C92BAB925D854AC99653C5D9",
+  "authorized_key": "D-F0",
+  "previous_slot_id": "7198dff5ae804469ab73afbcbb0b0a70",
+  "authorized_slots": 1,
+  "max_slot_seconds": 120,
+  "prior_D_common_seconds": 26.4591172,
+  "max_common_seconds": 900,
+  "other_geometry_and_static_closed": true
+}

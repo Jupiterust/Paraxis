@@ -1,0 +1,2106 @@
+{
+  "schema": "paraxis.r61.archive-dependencies.v1",
+  "recorded_at": "2026-12-01T05:21:02+08:00",
+  "timezone": "Asia/Shanghai",
+  "algorithm": "SHA-256",
+  "run_manifest_verified": {
+    "history": [
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv",
+        "expected_sha256": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv",
+        "sha256": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+        "bytes": 1047284,
+        "mtime_local": "2026-11-30T08:44:23+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B2_历史候选分级总表.csv",
+        "expected_sha256": "981cf71517ffe042532d2280f79611e071d97cd38e0294eed62af11725320fb6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B2_历史候选分级总表.csv",
+        "sha256": "981cf71517ffe042532d2280f79611e071d97cd38e0294eed62af11725320fb6",
+        "bytes": 3270924,
+        "mtime_local": "2026-11-30T10:25:00+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/数值研究/394mm_C2_quintic_width_1.25_联合逐帧.csv",
+        "expected_sha256": "21e3ce0a27082500a00ae65305c3fb6545eb4a60f037498e6fcf0b9984e55317",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/数值研究/394mm_C2_quintic_width_1.25_联合逐帧.csv",
+        "sha256": "21e3ce0a27082500a00ae65305c3fb6545eb4a60f037498e6fcf0b9984e55317",
+        "bytes": 1740863,
+        "mtime_local": "2026-11-30T03:36:49+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_45_level_0_41_逐帧.csv",
+        "expected_sha256": "3b4c9d44170d62a7e584e7e3d274462a026a02d98aada8d778b72654f286b2cb",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_45_level_0_41_逐帧.csv",
+        "sha256": "3b4c9d44170d62a7e584e7e3d274462a026a02d98aada8d778b72654f286b2cb",
+        "bytes": 1082535,
+        "mtime_local": "2026-12-01T02:38:56+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_加密复核_81_mu0.50_CoP3mm.csv",
+        "expected_sha256": "6c14062bbe86bd0ae80e89c989da0c019eb093fd8243c94b3d95178dca76d098",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_加密复核_81_mu0.50_CoP3mm.csv",
+        "sha256": "6c14062bbe86bd0ae80e89c989da0c019eb093fd8243c94b3d95178dca76d098",
+        "bytes": 1508906,
+        "mtime_local": "2026-12-01T02:39:04+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_嵌套角窗保持与接续.json",
+        "expected_sha256": "0c9c8326d1fe794a6b88249ef0028914550319138c05e5e0d1ea777d28626ab3",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_嵌套角窗保持与接续.json",
+        "sha256": "0c9c8326d1fe794a6b88249ef0028914550319138c05e5e0d1ea777d28626ab3",
+        "bytes": 272051,
+        "mtime_local": "2026-12-01T02:42:30+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/SolidWorks_第三轮实体边界/E5_脚掌轴序与OC_CE安装候选.json",
+        "expected_sha256": "5815b9c5537a711dd29da9f382ed3d6ba90a1fe2ab2be589c6b99900c890e310",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/SolidWorks_第三轮实体边界/E5_脚掌轴序与OC_CE安装候选.json",
+        "sha256": "5815b9c5537a711dd29da9f382ed3d6ba90a1fe2ab2be589c6b99900c890e310",
+        "bytes": 389064,
+        "mtime_local": "2026-12-01T04:00:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/最终数学回读汇总.json",
+        "expected_sha256": "868c06d71eb1a96fdafcde909416d2f870d3e98482fe6623815d5214944c7ab9",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/最终数学回读汇总.json",
+        "sha256": "868c06d71eb1a96fdafcde909416d2f870d3e98482fe6623815d5214944c7ab9",
+        "bytes": 48749,
+        "mtime_local": "2026-12-01T04:28:23+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_水平分支扩窗.json",
+        "expected_sha256": "d04bc5f50fb1353db6a25814f29ddfca9fefd6eacb8d1050a97c3c06b2774126",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_水平分支扩窗.json",
+        "sha256": "d04bc5f50fb1353db6a25814f29ddfca9fefd6eacb8d1050a97c3c06b2774126",
+        "bytes": 22396,
+        "mtime_local": "2026-12-01T02:39:59+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json",
+        "expected_sha256": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json",
+        "sha256": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+        "bytes": 6298,
+        "mtime_local": "2026-12-01T05:05:53+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/optimize_footwheel_b2.py",
+        "expected_sha256": "be997492bb419a1ee82fd653b1591e94acf3a4a105c936921d850b6c61666ae2",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/optimize_footwheel_b2.py",
+        "sha256": "be997492bb419a1ee82fd653b1591e94acf3a4a105c936921d850b6c61666ae2",
+        "bytes": 9615,
+        "mtime_local": "2026-11-29T03:37:31+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_asymmetric_release.py",
+        "expected_sha256": "1b9f99b65a8cb9be5865c2f7d03327ef2a177af49bb91e1b516b1fff605deb07",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_asymmetric_release.py",
+        "sha256": "1b9f99b65a8cb9be5865c2f7d03327ef2a177af49bb91e1b516b1fff605deb07",
+        "bytes": 8227,
+        "mtime_local": "2026-11-30T01:58:46+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_cad.py",
+        "expected_sha256": "b8829455e75ede0ed4e689974603e60a65778ef89136997d49b522226d850570",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_cad.py",
+        "sha256": "b8829455e75ede0ed4e689974603e60a65778ef89136997d49b522226d850570",
+        "bytes": 17203,
+        "mtime_local": "2026-11-30T05:32:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_history.py",
+        "expected_sha256": "4c4d38ed1cf00d1000814ffe304c6d91655ad9dbe9248a7b996a2b5633fffb59",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_history.py",
+        "sha256": "4c4d38ed1cf00d1000814ffe304c6d91655ad9dbe9248a7b996a2b5633fffb59",
+        "bytes": 11143,
+        "mtime_local": "2026-11-30T08:44:18+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_paths.py",
+        "expected_sha256": "abfb9d85e68cecf28a29ad1214e333ec9362fc12ebc3fe3914afbedbdc5b9941",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_paths.py",
+        "sha256": "abfb9d85e68cecf28a29ad1214e333ec9362fc12ebc3fe3914afbedbdc5b9941",
+        "bytes": 4722,
+        "mtime_local": "2026-11-30T05:30:41+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_connection.py",
+        "expected_sha256": "80b0cdd9aa17bac3d5836d755606cc00a04f340f0d5b5696a066ac8e8b2913b1",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_connection.py",
+        "sha256": "80b0cdd9aa17bac3d5836d755606cc00a04f340f0d5b5696a066ac8e8b2913b1",
+        "bytes": 7269,
+        "mtime_local": "2026-11-30T01:51:15+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py",
+        "expected_sha256": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py",
+        "sha256": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+        "bytes": 12184,
+        "mtime_local": "2026-11-29T04:21:01+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_paths.py",
+        "expected_sha256": "aee2924f49c6fd869bb486b2ed9722cf9338729b23c7f5a0cdc139ed94df28bf",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_paths.py",
+        "sha256": "aee2924f49c6fd869bb486b2ed9722cf9338729b23c7f5a0cdc139ed94df28bf",
+        "bytes": 12175,
+        "mtime_local": "2026-11-29T04:15:12+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_e5_review_supplement.py",
+        "expected_sha256": "c5d777c4c36fe6bfa5ec11f004aa09a706ad80e2d1f3b966404a4624f791c71f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_e5_review_supplement.py",
+        "sha256": "c5d777c4c36fe6bfa5ec11f004aa09a706ad80e2d1f3b966404a4624f791c71f",
+        "bytes": 9869,
+        "mtime_local": "2026-12-01T03:06:46+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_foot_requirements.py",
+        "expected_sha256": "11513fbb5ee6c2531fb653527ec95d4e26e8127fb52d6ce7d9e90c4990efa102",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_foot_requirements.py",
+        "sha256": "11513fbb5ee6c2531fb653527ec95d4e26e8127fb52d6ce7d9e90c4990efa102",
+        "bytes": 29399,
+        "mtime_local": "2026-11-30T01:19:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_joint.py",
+        "expected_sha256": "3d4624d288dee85c40d75a6fa00ed29aeb022f6500bddb0f5ac62ee179718819",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_joint.py",
+        "sha256": "3d4624d288dee85c40d75a6fa00ed29aeb022f6500bddb0f5ac62ee179718819",
+        "bytes": 13321,
+        "mtime_local": "2026-11-30T02:49:04+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py",
+        "expected_sha256": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py",
+        "sha256": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+        "bytes": 9626,
+        "mtime_local": "2026-11-30T02:40:35+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_reference.py",
+        "expected_sha256": "4190f239490585956b7cf7529de0f6a5934af68cde4523aced38c9cef0344dc7",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_reference.py",
+        "sha256": "4190f239490585956b7cf7529de0f6a5934af68cde4523aced38c9cef0344dc7",
+        "bytes": 5196,
+        "mtime_local": "2026-11-30T02:42:19+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_support.py",
+        "expected_sha256": "8ccf41998d832d95fd40b62ac4f09418fa5b737a1204fb9f91862571a8a7762c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_support.py",
+        "sha256": "8ccf41998d832d95fd40b62ac4f09418fa5b737a1204fb9f91862571a8a7762c",
+        "bytes": 11826,
+        "mtime_local": "2026-11-30T03:28:42+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_final.py",
+        "expected_sha256": "74a28ab1dfa0e5db4edac1f6252c0d7a728798580a1b453c5dfdaa63db3ffa5b",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_final.py",
+        "sha256": "74a28ab1dfa0e5db4edac1f6252c0d7a728798580a1b453c5dfdaa63db3ffa5b",
+        "bytes": 25229,
+        "mtime_local": "2026-12-01T04:27:17+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_loads.py",
+        "expected_sha256": "6b360f80248836c9564bb253717bcc11858f9006a76c818fdc1e0a399b4f549c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_loads.py",
+        "sha256": "6b360f80248836c9564bb253717bcc11858f9006a76c818fdc1e0a399b4f549c",
+        "bytes": 10360,
+        "mtime_local": "2026-11-30T03:28:42+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_reference.py",
+        "expected_sha256": "5ca850710df3fc86f34419714d3de9812fb0488847f74c934a76ff65060a1b87",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_reference.py",
+        "sha256": "5ca850710df3fc86f34419714d3de9812fb0488847f74c934a76ff65060a1b87",
+        "bytes": 6050,
+        "mtime_local": "2026-11-30T03:36:01+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py",
+        "expected_sha256": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py",
+        "sha256": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+        "bytes": 16116,
+        "mtime_local": "2026-11-30T10:30:06+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_candidates.py",
+        "expected_sha256": "f37bdf849318923553ebc93ed1aa10fe1beecdb81836136de125415d1c212bcc",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_candidates.py",
+        "sha256": "f37bdf849318923553ebc93ed1aa10fe1beecdb81836136de125415d1c212bcc",
+        "bytes": 18581,
+        "mtime_local": "2026-11-30T10:24:32+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py",
+        "expected_sha256": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py",
+        "sha256": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+        "bytes": 2817,
+        "mtime_local": "2026-11-30T10:14:43+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_interface.py",
+        "expected_sha256": "e3b612ad070d3fd004bda5eb3a6629e73874084fa016ac0d18c94fbc39bda7b6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_interface.py",
+        "sha256": "e3b612ad070d3fd004bda5eb3a6629e73874084fa016ac0d18c94fbc39bda7b6",
+        "bytes": 7654,
+        "mtime_local": "2026-11-30T10:14:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_regression.py",
+        "expected_sha256": "a2953174bb52e44ecc6b64cc79132e729c34c0897bf14ff56f4b748fc5ca7c11",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_regression.py",
+        "sha256": "a2953174bb52e44ecc6b64cc79132e729c34c0897bf14ff56f4b748fc5ca7c11",
+        "bytes": 7499,
+        "mtime_local": "2026-11-30T10:31:08+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_c_review.py",
+        "expected_sha256": "218cf23c4de1b4dcdb7c281b2c8c54ccac05aab167560cbe4765f6935fa2f46f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_c_review.py",
+        "sha256": "218cf23c4de1b4dcdb7c281b2c8c54ccac05aab167560cbe4765f6935fa2f46f",
+        "bytes": 19236,
+        "mtime_local": "2026-11-30T22:17:19+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_ankle.py",
+        "expected_sha256": "40f5d33a5031b09485c06229eca8b68e3ed6b8b4f69fc76f646fe531df553867",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_ankle.py",
+        "sha256": "40f5d33a5031b09485c06229eca8b68e3ed6b8b4f69fc76f646fe531df553867",
+        "bytes": 11388,
+        "mtime_local": "2026-12-01T01:48:20+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_caster.py",
+        "expected_sha256": "907a9eaeaae1d992308c62e5e9793b48d18b3b1482a5d1e3275ebb9f018bec6b",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_caster.py",
+        "sha256": "907a9eaeaae1d992308c62e5e9793b48d18b3b1482a5d1e3275ebb9f018bec6b",
+        "bytes": 21549,
+        "mtime_local": "2026-12-01T02:03:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_common.py",
+        "expected_sha256": "7bbdadee236367309611f31662e9f0e0b0cc848860d39044a9cc27ed86546d69",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_common.py",
+        "sha256": "7bbdadee236367309611f31662e9f0e0b0cc848860d39044a9cc27ed86546d69",
+        "bytes": 1749,
+        "mtime_local": "2026-12-01T01:44:48+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_ankle.py",
+        "expected_sha256": "d50bbc5e54eb9f3391b4a0c22bfb1a339385101f330dbf539cddeb5ffec9ae91",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_ankle.py",
+        "sha256": "d50bbc5e54eb9f3391b4a0c22bfb1a339385101f330dbf539cddeb5ffec9ae91",
+        "bytes": 16189,
+        "mtime_local": "2026-12-01T02:42:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_common.py",
+        "expected_sha256": "8d6367262bfb953f97833831032360b76c147a007543997d56cb5e95fe8ee846",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_common.py",
+        "sha256": "8d6367262bfb953f97833831032360b76c147a007543997d56cb5e95fe8ee846",
+        "bytes": 913,
+        "mtime_local": "2026-12-01T02:32:22+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_level.py",
+        "expected_sha256": "3bfac145710fd94530a9221a9ea98246ace1e335e4b6fb1d2c2e0a492953ff9f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_level.py",
+        "sha256": "3bfac145710fd94530a9221a9ea98246ace1e335e4b6fb1d2c2e0a492953ff9f",
+        "bytes": 18870,
+        "mtime_local": "2026-12-01T02:38:41+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_workspace.py",
+        "expected_sha256": "e29670e289b581f33a9a78fdc33e072f619fad56d10edb8b5d439f96a49e20a7",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_workspace.py",
+        "sha256": "e29670e289b581f33a9a78fdc33e072f619fad56d10edb8b5d439f96a49e20a7",
+        "bytes": 14447,
+        "mtime_local": "2026-12-01T02:42:43+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_continuation.py",
+        "expected_sha256": "505b2bba5185309abc8355cefb3f2dabccbbce7f690c395c5a8d21d50a4861d1",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_continuation.py",
+        "sha256": "505b2bba5185309abc8355cefb3f2dabccbbce7f690c395c5a8d21d50a4861d1",
+        "bytes": 9375,
+        "mtime_local": "2026-11-30T01:54:59+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_foot.py",
+        "expected_sha256": "8bf3f0f0a782a2636c3c83ef1c764943f8bc08e2c17003ba021b777f8928ac1a",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_foot.py",
+        "sha256": "8bf3f0f0a782a2636c3c83ef1c764943f8bc08e2c17003ba021b777f8928ac1a",
+        "bytes": 13477,
+        "mtime_local": "2026-11-30T03:33:52+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_paths.py",
+        "expected_sha256": "45b7ccfc760efe3dcfede95e13c1c20ac9486232ccf37d6d85525485aa0139ad",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_paths.py",
+        "sha256": "45b7ccfc760efe3dcfede95e13c1c20ac9486232ccf37d6d85525485aa0139ad",
+        "bytes": 6423,
+        "mtime_local": "2026-11-30T01:55:31+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_wheel_compliance.py",
+        "expected_sha256": "bcaea0b60f0c1b6ba361f92e846d194439305717dd498d98618466b2ced174d6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_wheel_compliance.py",
+        "sha256": "bcaea0b60f0c1b6ba361f92e846d194439305717dd498d98618466b2ced174d6",
+        "bytes": 25069,
+        "mtime_local": "2026-11-30T01:19:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/refine_footwheel_b.py",
+        "expected_sha256": "76b0690188f99f880d163b814794ba17bf446dd7ef0754a0b98618079353ba73",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/refine_footwheel_b.py",
+        "sha256": "76b0690188f99f880d163b814794ba17bf446dd7ef0754a0b98618079353ba73",
+        "bytes": 11150,
+        "mtime_local": "2026-11-29T03:16:57+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_four_angles.py",
+        "expected_sha256": "df53000e209ea7d1112e028f0b1e97763dc71b5db7bdc929f2767c3d1b55e209",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_four_angles.py",
+        "sha256": "df53000e209ea7d1112e028f0b1e97763dc71b5db7bdc929f2767c3d1b55e209",
+        "bytes": 12332,
+        "mtime_local": "2026-11-28T17:42:27+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_planar_stance.py",
+        "expected_sha256": "431c150526932963970147c9125f3095aff51bdaecfd2bd6d24b06147f12ead8",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_planar_stance.py",
+        "sha256": "431c150526932963970147c9125f3095aff51bdaecfd2bd6d24b06147f12ead8",
+        "bytes": 15058,
+        "mtime_local": "2026-11-28T20:34:17+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel.py",
+        "expected_sha256": "9a14cd68edde2707f179af5d619262d8583c7d25884b06c63836dd3c7bce522f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel.py",
+        "sha256": "9a14cd68edde2707f179af5d619262d8583c7d25884b06c63836dd3c7bce522f",
+        "bytes": 10011,
+        "mtime_local": "2026-11-29T03:09:15+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel_b.py",
+        "expected_sha256": "ba784d11664f6e60b45b98564623e59bb199c7b85a21efad5ae9c80710b92afa",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel_b.py",
+        "sha256": "ba784d11664f6e60b45b98564623e59bb199c7b85a21efad5ae9c80710b92afa",
+        "bytes": 7528,
+        "mtime_local": "2026-11-29T03:12:02+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/support_footwheel_b2.py",
+        "expected_sha256": "46953650f727225cd89efe8be959f944a43f1818d9fc4ee40ad031c82e3d8162",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/support_footwheel_b2.py",
+        "sha256": "46953650f727225cd89efe8be959f944a43f1818d9fc4ee40ad031c82e3d8162",
+        "bytes": 15722,
+        "mtime_local": "2026-11-29T03:47:53+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/verify_paraxis_staged.py",
+        "expected_sha256": "c87826f0836056fb355d44a45d042f6c44f059e1b7af20366cd5f627852d50a3",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/verify_paraxis_staged.py",
+        "sha256": "c87826f0836056fb355d44a45d042f6c44f059e1b7af20366cd5f627852d50a3",
+        "bytes": 7747,
+        "mtime_local": "2026-11-30T02:06:30+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61.py",
+        "expected_sha256": "7fa3904268e7a63a45f1c4f98a38f179469555f19d42060a745600a621f64d75",
+        "archive_path_remapped": true,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61_initial.py",
+        "sha256": "7fa3904268e7a63a45f1c4f98a38f179469555f19d42060a745600a621f64d75",
+        "bytes": 16466,
+        "mtime_local": "2026-12-01T05:05:14+08:00"
+      }
+    ],
+    "paths": [
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv",
+        "expected_sha256": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv",
+        "sha256": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+        "bytes": 1047284,
+        "mtime_local": "2026-11-30T08:44:23+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B2_历史候选分级总表.csv",
+        "expected_sha256": "981cf71517ffe042532d2280f79611e071d97cd38e0294eed62af11725320fb6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B2_历史候选分级总表.csv",
+        "sha256": "981cf71517ffe042532d2280f79611e071d97cd38e0294eed62af11725320fb6",
+        "bytes": 3270924,
+        "mtime_local": "2026-11-30T10:25:00+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/数值研究/394mm_C2_quintic_width_1.25_联合逐帧.csv",
+        "expected_sha256": "21e3ce0a27082500a00ae65305c3fb6545eb4a60f037498e6fcf0b9984e55317",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/数值研究/394mm_C2_quintic_width_1.25_联合逐帧.csv",
+        "sha256": "21e3ce0a27082500a00ae65305c3fb6545eb4a60f037498e6fcf0b9984e55317",
+        "bytes": 1740863,
+        "mtime_local": "2026-11-30T03:36:49+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_45_level_0_41_逐帧.csv",
+        "expected_sha256": "3b4c9d44170d62a7e584e7e3d274462a026a02d98aada8d778b72654f286b2cb",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_45_level_0_41_逐帧.csv",
+        "sha256": "3b4c9d44170d62a7e584e7e3d274462a026a02d98aada8d778b72654f286b2cb",
+        "bytes": 1082535,
+        "mtime_local": "2026-12-01T02:38:56+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_加密复核_81_mu0.50_CoP3mm.csv",
+        "expected_sha256": "6c14062bbe86bd0ae80e89c989da0c019eb093fd8243c94b3d95178dca76d098",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_加密复核_81_mu0.50_CoP3mm.csv",
+        "sha256": "6c14062bbe86bd0ae80e89c989da0c019eb093fd8243c94b3d95178dca76d098",
+        "bytes": 1508906,
+        "mtime_local": "2026-12-01T02:39:04+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_嵌套角窗保持与接续.json",
+        "expected_sha256": "0c9c8326d1fe794a6b88249ef0028914550319138c05e5e0d1ea777d28626ab3",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_嵌套角窗保持与接续.json",
+        "sha256": "0c9c8326d1fe794a6b88249ef0028914550319138c05e5e0d1ea777d28626ab3",
+        "bytes": 272051,
+        "mtime_local": "2026-12-01T02:42:30+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/SolidWorks_第三轮实体边界/E5_脚掌轴序与OC_CE安装候选.json",
+        "expected_sha256": "5815b9c5537a711dd29da9f382ed3d6ba90a1fe2ab2be589c6b99900c890e310",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/SolidWorks_第三轮实体边界/E5_脚掌轴序与OC_CE安装候选.json",
+        "sha256": "5815b9c5537a711dd29da9f382ed3d6ba90a1fe2ab2be589c6b99900c890e310",
+        "bytes": 389064,
+        "mtime_local": "2026-12-01T04:00:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/最终数学回读汇总.json",
+        "expected_sha256": "868c06d71eb1a96fdafcde909416d2f870d3e98482fe6623815d5214944c7ab9",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/最终数学回读汇总.json",
+        "sha256": "868c06d71eb1a96fdafcde909416d2f870d3e98482fe6623815d5214944c7ab9",
+        "bytes": 48749,
+        "mtime_local": "2026-12-01T04:28:23+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_水平分支扩窗.json",
+        "expected_sha256": "d04bc5f50fb1353db6a25814f29ddfca9fefd6eacb8d1050a97c3c06b2774126",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_水平分支扩窗.json",
+        "sha256": "d04bc5f50fb1353db6a25814f29ddfca9fefd6eacb8d1050a97c3c06b2774126",
+        "bytes": 22396,
+        "mtime_local": "2026-12-01T02:39:59+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json",
+        "expected_sha256": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json",
+        "sha256": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+        "bytes": 6298,
+        "mtime_local": "2026-12-01T05:05:53+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/optimize_footwheel_b2.py",
+        "expected_sha256": "be997492bb419a1ee82fd653b1591e94acf3a4a105c936921d850b6c61666ae2",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/optimize_footwheel_b2.py",
+        "sha256": "be997492bb419a1ee82fd653b1591e94acf3a4a105c936921d850b6c61666ae2",
+        "bytes": 9615,
+        "mtime_local": "2026-11-29T03:37:31+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_asymmetric_release.py",
+        "expected_sha256": "1b9f99b65a8cb9be5865c2f7d03327ef2a177af49bb91e1b516b1fff605deb07",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_asymmetric_release.py",
+        "sha256": "1b9f99b65a8cb9be5865c2f7d03327ef2a177af49bb91e1b516b1fff605deb07",
+        "bytes": 8227,
+        "mtime_local": "2026-11-30T01:58:46+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_cad.py",
+        "expected_sha256": "b8829455e75ede0ed4e689974603e60a65778ef89136997d49b522226d850570",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_cad.py",
+        "sha256": "b8829455e75ede0ed4e689974603e60a65778ef89136997d49b522226d850570",
+        "bytes": 17203,
+        "mtime_local": "2026-11-30T05:32:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_history.py",
+        "expected_sha256": "4c4d38ed1cf00d1000814ffe304c6d91655ad9dbe9248a7b996a2b5633fffb59",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_history.py",
+        "sha256": "4c4d38ed1cf00d1000814ffe304c6d91655ad9dbe9248a7b996a2b5633fffb59",
+        "bytes": 11143,
+        "mtime_local": "2026-11-30T08:44:18+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_paths.py",
+        "expected_sha256": "abfb9d85e68cecf28a29ad1214e333ec9362fc12ebc3fe3914afbedbdc5b9941",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_paths.py",
+        "sha256": "abfb9d85e68cecf28a29ad1214e333ec9362fc12ebc3fe3914afbedbdc5b9941",
+        "bytes": 4722,
+        "mtime_local": "2026-11-30T05:30:41+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_connection.py",
+        "expected_sha256": "80b0cdd9aa17bac3d5836d755606cc00a04f340f0d5b5696a066ac8e8b2913b1",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_connection.py",
+        "sha256": "80b0cdd9aa17bac3d5836d755606cc00a04f340f0d5b5696a066ac8e8b2913b1",
+        "bytes": 7269,
+        "mtime_local": "2026-11-30T01:51:15+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py",
+        "expected_sha256": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py",
+        "sha256": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+        "bytes": 12184,
+        "mtime_local": "2026-11-29T04:21:01+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_paths.py",
+        "expected_sha256": "aee2924f49c6fd869bb486b2ed9722cf9338729b23c7f5a0cdc139ed94df28bf",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_paths.py",
+        "sha256": "aee2924f49c6fd869bb486b2ed9722cf9338729b23c7f5a0cdc139ed94df28bf",
+        "bytes": 12175,
+        "mtime_local": "2026-11-29T04:15:12+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_e5_review_supplement.py",
+        "expected_sha256": "c5d777c4c36fe6bfa5ec11f004aa09a706ad80e2d1f3b966404a4624f791c71f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_e5_review_supplement.py",
+        "sha256": "c5d777c4c36fe6bfa5ec11f004aa09a706ad80e2d1f3b966404a4624f791c71f",
+        "bytes": 9869,
+        "mtime_local": "2026-12-01T03:06:46+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_foot_requirements.py",
+        "expected_sha256": "11513fbb5ee6c2531fb653527ec95d4e26e8127fb52d6ce7d9e90c4990efa102",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_foot_requirements.py",
+        "sha256": "11513fbb5ee6c2531fb653527ec95d4e26e8127fb52d6ce7d9e90c4990efa102",
+        "bytes": 29399,
+        "mtime_local": "2026-11-30T01:19:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_joint.py",
+        "expected_sha256": "3d4624d288dee85c40d75a6fa00ed29aeb022f6500bddb0f5ac62ee179718819",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_joint.py",
+        "sha256": "3d4624d288dee85c40d75a6fa00ed29aeb022f6500bddb0f5ac62ee179718819",
+        "bytes": 13321,
+        "mtime_local": "2026-11-30T02:49:04+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py",
+        "expected_sha256": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py",
+        "sha256": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+        "bytes": 9626,
+        "mtime_local": "2026-11-30T02:40:35+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_reference.py",
+        "expected_sha256": "4190f239490585956b7cf7529de0f6a5934af68cde4523aced38c9cef0344dc7",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_reference.py",
+        "sha256": "4190f239490585956b7cf7529de0f6a5934af68cde4523aced38c9cef0344dc7",
+        "bytes": 5196,
+        "mtime_local": "2026-11-30T02:42:19+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_support.py",
+        "expected_sha256": "8ccf41998d832d95fd40b62ac4f09418fa5b737a1204fb9f91862571a8a7762c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_support.py",
+        "sha256": "8ccf41998d832d95fd40b62ac4f09418fa5b737a1204fb9f91862571a8a7762c",
+        "bytes": 11826,
+        "mtime_local": "2026-11-30T03:28:42+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_final.py",
+        "expected_sha256": "74a28ab1dfa0e5db4edac1f6252c0d7a728798580a1b453c5dfdaa63db3ffa5b",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_final.py",
+        "sha256": "74a28ab1dfa0e5db4edac1f6252c0d7a728798580a1b453c5dfdaa63db3ffa5b",
+        "bytes": 25229,
+        "mtime_local": "2026-12-01T04:27:17+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_loads.py",
+        "expected_sha256": "6b360f80248836c9564bb253717bcc11858f9006a76c818fdc1e0a399b4f549c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_loads.py",
+        "sha256": "6b360f80248836c9564bb253717bcc11858f9006a76c818fdc1e0a399b4f549c",
+        "bytes": 10360,
+        "mtime_local": "2026-11-30T03:28:42+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_reference.py",
+        "expected_sha256": "5ca850710df3fc86f34419714d3de9812fb0488847f74c934a76ff65060a1b87",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_reference.py",
+        "sha256": "5ca850710df3fc86f34419714d3de9812fb0488847f74c934a76ff65060a1b87",
+        "bytes": 6050,
+        "mtime_local": "2026-11-30T03:36:01+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py",
+        "expected_sha256": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py",
+        "sha256": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+        "bytes": 16116,
+        "mtime_local": "2026-11-30T10:30:06+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_candidates.py",
+        "expected_sha256": "f37bdf849318923553ebc93ed1aa10fe1beecdb81836136de125415d1c212bcc",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_candidates.py",
+        "sha256": "f37bdf849318923553ebc93ed1aa10fe1beecdb81836136de125415d1c212bcc",
+        "bytes": 18581,
+        "mtime_local": "2026-11-30T10:24:32+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py",
+        "expected_sha256": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py",
+        "sha256": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+        "bytes": 2817,
+        "mtime_local": "2026-11-30T10:14:43+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_interface.py",
+        "expected_sha256": "e3b612ad070d3fd004bda5eb3a6629e73874084fa016ac0d18c94fbc39bda7b6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_interface.py",
+        "sha256": "e3b612ad070d3fd004bda5eb3a6629e73874084fa016ac0d18c94fbc39bda7b6",
+        "bytes": 7654,
+        "mtime_local": "2026-11-30T10:14:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_regression.py",
+        "expected_sha256": "a2953174bb52e44ecc6b64cc79132e729c34c0897bf14ff56f4b748fc5ca7c11",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_regression.py",
+        "sha256": "a2953174bb52e44ecc6b64cc79132e729c34c0897bf14ff56f4b748fc5ca7c11",
+        "bytes": 7499,
+        "mtime_local": "2026-11-30T10:31:08+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_c_review.py",
+        "expected_sha256": "218cf23c4de1b4dcdb7c281b2c8c54ccac05aab167560cbe4765f6935fa2f46f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_c_review.py",
+        "sha256": "218cf23c4de1b4dcdb7c281b2c8c54ccac05aab167560cbe4765f6935fa2f46f",
+        "bytes": 19236,
+        "mtime_local": "2026-11-30T22:17:19+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_ankle.py",
+        "expected_sha256": "40f5d33a5031b09485c06229eca8b68e3ed6b8b4f69fc76f646fe531df553867",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_ankle.py",
+        "sha256": "40f5d33a5031b09485c06229eca8b68e3ed6b8b4f69fc76f646fe531df553867",
+        "bytes": 11388,
+        "mtime_local": "2026-12-01T01:48:20+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_caster.py",
+        "expected_sha256": "907a9eaeaae1d992308c62e5e9793b48d18b3b1482a5d1e3275ebb9f018bec6b",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_caster.py",
+        "sha256": "907a9eaeaae1d992308c62e5e9793b48d18b3b1482a5d1e3275ebb9f018bec6b",
+        "bytes": 21549,
+        "mtime_local": "2026-12-01T02:03:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_common.py",
+        "expected_sha256": "7bbdadee236367309611f31662e9f0e0b0cc848860d39044a9cc27ed86546d69",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_common.py",
+        "sha256": "7bbdadee236367309611f31662e9f0e0b0cc848860d39044a9cc27ed86546d69",
+        "bytes": 1749,
+        "mtime_local": "2026-12-01T01:44:48+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_ankle.py",
+        "expected_sha256": "d50bbc5e54eb9f3391b4a0c22bfb1a339385101f330dbf539cddeb5ffec9ae91",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_ankle.py",
+        "sha256": "d50bbc5e54eb9f3391b4a0c22bfb1a339385101f330dbf539cddeb5ffec9ae91",
+        "bytes": 16189,
+        "mtime_local": "2026-12-01T02:42:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_common.py",
+        "expected_sha256": "8d6367262bfb953f97833831032360b76c147a007543997d56cb5e95fe8ee846",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_common.py",
+        "sha256": "8d6367262bfb953f97833831032360b76c147a007543997d56cb5e95fe8ee846",
+        "bytes": 913,
+        "mtime_local": "2026-12-01T02:32:22+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_level.py",
+        "expected_sha256": "3bfac145710fd94530a9221a9ea98246ace1e335e4b6fb1d2c2e0a492953ff9f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_level.py",
+        "sha256": "3bfac145710fd94530a9221a9ea98246ace1e335e4b6fb1d2c2e0a492953ff9f",
+        "bytes": 18870,
+        "mtime_local": "2026-12-01T02:38:41+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_workspace.py",
+        "expected_sha256": "e29670e289b581f33a9a78fdc33e072f619fad56d10edb8b5d439f96a49e20a7",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_workspace.py",
+        "sha256": "e29670e289b581f33a9a78fdc33e072f619fad56d10edb8b5d439f96a49e20a7",
+        "bytes": 14447,
+        "mtime_local": "2026-12-01T02:42:43+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_continuation.py",
+        "expected_sha256": "505b2bba5185309abc8355cefb3f2dabccbbce7f690c395c5a8d21d50a4861d1",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_continuation.py",
+        "sha256": "505b2bba5185309abc8355cefb3f2dabccbbce7f690c395c5a8d21d50a4861d1",
+        "bytes": 9375,
+        "mtime_local": "2026-11-30T01:54:59+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_foot.py",
+        "expected_sha256": "8bf3f0f0a782a2636c3c83ef1c764943f8bc08e2c17003ba021b777f8928ac1a",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_foot.py",
+        "sha256": "8bf3f0f0a782a2636c3c83ef1c764943f8bc08e2c17003ba021b777f8928ac1a",
+        "bytes": 13477,
+        "mtime_local": "2026-11-30T03:33:52+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_paths.py",
+        "expected_sha256": "45b7ccfc760efe3dcfede95e13c1c20ac9486232ccf37d6d85525485aa0139ad",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_paths.py",
+        "sha256": "45b7ccfc760efe3dcfede95e13c1c20ac9486232ccf37d6d85525485aa0139ad",
+        "bytes": 6423,
+        "mtime_local": "2026-11-30T01:55:31+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_wheel_compliance.py",
+        "expected_sha256": "bcaea0b60f0c1b6ba361f92e846d194439305717dd498d98618466b2ced174d6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_wheel_compliance.py",
+        "sha256": "bcaea0b60f0c1b6ba361f92e846d194439305717dd498d98618466b2ced174d6",
+        "bytes": 25069,
+        "mtime_local": "2026-11-30T01:19:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/refine_footwheel_b.py",
+        "expected_sha256": "76b0690188f99f880d163b814794ba17bf446dd7ef0754a0b98618079353ba73",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/refine_footwheel_b.py",
+        "sha256": "76b0690188f99f880d163b814794ba17bf446dd7ef0754a0b98618079353ba73",
+        "bytes": 11150,
+        "mtime_local": "2026-11-29T03:16:57+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_four_angles.py",
+        "expected_sha256": "df53000e209ea7d1112e028f0b1e97763dc71b5db7bdc929f2767c3d1b55e209",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_four_angles.py",
+        "sha256": "df53000e209ea7d1112e028f0b1e97763dc71b5db7bdc929f2767c3d1b55e209",
+        "bytes": 12332,
+        "mtime_local": "2026-11-28T17:42:27+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_planar_stance.py",
+        "expected_sha256": "431c150526932963970147c9125f3095aff51bdaecfd2bd6d24b06147f12ead8",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_planar_stance.py",
+        "sha256": "431c150526932963970147c9125f3095aff51bdaecfd2bd6d24b06147f12ead8",
+        "bytes": 15058,
+        "mtime_local": "2026-11-28T20:34:17+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel.py",
+        "expected_sha256": "9a14cd68edde2707f179af5d619262d8583c7d25884b06c63836dd3c7bce522f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel.py",
+        "sha256": "9a14cd68edde2707f179af5d619262d8583c7d25884b06c63836dd3c7bce522f",
+        "bytes": 10011,
+        "mtime_local": "2026-11-29T03:09:15+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel_b.py",
+        "expected_sha256": "ba784d11664f6e60b45b98564623e59bb199c7b85a21efad5ae9c80710b92afa",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel_b.py",
+        "sha256": "ba784d11664f6e60b45b98564623e59bb199c7b85a21efad5ae9c80710b92afa",
+        "bytes": 7528,
+        "mtime_local": "2026-11-29T03:12:02+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/support_footwheel_b2.py",
+        "expected_sha256": "46953650f727225cd89efe8be959f944a43f1818d9fc4ee40ad031c82e3d8162",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/support_footwheel_b2.py",
+        "sha256": "46953650f727225cd89efe8be959f944a43f1818d9fc4ee40ad031c82e3d8162",
+        "bytes": 15722,
+        "mtime_local": "2026-11-29T03:47:53+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/verify_paraxis_staged.py",
+        "expected_sha256": "c87826f0836056fb355d44a45d042f6c44f059e1b7af20366cd5f627852d50a3",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/verify_paraxis_staged.py",
+        "sha256": "c87826f0836056fb355d44a45d042f6c44f059e1b7af20366cd5f627852d50a3",
+        "bytes": 7747,
+        "mtime_local": "2026-11-30T02:06:30+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61.py",
+        "expected_sha256": "7fa3904268e7a63a45f1c4f98a38f179469555f19d42060a745600a621f64d75",
+        "archive_path_remapped": true,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61_initial.py",
+        "sha256": "7fa3904268e7a63a45f1c4f98a38f179469555f19d42060a745600a621f64d75",
+        "bytes": 16466,
+        "mtime_local": "2026-12-01T05:05:14+08:00"
+      }
+    ],
+    "spatial": [
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv",
+        "expected_sha256": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv",
+        "sha256": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+        "bytes": 1047284,
+        "mtime_local": "2026-11-30T08:44:23+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B2_历史候选分级总表.csv",
+        "expected_sha256": "981cf71517ffe042532d2280f79611e071d97cd38e0294eed62af11725320fb6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B2_历史候选分级总表.csv",
+        "sha256": "981cf71517ffe042532d2280f79611e071d97cd38e0294eed62af11725320fb6",
+        "bytes": 3270924,
+        "mtime_local": "2026-11-30T10:25:00+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/数值研究/394mm_C2_quintic_width_1.25_联合逐帧.csv",
+        "expected_sha256": "21e3ce0a27082500a00ae65305c3fb6545eb4a60f037498e6fcf0b9984e55317",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/数值研究/394mm_C2_quintic_width_1.25_联合逐帧.csv",
+        "sha256": "21e3ce0a27082500a00ae65305c3fb6545eb4a60f037498e6fcf0b9984e55317",
+        "bytes": 1740863,
+        "mtime_local": "2026-11-30T03:36:49+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_45_level_0_41_逐帧.csv",
+        "expected_sha256": "3b4c9d44170d62a7e584e7e3d274462a026a02d98aada8d778b72654f286b2cb",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_45_level_0_41_逐帧.csv",
+        "sha256": "3b4c9d44170d62a7e584e7e3d274462a026a02d98aada8d778b72654f286b2cb",
+        "bytes": 1082535,
+        "mtime_local": "2026-12-01T02:38:56+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_加密复核_81_mu0.50_CoP3mm.csv",
+        "expected_sha256": "6c14062bbe86bd0ae80e89c989da0c019eb093fd8243c94b3d95178dca76d098",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_加密复核_81_mu0.50_CoP3mm.csv",
+        "sha256": "6c14062bbe86bd0ae80e89c989da0c019eb093fd8243c94b3d95178dca76d098",
+        "bytes": 1508906,
+        "mtime_local": "2026-12-01T02:39:04+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_嵌套角窗保持与接续.json",
+        "expected_sha256": "0c9c8326d1fe794a6b88249ef0028914550319138c05e5e0d1ea777d28626ab3",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_嵌套角窗保持与接续.json",
+        "sha256": "0c9c8326d1fe794a6b88249ef0028914550319138c05e5e0d1ea777d28626ab3",
+        "bytes": 272051,
+        "mtime_local": "2026-12-01T02:42:30+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/SolidWorks_第三轮实体边界/E5_脚掌轴序与OC_CE安装候选.json",
+        "expected_sha256": "5815b9c5537a711dd29da9f382ed3d6ba90a1fe2ab2be589c6b99900c890e310",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/SolidWorks_第三轮实体边界/E5_脚掌轴序与OC_CE安装候选.json",
+        "sha256": "5815b9c5537a711dd29da9f382ed3d6ba90a1fe2ab2be589c6b99900c890e310",
+        "bytes": 389064,
+        "mtime_local": "2026-12-01T04:00:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/最终数学回读汇总.json",
+        "expected_sha256": "868c06d71eb1a96fdafcde909416d2f870d3e98482fe6623815d5214944c7ab9",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/最终数学回读汇总.json",
+        "sha256": "868c06d71eb1a96fdafcde909416d2f870d3e98482fe6623815d5214944c7ab9",
+        "bytes": 48749,
+        "mtime_local": "2026-12-01T04:28:23+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_水平分支扩窗.json",
+        "expected_sha256": "d04bc5f50fb1353db6a25814f29ddfca9fefd6eacb8d1050a97c3c06b2774126",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_水平分支扩窗.json",
+        "sha256": "d04bc5f50fb1353db6a25814f29ddfca9fefd6eacb8d1050a97c3c06b2774126",
+        "bytes": 22396,
+        "mtime_local": "2026-12-01T02:39:59+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json",
+        "expected_sha256": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json",
+        "sha256": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+        "bytes": 6298,
+        "mtime_local": "2026-12-01T05:05:53+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/optimize_footwheel_b2.py",
+        "expected_sha256": "be997492bb419a1ee82fd653b1591e94acf3a4a105c936921d850b6c61666ae2",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/optimize_footwheel_b2.py",
+        "sha256": "be997492bb419a1ee82fd653b1591e94acf3a4a105c936921d850b6c61666ae2",
+        "bytes": 9615,
+        "mtime_local": "2026-11-29T03:37:31+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_asymmetric_release.py",
+        "expected_sha256": "1b9f99b65a8cb9be5865c2f7d03327ef2a177af49bb91e1b516b1fff605deb07",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_asymmetric_release.py",
+        "sha256": "1b9f99b65a8cb9be5865c2f7d03327ef2a177af49bb91e1b516b1fff605deb07",
+        "bytes": 8227,
+        "mtime_local": "2026-11-30T01:58:46+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_cad.py",
+        "expected_sha256": "b8829455e75ede0ed4e689974603e60a65778ef89136997d49b522226d850570",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_cad.py",
+        "sha256": "b8829455e75ede0ed4e689974603e60a65778ef89136997d49b522226d850570",
+        "bytes": 17203,
+        "mtime_local": "2026-11-30T05:32:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_history.py",
+        "expected_sha256": "4c4d38ed1cf00d1000814ffe304c6d91655ad9dbe9248a7b996a2b5633fffb59",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_history.py",
+        "sha256": "4c4d38ed1cf00d1000814ffe304c6d91655ad9dbe9248a7b996a2b5633fffb59",
+        "bytes": 11143,
+        "mtime_local": "2026-11-30T08:44:18+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_paths.py",
+        "expected_sha256": "abfb9d85e68cecf28a29ad1214e333ec9362fc12ebc3fe3914afbedbdc5b9941",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_paths.py",
+        "sha256": "abfb9d85e68cecf28a29ad1214e333ec9362fc12ebc3fe3914afbedbdc5b9941",
+        "bytes": 4722,
+        "mtime_local": "2026-11-30T05:30:41+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_connection.py",
+        "expected_sha256": "80b0cdd9aa17bac3d5836d755606cc00a04f340f0d5b5696a066ac8e8b2913b1",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_connection.py",
+        "sha256": "80b0cdd9aa17bac3d5836d755606cc00a04f340f0d5b5696a066ac8e8b2913b1",
+        "bytes": 7269,
+        "mtime_local": "2026-11-30T01:51:15+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py",
+        "expected_sha256": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py",
+        "sha256": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+        "bytes": 12184,
+        "mtime_local": "2026-11-29T04:21:01+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_paths.py",
+        "expected_sha256": "aee2924f49c6fd869bb486b2ed9722cf9338729b23c7f5a0cdc139ed94df28bf",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_paths.py",
+        "sha256": "aee2924f49c6fd869bb486b2ed9722cf9338729b23c7f5a0cdc139ed94df28bf",
+        "bytes": 12175,
+        "mtime_local": "2026-11-29T04:15:12+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_e5_review_supplement.py",
+        "expected_sha256": "c5d777c4c36fe6bfa5ec11f004aa09a706ad80e2d1f3b966404a4624f791c71f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_e5_review_supplement.py",
+        "sha256": "c5d777c4c36fe6bfa5ec11f004aa09a706ad80e2d1f3b966404a4624f791c71f",
+        "bytes": 9869,
+        "mtime_local": "2026-12-01T03:06:46+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_foot_requirements.py",
+        "expected_sha256": "11513fbb5ee6c2531fb653527ec95d4e26e8127fb52d6ce7d9e90c4990efa102",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_foot_requirements.py",
+        "sha256": "11513fbb5ee6c2531fb653527ec95d4e26e8127fb52d6ce7d9e90c4990efa102",
+        "bytes": 29399,
+        "mtime_local": "2026-11-30T01:19:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_joint.py",
+        "expected_sha256": "3d4624d288dee85c40d75a6fa00ed29aeb022f6500bddb0f5ac62ee179718819",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_joint.py",
+        "sha256": "3d4624d288dee85c40d75a6fa00ed29aeb022f6500bddb0f5ac62ee179718819",
+        "bytes": 13321,
+        "mtime_local": "2026-11-30T02:49:04+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py",
+        "expected_sha256": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py",
+        "sha256": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+        "bytes": 9626,
+        "mtime_local": "2026-11-30T02:40:35+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_reference.py",
+        "expected_sha256": "4190f239490585956b7cf7529de0f6a5934af68cde4523aced38c9cef0344dc7",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_reference.py",
+        "sha256": "4190f239490585956b7cf7529de0f6a5934af68cde4523aced38c9cef0344dc7",
+        "bytes": 5196,
+        "mtime_local": "2026-11-30T02:42:19+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_support.py",
+        "expected_sha256": "8ccf41998d832d95fd40b62ac4f09418fa5b737a1204fb9f91862571a8a7762c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_support.py",
+        "sha256": "8ccf41998d832d95fd40b62ac4f09418fa5b737a1204fb9f91862571a8a7762c",
+        "bytes": 11826,
+        "mtime_local": "2026-11-30T03:28:42+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_final.py",
+        "expected_sha256": "74a28ab1dfa0e5db4edac1f6252c0d7a728798580a1b453c5dfdaa63db3ffa5b",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_final.py",
+        "sha256": "74a28ab1dfa0e5db4edac1f6252c0d7a728798580a1b453c5dfdaa63db3ffa5b",
+        "bytes": 25229,
+        "mtime_local": "2026-12-01T04:27:17+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_loads.py",
+        "expected_sha256": "6b360f80248836c9564bb253717bcc11858f9006a76c818fdc1e0a399b4f549c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_loads.py",
+        "sha256": "6b360f80248836c9564bb253717bcc11858f9006a76c818fdc1e0a399b4f549c",
+        "bytes": 10360,
+        "mtime_local": "2026-11-30T03:28:42+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_reference.py",
+        "expected_sha256": "5ca850710df3fc86f34419714d3de9812fb0488847f74c934a76ff65060a1b87",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_reference.py",
+        "sha256": "5ca850710df3fc86f34419714d3de9812fb0488847f74c934a76ff65060a1b87",
+        "bytes": 6050,
+        "mtime_local": "2026-11-30T03:36:01+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py",
+        "expected_sha256": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py",
+        "sha256": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+        "bytes": 16116,
+        "mtime_local": "2026-11-30T10:30:06+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_candidates.py",
+        "expected_sha256": "f37bdf849318923553ebc93ed1aa10fe1beecdb81836136de125415d1c212bcc",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_candidates.py",
+        "sha256": "f37bdf849318923553ebc93ed1aa10fe1beecdb81836136de125415d1c212bcc",
+        "bytes": 18581,
+        "mtime_local": "2026-11-30T10:24:32+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py",
+        "expected_sha256": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py",
+        "sha256": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+        "bytes": 2817,
+        "mtime_local": "2026-11-30T10:14:43+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_interface.py",
+        "expected_sha256": "e3b612ad070d3fd004bda5eb3a6629e73874084fa016ac0d18c94fbc39bda7b6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_interface.py",
+        "sha256": "e3b612ad070d3fd004bda5eb3a6629e73874084fa016ac0d18c94fbc39bda7b6",
+        "bytes": 7654,
+        "mtime_local": "2026-11-30T10:14:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_regression.py",
+        "expected_sha256": "a2953174bb52e44ecc6b64cc79132e729c34c0897bf14ff56f4b748fc5ca7c11",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_regression.py",
+        "sha256": "a2953174bb52e44ecc6b64cc79132e729c34c0897bf14ff56f4b748fc5ca7c11",
+        "bytes": 7499,
+        "mtime_local": "2026-11-30T10:31:08+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_c_review.py",
+        "expected_sha256": "218cf23c4de1b4dcdb7c281b2c8c54ccac05aab167560cbe4765f6935fa2f46f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_c_review.py",
+        "sha256": "218cf23c4de1b4dcdb7c281b2c8c54ccac05aab167560cbe4765f6935fa2f46f",
+        "bytes": 19236,
+        "mtime_local": "2026-11-30T22:17:19+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_ankle.py",
+        "expected_sha256": "40f5d33a5031b09485c06229eca8b68e3ed6b8b4f69fc76f646fe531df553867",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_ankle.py",
+        "sha256": "40f5d33a5031b09485c06229eca8b68e3ed6b8b4f69fc76f646fe531df553867",
+        "bytes": 11388,
+        "mtime_local": "2026-12-01T01:48:20+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_caster.py",
+        "expected_sha256": "907a9eaeaae1d992308c62e5e9793b48d18b3b1482a5d1e3275ebb9f018bec6b",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_caster.py",
+        "sha256": "907a9eaeaae1d992308c62e5e9793b48d18b3b1482a5d1e3275ebb9f018bec6b",
+        "bytes": 21549,
+        "mtime_local": "2026-12-01T02:03:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_common.py",
+        "expected_sha256": "7bbdadee236367309611f31662e9f0e0b0cc848860d39044a9cc27ed86546d69",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_common.py",
+        "sha256": "7bbdadee236367309611f31662e9f0e0b0cc848860d39044a9cc27ed86546d69",
+        "bytes": 1749,
+        "mtime_local": "2026-12-01T01:44:48+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_ankle.py",
+        "expected_sha256": "d50bbc5e54eb9f3391b4a0c22bfb1a339385101f330dbf539cddeb5ffec9ae91",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_ankle.py",
+        "sha256": "d50bbc5e54eb9f3391b4a0c22bfb1a339385101f330dbf539cddeb5ffec9ae91",
+        "bytes": 16189,
+        "mtime_local": "2026-12-01T02:42:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_common.py",
+        "expected_sha256": "8d6367262bfb953f97833831032360b76c147a007543997d56cb5e95fe8ee846",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_common.py",
+        "sha256": "8d6367262bfb953f97833831032360b76c147a007543997d56cb5e95fe8ee846",
+        "bytes": 913,
+        "mtime_local": "2026-12-01T02:32:22+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_level.py",
+        "expected_sha256": "3bfac145710fd94530a9221a9ea98246ace1e335e4b6fb1d2c2e0a492953ff9f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_level.py",
+        "sha256": "3bfac145710fd94530a9221a9ea98246ace1e335e4b6fb1d2c2e0a492953ff9f",
+        "bytes": 18870,
+        "mtime_local": "2026-12-01T02:38:41+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_workspace.py",
+        "expected_sha256": "e29670e289b581f33a9a78fdc33e072f619fad56d10edb8b5d439f96a49e20a7",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_workspace.py",
+        "sha256": "e29670e289b581f33a9a78fdc33e072f619fad56d10edb8b5d439f96a49e20a7",
+        "bytes": 14447,
+        "mtime_local": "2026-12-01T02:42:43+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_continuation.py",
+        "expected_sha256": "505b2bba5185309abc8355cefb3f2dabccbbce7f690c395c5a8d21d50a4861d1",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_continuation.py",
+        "sha256": "505b2bba5185309abc8355cefb3f2dabccbbce7f690c395c5a8d21d50a4861d1",
+        "bytes": 9375,
+        "mtime_local": "2026-11-30T01:54:59+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_foot.py",
+        "expected_sha256": "8bf3f0f0a782a2636c3c83ef1c764943f8bc08e2c17003ba021b777f8928ac1a",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_foot.py",
+        "sha256": "8bf3f0f0a782a2636c3c83ef1c764943f8bc08e2c17003ba021b777f8928ac1a",
+        "bytes": 13477,
+        "mtime_local": "2026-11-30T03:33:52+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_paths.py",
+        "expected_sha256": "45b7ccfc760efe3dcfede95e13c1c20ac9486232ccf37d6d85525485aa0139ad",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_paths.py",
+        "sha256": "45b7ccfc760efe3dcfede95e13c1c20ac9486232ccf37d6d85525485aa0139ad",
+        "bytes": 6423,
+        "mtime_local": "2026-11-30T01:55:31+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_wheel_compliance.py",
+        "expected_sha256": "bcaea0b60f0c1b6ba361f92e846d194439305717dd498d98618466b2ced174d6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_wheel_compliance.py",
+        "sha256": "bcaea0b60f0c1b6ba361f92e846d194439305717dd498d98618466b2ced174d6",
+        "bytes": 25069,
+        "mtime_local": "2026-11-30T01:19:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/refine_footwheel_b.py",
+        "expected_sha256": "76b0690188f99f880d163b814794ba17bf446dd7ef0754a0b98618079353ba73",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/refine_footwheel_b.py",
+        "sha256": "76b0690188f99f880d163b814794ba17bf446dd7ef0754a0b98618079353ba73",
+        "bytes": 11150,
+        "mtime_local": "2026-11-29T03:16:57+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_four_angles.py",
+        "expected_sha256": "df53000e209ea7d1112e028f0b1e97763dc71b5db7bdc929f2767c3d1b55e209",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_four_angles.py",
+        "sha256": "df53000e209ea7d1112e028f0b1e97763dc71b5db7bdc929f2767c3d1b55e209",
+        "bytes": 12332,
+        "mtime_local": "2026-11-28T17:42:27+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_planar_stance.py",
+        "expected_sha256": "431c150526932963970147c9125f3095aff51bdaecfd2bd6d24b06147f12ead8",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_planar_stance.py",
+        "sha256": "431c150526932963970147c9125f3095aff51bdaecfd2bd6d24b06147f12ead8",
+        "bytes": 15058,
+        "mtime_local": "2026-11-28T20:34:17+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel.py",
+        "expected_sha256": "9a14cd68edde2707f179af5d619262d8583c7d25884b06c63836dd3c7bce522f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel.py",
+        "sha256": "9a14cd68edde2707f179af5d619262d8583c7d25884b06c63836dd3c7bce522f",
+        "bytes": 10011,
+        "mtime_local": "2026-11-29T03:09:15+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel_b.py",
+        "expected_sha256": "ba784d11664f6e60b45b98564623e59bb199c7b85a21efad5ae9c80710b92afa",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel_b.py",
+        "sha256": "ba784d11664f6e60b45b98564623e59bb199c7b85a21efad5ae9c80710b92afa",
+        "bytes": 7528,
+        "mtime_local": "2026-11-29T03:12:02+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/support_footwheel_b2.py",
+        "expected_sha256": "46953650f727225cd89efe8be959f944a43f1818d9fc4ee40ad031c82e3d8162",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/support_footwheel_b2.py",
+        "sha256": "46953650f727225cd89efe8be959f944a43f1818d9fc4ee40ad031c82e3d8162",
+        "bytes": 15722,
+        "mtime_local": "2026-11-29T03:47:53+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/verify_paraxis_staged.py",
+        "expected_sha256": "c87826f0836056fb355d44a45d042f6c44f059e1b7af20366cd5f627852d50a3",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/verify_paraxis_staged.py",
+        "sha256": "c87826f0836056fb355d44a45d042f6c44f059e1b7af20366cd5f627852d50a3",
+        "bytes": 7747,
+        "mtime_local": "2026-11-30T02:06:30+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61.py",
+        "expected_sha256": "7fa3904268e7a63a45f1c4f98a38f179469555f19d42060a745600a621f64d75",
+        "archive_path_remapped": true,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61_initial.py",
+        "sha256": "7fa3904268e7a63a45f1c4f98a38f179469555f19d42060a745600a621f64d75",
+        "bytes": 16466,
+        "mtime_local": "2026-12-01T05:05:14+08:00"
+      }
+    ],
+    "spatial_verified": [
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv",
+        "expected_sha256": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv",
+        "sha256": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+        "bytes": 1047284,
+        "mtime_local": "2026-11-30T08:44:23+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B2_历史候选分级总表.csv",
+        "expected_sha256": "981cf71517ffe042532d2280f79611e071d97cd38e0294eed62af11725320fb6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B2_历史候选分级总表.csv",
+        "sha256": "981cf71517ffe042532d2280f79611e071d97cd38e0294eed62af11725320fb6",
+        "bytes": 3270924,
+        "mtime_local": "2026-11-30T10:25:00+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/数值研究/394mm_C2_quintic_width_1.25_联合逐帧.csv",
+        "expected_sha256": "21e3ce0a27082500a00ae65305c3fb6545eb4a60f037498e6fcf0b9984e55317",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/数值研究/394mm_C2_quintic_width_1.25_联合逐帧.csv",
+        "sha256": "21e3ce0a27082500a00ae65305c3fb6545eb4a60f037498e6fcf0b9984e55317",
+        "bytes": 1740863,
+        "mtime_local": "2026-11-30T03:36:49+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_45_level_0_41_逐帧.csv",
+        "expected_sha256": "3b4c9d44170d62a7e584e7e3d274462a026a02d98aada8d778b72654f286b2cb",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_45_level_0_41_逐帧.csv",
+        "sha256": "3b4c9d44170d62a7e584e7e3d274462a026a02d98aada8d778b72654f286b2cb",
+        "bytes": 1082535,
+        "mtime_local": "2026-12-01T02:38:56+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_加密复核_81_mu0.50_CoP3mm.csv",
+        "expected_sha256": "6c14062bbe86bd0ae80e89c989da0c019eb093fd8243c94b3d95178dca76d098",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_加密复核_81_mu0.50_CoP3mm.csv",
+        "sha256": "6c14062bbe86bd0ae80e89c989da0c019eb093fd8243c94b3d95178dca76d098",
+        "bytes": 1508906,
+        "mtime_local": "2026-12-01T02:39:04+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_嵌套角窗保持与接续.json",
+        "expected_sha256": "0c9c8326d1fe794a6b88249ef0028914550319138c05e5e0d1ea777d28626ab3",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_嵌套角窗保持与接续.json",
+        "sha256": "0c9c8326d1fe794a6b88249ef0028914550319138c05e5e0d1ea777d28626ab3",
+        "bytes": 272051,
+        "mtime_local": "2026-12-01T02:42:30+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/SolidWorks_第三轮实体边界/E5_脚掌轴序与OC_CE安装候选.json",
+        "expected_sha256": "5815b9c5537a711dd29da9f382ed3d6ba90a1fe2ab2be589c6b99900c890e310",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/SolidWorks_第三轮实体边界/E5_脚掌轴序与OC_CE安装候选.json",
+        "sha256": "5815b9c5537a711dd29da9f382ed3d6ba90a1fe2ab2be589c6b99900c890e310",
+        "bytes": 389064,
+        "mtime_local": "2026-12-01T04:00:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/最终数学回读汇总.json",
+        "expected_sha256": "868c06d71eb1a96fdafcde909416d2f870d3e98482fe6623815d5214944c7ab9",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/最终数学回读汇总.json",
+        "sha256": "868c06d71eb1a96fdafcde909416d2f870d3e98482fe6623815d5214944c7ab9",
+        "bytes": 48749,
+        "mtime_local": "2026-12-01T04:28:23+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_水平分支扩窗.json",
+        "expected_sha256": "d04bc5f50fb1353db6a25814f29ddfca9fefd6eacb8d1050a97c3c06b2774126",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E2_水平分支扩窗.json",
+        "sha256": "d04bc5f50fb1353db6a25814f29ddfca9fefd6eacb8d1050a97c3c06b2774126",
+        "bytes": 22396,
+        "mtime_local": "2026-12-01T02:39:59+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_空间脚掌扩窗对照.json",
+        "expected_sha256": "0170567244d142d046bf85227f732e5bb394b0f9a1b3fbd163582e54fa078490",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/E3_空间脚掌扩窗对照.json",
+        "sha256": "0170567244d142d046bf85227f732e5bb394b0f9a1b3fbd163582e54fa078490",
+        "bytes": 1214165,
+        "mtime_local": "2026-12-01T02:36:20+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json",
+        "expected_sha256": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json",
+        "sha256": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+        "bytes": 6298,
+        "mtime_local": "2026-12-01T05:05:53+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/optimize_footwheel_b2.py",
+        "expected_sha256": "be997492bb419a1ee82fd653b1591e94acf3a4a105c936921d850b6c61666ae2",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/optimize_footwheel_b2.py",
+        "sha256": "be997492bb419a1ee82fd653b1591e94acf3a4a105c936921d850b6c61666ae2",
+        "bytes": 9615,
+        "mtime_local": "2026-11-29T03:37:31+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_asymmetric_release.py",
+        "expected_sha256": "1b9f99b65a8cb9be5865c2f7d03327ef2a177af49bb91e1b516b1fff605deb07",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_asymmetric_release.py",
+        "sha256": "1b9f99b65a8cb9be5865c2f7d03327ef2a177af49bb91e1b516b1fff605deb07",
+        "bytes": 8227,
+        "mtime_local": "2026-11-30T01:58:46+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_cad.py",
+        "expected_sha256": "b8829455e75ede0ed4e689974603e60a65778ef89136997d49b522226d850570",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_cad.py",
+        "sha256": "b8829455e75ede0ed4e689974603e60a65778ef89136997d49b522226d850570",
+        "bytes": 17203,
+        "mtime_local": "2026-11-30T05:32:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_history.py",
+        "expected_sha256": "4c4d38ed1cf00d1000814ffe304c6d91655ad9dbe9248a7b996a2b5633fffb59",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_history.py",
+        "sha256": "4c4d38ed1cf00d1000814ffe304c6d91655ad9dbe9248a7b996a2b5633fffb59",
+        "bytes": 11143,
+        "mtime_local": "2026-11-30T08:44:18+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_paths.py",
+        "expected_sha256": "abfb9d85e68cecf28a29ad1214e333ec9362fc12ebc3fe3914afbedbdc5b9941",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_audit_paths.py",
+        "sha256": "abfb9d85e68cecf28a29ad1214e333ec9362fc12ebc3fe3914afbedbdc5b9941",
+        "bytes": 4722,
+        "mtime_local": "2026-11-30T05:30:41+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_connection.py",
+        "expected_sha256": "80b0cdd9aa17bac3d5836d755606cc00a04f340f0d5b5696a066ac8e8b2913b1",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_connection.py",
+        "sha256": "80b0cdd9aa17bac3d5836d755606cc00a04f340f0d5b5696a066ac8e8b2913b1",
+        "bytes": 7269,
+        "mtime_local": "2026-11-30T01:51:15+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py",
+        "expected_sha256": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py",
+        "sha256": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+        "bytes": 12184,
+        "mtime_local": "2026-11-29T04:21:01+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_paths.py",
+        "expected_sha256": "aee2924f49c6fd869bb486b2ed9722cf9338729b23c7f5a0cdc139ed94df28bf",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_paths.py",
+        "sha256": "aee2924f49c6fd869bb486b2ed9722cf9338729b23c7f5a0cdc139ed94df28bf",
+        "bytes": 12175,
+        "mtime_local": "2026-11-29T04:15:12+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_e5_review_supplement.py",
+        "expected_sha256": "c5d777c4c36fe6bfa5ec11f004aa09a706ad80e2d1f3b966404a4624f791c71f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_e5_review_supplement.py",
+        "sha256": "c5d777c4c36fe6bfa5ec11f004aa09a706ad80e2d1f3b966404a4624f791c71f",
+        "bytes": 9869,
+        "mtime_local": "2026-12-01T03:06:46+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_foot_requirements.py",
+        "expected_sha256": "11513fbb5ee6c2531fb653527ec95d4e26e8127fb52d6ce7d9e90c4990efa102",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_foot_requirements.py",
+        "sha256": "11513fbb5ee6c2531fb653527ec95d4e26e8127fb52d6ce7d9e90c4990efa102",
+        "bytes": 29399,
+        "mtime_local": "2026-11-30T01:19:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_joint.py",
+        "expected_sha256": "3d4624d288dee85c40d75a6fa00ed29aeb022f6500bddb0f5ac62ee179718819",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_joint.py",
+        "sha256": "3d4624d288dee85c40d75a6fa00ed29aeb022f6500bddb0f5ac62ee179718819",
+        "bytes": 13321,
+        "mtime_local": "2026-11-30T02:49:04+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py",
+        "expected_sha256": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py",
+        "sha256": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+        "bytes": 9626,
+        "mtime_local": "2026-11-30T02:40:35+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_reference.py",
+        "expected_sha256": "4190f239490585956b7cf7529de0f6a5934af68cde4523aced38c9cef0344dc7",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_reference.py",
+        "sha256": "4190f239490585956b7cf7529de0f6a5934af68cde4523aced38c9cef0344dc7",
+        "bytes": 5196,
+        "mtime_local": "2026-11-30T02:42:19+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_support.py",
+        "expected_sha256": "8ccf41998d832d95fd40b62ac4f09418fa5b737a1204fb9f91862571a8a7762c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_support.py",
+        "sha256": "8ccf41998d832d95fd40b62ac4f09418fa5b737a1204fb9f91862571a8a7762c",
+        "bytes": 11826,
+        "mtime_local": "2026-11-30T03:28:42+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_final.py",
+        "expected_sha256": "74a28ab1dfa0e5db4edac1f6252c0d7a728798580a1b453c5dfdaa63db3ffa5b",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_final.py",
+        "sha256": "74a28ab1dfa0e5db4edac1f6252c0d7a728798580a1b453c5dfdaa63db3ffa5b",
+        "bytes": 25229,
+        "mtime_local": "2026-12-01T04:27:17+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_loads.py",
+        "expected_sha256": "6b360f80248836c9564bb253717bcc11858f9006a76c818fdc1e0a399b4f549c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_loads.py",
+        "sha256": "6b360f80248836c9564bb253717bcc11858f9006a76c818fdc1e0a399b4f549c",
+        "bytes": 10360,
+        "mtime_local": "2026-11-30T03:28:42+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_reference.py",
+        "expected_sha256": "5ca850710df3fc86f34419714d3de9812fb0488847f74c934a76ff65060a1b87",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round5_reference.py",
+        "sha256": "5ca850710df3fc86f34419714d3de9812fb0488847f74c934a76ff65060a1b87",
+        "bytes": 6050,
+        "mtime_local": "2026-11-30T03:36:01+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py",
+        "expected_sha256": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py",
+        "sha256": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+        "bytes": 16116,
+        "mtime_local": "2026-11-30T10:30:06+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_candidates.py",
+        "expected_sha256": "f37bdf849318923553ebc93ed1aa10fe1beecdb81836136de125415d1c212bcc",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_candidates.py",
+        "sha256": "f37bdf849318923553ebc93ed1aa10fe1beecdb81836136de125415d1c212bcc",
+        "bytes": 18581,
+        "mtime_local": "2026-11-30T10:24:32+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py",
+        "expected_sha256": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py",
+        "sha256": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+        "bytes": 2817,
+        "mtime_local": "2026-11-30T10:14:43+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_interface.py",
+        "expected_sha256": "e3b612ad070d3fd004bda5eb3a6629e73874084fa016ac0d18c94fbc39bda7b6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_interface.py",
+        "sha256": "e3b612ad070d3fd004bda5eb3a6629e73874084fa016ac0d18c94fbc39bda7b6",
+        "bytes": 7654,
+        "mtime_local": "2026-11-30T10:14:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_regression.py",
+        "expected_sha256": "a2953174bb52e44ecc6b64cc79132e729c34c0897bf14ff56f4b748fc5ca7c11",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_regression.py",
+        "sha256": "a2953174bb52e44ecc6b64cc79132e729c34c0897bf14ff56f4b748fc5ca7c11",
+        "bytes": 7499,
+        "mtime_local": "2026-11-30T10:31:08+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_c_review.py",
+        "expected_sha256": "218cf23c4de1b4dcdb7c281b2c8c54ccac05aab167560cbe4765f6935fa2f46f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_c_review.py",
+        "sha256": "218cf23c4de1b4dcdb7c281b2c8c54ccac05aab167560cbe4765f6935fa2f46f",
+        "bytes": 19236,
+        "mtime_local": "2026-11-30T22:17:19+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_ankle.py",
+        "expected_sha256": "40f5d33a5031b09485c06229eca8b68e3ed6b8b4f69fc76f646fe531df553867",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_ankle.py",
+        "sha256": "40f5d33a5031b09485c06229eca8b68e3ed6b8b4f69fc76f646fe531df553867",
+        "bytes": 11388,
+        "mtime_local": "2026-12-01T01:48:20+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_caster.py",
+        "expected_sha256": "907a9eaeaae1d992308c62e5e9793b48d18b3b1482a5d1e3275ebb9f018bec6b",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_caster.py",
+        "sha256": "907a9eaeaae1d992308c62e5e9793b48d18b3b1482a5d1e3275ebb9f018bec6b",
+        "bytes": 21549,
+        "mtime_local": "2026-12-01T02:03:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_common.py",
+        "expected_sha256": "7bbdadee236367309611f31662e9f0e0b0cc848860d39044a9cc27ed86546d69",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_d_common.py",
+        "sha256": "7bbdadee236367309611f31662e9f0e0b0cc848860d39044a9cc27ed86546d69",
+        "bytes": 1749,
+        "mtime_local": "2026-12-01T01:44:48+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_ankle.py",
+        "expected_sha256": "d50bbc5e54eb9f3391b4a0c22bfb1a339385101f330dbf539cddeb5ffec9ae91",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_ankle.py",
+        "sha256": "d50bbc5e54eb9f3391b4a0c22bfb1a339385101f330dbf539cddeb5ffec9ae91",
+        "bytes": 16189,
+        "mtime_local": "2026-12-01T02:42:10+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_common.py",
+        "expected_sha256": "8d6367262bfb953f97833831032360b76c147a007543997d56cb5e95fe8ee846",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_common.py",
+        "sha256": "8d6367262bfb953f97833831032360b76c147a007543997d56cb5e95fe8ee846",
+        "bytes": 913,
+        "mtime_local": "2026-12-01T02:32:22+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_level.py",
+        "expected_sha256": "3bfac145710fd94530a9221a9ea98246ace1e335e4b6fb1d2c2e0a492953ff9f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_level.py",
+        "sha256": "3bfac145710fd94530a9221a9ea98246ace1e335e4b6fb1d2c2e0a492953ff9f",
+        "bytes": 18870,
+        "mtime_local": "2026-12-01T02:38:41+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_workspace.py",
+        "expected_sha256": "e29670e289b581f33a9a78fdc33e072f619fad56d10edb8b5d439f96a49e20a7",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_e_workspace.py",
+        "sha256": "e29670e289b581f33a9a78fdc33e072f619fad56d10edb8b5d439f96a49e20a7",
+        "bytes": 14447,
+        "mtime_local": "2026-12-01T02:42:43+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_continuation.py",
+        "expected_sha256": "505b2bba5185309abc8355cefb3f2dabccbbce7f690c395c5a8d21d50a4861d1",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_continuation.py",
+        "sha256": "505b2bba5185309abc8355cefb3f2dabccbbce7f690c395c5a8d21d50a4861d1",
+        "bytes": 9375,
+        "mtime_local": "2026-11-30T01:54:59+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_foot.py",
+        "expected_sha256": "8bf3f0f0a782a2636c3c83ef1c764943f8bc08e2c17003ba021b777f8928ac1a",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_foot.py",
+        "sha256": "8bf3f0f0a782a2636c3c83ef1c764943f8bc08e2c17003ba021b777f8928ac1a",
+        "bytes": 13477,
+        "mtime_local": "2026-11-30T03:33:52+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_paths.py",
+        "expected_sha256": "45b7ccfc760efe3dcfede95e13c1c20ac9486232ccf37d6d85525485aa0139ad",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_staged_paths.py",
+        "sha256": "45b7ccfc760efe3dcfede95e13c1c20ac9486232ccf37d6d85525485aa0139ad",
+        "bytes": 6423,
+        "mtime_local": "2026-11-30T01:55:31+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_wheel_compliance.py",
+        "expected_sha256": "bcaea0b60f0c1b6ba361f92e846d194439305717dd498d98618466b2ced174d6",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_wheel_compliance.py",
+        "sha256": "bcaea0b60f0c1b6ba361f92e846d194439305717dd498d98618466b2ced174d6",
+        "bytes": 25069,
+        "mtime_local": "2026-11-30T01:19:07+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/refine_footwheel_b.py",
+        "expected_sha256": "76b0690188f99f880d163b814794ba17bf446dd7ef0754a0b98618079353ba73",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/refine_footwheel_b.py",
+        "sha256": "76b0690188f99f880d163b814794ba17bf446dd7ef0754a0b98618079353ba73",
+        "bytes": 11150,
+        "mtime_local": "2026-11-29T03:16:57+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_four_angles.py",
+        "expected_sha256": "df53000e209ea7d1112e028f0b1e97763dc71b5db7bdc929f2767c3d1b55e209",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_four_angles.py",
+        "sha256": "df53000e209ea7d1112e028f0b1e97763dc71b5db7bdc929f2767c3d1b55e209",
+        "bytes": 12332,
+        "mtime_local": "2026-11-28T17:42:27+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_planar_stance.py",
+        "expected_sha256": "431c150526932963970147c9125f3095aff51bdaecfd2bd6d24b06147f12ead8",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/screen_planar_stance.py",
+        "sha256": "431c150526932963970147c9125f3095aff51bdaecfd2bd6d24b06147f12ead8",
+        "bytes": 15058,
+        "mtime_local": "2026-11-28T20:34:17+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel.py",
+        "expected_sha256": "9a14cd68edde2707f179af5d619262d8583c7d25884b06c63836dd3c7bce522f",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel.py",
+        "sha256": "9a14cd68edde2707f179af5d619262d8583c7d25884b06c63836dd3c7bce522f",
+        "bytes": 10011,
+        "mtime_local": "2026-11-29T03:09:15+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel_b.py",
+        "expected_sha256": "ba784d11664f6e60b45b98564623e59bb199c7b85a21efad5ae9c80710b92afa",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/search_footwheel_b.py",
+        "sha256": "ba784d11664f6e60b45b98564623e59bb199c7b85a21efad5ae9c80710b92afa",
+        "bytes": 7528,
+        "mtime_local": "2026-11-29T03:12:02+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/support_footwheel_b2.py",
+        "expected_sha256": "46953650f727225cd89efe8be959f944a43f1818d9fc4ee40ad031c82e3d8162",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/support_footwheel_b2.py",
+        "sha256": "46953650f727225cd89efe8be959f944a43f1818d9fc4ee40ad031c82e3d8162",
+        "bytes": 15722,
+        "mtime_local": "2026-11-29T03:47:53+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/verify_paraxis_staged.py",
+        "expected_sha256": "c87826f0836056fb355d44a45d042f6c44f059e1b7af20366cd5f627852d50a3",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/verify_paraxis_staged.py",
+        "sha256": "c87826f0836056fb355d44a45d042f6c44f059e1b7af20366cd5f627852d50a3",
+        "bytes": 7747,
+        "mtime_local": "2026-11-30T02:06:30+08:00"
+      },
+      {
+        "run_input_path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61.py",
+        "expected_sha256": "2b05b0b6043823dfb5bf1f6b4007a566cf5011ac6798616b43c36b3a403cc049",
+        "archive_path_remapped": false,
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paraxis_round6_r61.py",
+        "sha256": "2b05b0b6043823dfb5bf1f6b4007a566cf5011ac6798616b43c36b3a403cc049",
+        "bytes": 17805,
+        "mtime_local": "2026-12-01T05:07:45+08:00"
+      }
+    ]
+  },
+  "additional_dependency_fingerprints": {
+    "history_dependency": [
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第二轮/几何与快速力矩筛选.json",
+        "sha256": "81fb7d716979ca4020f4144d4f945fcce99ca5b0432b22006c8663805aa067f7",
+        "bytes": 960188,
+        "mtime_local": "2026-11-29T03:37:38+08:00"
+      }
+    ],
+    "path_reconstruction_dependency": [
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/N0372完整切换/左右异相被动接合.json",
+        "sha256": "8291c9d078fdcab6f4282dfdc3aa4cda7aebd9e10e1376d908b5224f3d7f8c7d",
+        "bytes": 6979,
+        "mtime_local": "2026-11-30T02:02:16+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/N0372完整切换/OC参考与双侧接地接续.json",
+        "sha256": "3cd5f4655c41e66b035ec5b1a1d809321f45cf941d5b48f132bc8a5875150c16",
+        "bytes": 6165,
+        "mtime_local": "2026-11-30T01:55:52+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/N0372完整切换/397mm_错步站姿到首轮承载.csv",
+        "sha256": "d6b6815186c355c67389095d2a83b37a84eef7d7333d8658747a0d3fb004c119",
+        "bytes": 63468,
+        "mtime_local": "2026-11-30T02:07:08+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/N0372完整切换/397mm_OC_同落点卸载.csv",
+        "sha256": "bc21038872fb99368d84c46f1a08a241c6613bbd98c4bee07f6a142c3fcdbba3",
+        "bytes": 44710,
+        "mtime_local": "2026-11-30T01:55:13+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/N0372完整切换/397mm_左脚离地到辅助轮.csv",
+        "sha256": "3ac5efec94bc92ad554ee27274fd86f6671b57d342204f421f1829156a1d45a2",
+        "bytes": 46744,
+        "mtime_local": "2026-11-30T01:55:33+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/N0372完整切换/397mm_右主轮首触.csv",
+        "sha256": "caedd66ad9b84fa148bfd308837c3f47f9de144f173e023f6417f9a555ad6733",
+        "bytes": 48261,
+        "mtime_local": "2026-11-30T01:55:35+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/N0372完整切换/397mm_异相参考_右脚零载卸载.csv",
+        "sha256": "62be771f3f7306f29e0b26917e53c5730e37e7469dbbe0b532bee83e8d70e12d",
+        "bytes": 54961,
+        "mtime_local": "2026-11-30T01:58:06+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/N0372完整切换/397mm_双轮至四点轮式_39mm.csv",
+        "sha256": "5ec68ff643715009945a6f4b3188b6028218229c38752be0d384c3dd49c26b1d",
+        "bytes": 97219,
+        "mtime_local": "2026-11-30T02:02:16+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B4_394_C2_quintic_width_1.25_有限宽平面逐帧.csv",
+        "sha256": "fc2db0b60eef06ae6e8edf5d09c44f3e1e3137ea543533947d2b71b3e91fd2fc",
+        "bytes": 1740871,
+        "mtime_local": "2026-11-30T10:32:09+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B4_450_插入定姿加载后联合_有限宽平面逐帧.csv",
+        "sha256": "14eb3f1556687214a31dd688e350bd4cf05d95993032825458c25e613edb390b",
+        "bytes": 302671,
+        "mtime_local": "2026-11-30T10:32:13+08:00"
+      }
+    ],
+    "shared_model_dependency": [
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第二轮/几何与快速力矩筛选.json",
+        "sha256": "81fb7d716979ca4020f4144d4f945fcce99ca5b0432b22006c8663805aa067f7",
+        "bytes": 960188,
+        "mtime_local": "2026-11-29T03:37:38+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第三轮/第三轮_轮径局部复筛.json",
+        "sha256": "ba0c77243bbc994d7829b2026c3b19e267a9b6b7f30452d49b481a7820e722d8",
+        "bytes": 48420,
+        "mtime_local": "2026-11-29T04:14:44+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/脚掌需求反求/脚掌需求数值结果.json",
+        "sha256": "1e796eaf06cd7d884abaf0e1553c7e92535d03dfbfa4bb808f7ab0a72e88c401",
+        "bytes": 9214,
+        "mtime_local": "2026-11-30T00:38:55+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/脚掌需求反求/脚掌模型_偏置与被动件复核.json",
+        "sha256": "dae03915778284456f8dac616e3802c2ae53c12e7c284d61aff6d4a6702b984c",
+        "bytes": 21611,
+        "mtime_local": "2026-11-30T00:39:51+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第四轮_横向与弹性联合/P0_姿态与敏感性.json",
+        "sha256": "16dded26122a1b7e40097db7e7d5492f07a4f40e9720f354f4ab874ea295152d",
+        "bytes": 172689,
+        "mtime_local": "2026-11-30T02:29:46+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第四轮_横向与弹性联合/P0_单足最小电机与提前支持.json",
+        "sha256": "a1ab75b0d0791697f24cf302a3636c8501c8a410e616737de64e29e2e10f44c9",
+        "bytes": 32390,
+        "mtime_local": "2026-11-30T02:37:16+08:00"
+      }
+    ],
+    "verification_reference": [
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/分带连续性_554_group.csv",
+        "sha256": "3244024ce1c7e2b8573df276540567c53e78a538b282ef02ff1ee54bec245737",
+        "bytes": 158430,
+        "mtime_local": "2026-12-01T04:28:15+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/分带连续性_554_band_and_roll.csv",
+        "sha256": "3c26b55dd17c2c5873ea7e73ee28ab1b26db0e161fbb11859072397af50c5060",
+        "bytes": 158628,
+        "mtime_local": "2026-12-01T04:28:19+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段E整机工作空间/第五轮最终数学回读/分带连续性_554_band_roll_lateral.csv",
+        "sha256": "c4d9fd3fff301d57dcd710b23da31137a06680a8fed17dd509c1a3b401009626",
+        "bytes": 175727,
+        "mtime_local": "2026-12-01T04:28:23+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/history/历史候选三级索引.csv",
+        "sha256": "1a302448ffcd6f0d23ffd20100fbd4d99332fe765972bac2cffc8a0b6f4dd734",
+        "bytes": 4158126,
+        "mtime_local": "2026-12-01T05:06:01+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/history/历史候选_机构.csv",
+        "sha256": "8b2a980b3c973257627f70800b7de652fc0dd022cc42ee3f3fd974bfc47dc229",
+        "bytes": 751048,
+        "mtime_local": "2026-12-01T05:06:01+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/history/历史候选_轮组布局.csv",
+        "sha256": "6ecba795c748fe4997b24d3edacc9b73462c78ea2bf3310a6e1058fa8f73aae4",
+        "bytes": 536329,
+        "mtime_local": "2026-12-01T05:06:01+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paths/分带连续性_554_group.csv",
+        "sha256": "3244024ce1c7e2b8573df276540567c53e78a538b282ef02ff1ee54bec245737",
+        "bytes": 158430,
+        "mtime_local": "2026-12-01T05:06:28+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paths/分带连续性_554_band_and_roll.csv",
+        "sha256": "3c26b55dd17c2c5873ea7e73ee28ab1b26db0e161fbb11859072397af50c5060",
+        "bytes": 158628,
+        "mtime_local": "2026-12-01T05:06:32+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/paths/分带连续性_554_band_roll_lateral.csv",
+        "sha256": "c4d9fd3fff301d57dcd710b23da31137a06680a8fed17dd509c1a3b401009626",
+        "bytes": 175727,
+        "mtime_local": "2026-12-01T05:06:36+08:00"
+      }
+    ],
+    "R6_2_cover_sets_reference": [
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段A数学复审/第一轮±40历史分支端点约束逐行.csv",
+        "sha256": "fd0c1ad7675f060a16c4a35de39d735be55b3b9b9ea36b28ca52037125d282e5",
+        "bytes": 1047284,
+        "mtime_local": "2026-11-30T08:44:23+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_阶段B数学与实体准备/B2_历史候选分级总表.csv",
+        "sha256": "981cf71517ffe042532d2280f79611e071d97cd38e0294eed62af11725320fb6",
+        "bytes": 3270924,
+        "mtime_local": "2026-11-30T10:25:00+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第二轮/第二轮_Pareto候选.csv",
+        "sha256": "50c1135c2611dcd78a2738f0514df03ed35199587e89cb0bd6af4cca5c724343",
+        "bytes": 81408,
+        "mtime_local": "2026-11-29T03:46:08+08:00"
+      },
+      {
+        "path": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第三轮/第三轮_轮径局部候选.csv",
+        "sha256": "452c62d9f4e6d0444b65b2cd6cb162d1762ab94fcb7c5485159aa019116a2890",
+        "bytes": 8339,
+        "mtime_local": "2026-11-29T04:14:44+08:00"
+      }
+    ]
+  },
+  "additional_fingerprints_scope": "Read-only, statically traced present files. These hashes are archive-time observations without retroactive proof of original-run identity.",
+  "counts": {
+    "run_manifest_refs": {
+      "history": 52,
+      "paths": 52,
+      "spatial": 52,
+      "spatial_verified": 53
+    },
+    "additional_refs": {
+      "history_dependency": 1,
+      "path_reconstruction_dependency": 10,
+      "shared_model_dependency": 6,
+      "verification_reference": 9,
+      "R6_2_cover_sets_reference": 4
+    },
+    "additional_unique": 29
+  }
+}

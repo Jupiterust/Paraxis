@@ -1,0 +1,9 @@
+﻿gate,version,outcome,basis,grade,sequence
+F,1,fail,"same-version carrier/CPE positive volume at L/038 and/or moving support, axial design pending",,
+F,2,fail,"same-version carrier/CPE positive volume at L/038 and/or moving support, axial design pending",,
+W1,1,fail,positive solid interference at all re-angled threshold endpoints,20,
+W1,1,fail,positive solid interference at all re-angled threshold endpoints,39,
+W1,2,fail,positive solid interference at all re-angled threshold endpoints,20,
+W1,2,fail,positive solid interference at all re-angled threshold endpoints,39,
+W2,2,fail,new trajectory has a first blocked pose or fails destination W1,,aux_first
+W2,2,fail,new trajectory has a first blocked pose or fails destination W1,,main_first

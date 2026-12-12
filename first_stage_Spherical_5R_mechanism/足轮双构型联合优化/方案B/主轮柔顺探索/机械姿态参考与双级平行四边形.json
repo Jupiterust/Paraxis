@@ -1,0 +1,140 @@
+{
+  "397": {
+    "ground": {
+      "cascade": [
+        {
+          "crank_index_deg": 111,
+          "minimum_one_stage_abs_sin": 0.7883046572597967,
+          "max_unit_column_condition": 2.0490619911192995,
+          "at_90_min_det": 0.5154473346580624
+        },
+        {
+          "crank_index_deg": 48,
+          "minimum_one_stage_abs_sin": 0.8620983639511781,
+          "max_unit_column_condition": 1.7477599229951453,
+          "at_90_min_det": 0.30158804557035834
+        }
+      ],
+      "contact": {
+        "approach_passed": 81,
+        "total": 81,
+        "max_toe_heel_plane_gap_mm": 0.0,
+        "effective_height_shift_at_old_touch_mm": 0.0,
+        "critical_joint_Nm": 9.554140705203434,
+        "old_touch_29N_pass": true,
+        "altered_both_feet_toe_heel_motion_assumed": false
+      }
+    },
+    "body": {
+      "cascade": [
+        {
+          "crank_index_deg": 111,
+          "minimum_one_stage_abs_sin": 0.7883046572597967,
+          "max_unit_column_condition": 2.0490619911192995,
+          "at_90_min_det": 0.5154473346580624
+        },
+        {
+          "crank_index_deg": 48,
+          "minimum_one_stage_abs_sin": 0.8620983639511781,
+          "max_unit_column_condition": 1.7477599229951453,
+          "at_90_min_det": 0.30158804557035834
+        }
+      ],
+      "contact": {
+        "approach_passed": 2,
+        "total": 81,
+        "max_toe_heel_plane_gap_mm": 9.44901284956458,
+        "effective_height_shift_at_old_touch_mm": 0.0,
+        "critical_joint_Nm": 7.87423258780027,
+        "old_touch_29N_pass": true,
+        "altered_both_feet_toe_heel_motion_assumed": true
+      }
+    }
+  },
+  "450": {
+    "ground": {
+      "cascade": [
+        {
+          "crank_index_deg": 118,
+          "minimum_one_stage_abs_sin": 0.8535419176795481,
+          "max_unit_column_condition": 1.7820146230311007,
+          "at_90_min_det": 0.5090267462075788
+        },
+        {
+          "crank_index_deg": 48,
+          "minimum_one_stage_abs_sin": 0.8638024832519569,
+          "max_unit_column_condition": 1.7409426641111914,
+          "at_90_min_det": 0.3048018731527777
+        }
+      ],
+      "contact": {
+        "approach_passed": 81,
+        "total": 81,
+        "max_toe_heel_plane_gap_mm": 0.0,
+        "effective_height_shift_at_old_touch_mm": 0.0,
+        "critical_joint_Nm": 10.232866408860025,
+        "old_touch_29N_pass": true,
+        "altered_both_feet_toe_heel_motion_assumed": false
+      }
+    },
+    "body": {
+      "cascade": [
+        {
+          "crank_index_deg": 123,
+          "minimum_one_stage_abs_sin": 0.8957041822733318,
+          "max_unit_column_condition": 1.6128655790189614,
+          "at_90_min_det": 0.5090267462075788
+        },
+        {
+          "crank_index_deg": 53,
+          "minimum_one_stage_abs_sin": 0.8166037241607449,
+          "max_unit_column_condition": 1.9314125925208432,
+          "at_90_min_det": 0.3048018731527777
+        }
+      ],
+      "contact": {
+        "approach_passed": 1,
+        "total": 81,
+        "max_toe_heel_plane_gap_mm": 31.25667198004746,
+        "effective_height_shift_at_old_touch_mm": 14.86872364063413,
+        "critical_joint_Nm": 7.9145781129575905,
+        "old_touch_29N_pass": false,
+        "altered_both_feet_toe_heel_motion_assumed": true
+      }
+    }
+  },
+  "swing_off_ground": {
+    "rigid": {
+      "397": {
+        "hinge_z_mm": 94.24131522335705,
+        "cpe_world_deg": -0.5712265670299921,
+        "neutral_sole_world_pitch_deg": 79.89562546535343,
+        "no_stop_clearance_mm": -3.1348603046567196,
+        "maximum_nose_up_for_20mm_deg": 17.090388696470743
+      },
+      "450": {
+        "hinge_z_mm": 94.24131522335705,
+        "cpe_world_deg": -0.5712265670299921,
+        "neutral_sole_world_pitch_deg": 89.42877343297,
+        "no_stop_clearance_mm": -56.24971105385828,
+        "maximum_nose_up_for_20mm_deg": 9.569706748369526
+      }
+    },
+    "elastic": {
+      "397": {
+        "hinge_z_mm": 79.36131319246859,
+        "cpe_world_deg": -2.037344445112423,
+        "neutral_sole_world_pitch_deg": 78.42950758727099,
+        "no_stop_clearance_mm": -18.838438063006432,
+        "maximum_nose_up_for_20mm_deg": 6.154913204152754
+      },
+      "450": {
+        "hinge_z_mm": 79.36131319246859,
+        "cpe_world_deg": -2.037344445112423,
+        "neutral_sole_world_pitch_deg": 87.96265555488758,
+        "no_stop_clearance_mm": -72.32141076681957,
+        "maximum_nose_up_for_20mm_deg": 3.6161847842171904
+      }
+    }
+  }
+}

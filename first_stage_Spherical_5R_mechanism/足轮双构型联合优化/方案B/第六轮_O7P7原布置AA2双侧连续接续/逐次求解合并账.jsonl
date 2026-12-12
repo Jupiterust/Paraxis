@@ -1,0 +1,71 @@
+{"file": "调用_A_唯一E0与双侧端点.jsonl", "package": "A", "call": 1, "kind": "highs-ds", "label": "E0 independent", "time": "2026-12-01T21:20:16+08:00", "status": 0}
+{"file": "调用_A_唯一E0与双侧端点.jsonl", "package": "A", "call": 2, "kind": "highs-ipm", "label": "R/ground/peak/independent", "time": "2026-12-01T21:20:16+08:00", "status": 0}
+{"file": "调用_A_唯一E0与双侧端点.jsonl", "package": "A", "call": 3, "kind": "highs-ipm", "label": "R/ground/interior/independent", "time": "2026-12-01T21:20:17+08:00", "status": 0}
+{"file": "调用_A_唯一E0与双侧端点.jsonl", "package": "A", "call": 4, "kind": "highs-ipm", "label": "R/air/peak/independent", "time": "2026-12-01T21:20:18+08:00", "status": 0}
+{"file": "调用_A_唯一E0与双侧端点.jsonl", "package": "A", "call": 5, "kind": "highs-ipm", "label": "R/air/interior/independent", "time": "2026-12-01T21:20:19+08:00", "status": 0}
+{"file": "调用_A_唯一E0与双侧端点.jsonl", "package": "A", "call": 6, "kind": "highs-ipm", "label": "L/ground/peak/independent", "time": "2026-12-01T21:20:19+08:00", "status": 0}
+{"file": "调用_A_唯一E0与双侧端点.jsonl", "package": "A", "call": 7, "kind": "highs-ipm", "label": "L/ground/interior/independent", "time": "2026-12-01T21:20:20+08:00", "status": 0}
+{"file": "调用_A_唯一E0与双侧端点.jsonl", "package": "A", "call": 8, "kind": "highs-ipm", "label": "L/air/peak/independent", "time": "2026-12-01T21:20:21+08:00", "status": 0}
+{"file": "调用_A_唯一E0与双侧端点.jsonl", "package": "A", "call": 9, "kind": "highs-ipm", "label": "L/air/interior/independent", "time": "2026-12-01T21:20:22+08:00", "status": 0}
+{"file": "调用_B_原布置双侧连续17节点.jsonl", "package": "B", "call": 1, "kind": "highs-ipm", "label": "R/terminal balanced packing/52.0/highs-ipm", "time": "2026-12-01T21:21:46+08:00", "status": 0}
+{"file": "调用_B_原布置双侧连续17节点.jsonl", "package": "B", "call": 2, "kind": "highs-ipm", "label": "L/terminal balanced packing/52.0/highs-ipm", "time": "2026-12-01T21:21:53+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 1, "kind": "highs-ipm", "label": "R_archive_warp_lift_linear/1/None/highs-ipm", "time": "2026-12-01T21:23:11+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 2, "kind": "highs-ipm", "label": "R_archive_warp_lift_linear/2/None/highs-ipm", "time": "2026-12-01T21:23:12+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 3, "kind": "highs-ipm", "label": "R_archive_warp_lift_linear/3/None/highs-ipm", "time": "2026-12-01T21:23:13+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 4, "kind": "highs-ipm", "label": "R_archive_warp_lift_linear/4/None/highs-ipm", "time": "2026-12-01T21:23:13+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 5, "kind": "highs-ipm", "label": "R_archive_warp_lift_linear/5/None/highs-ipm", "time": "2026-12-01T21:23:14+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 6, "kind": "highs-ipm", "label": "R_archive_warp_lift_linear/6/None/highs-ipm", "time": "2026-12-01T21:23:15+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 7, "kind": "highs-ipm", "label": "R_archive_warp_lift_linear/7/None/highs-ipm", "time": "2026-12-01T21:23:15+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 8, "kind": "highs-ipm", "label": "R_archive_warp_lift_linear/8/None/highs-ipm", "time": "2026-12-01T21:23:16+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 9, "kind": "highs-ipm", "label": "L_archive_warp_lift_linear/1/None/highs-ipm", "time": "2026-12-01T21:23:29+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 10, "kind": "highs-ipm", "label": "L_archive_warp_lift_linear/2/None/highs-ipm", "time": "2026-12-01T21:23:30+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 11, "kind": "highs-ipm", "label": "L_archive_warp_lift_linear/3/None/highs-ipm", "time": "2026-12-01T21:23:31+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 12, "kind": "highs-ipm", "label": "L_archive_warp_lift_linear/4/None/highs-ipm", "time": "2026-12-01T21:23:31+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 13, "kind": "highs-ipm", "label": "L_archive_warp_lift_linear/5/None/highs-ipm", "time": "2026-12-01T21:23:32+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 14, "kind": "highs-ipm", "label": "L_archive_warp_lift_linear/6/None/highs-ipm", "time": "2026-12-01T21:23:33+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 15, "kind": "highs-ipm", "label": "L_archive_warp_lift_linear/7/None/highs-ipm", "time": "2026-12-01T21:23:33+08:00", "status": 0}
+{"file": "调用_C_33点与离地短段.jsonl", "package": "C", "call": 16, "kind": "highs-ipm", "label": "L_archive_warp_lift_linear/8/None/highs-ipm", "time": "2026-12-01T21:23:34+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 1, "kind": "highs-ds", "label": "R/1/fresh midpoint highs-ds", "time": "2026-12-01T21:24:59+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 2, "kind": "highs-ds", "label": "R/3/fresh midpoint highs-ds", "time": "2026-12-01T21:25:01+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 3, "kind": "highs-ds", "label": "R/5/fresh midpoint highs-ds", "time": "2026-12-01T21:25:02+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 4, "kind": "highs-ds", "label": "R/7/fresh midpoint highs-ds", "time": "2026-12-01T21:25:03+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 5, "kind": "highs-ds", "label": "R/9/fresh midpoint highs-ds", "time": "2026-12-01T21:25:05+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 6, "kind": "highs-ds", "label": "R/11/fresh midpoint highs-ds", "time": "2026-12-01T21:25:06+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 7, "kind": "highs-ds", "label": "R/13/fresh midpoint highs-ds", "time": "2026-12-01T21:25:08+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 8, "kind": "highs-ds", "label": "R/15/fresh midpoint highs-ds", "time": "2026-12-01T21:25:09+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 9, "kind": "highs-ds", "label": "R/17/fresh midpoint highs-ds", "time": "2026-12-01T21:25:11+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 10, "kind": "highs-ds", "label": "R/19/fresh midpoint highs-ds", "time": "2026-12-01T21:25:12+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 11, "kind": "highs-ds", "label": "R/21/fresh midpoint highs-ds", "time": "2026-12-01T21:25:14+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 12, "kind": "highs-ds", "label": "R/23/fresh midpoint highs-ds", "time": "2026-12-01T21:25:16+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 13, "kind": "highs-ds", "label": "R/25/fresh midpoint highs-ds", "time": "2026-12-01T21:25:17+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 14, "kind": "highs-ds", "label": "R/27/fresh midpoint highs-ds", "time": "2026-12-01T21:25:18+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 15, "kind": "highs-ds", "label": "R/29/fresh midpoint highs-ds", "time": "2026-12-01T21:25:19+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 16, "kind": "highs-ds", "label": "R/31/fresh midpoint highs-ds", "time": "2026-12-01T21:25:21+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 17, "kind": "highs-ds", "label": "L/1/fresh midpoint highs-ds", "time": "2026-12-01T21:25:22+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 18, "kind": "highs-ds", "label": "L/3/fresh midpoint highs-ds", "time": "2026-12-01T21:25:24+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 19, "kind": "highs-ds", "label": "L/5/fresh midpoint highs-ds", "time": "2026-12-01T21:25:26+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 20, "kind": "highs-ds", "label": "L/7/fresh midpoint highs-ds", "time": "2026-12-01T21:25:27+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 21, "kind": "highs-ds", "label": "L/9/fresh midpoint highs-ds", "time": "2026-12-01T21:25:28+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 22, "kind": "highs-ds", "label": "L/11/fresh midpoint highs-ds", "time": "2026-12-01T21:25:30+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 23, "kind": "highs-ds", "label": "L/13/fresh midpoint highs-ds", "time": "2026-12-01T21:25:31+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 24, "kind": "highs-ds", "label": "L/15/fresh midpoint highs-ds", "time": "2026-12-01T21:25:33+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 25, "kind": "highs-ds", "label": "L/17/fresh midpoint highs-ds", "time": "2026-12-01T21:25:34+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 26, "kind": "highs-ds", "label": "L/19/fresh midpoint highs-ds", "time": "2026-12-01T21:25:35+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 27, "kind": "highs-ds", "label": "L/21/fresh midpoint highs-ds", "time": "2026-12-01T21:25:37+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 28, "kind": "highs-ds", "label": "L/23/fresh midpoint highs-ds", "time": "2026-12-01T21:25:38+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 29, "kind": "highs-ds", "label": "L/25/fresh midpoint highs-ds", "time": "2026-12-01T21:25:39+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 30, "kind": "highs-ds", "label": "L/27/fresh midpoint highs-ds", "time": "2026-12-01T21:25:41+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 31, "kind": "highs-ds", "label": "L/29/fresh midpoint highs-ds", "time": "2026-12-01T21:25:42+08:00", "status": 0}
+{"file": "调用_C_逐中点独立压力复配.jsonl", "package": "C", "call": 32, "kind": "highs-ds", "label": "L/31/fresh midpoint highs-ds", "time": "2026-12-01T21:25:43+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 1, "kind": "highs-ds", "label": "R/C33/0/alternate DS", "time": "2026-12-01T21:24:10+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 2, "kind": "highs-ds", "label": "R/lift/8/alternate DS", "time": "2026-12-01T21:24:11+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 3, "kind": "highs-ds", "label": "R/C65mid/63/alternate DS", "time": "2026-12-01T21:24:12+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 4, "kind": "highs-ds", "label": "R/C33/32/alternate DS", "time": "2026-12-01T21:24:13+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 5, "kind": "highs-ds", "label": "R/lift/1/alternate DS", "time": "2026-12-01T21:24:14+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 6, "kind": "highs-ds", "label": "R/lift/4/alternate DS", "time": "2026-12-01T21:24:14+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 7, "kind": "highs-ds", "label": "L/C33/0/alternate DS", "time": "2026-12-01T21:24:15+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 8, "kind": "highs-ds", "label": "L/lift/8/alternate DS", "time": "2026-12-01T21:24:16+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 9, "kind": "highs-ds", "label": "L/C65mid/63/alternate DS", "time": "2026-12-01T21:24:17+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 10, "kind": "highs-ds", "label": "L/C33/32/alternate DS", "time": "2026-12-01T21:24:19+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 11, "kind": "highs-ds", "label": "L/lift/1/alternate DS", "time": "2026-12-01T21:24:19+08:00", "status": 0}
+{"file": "调用_D_同帧配载与作用反作用.jsonl", "package": "D", "call": 12, "kind": "highs-ds", "label": "L/lift/4/alternate DS", "time": "2026-12-01T21:24:20+08:00", "status": 0}

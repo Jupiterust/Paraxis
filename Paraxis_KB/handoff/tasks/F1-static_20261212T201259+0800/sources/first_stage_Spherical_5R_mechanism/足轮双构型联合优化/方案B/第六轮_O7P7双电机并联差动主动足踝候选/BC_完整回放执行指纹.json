@@ -1,0 +1,289 @@
+{
+  "inputs": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_F1足踝支承装配_独立复核\\F1G_三方审核报告.md": "d082e2254925d362ae07afc47fb7bf0dbec955c2510b21dbb74f48ad719f87d0",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-L-balanced-2_路径与节点.json": "0e64852599e6e75495452bca6aa9b43494966fcb00edb6b2b85be3fb521b02ac",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_研究外形定义.json": "5cbfd990f8b0514bf668e9115fa5812d20335f126ce10efb92b698de1b75bb3f",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\实体_路径变换同帧扳手和轮式定姿.json": "649904da03a07d69927e78d752daf6633adaf676f7f9908aaf7ed6ba4f194a32",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7_Roll三工况与触地零载转换\\A_064同帧原始格力与符号回算.csv": "3348c128c06e7bb81a516470c1946f5650632204103123bdbd9103fa9c1ff859",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\全程同帧姿态角度力矩与接触.csv": "bb853c27e6da18f01de0dd08b8ef966f4aca827af5b227f280f583531cdf0462",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\differential.py": "1731ce65910f6cf557f715512a7f2dbbb958b03a2ec9bcc9a83611e67b3a7442",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\interval_cover.py": "7e03b381bc152b885fb8ee7c5f2cebef3342307dad5ffe1f20d72399186e96b5",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\run.py": "9520742376be9c002f04af837ea94d63c6e32115d6a7af72138d672a12b4f9b8",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7固定足印双足Roll耦合与运动学可行域\\ABC_零预算总账与输入指纹.json": "a7247e483f744c81080e040737705d79aaf03cb22f9965d83507c836972c5fa6",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_全段解析分载与双侧卸载接续\\A_既有配载见证只读回放.json": "210596c2c2a8400a086d05856222625889a0d5a3a0dec7e64b7d1b0794fe2ab5",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_全段解析分载与双侧卸载接续\\B_新增节点原始材料格力.npz": "555b91f38640e34093221f9cc24238ce0a4b8c59a642390f6fa1d2a651a976b7",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_全段解析分载与双侧卸载接续\\B_补查逐帧同解.json": "1899097fa0f3f8983237acf085503b3cf1cc3678f5a7f80e0c5c1fef6aca0de0",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_全段解析分载与双侧卸载接续\\C_063弱载足最大CoP与独立证书.json": "41789b08fe34b82691d61959cc7ffc42f0a221e5258167c76ee9db9a7201ef7c",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_全段解析分载与双侧卸载接续\\C_063重配原始格力.npz": "5c6a31515d6c2d1801dbb1ea0a2001c9441fc04151ba8283daafb349981d49fd",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_双足法向分载反求\\逐材料格坐标有效面积及三向力.npz": "87ee0134d69d4594a65ca49f745490819c6b3aca8259030ae3d0d6513ee536f4",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\01_130节点260物理足侧同帧需求.csv": "12af693beb077a6763ff197a107c56ecf427c86124746a560b731f2d47f94743",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\01_450mm水平四轮孤立证据.csv": "c8929267caad80feed7191bda1a0432beae86d90333cf321d8c05ffb2bec94f9",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\01_优先与边界工况.csv": "3c972002efe5f7d36c787db2649e55a53e55da32d8fd834a666be1db7ef60fe7",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\01_逐相邻节点_每单位路径参数角位移.csv": "b71b5cc054484b8bbe6046f7cdaf577614e33ceab3c11a197775166d159cb188",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\03_AA2原比较质量逐件账.csv": "83af990da627cc7a3fe453929d76a88eb440e007391c897192f970e3bc982d51",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\专项交付_SHA256.json": "c29f8bd441d0b00848bbeecc2c28bb0dd5f54f3002f658f6c008044e39783c6e",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_材料边界与镜像扫掠投影.geojson": "db6143ab409b65ca39ba1abd604fedd8ac83a048fe9a04933c9a0f8f3afb1d17",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_第一阶段三方审核报告.md": "6670c26d87a9337fdd3bb6a15190661bc31b758fc30fc9b7cf260cb93c6896c9",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7半被动足踝第二关_拓扑一致性只读回读与坐标补充_待数学Agent独立复核.md": "e52e368f69ed8b5913f4853ddaec03bc9f976748b1f9a17a2828a7a6c43a7e4d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7双电机并联差动主动足踝候选_正式执行任务书_v1.0_待三方签批.md": "ab92c586d50370456fc3dc5a934bfabd37574a750079b52162ada1a213f595a9",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7双电机并联差动主动足踝候选_正式研究提案_v1.0_待联合审核.md": "756850921f48fe7b808399033e00a4a0116522a408fb68a62bf804ac302e8176"
+  },
+  "e0_q_rad": {
+    "L": [
+      -0.006588996987705987,
+      -1.9898619782274122e-18
+    ],
+    "R": [
+      -0.006588996987705987,
+      1.9898619782274122e-18
+    ]
+  },
+  "rest_rotation": {
+    "L": [
+      [
+        0.4750946218051468,
+        4.809164037421135e-18,
+        0.8799347136758638
+      ],
+      [
+        5.373526287676107e-17,
+        1.0,
+        -4.265837287093634e-17
+      ],
+      [
+        -0.8799347136758638,
+        8.088204060202567e-17,
+        0.4750946218051467
+      ]
+    ],
+    "R": [
+      [
+        0.4750946218051468,
+        4.809164037421135e-18,
+        0.8799347136758638
+      ],
+      [
+        5.373526287676107e-17,
+        1.0,
+        -4.265837287093634e-17
+      ],
+      [
+        -0.8799347136758638,
+        8.088204060202567e-17,
+        0.4750946218051467
+      ]
+    ]
+  },
+  "box_p_qR_rad": {
+    "L": [
+      [
+        -0.024362276871495284,
+        -0.006588996987705987
+      ],
+      [
+        -0.18299681866933823,
+        0.18299681866933812
+      ]
+    ],
+    "R": [
+      [
+        -0.024362276871495284,
+        -0.006588996987705987
+      ],
+      [
+        -0.18299681866933812,
+        0.18299681866933823
+      ]
+    ]
+  },
+  "primary_angle_extrema_p_qR_rad": [
+    [
+      -0.024362276871495284,
+      -0.18257824481341983
+    ],
+    [
+      -0.006588996987705987,
+      0.18299681866933823
+    ]
+  ],
+  "indexing_order": [
+    "direction",
+    "node",
+    "physical_leg",
+    "version",
+    "force_key"
+  ],
+  "swing_events": [
+    {
+      "label": "L/C33/32/触地零载末帧",
+      "side": "R",
+      "group": "L",
+      "version": "原布置AA2原足板",
+      "key": "L_archive_warp/33/32/original knot",
+      "q": [
+        -0.009330512437122351,
+        -0.18140016679706744
+      ],
+      "Q": [
+        -0.04342067136550034,
+        -0.0
+      ],
+      "kind": "lift",
+      "s": 1.0,
+      "lift_mm": 0.0,
+      "weight_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\全程同帧姿态角度力矩与接触.csv",
+      "contact_N": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "label": "L/lift_extra/1/首个正离地",
+      "side": "R",
+      "group": "L",
+      "version": "原布置AA2原足板",
+      "key": "L_archive_warp_lift_linear/short interval/0/algebraic",
+      "q": [
+        -0.009465312252685099,
+        -0.18186602440557592
+      ],
+      "Q": [
+        -0.04341695653394929,
+        -0.0
+      ],
+      "kind": "lift",
+      "s": 0.0625,
+      "lift_mm": 0.3125,
+      "weight_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\全程同帧姿态角度力矩与接触.csv",
+      "contact_N": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "label": "L/lift/8/5mm短段末",
+      "side": "R",
+      "group": "L",
+      "version": "原布置AA2原足板",
+      "key": "L_archive_warp_lift_linear/8/None/highs-ipm",
+      "q": [
+        -0.01143458586582491,
+        -0.18886204347604557
+      ],
+      "Q": [
+        -0.04336003623262789,
+        -0.0
+      ],
+      "kind": "lift",
+      "s": 1.0,
+      "lift_mm": 5.0,
+      "weight_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\全程同帧姿态角度力矩与接触.csv",
+      "contact_N": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "label": "R/C33/32/触地零载末帧",
+      "side": "L",
+      "group": "R",
+      "version": "原布置AA2原足板",
+      "key": "R_archive_warp/33/32/original knot",
+      "q": [
+        -0.009330510531786906,
+        -0.1814001665749993
+      ],
+      "Q": [
+        -0.04342067136726891,
+        0.0
+      ],
+      "kind": "lift",
+      "s": 1.0,
+      "lift_mm": 0.0,
+      "weight_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\全程同帧姿态角度力矩与接触.csv",
+      "contact_N": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "label": "R/lift_extra/1/首个正离地",
+      "side": "L",
+      "group": "R",
+      "version": "原布置AA2原足板",
+      "key": "R_archive_warp_lift_linear/short interval/0/algebraic",
+      "q": [
+        -0.009458933194581355,
+        -0.1818766423127998
+      ],
+      "Q": [
+        -0.04341687175503577,
+        0.0
+      ],
+      "kind": "lift",
+      "s": 0.0625,
+      "lift_mm": 0.3125,
+      "weight_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\全程同帧姿态角度力矩与接触.csv",
+      "contact_N": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "label": "R/lift/8/5mm短段末",
+      "side": "L",
+      "group": "R",
+      "version": "原布置AA2原足板",
+      "key": "R_archive_warp_lift_linear/8/None/highs-ipm",
+      "q": [
+        -0.011330458206800564,
+        -0.1890317552142845
+      ],
+      "Q": [
+        -0.04335862906456425,
+        0.0
+      ],
+      "kind": "lift",
+      "s": 1.0,
+      "lift_mm": 5.0,
+      "weight_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\全程同帧姿态角度力矩与接触.csv",
+      "contact_N": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "geom_tol": {
+    "rod_m": 1e-06,
+    "branch_rad": 1e-05,
+    "axis_static_Nm": 1e-06
+  },
+  "budget": {
+    "root": {
+      "A": 8,
+      "B": 48,
+      "C": 16
+    },
+    "explicit": {
+      "A": 32,
+      "B": 2000,
+      "C": 160
+    },
+    "interval": {
+      "A": 0,
+      "B": 96,
+      "C": 32
+    }
+  },
+  "baseline": 11939,
+  "software": {
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "numpy": "2.2.6"
+  }
+}

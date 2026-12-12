@@ -1,0 +1,254 @@
+{
+  "ledger": [
+    {
+      "node": "R_Half",
+      "package": "C",
+      "call": 1,
+      "method": "highs-ipm",
+      "raw_vector": "R_Half_C_原始解.npz",
+      "max_equal": 2.6645352591003757e-15,
+      "max_ineq": 0.0,
+      "max_bounds": 0.0,
+      "torque_diff_Nm": 0.0,
+      "independent_torque_diff_Nm": 8.881784197001252e-16
+    },
+    {
+      "node": "R_Half",
+      "package": "D",
+      "call": 2,
+      "method": "highs-ds",
+      "raw_vector": "R_Half_D_原始解.npz",
+      "max_equal": 2.6645352591003757e-15,
+      "max_ineq": 0.0,
+      "max_bounds": 0.0,
+      "torque_diff_Nm": 0.0,
+      "independent_torque_diff_Nm": 8.881784197001252e-16
+    },
+    {
+      "node": "R_End",
+      "package": "C",
+      "call": 3,
+      "method": "highs-ipm",
+      "raw_vector": "R_End_C_原始解.npz",
+      "max_equal": 2.6645352591003757e-15,
+      "max_ineq": 0.0,
+      "max_bounds": 0.0,
+      "torque_diff_Nm": 0.0,
+      "independent_torque_diff_Nm": 8.881784197001252e-16
+    },
+    {
+      "node": "R_End",
+      "package": "D",
+      "call": 4,
+      "method": "highs-ds",
+      "raw_vector": "R_End_D_原始解.npz",
+      "max_equal": 2.6645352591003757e-15,
+      "max_ineq": 0.0,
+      "max_bounds": 0.0,
+      "torque_diff_Nm": 0.0,
+      "independent_torque_diff_Nm": 8.881784197001252e-16
+    },
+    {
+      "node": "X_Half",
+      "package": "C",
+      "call": 5,
+      "method": "highs-ipm",
+      "raw_vector": "X_Half_C_原始解.npz",
+      "max_equal": 1.7763568394002505e-15,
+      "max_ineq": 0.0,
+      "max_bounds": 0.0,
+      "torque_diff_Nm": 0.0,
+      "independent_torque_diff_Nm": 8.881784197001252e-16
+    },
+    {
+      "node": "X_Half",
+      "package": "D",
+      "call": 6,
+      "method": "highs-ds",
+      "raw_vector": "X_Half_D_原始解.npz",
+      "max_equal": 1.7763568394002505e-15,
+      "max_ineq": 0.0,
+      "max_bounds": 0.0,
+      "torque_diff_Nm": 0.0,
+      "independent_torque_diff_Nm": 8.881784197001252e-16
+    },
+    {
+      "node": "X_End",
+      "package": "C",
+      "call": 7,
+      "method": "highs-ipm",
+      "raw_vector": "X_End_C_原始解.npz",
+      "max_equal": 1.7763568394002505e-15,
+      "max_ineq": 0.0,
+      "max_bounds": 0.0,
+      "torque_diff_Nm": 0.0,
+      "independent_torque_diff_Nm": 8.881784197001252e-16
+    },
+    {
+      "node": "X_End",
+      "package": "D",
+      "call": 8,
+      "method": "highs-ds",
+      "raw_vector": "X_End_D_原始解.npz",
+      "max_equal": 1.7763568394002505e-15,
+      "max_ineq": 0.0,
+      "max_bounds": 0.0,
+      "torque_diff_Nm": 0.0,
+      "independent_torque_diff_Nm": 8.881784197001252e-16
+    }
+  ],
+  "order": [
+    {
+      "event": "generate_one_fixed_pose",
+      "route": "R",
+      "node": "Half",
+      "parent": "ROW6_C1_17-1024_半机身X线性步",
+      "key": "R_Half",
+      "t": 0.004762340603755042
+    },
+    {
+      "event": "B_gate",
+      "route": "R",
+      "node": "Half",
+      "key": "R_Half",
+      "pass_": true
+    },
+    {
+      "event": "C_gate",
+      "route": "R",
+      "node": "Half",
+      "key": "R_Half",
+      "pass_": true,
+      "call": 1
+    },
+    {
+      "event": "node_end",
+      "route": "R",
+      "node": "Half",
+      "key": "R_Half",
+      "parent": "ROW6_C1_17-1024_半机身X线性步",
+      "B": true,
+      "C": true,
+      "D": true,
+      "reason": [],
+      "B_solver_calls": 0,
+      "C_call": 1,
+      "D_call": 2,
+      "passed_all": true
+    },
+    {
+      "event": "generate_one_fixed_pose",
+      "route": "R",
+      "node": "End",
+      "parent": "R_Half",
+      "key": "R_End",
+      "t": 0.009524681207510084
+    },
+    {
+      "event": "B_gate",
+      "route": "R",
+      "node": "End",
+      "key": "R_End",
+      "pass_": true
+    },
+    {
+      "event": "C_gate",
+      "route": "R",
+      "node": "End",
+      "key": "R_End",
+      "pass_": true,
+      "call": 3
+    },
+    {
+      "event": "node_end",
+      "route": "R",
+      "node": "End",
+      "key": "R_End",
+      "parent": "R_Half",
+      "B": true,
+      "C": true,
+      "D": true,
+      "reason": [],
+      "B_solver_calls": 0,
+      "C_call": 3,
+      "D_call": 4,
+      "passed_all": true
+    },
+    {
+      "event": "generate_one_fixed_pose",
+      "route": "X",
+      "node": "Half",
+      "parent": "ROW6_C1_17-1024_半机身X线性步",
+      "key": "X_Half",
+      "t": 0.004762340603755042
+    },
+    {
+      "event": "B_gate",
+      "route": "X",
+      "node": "Half",
+      "key": "X_Half",
+      "pass_": true
+    },
+    {
+      "event": "C_gate",
+      "route": "X",
+      "node": "Half",
+      "key": "X_Half",
+      "pass_": true,
+      "call": 5
+    },
+    {
+      "event": "node_end",
+      "route": "X",
+      "node": "Half",
+      "key": "X_Half",
+      "parent": "ROW6_C1_17-1024_半机身X线性步",
+      "B": true,
+      "C": true,
+      "D": true,
+      "reason": [],
+      "B_solver_calls": 0,
+      "C_call": 5,
+      "D_call": 6,
+      "passed_all": true
+    },
+    {
+      "event": "generate_one_fixed_pose",
+      "route": "X",
+      "node": "End",
+      "parent": "X_Half",
+      "key": "X_End",
+      "t": 0.009524681207510084
+    },
+    {
+      "event": "B_gate",
+      "route": "X",
+      "node": "End",
+      "key": "X_End",
+      "pass_": true
+    },
+    {
+      "event": "C_gate",
+      "route": "X",
+      "node": "End",
+      "key": "X_End",
+      "pass_": true,
+      "call": 7
+    },
+    {
+      "event": "node_end",
+      "route": "X",
+      "node": "End",
+      "key": "X_End",
+      "parent": "X_Half",
+      "B": true,
+      "C": true,
+      "D": true,
+      "reason": [],
+      "B_solver_calls": 0,
+      "C_call": 7,
+      "D_call": 8,
+      "passed_all": true
+    }
+  ]
+}

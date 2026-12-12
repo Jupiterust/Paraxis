@@ -1,0 +1,17 @@
+{
+ "count": {
+  "io": 0,
+  "model_branch": 8,
+  "R": 24,
+  "factor": 2,
+  "row_pass": 6,
+  "verification": 2,
+  "query": 12,
+  "cert_pair": 32,
+  "pass": 40
+ },
+ "models": 5,
+ "raw_source": "计数逐次持久预占；模型按物理方案合并，共五类八分支。物理调用、额外活动集、网扫、CAD均零。",
+ "first": "K0,KI各一次SVD，选择的两个被动回代验证不含额外SVD。",
+ "conditional": "六个真实被动分支均止于符号、同点未决；其内额度封存"
+}

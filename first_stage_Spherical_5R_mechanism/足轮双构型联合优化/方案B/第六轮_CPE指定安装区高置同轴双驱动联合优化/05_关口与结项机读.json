@@ -1,0 +1,55 @@
+{
+  "approved": "3A897EDAA9FE009CEBDC11D325FEF3B9EBC15A54AE31B95F9A2DAFD23D1A7EF3",
+  "B_evaluated": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N09",
+    "N10",
+    "N11",
+    "N12",
+    "N13",
+    "N14",
+    "N16"
+  ],
+  "C_admitted": [
+    "N13",
+    "N16"
+  ],
+  "post_C_math_candidates": [
+    "N13",
+    "N16"
+  ],
+  "stop": "已完成获准候选归档回放与同键复核",
+  "possible_recommendations": 2,
+  "C_ranges": {
+    "N13": {
+      "rows": 460,
+      "standard_rows": 456,
+      "hard_block_count": 0
+    },
+    "N16": {
+      "rows": 460,
+      "standard_rows": 456,
+      "hard_block_count": 0
+    }
+  },
+  "D_history_reassessed": {
+    "G08": 16,
+    "B05": 16
+  },
+  "D_independent": 20,
+  "D_independent_pass": 20,
+  "D_root": 8,
+  "D_box": 10,
+  "C_box": 16,
+  "C_uncovered": {
+    "N13": 0,
+    "N16": 0
+  }
+}

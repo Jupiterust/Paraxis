@@ -1,0 +1,48 @@
+{
+ "hashes": {
+  "01_W0基线与接口源键.json": "7C16591D95382A72008CF0FDDC24707CE0235ABD291587C886492152F8A73B55",
+  "02_五模型八分支速度提升及对偶.json": "108FDA6D3F5A58BBBCCD5E5EAD40860B1F867477B3FFEC48070CA0112FF89D87",
+  "03_同任务效率载荷与工程接口.json": "105DCB1AD82F0845FC819E2F12B53229CFBFF2A8B2C8078EDBB60C1729698060",
+  "04_联合审核决策页.md": "92A5794783543158F8FEEA87A90D215DABBB5BC3E449D89597F738ACE58633B1",
+  "B_12证书与同任务见证.json": "A408906580211548C7206EC10DC25E57765A3CE7DD8EB5E102D9EB2B351B4981",
+  "B_工作量及终检.json": "47A81176F28DAB8543C6B1F7DDAF3C62E41096AD3F9798CA7D7382BBF25607CE"
+ },
+ "counts": {
+  "A": {
+   "test": 5,
+   "io": 0,
+   "configs": 11,
+   "cards": 22,
+   "anchor": 1
+  },
+  "B": {
+   "io": 0,
+   "model_branch": 8,
+   "R": 24,
+   "factor": 2,
+   "row_pass": 6,
+   "verification": 2,
+   "query": 12,
+   "cert_pair": 32,
+   "pass": 40
+  },
+  "C": {
+   "io": 0,
+   "interface": 22,
+   "demand_card": 5,
+   "decision": 1
+  }
+ },
+ "physical_calls": 0,
+ "poses": 0,
+ "cad": 0,
+ "loads": 0,
+ "former_A": 26.5339169,
+ "execution_errors": [
+  "首次独立 A 预占函数错误停点，经JP授权恢复",
+  "恢复后空数据预期失败与超时均已记录",
+  "C_01 脚本括号错误，未读源及预占C业务",
+  "C_03 输出决策页后 CRLF 与 LF 严格断言失败，C_04 仅按原文行尾归一复验，核验原始文件指纹；未重跑22/5/1"
+ ],
+ "record": "各包实耗见guard.jsonl，A累计另加首次记录；收到审核后方可结项"
+}

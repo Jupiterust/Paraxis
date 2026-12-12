@@ -1,0 +1,142 @@
+[('L/CPE=水平S+Roll+Pitch/X', 1.0, '等式'), ('L/CPE=水平S+Roll+Pitch/Y', 1.0, '等式'), ('L/CPE=水平S+Roll+Pitch/Z', 1.0, '等式'), ('WM-L/0/法向', 0.1, '等式'), ('WM-L/0/纵向', 0.1, '等式'), ('WM-L/0/横向', 0.1, '等式'), ('WM-L/rim_-1', 0.1, '活动单边'), ('WM-L/rim_1', 0.1, '活动单边'), ('WM-L/双缘相容钉住横倾', 1.0, '等式'), ('WA-L/0/正隙率', 0.1, '严格内点'), ('WA-L/1/正隙率', 0.1, '严格内点'), ('WA-L/2/正隙率', 0.1, '严格内点'), ('WA-L/3/正隙率', 0.1, '严格内点'), ('R/CPE=水平S+Roll+Pitch/X', 1.0, '等式'), ('R/CPE=水平S+Roll+Pitch/Y', 1.0, '等式'), ('R/CPE=水平S+Roll+Pitch/Z', 1.0, '等式'), ('WM-R/0/法向', 0.1, '等式'), ('WM-R/0/纵向', 0.1, '等式'), ('WM-R/0/横向', 0.1, '等式'), ('WM-R/rim_-1', 0.1, '活动单边'), ('WM-R/rim_1', 0.1, '活动单边'), ('WM-R/双缘相容钉住横倾', 1.0, '等式'), ('WA-R/0/法向', 0.1, '等式'), ('WA-R/0/纵向', 0.1, '等式'), ('WA-R/0/横向', 0.1, '等式'), ('WA-R/1/法向', 0.1, '等式'), ('WA-R/1/纵向', 0.1, '等式'), ('WA-R/1/横向', 0.1, '等式'), ('WA-R/2/法向', 0.1, '等式'), ('WA-R/2/纵向', 0.1, '等式'), ('WA-R/2/横向', 0.1, '等式'), ('WA-R/3/法向', 0.1, '等式'), ('WA-R/3/纵向', 0.1, '等式'), ('WA-R/3/横向', 0.1, '等式')]
+dict_keys(['scaled_singular_values', 'augmented_singular_values', 'point_geometry_rank', 'scaled_rank_lower_guard', 'scaled_sigma17_lower', 'nullity_with_air_free_rotor', 'rank_upper_basis', 'independent_matrix_vs_closed', 'residual_scaled', 'augmented_input_rows', 'physical_constraint', 'row_scale', 'column_scale', 'pivots'])
+[{'wheel': 'WM-L', 'side': 'L', 'band': -1, 'world_point': [0.15395115393755965, -0.12500000018231566, 0.0]}, {'wheel': 'WM-R', 'side': 'R', 'band': -1, 'world_point': [0.18936474866580344, 0.125, 0.0]}, {'wheel': 'WA-R', 'side': 'R', 'band': 0, 'world_point': [-0.1836467737397462, 0.137, -1.3877787807814457e-16]}, {'wheel': 'WA-R', 'side': 'R', 'band': 0, 'world_point': [-0.1836467737397462, 0.145, -1.3877787807814457e-16]}, {'wheel': 'WA-R', 'side': 'R', 'band': 1, 'world_point': [-0.1836467737397462, 0.113, -1.3877787807814457e-16]}, {'wheel': 'WA-R', 'side': 'R', 'band': 1, 'world_point': [-0.1836467737397462, 0.105, -1.3877787807814457e-16]}]
+[2.0, 2.0, 0.01, 0.002, 0.002, 0.05]
+dict_keys(['a', 'b', 'rB', 'rL', 'k', 'roll'])
+C_轮带力变量索引.json [{'wheel': 'WM-L', 'side': 'L', 'band': -1, 'world_point': [0.15395115393755965, -0.12500000018231566, 0.0]}, {'wheel': 'WM-R', 'side': 'R', 'band': -1, 'world_point': [0.18936474866580344, 0.125, 0.0]}, {'wheel': 'WA-R', 'side': 'R', 'band': 0, 'world_point': [-0.1836467737397462, 0.137, -1.3877787807814457e-16]}, {'wheel': 'WA-R', 'side': 'R', 'band': 0, 'world_point': [-0.1836467737397462, 0.145, -1.3877787807814457e-16]}, {'wheel': 'WA-R', 'side': 'R', 'band': 1, 'world_point': [-0.1836467737397462, 0.113, -1.3877787807814457e-16]}, {'wheel': 'WA-R', 'side': 'R', 'band': 1, 'world_point': [-0.1836467737397462, 0.105, -1.3877787807814457e-16]}]
+D_独立配载.json {'pass_': True, 'call': {'call': 2, 'pack': 'D', 'point_key': 'X_End_等收差净恢复_K012_lambda0.1', 'parent': 1, 'contact_mode': 'K012', 'geometry_sha': '195583F9CD1B3168EF1F339EECA12E892A6E03C7FA2D8BF85044FE72876E6A61', 'input_matrix_sha': 'AC92296A1C5B3FDB4AF197AE31118C458659F6002C8C111E649F6511F7C41840', 'method': 'highs-ds', 'physical_limit': 1, 'leading_available': 1, 'maxiter': 500, 'time_limit_s': 25.0, 'timestamp_Beijing': '2026-12-09T12:46:51.290864+08:00', 'status': 0, 'iterations': 6, 'raw': 'D_同点原始向量.npz', 'message': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 'maximum_eq_residual': 3.552713678800501e-15}, 'three_wheel_lower_N': [69.86963410995575, 30.97300849176378, 46.304956436439824], 'wheel_f_N': [[0.0, 0.0, 69.8704344305693], [0.0, 0.0, 0.0], [0.0, 0.0, 30.973808812377325], [0.0, 0.0, 46.30575675705337]], 'wheel_lower_guard_N': 0.000800320613548046, 'zero_sole_load_shape': [2, 720, 3], 'WA_L_each_zero': True, 'legs_axes': [{'axis': 'L_M1', 'theta_deg': 
+dict_keys(['wheel', 'physical_side', 'host', 'host_center_m', 'host_axis', 'E0', 'wheel450', 'primary', 'axis_sign_definition', 'shaft_source', 'shaft_proxy_mm', 'tyre_proxy_mm', 'drive_reference', 'rotating_model', 'actual_brake_capacity', 'actual_rolling_resistance', 'steering_evidence', 'turning_model', 'tyre_mu_verified', 'phase_origin', 'positive_rolling_direction', 'radius_m', 'theta_formula'])
+768056, -0.13499999999999995, 0.08350718781016797]], 'radius': 0.08350718781016767, 'contact_xyz_m': [[0.17828251509768056, -0.12499999999999993, 3.0531133177191805e-16]], 'contact_gap_m': 3.0531133177191805e-16, 'longitudinal': [-1.0, -1.0322522651504597e-16, 0.0], 'lateral': [1.0322522651504597e-16, -1.0, 0.0], 'sole_world_m': [0.3729067725613708, -0.12499999999999992, 0.07177903097482058]}, 'primary': True, 'axis_sign_definition': '与原生 E0 主轮相同向；辅轮按本侧档内圆柱轴标号并追 CPE 变换', 'shaft_source': 'E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_CPE指定安装区高置同轴双驱动联合优化\\A_原生坐标核对.csv', 'shaft_proxy_mm': None, 'tyre_proxy_mm': None, 'drive_reference': '旧 r62_model 主轮拟定 ±4 N·m 对照；实际驱动／回灌／制动曲线未知', 'rotating_model': '独立自转＋驱动需求对照；零矩自由滚动仅作理想参考', 'actual_brake_capacity': None, 'actual_rolling_resistance': None, 'steering_evidence': None, 'turning_model': '无转向增量，固定宿主轴', 'tyre_mu_verified': None, 'phase_origin': '本轮名义记录用 E0 或 450 冻结快照作为各方向 φ=0；实物绝对相位待证', 'positive_rolling_direction': 'a×n', 'radius_m': 0.08350718781016767, 'theta_formula': 'a·[Σ((c−O)×f)] + τdrive_or_brake = 0，支架反作用反号。'}
+"""Pinned Q1 checks and scalar signed velocity coefficients."""
+import csv
+import hashlib
+import json
+import re
+import sys
+import time
+import types
+from pathlib import Path
+
+import numpy as np
+from mpmath import iv
+
+OUT=Path(__file__).resolve().parent
+BASE=OUT.parent
+TASKS=BASE/'第六轮_任务书待联合审核'
+P=BASE/'第六轮_O7P7-N16三轮支撑空间多目标效率边界与杆轴代理'
+PREFIX='Paraxis_O7P7-N16三轮支撑完整有界空间切向降足能力与多窗口效率极限'
+SHA='C62259F91DAEC53BB5A4C39E5FF1089621B9BDA4D3A0F1D1D7E8D2AFA2280C02'
+CAP=np.array([2.,2.,.010,.002,.002,.050])
+RECT=[[.75,1.],[0.,.03125]]
+iv.dps=50
+
+def sha(b):
+    return hashlib.sha256(b).hexdigest().upper()
+
+def j(p):
+    return json.loads(p.read_text(encoding='utf-8-sig'))
+
+def enc(x):
+    if isinstance(x,(np.ndarray,np.generic)):
+        return x.tolist()
+    if isinstance(x,Path):
+        return str(x)
+    raise TypeError(type(x))
+
+def out(n,x):
+    (OUT/n).write_text(json.dumps(x,ensure_ascii=False,indent=2,default=enc,allow_nan=False)+'\n',encoding='utf8')
+
+def tab(n,rows):
+    with (OUT/n).open('w',encoding='utf-8-sig',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=list(dict.fromkeys(k for x in rows for k in x)))
+        w.writeheader()
+        for x in rows:
+            w.writerow({k:json.dumps(v,ensure_ascii=False,default=enc) if isinstance(v,(list,tuple,dict,np.ndarray)) else v for k,v in x.items()})
+
+def printed(m):
+    return [np.nextafter(float(m.a),-np.inf),np.nextafter(float(m.b),np.inf)]
+
+def load():
+    t=time.perf_counter()
+    task=TASKS/(PREFIX+'_正式执行任务书_v1.0_待三方签批.md')
+    sig=TASKS/(PREFIX+'_正式执行任务书_v1.0_三方签批与负责人执行授权关联.md')
+    prop=TASKS/(PREFIX+'_正式研究提案_v1.0_待三方联合审核.md')
+    pins=[(task,SHA,16280),(sig,'B8B5121AFCA8CE5552A45178B8BC0E1FAFD40E7C168F769B78A2F1EC3FF2F93A',1838),
+        (prop,'80E9560CBD592DF4AD678538658EA3BA1791989E29F9B27C8814820A477F1FDD',8045)]
+    for p,h,n in pins:
+        raw=p.read_bytes()
+        assert sha(raw)==h and len(raw)==n,p
+    assert SHA in sig.read_text(encoding='utf8')
+    manifest=P/'交付_SHA256.json'
+    mf=j(manifest)
+    assert len(mf)==25
+    def module(n):
+        p=P/(n+'.py')
+        b=p.read_bytes()
+        assert sha(b)==mf[p.name]['sha256'] and len(b)==mf[p.name]['bytes']
+        m=types.ModuleType(n);m.__file__=str(p)
+        sys.modules[n]=m
+        exec(compile(b,str(p),'exec'),m.__dict__)
+        return m
+    prev=module('a_family')
+    # Frozen read-only functions are used for the original geometry and
+    # independently assembled direct tangency. No upstream writer runs.
+    r,old,tang,mg,plan,q,x,k,ref,ap,prev_archive=prev.bootstrap()
+    for p,h,n in pins:
+        r.pin(p,h,n,sig)
+        r.b(p,'本轮签批和授权')
+    r.b(manifest,'前专项25项原交付')
+    for f,rec in mf.items():
+        r.pin(P/f,rec['sha256'],rec['bytes'],manifest)
+        r.b(P/f,'前专项原交付逐份')
+    log=r.j(P/'执行与输入终检.json','前专项输入及总账')
+    assert log['current']==12377 and log['packs']==dict(A=0,B=0,C=0)
+    for rec in log['input_files']:
+        r.pin(rec['path'],rec['sha256'],rec['bytes'],P/'执行与输入终检.json')
+        r.b(rec['path'],'前专项实际传递依赖')
+    assert len(r.refs(task,'签批稿引用'))==10 and len(r.refs(prop,'提案引用'))==5
+    r.b(P/'三方正式结项与勘误归档_v1.0.md','正式归档与额度')
+    annex=P/'三方结项勘误'
+    seal=annex/'勘误附件_SHA256.json'
+    for f,v in r.j(seal,'八行独立附件指纹').items():
+        path=annex/f if (annex/f).exists() else P/f
+        r.pin(path,v['sha256'],v['bytes'],seal)
+        r.b(path,'八行勘误附件')
+    def getcsv(p):
+        return list(csv.DictReader(r.t(p,'正式表及八行对照').splitlines()))
+    ori=getcsv(P/'C_四项对照新旧逐窗.csv')
+    new=getcsv(annex/'C_四项对照新旧逐窗_八行修正版.csv')
+    p0=r.j(P/'A_Q1仿射映射与误差.json','冻结D0系数、误差、四历史方向')
+    dif=[]
+    for a,b in zip(ori,new,strict=True):
+        delta=[z for z in a if a[z]!=b[z]]
+        if delta:
+            assert delta==['new_consumption_upper'] and a['direction']=='原路线延续'
+            assert float(a[delta[0]])<0 and float(b[delta[0]])<0 and 'L/中心线代理/' in a['row']
+            dif.append(dict(row=a['row'],before=float(a[delta[0]]),after=float(b[delta[0]])))
+    assert sorted(int(v['row'].split('/')[2]) for v in dif)==[0,1,2,5,66,67,71,72]
+    assert len(new)==1652
+    cH=min(float(z['margin_lower'])/(4*float(z['new_consumption_upper'])) for z in new if z['direction']=='原路线延续' and z['category']=='内部' and float(z['new_consumption_upper'])>0)
+    assert abs(cH-.3143752536587578)<2e-15
+    p=old.start(q,k,ref)
+    assert q['key']==p0['point_key'] and q['only_mode']==p0['contact']=='K012'
+    wk,wr=tang.fixed_wrenches(r,q)
+    derivative=tang.old_series(r,p,k,q,x,plan)
+    M,_,Q=old.columns(p,k,q)
+    obj,rows,G,scale=tang.geometry(p,k,q)
+    back=tang.recovery(G,scale,M,rows,obj,p,q,k)
+    U=back['augmented_input_rows']
+    B=back['rank_upper_basis']
+    I=np.eye(7)
+    assert np.max(abs(U@B-I))<=1e-12 and np.max(abs(B[:,:6]-M))<1e-11
+    assert np.max(abs(B[:,6]-np.eye(24)[21]))<1e-13
+    nmap=[mg.n16_map(r,ap,p,q,k,i) for i in (0,1)]
+    rate=[]
+    phase=[]
+    material=[]
+    for i,o in enumerate(obj):
+        twice=np.zeros((4,6))
+        for g,(gain,*_) in enumerate(o['upper']):
+            twice[2*g:2*g+2]=M[6+4*i+2*g]+np.outer(gain,M[7+4*i+2*g])
+        rate.append(twice)
+       

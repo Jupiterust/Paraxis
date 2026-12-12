@@ -1,0 +1,501 @@
+{
+  "timestamp": "2026-12-01T12:34:56+08:00",
+  "baseline_R6": 7494,
+  "digests": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_腿部与足踝联合力矩可行域专项_正式任务书_v1.0_待三方审核.md": "4112c177f500351146f35eae25951644f68ea70a4e399ece3569f4dc4cf40f11",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_腿部与足踝联合力矩可行域专项_v1.0_三方签批记录.md": "80f86885c94e9d50a710e06b85d57febdf4e11037790859a2931775c658c2d65",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/验收与追溯.json": "6521a940bb90d8b476d59c0020060d6f3f442fda6c3dd598ab0d831276bed807",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/合并调用账.jsonl": "9c2f6c44a92b1037ff19f566a731490229ac903f015d6d2df92e06690689d1af",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/关口I与独立复核_审计后.json": "cbc8c24268243aadf0cf7bcec8609a3e326fcb1a6eba9ab0e887acfd332730cf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/关口I与独立复核.json": "3843a42d8dc8f5e4d5e2a033abd9363020efe3f2fe262a7bb3a66f7bdf6137da",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/初值迭代审计.json": "fe1f1963a897dd65481f3404febf9a8762980098d846a1dbf0a5e889d923427b",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/输入回归与E0验收.json": "aa6fff04582d9fb0cf3edea4fae40c5478187791e6a7ddfe244f371f06a42391",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_pressure.py": "c5857be54168d197d3106c6627cf03d143ba949400300961fbc3e31ebbc77985",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_replay.py": "787e53761aa183b33c072c81471ea93b96e0bb6401ea0e548bb7db91db4f50ec",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_verify.py": "bd09c13bc991b530dbb2fcd09d33632b1ebd694dc58b9ebe2bc02b8bd9b85884",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/踝轴与坐标字典.json": "dad8c208b52c608f8c0618f7bc97ed288fc7b92a20fdb4b3ea454d9b18162584",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/六概念固定筛选.json": "8b2518aace535e32d679e7e5954d2fc67a61e5d4a07e9d1db12dfc200e8d0608",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb"
+  },
+  "bounds": {
+    "replay": 120,
+    "scan": 650,
+    "mass": 260,
+    "concept": 270,
+    "path": 300,
+    "verify": 200
+  },
+  "fixed_mass_kg": 15.0,
+  "fixed_foot_track_mm": 250.0,
+  "active_deg": 50.0,
+  "theta_half_deg": 10.0,
+  "primary_hold_Nm": 11.16,
+  "model": "local CPE, exclusive E contacts; E1 may use positive left gap",
+  "variables": [
+    [
+      -0.28,
+      0.3
+    ],
+    [
+      -0.35,
+      0.35
+    ],
+    [
+      -0.52,
+      0.52
+    ],
+    [
+      -0.26,
+      0.26
+    ],
+    [
+      -0.12,
+      0.12
+    ],
+    [
+      0.64,
+      0.86
+    ]
+  ],
+  "branch": "same lower and spherical assembly; nearest archived locked-yaw root",
+  "singular_limits": [
+    0.012,
+    0.001
+  ],
+  "limit_per_seed": 120,
+  "max_seeds": 8,
+  "fixed_order": [
+    "reference E0 and audits",
+    "ideal leg caps",
+    "Pitch-only",
+    "Roll-only",
+    "paired caps",
+    "bounded posture corrections",
+    "mass runs",
+    "concepts",
+    "independent verification"
+  ],
+  "scan": {
+    "leg": [
+      11.16,
+      12.0,
+      13.0,
+      14.0
+    ],
+    "roll": [
+      0.0,
+      2.0,
+      5.0,
+      null
+    ],
+    "pitch": [
+      0.0,
+      8.0,
+      12.0,
+      16.0,
+      21.0,
+      null
+    ],
+    "postures": [
+      "E0",
+      "ground",
+      "air",
+      "partial"
+    ],
+    "lower_mass": "five fixed capacity pairs across four leg caps and two posture refinements per mass"
+  },
+  "search": [
+    {
+      "seed": "R0",
+      "source": "touchdown_ideal",
+      "start": [
+        -0.13436679478186844,
+        0.1520525855075697,
+        -0.1118354122895571,
+        0.1412283749719697,
+        -0.12,
+        0.8599999999999997
+      ],
+      "left_raise_m": 0.0,
+      "ankle_pairs": [
+        [
+          null,
+          21.0
+        ],
+        [
+          null,
+          16.0
+        ]
+      ],
+      "phase_max_iterations": [
+        56,
+        64
+      ]
+    },
+    {
+      "seed": "R1",
+      "source": "unload_11p16",
+      "start": [
+        -0.12565147082053066,
+        0.1457941273569689,
+        -0.08877896136368557,
+        0.13053417218719324,
+        -0.11965059392269854,
+        0.86
+      ],
+      "left_raise_m": 0.0,
+      "ankle_pairs": [
+        [
+          2.0,
+          21.0
+        ],
+        [
+          2.0,
+          16.0
+        ]
+      ],
+      "phase_max_iterations": [
+        56,
+        64
+      ]
+    },
+    {
+      "seed": "R2",
+      "source": "raised_ideal",
+      "start": [
+        -0.13302875823004792,
+        0.16301387119104715,
+        -0.1251525376145059,
+        0.14329730478477093,
+        -0.11999999999999968,
+        0.8599999999999993
+      ],
+      "left_raise_m": 0.005,
+      "ankle_pairs": [
+        [
+          null,
+          21.0
+        ],
+        [
+          null,
+          16.0
+        ]
+      ],
+      "phase_max_iterations": [
+        56,
+        64
+      ]
+    },
+    {
+      "seed": "R3",
+      "source": "B2_reaction_archive",
+      "start": [
+        -0.00012050678708792289,
+        0.1188897006391974,
+        -0.14770674126454544,
+        0.008127242919502736,
+        -0.048009604909958536,
+        0.7900533064784506
+      ],
+      "left_raise_m": 0.0,
+      "ankle_pairs": [
+        [
+          null,
+          null
+        ],
+        [
+          2.0,
+          21.0
+        ]
+      ],
+      "phase_max_iterations": [
+        56,
+        64
+      ]
+    },
+    {
+      "seed": "R4",
+      "source": "C2_reaction_archive_with_back_shift",
+      "start": [
+        -0.06705709911409419,
+        0.10152535686677534,
+        -0.12820354487375066,
+        0.03627447169096033,
+        -0.058142148663276993,
+        0.842786200397009
+      ],
+      "left_raise_m": 0.0,
+      "ankle_pairs": [
+        [
+          0.0,
+          21.0
+        ],
+        [
+          5.0,
+          16.0
+        ]
+      ],
+      "phase_max_iterations": [
+        56,
+        64
+      ]
+    },
+    {
+      "seed": "R5",
+      "source": "touchdown_perturbation_lower_forward_yaw",
+      "start": [
+        -0.11136679478186845,
+        0.1400525855075697,
+        -0.0518354122895571,
+        0.1262283749719697,
+        -0.064,
+        0.8299999999999996
+      ],
+      "left_raise_m": 0.0,
+      "ankle_pairs": [
+        [
+          null,
+          12.0
+        ],
+        [
+          2.0,
+          16.0
+        ]
+      ],
+      "phase_max_iterations": [
+        56,
+        64
+      ]
+    },
+    {
+      "seed": "R6",
+      "source": "touchdown_perturbation_other_roll",
+      "start": [
+        -0.14936679478186843,
+        0.1770525855075697,
+        -0.19183541228955708,
+        0.22122837497196968,
+        -0.06,
+        0.8449999999999996
+      ],
+      "left_raise_m": 0.0,
+      "ankle_pairs": [
+        [
+          5.0,
+          21.0
+        ],
+        [
+          5.0,
+          12.0
+        ]
+      ],
+      "phase_max_iterations": [
+        56,
+        64
+      ]
+    },
+    {
+      "seed": "R7",
+      "source": "raised_perturbation_lateral",
+      "start": [
+        -0.09302875823004791,
+        0.14501387119104717,
+        -0.1051525376145059,
+        0.10329730478477092,
+        -0.06499999999999967,
+        0.8399999999999993
+      ],
+      "left_raise_m": 0.005,
+      "ankle_pairs": [
+        [
+          0.0,
+          21.0
+        ],
+        [
+          2.0,
+          16.0
+        ]
+      ],
+      "phase_max_iterations": [
+        56,
+        64
+      ]
+    }
+  ],
+  "concept_models": [
+    {
+      "id": "P1",
+      "kind": "passive",
+      "active": [
+        false,
+        false
+      ],
+      "cap": [
+        null,
+        null
+      ],
+      "variant": 1,
+      "parts": [
+        0.0,
+        0.0,
+        0.08,
+        0.09,
+        0.03
+      ]
+    },
+    {
+      "id": "P2",
+      "kind": "passive",
+      "active": [
+        false,
+        false
+      ],
+      "cap": [
+        null,
+        null
+      ],
+      "variant": 2,
+      "parts": [
+        0.0,
+        0.0,
+        0.11,
+        0.11,
+        0.04
+      ]
+    },
+    {
+      "id": "AP1",
+      "kind": "active_pitch",
+      "active": [
+        false,
+        true
+      ],
+      "cap": [
+        null,
+        16.0
+      ],
+      "variant": 1,
+      "parts": [
+        0.24,
+        0.11,
+        0.04,
+        0.12,
+        0.04
+      ]
+    },
+    {
+      "id": "AP2",
+      "kind": "active_pitch",
+      "active": [
+        false,
+        true
+      ],
+      "cap": [
+        null,
+        21.0
+      ],
+      "variant": 2,
+      "parts": [
+        0.31,
+        0.14,
+        0.05,
+        0.13,
+        0.04
+      ]
+    },
+    {
+      "id": "AR1",
+      "kind": "active_roll",
+      "active": [
+        true,
+        false
+      ],
+      "cap": [
+        2.0,
+        null
+      ],
+      "variant": 1,
+      "parts": [
+        0.16,
+        0.06,
+        0.08,
+        0.11,
+        0.04
+      ]
+    },
+    {
+      "id": "AR2",
+      "kind": "active_roll",
+      "active": [
+        true,
+        false
+      ],
+      "cap": [
+        5.0,
+        null
+      ],
+      "variant": 2,
+      "parts": [
+        0.22,
+        0.08,
+        0.1,
+        0.12,
+        0.04
+      ]
+    },
+    {
+      "id": "AA1",
+      "kind": "dual_active",
+      "active": [
+        true,
+        true
+      ],
+      "cap": [
+        2.0,
+        16.0
+      ],
+      "variant": 1,
+      "parts": [
+        0.38,
+        0.14,
+        0.0,
+        0.15,
+        0.05
+      ]
+    },
+    {
+      "id": "AA2",
+      "kind": "dual_active",
+      "active": [
+        true,
+        true
+      ],
+      "cap": [
+        5.0,
+        21.0
+      ],
+      "variant": 2,
+      "parts": [
+        0.48,
+        0.17,
+        0.0,
+        0.17,
+        0.05
+      ]
+    }
+  ],
+  "concept_interface": "local CPE and sole; static continuous capacity hypotheses, no specified source",
+  "concept_mirror_axis_sign": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "path_only_if": "same 15kg model with E0 plus independently verified E1 at all eight axes <= 11.16"
+}

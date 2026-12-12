@@ -1,0 +1,7 @@
+{"call": 1, "package": "mass", "key": "13/mass0/0/ankle", "solver": "SLSQP_single_resultant", "status": 9, "iterations": 56, "timestamp": "2026-12-01T12:40:44+08:00"}
+{"call": 2, "package": "mass", "key": "mass0/0/zero_unbounded", "solver": "highs-ipm", "status": 0, "iterations": 12, "timestamp": "2026-12-01T12:40:44+08:00"}
+{"call": 3, "package": "mass", "key": "mass0/0/cap11.16", "solver": "highs-ipm", "status": 0, "iterations": 343, "timestamp": "2026-12-01T12:40:44+08:00"}
+{"call": 4, "package": "mass", "key": "mass0/0/cap12.0", "solver": "highs-ipm", "status": 0, "iterations": 95, "timestamp": "2026-12-01T12:40:45+08:00"}
+{"call": 5, "package": "mass", "key": "mass0/0/cap13.0", "solver": "highs-ipm", "status": 0, "iterations": 190, "timestamp": "2026-12-01T12:40:46+08:00"}
+{"call": 6, "package": "mass", "key": "mass0/0/cap14.0", "solver": "highs-ipm", "status": 0, "iterations": 160, "timestamp": "2026-12-01T12:40:47+08:00"}
+{"call": 7, "package": "mass", "key": "13/mass1/0/ankle", "solver": "SLSQP_single_resultant", "status": 9, "iterations": 56, "timestamp": "2026-12-01T12:40:55+08:00"}

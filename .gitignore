@@ -1,0 +1,13 @@
+# Python cache and compiled output
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating-system and editor noise
+Thumbs.db
+.DS_Store
+
+# Preserve nested repository metadata outside the root index
+**/.git.nested-preserved/

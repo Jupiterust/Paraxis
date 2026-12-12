@@ -1,0 +1,42 @@
+[
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑完整有界空间切向\\A_Q1速度和三域.json",
+    "bytes": 73277,
+    "sha256": "13E2DD9AED0EE752759B6D2770971DC31E6114AD74C6AAEFDF1009AA91F581C2",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑分阶段降足与调姿的净收益及多窗口代价_正式执行任务书_v1.0_待三方签批.md",
+    "uses": [
+      "同源齐次约束和轴映射"
+    ],
+    "after_sha256": "13E2DD9AED0EE752759B6D2770971DC31E6114AD74C6AAEFDF1009AA91F581C2"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑完整有界空间切向\\B_符号阈值下偏航零值与恢复证书.json",
+    "bytes": 1965,
+    "sha256": "BED41DCE1E707D2F1C14AC7344D2E1E217B254A04786BE1CE19A6A9A571DA32A",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑分阶段降足与调姿的净收益及多窗口代价_正式执行任务书_v1.0_待三方签批.md",
+    "uses": [
+      "上轮B11"
+    ],
+    "after_sha256": "BED41DCE1E707D2F1C14AC7344D2E1E217B254A04786BE1CE19A6A9A571DA32A"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑完整有界空间切向\\B_完整查询与十二轴证书.json",
+    "bytes": 417472,
+    "sha256": "60CE6DD617D6CEDC2BB8D9D568692526885EB97E0E9286DE8AFB998670761249",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑分阶段降足与调姿的净收益及多窗口代价_正式执行任务书_v1.0_待三方签批.md",
+    "uses": [
+      "上轮B02/D2"
+    ],
+    "after_sha256": "60CE6DD617D6CEDC2BB8D9D568692526885EB97E0E9286DE8AFB998670761249"
+  },
+  {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑完整有界空间切向\\C_原表413物理行.csv",
+    "bytes": 94596,
+    "sha256": "1523FC3648F4E1A944341C56CAF6731DED6076404FBFE6EB5D488B4705281638",
+    "expected_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑分阶段降足与调姿的净收益及多窗口代价_正式执行任务书_v1.0_待三方签批.md",
+    "uses": [
+      "逐一窗及特殊行定义"
+    ],
+    "after_sha256": "1523FC3648F4E1A944341C56CAF6731DED6076404FBFE6EB5D488B4705281638"
+  }
+]

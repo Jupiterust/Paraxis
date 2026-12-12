@@ -1,0 +1,21 @@
+{
+  "admissible": [
+    "G08",
+    "G11",
+    "G13",
+    "G14",
+    "G15"
+  ],
+  "pareto": [
+    "G08",
+    "G13",
+    "G15"
+  ],
+  "full_pass_reservations": [
+    "G08",
+    "G13"
+  ],
+  "full_budget_each": 260,
+  "first_rule": "先最低 A 奇异值裕量，再杆力；第二套保留低保持矩的取舍",
+  "signed_b_stop": false
+}

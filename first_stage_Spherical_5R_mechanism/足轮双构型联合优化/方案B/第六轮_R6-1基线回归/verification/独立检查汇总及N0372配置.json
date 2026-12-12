@@ -1,0 +1,133 @@
+{
+  "history": {
+    "geometry_id": 4414,
+    "layout_id": 5300,
+    "branch_id": 5300
+  },
+  "split": {
+    "group": {
+      "archived_difference": 0.0,
+      "vertical_balance_error_N": 3.979039320256561e-13,
+      "max_band_delta_N": 20.257414917759814,
+      "max_A_roll_delta_Nm": 0.8102965967103894,
+      "peak_motor_Nm": 10.476801792570075,
+      "final_normal_N": {
+        "LE_z_N": 0.0,
+        "LW_z_N": 53.31758508224026,
+        "LA_z_N": 20.257414917759743,
+        "RE_z_N": 0.0,
+        "RW_z_N": 53.317585082240235,
+        "RA_z_N": 20.257414917759764
+      }
+    },
+    "band_and_roll": {
+      "archived_difference": 0.0,
+      "vertical_balance_error_N": 8.526512829121202e-14,
+      "max_band_delta_N": 2.500000000000032,
+      "max_A_roll_delta_Nm": 0.050000000000000155,
+      "peak_motor_Nm": 10.476801792570075,
+      "final_normal_N": {
+        "LE_z_N": 0.0,
+        "LW_z_N": 53.31758508224027,
+        "LA_z_N": 20.257414917759736,
+        "RE_z_N": 0.0,
+        "RW_z_N": 53.317585082240214,
+        "RA_z_N": 20.257414917759768
+      }
+    },
+    "band_roll_lateral": {
+      "archived_difference": 0.0,
+      "vertical_balance_error_N": 3.694822225952521e-13,
+      "max_band_delta_N": 2.5000000000000817,
+      "max_A_roll_delta_Nm": 0.05000000000001925,
+      "peak_motor_Nm": 10.476801792570072,
+      "final_normal_N": {
+        "LE_z_N": 0.0,
+        "LW_z_N": 53.31758508224025,
+        "LA_z_N": 20.257414917759764,
+        "RE_z_N": 0.0,
+        "RW_z_N": 53.31758508224024,
+        "RA_z_N": 20.25741491775974
+      }
+    }
+  },
+  "fixed_N0372": {
+    "raw_row": [
+      403.83882922679186,
+      150.0,
+      -43.68040805310011,
+      39.60688643530011,
+      0.31072033252567055,
+      96.4348582457751,
+      0.5896550372429191,
+      450.0,
+      -0.571226567029953,
+      19.042201256379485,
+      -44.62213074788451,
+      62.08052624575794,
+      -37.95314810615709,
+      -48.84913983752194,
+      85.75055889639152,
+      34.75189751522208,
+      110.96729880725724,
+      0.6927386445061309,
+      44.24131522335745,
+      32.42844700039234,
+      110.96729880725724,
+      -250.18224643541296
+    ],
+    "rod_in_metres": [
+      0.4038388292267919,
+      0.15,
+      0.5361897152528518,
+      0.429526671629102
+    ],
+    "rod_mass_each_kg": [
+      0.20999619119793178,
+      0.078,
+      0.2144758861011407,
+      0.20617280238196897
+    ],
+    "CP_m": 0.1666050466202107,
+    "PE_m": 0.36958466863264106,
+    "wheel_radius_m": 0.0964348582457751,
+    "caster_radius_m": 0.06208052624575794,
+    "caster_local_m": [
+      -0.044622130747884514,
+      -0.03795314810615709
+    ],
+    "track_m": 0.4,
+    "remaining_body_mass_kg": 4.522710240637917,
+    "remaining_body_cg_m": [
+      0.0,
+      0.0,
+      0.075
+    ]
+  },
+  "preload_control_archived": {
+    "pitch_only": {
+      "pointwise_pass": 23,
+      "first_force_fail": null,
+      "coupled_solver_status": 0,
+      "coupled_peak_Nm": 10.395469100604526
+    },
+    "common_roll_point": {
+      "pointwise_pass": 14,
+      "first_force_fail": 233,
+      "coupled_solver_status": 2,
+      "max_missing_Roll_Nm_and_step": [
+        3.4343595962111966,
+        254
+      ]
+    },
+    "offset_roll_point": {
+      "pointwise_pass": 14,
+      "first_force_fail": 233,
+      "coupled_solver_status": 2,
+      "max_missing_Roll_Nm_and_step": [
+        3.368546350387321,
+        254
+      ]
+    }
+  }
+}

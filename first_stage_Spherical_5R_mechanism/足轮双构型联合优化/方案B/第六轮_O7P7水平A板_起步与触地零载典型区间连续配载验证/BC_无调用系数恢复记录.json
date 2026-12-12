@@ -1,0 +1,7 @@
+{
+  "retained_start_and_return_records": 20,
+  "reason": "活动面加权 Gram 正规方程的回代误差超出路由构造条件",
+  "solution": "从同一组持久化端点、内点和两个新增中点出发，改用不平方条件数的薄 SVD；必要时仅保留仿射候选",
+  "prior_source_sha": "3ec7a02a596be63ea23eafb181299cdfe70e8198b1d884910447e2eab81763d0",
+  "additional_solves": 0
+}

@@ -1,0 +1,44 @@
+{
+  "checked_local_report_links": 37,
+  "phase_D_existing_digests_checked": 336,
+  "phase_D_two_working_assemblies_preexistently_differ_from_phase_C_archive": true,
+  "phase_D_13_corrected_by_separate_geometry_trace": true,
+  "verified_switches": [
+    {
+      "file": "E2_45_level_0_41_逐帧.csv",
+      "samples": 394,
+      "split": false,
+      "force_balance_residual_N": 1.1084466677857563e-12,
+      "maximum_sample_force_change_N": 2.500000000000423,
+      "peak_Nm": 10.627976530429683
+    },
+    {
+      "file": "E2_45_level_0_41_逐帧.csv",
+      "samples": 394,
+      "split": true,
+      "force_balance_residual_N": 5.795364188543317e-13,
+      "maximum_sample_force_change_N": 2.500000000000016,
+      "peak_Nm": 10.385556379520382
+    },
+    {
+      "file": "E2_加密复核_81_mu0.50_CoP3mm.csv",
+      "samples": 554,
+      "split": true,
+      "force_balance_residual_N": 3.979039320256561e-13,
+      "maximum_sample_force_change_N": 2.5000000000000977,
+      "peak_Nm": 10.385556379520375
+    },
+    {
+      "file": "E2_加密复核_41_mu0.45_CoP5mm.csv",
+      "samples": 394,
+      "split": false,
+      "force_balance_residual_N": 2.5579538487363607e-13,
+      "maximum_sample_force_change_N": 2.500000000000221,
+      "peak_Nm": 10.711081130961773
+    }
+  ],
+  "cad_updates": 0,
+  "verified_reverse_samples": 394,
+  "machine_pose_count": 70,
+  "stage_E_artifacts": "isolated results, no prior geometry file written"
+}

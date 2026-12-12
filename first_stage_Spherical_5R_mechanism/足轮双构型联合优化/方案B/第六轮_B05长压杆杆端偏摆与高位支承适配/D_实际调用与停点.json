@@ -1,0 +1,42 @@
+{
+  "A": {
+    "截面": 6,
+    "SF": 3,
+    "组合算术": 18,
+    "每项杆号": 2
+  },
+  "B": {
+    "cap": 24,
+    "calls": 8,
+    "by_combination": {
+      "T04": 4,
+      "T05": 4
+    },
+    "failed_or_interrupted": 0
+  },
+  "C": {
+    "cap": 976,
+    "standard": 0,
+    "supplement": 0,
+    "independent": 0,
+    "entry": false
+  },
+  "root": 0,
+  "contact_force": 0,
+  "new_pose": 0,
+  "interval": 0,
+  "actual_mass_recompute": 0,
+  "CAD": 0,
+  "physical_test": 0,
+  "global_before": 11979,
+  "global_after": 11979,
+  "global_cap": 24000,
+  "certificate": 1,
+  "promotion": 0,
+  "recommended_B05": 0,
+  "end_by_combination": {
+    "T04": "未决，关闭C",
+    "T05": "未决，关闭C"
+  },
+  "stop": "提交三方审核，G08保留冻结基准"
+}

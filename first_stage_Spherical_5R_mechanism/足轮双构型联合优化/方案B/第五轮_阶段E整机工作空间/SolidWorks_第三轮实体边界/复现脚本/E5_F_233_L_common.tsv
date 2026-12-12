@@ -1,0 +1,66 @@
+add	CPE	E5_C3_CPE_main_fork	0.0	-1.0	0.0	-0.11611159090051047	-0.0	-0.9932361745619985	0.9932361745619985	1.0601363145132743e-16	-0.11611159090051047	-0.3381164609809011	-0.19999999999999998	0.13314550771821637	1.0	0.0	0.0	0.0
+add	main_tire	E5_R5_Main_wheel	0.0	-1.0	0.0	0.0	0.0	-1.0	1.0	0.0	0.0	-0.024087992634991978	-0.18599999999999994	0.09643485824577502	1.0	0.0	0.0	0.0
+add	aux_tire	E5_C3_AuxFit_Rotor	0.0	0.0	-1.0	1.0	0.0	0.0	0.0	-1.0	0.0	-0.3868435758320238	-0.19999999999999998	0.10063021467117939	1.0	0.0	0.0	0.0
+add	OC	E5_R5_OC_shaft	-0.0	1.0	8.998355294895763e-17	0.7821300712626693	5.607011953153162e-17	-0.6231151993224462	-0.6231151993224462	7.037884268043641e-17	-0.7821300712626693	-0.14353229237686502	-0.2	0.3773862674081554	1.0	0.0	0.0	0.0
+add	reference_OC_station	E5_P_reference_station	0.0	0.0	-1.0	1.0	-0.0	0.0	-0.0	-1.0	-0.0	-0.3175536594032604	-0.23099999999999998	0.15895580006988447	1.0	0.0	0.0	0.0
+add	reference_CE_station	E5_P_reference_station	0.0	0.0	-1.0	1.0	-0.0	0.0	-0.0	-1.0	-0.0	0.1626630030503447	-0.23099999999999993	0.0746032377645324	1.0	0.0	0.0	0.0
+add	reference_foot_station	E5_P_reference_station	0.0	0.0	-1.0	1.0	-0.0	0.0	-0.0	-1.0	-0.0	0.17244656063632863	-0.23099999999999993	0.08488766685571607	1.0	0.0	0.0	0.0
+add	reference_OC_lever	E5_P_reference_lever	0.0	0.0	-1.0	1.0	-0.0	0.0	-0.0	-1.0	-0.0	-0.3175536594032604	-0.19999999999999998	0.15895580006988447	1.0	0.0	0.0	0.0
+add	reference_CE_lever	E5_P_reference_lever	0.0	0.0	-1.0	1.0	-0.0	0.0	-0.0	-1.0	-0.0	0.1626630030503447	-0.19999999999999993	0.0746032377645324	1.0	0.0	0.0	0.0
+add	reference_Foot_lever	E5_P_reference_lever	0.0	0.0	-1.0	1.0	-0.0	0.0	-0.0	-1.0	-0.0	0.17244656063632863	-0.19999999999999993	0.08488766685571607	1.0	0.0	0.0	0.0
+add	roll_yoke	E5_C3_Cardan_roll_yoke	0.9932361745619985	1.0601363145132743e-16	-0.11611159090051047	-0.0	1.0	-0.0	0.11611159090051047	0.0	0.9932361745619985	0.19444656063632862	-0.19999999999999993	0.07088766685571607	1.0	0.0	0.0	0.0
+add	cross	E5_C3_Cardan_cross	0.9932361745619985	1.0601363145132743e-16	-0.11611159090051047	-0.0	1.0	-0.0	0.11611159090051047	0.0	0.9932361745619985	0.19444656063632862	-0.19999999999999993	0.07088766685571607	1.0	0.0	0.0	0.0
+add	pitch_yoke	E5_C3_Cardan_pitch_yoke	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.19444656063632862	-0.19999999999999993	0.07088766685571607	1.0	0.0	0.0	0.0
+add	sole	E5_P_sole_rear150_front30_with_post	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.19444656063632862	-0.19999999999999993	0.07088766685571607	1.0	0.0	0.0	0.0
+add	axis_roll	E5_P_axis_probe	-0.11611159090051047	0.0	-0.9932361745619985	-1.0529657375414203e-16	1.0000000000000002	1.2309411404954021e-17	0.9932361745619985	1.0601363145132743e-16	-0.11611159090051047	0.17656830949421265	-0.19999999999999993	0.07297767549192526	1.0	0.0	0.0	0.0
+add	axis_pitch	E5_P_axis_probe	0.0	0.0	1.0	1.0	0.0	0.0	0.0	1.0	0.0	0.19444656063632862	-0.21799999999999992	0.07088766685571607	1.0	0.0	0.0	0.0
+measure	roll_yoke	pitch_yoke
+measure	pitch_yoke	sole
+measure	sole	CPE
+measure	sole	main_tire
+measure	sole	aux_tire
+measure	roll_yoke	main_tire
+measure	cross	sole
+measure	roll_yoke	CPE
+measure	reference_OC_station	sole
+measure	reference_OC_station	main_tire
+measure	reference_OC_station	aux_tire
+measure	reference_OC_station	CPE
+measure	reference_OC_station	OC
+measure	reference_OC_station	roll_yoke
+measure	reference_OC_station	cross
+measure	reference_CE_station	sole
+measure	reference_CE_station	main_tire
+measure	reference_CE_station	aux_tire
+measure	reference_CE_station	CPE
+measure	reference_CE_station	OC
+measure	reference_CE_station	roll_yoke
+measure	reference_CE_station	cross
+measure	reference_foot_station	sole
+measure	reference_foot_station	main_tire
+measure	reference_foot_station	aux_tire
+measure	reference_foot_station	CPE
+measure	reference_foot_station	OC
+measure	reference_foot_station	roll_yoke
+measure	reference_foot_station	cross
+measure	reference_OC_lever	sole
+measure	reference_OC_lever	main_tire
+measure	reference_OC_lever	aux_tire
+measure	reference_OC_lever	CPE
+measure	reference_OC_lever	OC
+measure	reference_OC_lever	roll_yoke
+measure	reference_OC_lever	cross
+measure	reference_CE_lever	sole
+measure	reference_CE_lever	main_tire
+measure	reference_CE_lever	aux_tire
+measure	reference_CE_lever	CPE
+measure	reference_CE_lever	OC
+measure	reference_CE_lever	roll_yoke
+measure	reference_CE_lever	cross
+measure	reference_Foot_lever	sole
+measure	reference_Foot_lever	main_tire
+measure	reference_Foot_lever	aux_tire
+measure	reference_Foot_lever	CPE
+measure	reference_Foot_lever	OC
+measure	reference_Foot_lever	roll_yoke
+measure	reference_Foot_lever	cross

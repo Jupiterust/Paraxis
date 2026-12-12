@@ -1,0 +1,14 @@
+[
+  {
+    "id": "O7P7",
+    "role": "承载优先对照",
+    "all_pass_16": true,
+    "logic": "最小共同 Pitch 容量及两类双侧端点证据"
+  },
+  {
+    "id": "O7P6",
+    "role": "轮式收纳对照",
+    "all_pass_16": false,
+    "logic": "共同 Pitch 需求接近，且水平足板代理重叠较小"
+  }
+]

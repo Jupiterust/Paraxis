@@ -1,0 +1,8 @@
+{"number": 1, "package": "C", "key": "R_Half", "route": "R", "node": "Half", "backend": "highs-ipm", "maxiter": 500, "parent": null, "stamp": "2026-12-09T10:58:11.428705+08:00"}
+{"number": 2, "package": "D", "key": "R_Half", "route": "R", "node": "Half", "backend": "highs-ds", "maxiter": 500, "parent": 1, "stamp": "2026-12-09T10:58:11.481090+08:00"}
+{"number": 3, "package": "C", "key": "R_End", "route": "R", "node": "End", "backend": "highs-ipm", "maxiter": 500, "parent": null, "stamp": "2026-12-09T10:58:11.629628+08:00"}
+{"number": 4, "package": "D", "key": "R_End", "route": "R", "node": "End", "backend": "highs-ds", "maxiter": 500, "parent": 3, "stamp": "2026-12-09T10:58:11.674024+08:00"}
+{"number": 5, "package": "C", "key": "X_Half", "route": "X", "node": "Half", "backend": "highs-ipm", "maxiter": 500, "parent": null, "stamp": "2026-12-09T10:58:11.821164+08:00"}
+{"number": 6, "package": "D", "key": "X_Half", "route": "X", "node": "Half", "backend": "highs-ds", "maxiter": 500, "parent": 5, "stamp": "2026-12-09T10:58:11.861985+08:00"}
+{"number": 7, "package": "C", "key": "X_End", "route": "X", "node": "End", "backend": "highs-ipm", "maxiter": 500, "parent": null, "stamp": "2026-12-09T10:58:12.023753+08:00"}
+{"number": 8, "package": "D", "key": "X_End", "route": "X", "node": "End", "backend": "highs-ds", "maxiter": 500, "parent": 7, "stamp": "2026-12-09T10:58:12.063239+08:00"}

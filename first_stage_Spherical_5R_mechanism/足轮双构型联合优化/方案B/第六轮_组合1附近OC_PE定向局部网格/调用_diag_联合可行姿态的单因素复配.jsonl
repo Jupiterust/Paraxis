@@ -1,0 +1,12 @@
+{"call": 1, "package": "diag", "point": "O4P4", "key": "O4P4/pressure80/ground/R/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 18, "time": "2026-12-01T14:13:31+08:00"}
+{"call": 2, "package": "diag", "point": "O4P4", "key": "O4P4/active49/ground/R/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 46, "time": "2026-12-01T14:13:31+08:00"}
+{"call": 3, "package": "diag", "point": "O4P4", "key": "O4P4/pressure80/remaining/R/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 4670, "time": "2026-12-01T14:13:32+08:00"}
+{"call": 4, "package": "diag", "point": "O4P4", "key": "O4P4/active49/remaining/R/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 2407, "time": "2026-12-01T14:13:33+08:00"}
+{"call": 5, "package": "diag", "point": "O4P4", "key": "O4P4/pressure80/ground/L/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 12, "time": "2026-12-01T14:13:33+08:00"}
+{"call": 6, "package": "diag", "point": "O4P4", "key": "O4P4/active49/ground/L/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 19, "time": "2026-12-01T14:13:33+08:00"}
+{"call": 7, "package": "diag", "point": "O4P4", "key": "O4P4/pressure80/remaining/L/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 4566, "time": "2026-12-01T14:13:34+08:00"}
+{"call": 8, "package": "diag", "point": "O4P4", "key": "O4P4/active49/remaining/L/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 4514, "time": "2026-12-01T14:13:35+08:00"}
+{"call": 9, "package": "diag", "point": "O4P4", "key": "O4P4/pressure80/air/R/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 63, "time": "2026-12-01T14:13:35+08:00"}
+{"call": 10, "package": "diag", "point": "O4P4", "key": "O4P4/active49/air/R/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 20, "time": "2026-12-01T14:13:35+08:00"}
+{"call": 11, "package": "diag", "point": "O4P4", "key": "O4P4/pressure80/air/L/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 21, "time": "2026-12-01T14:13:35+08:00"}
+{"call": 12, "package": "diag", "point": "O4P4", "key": "O4P4/active49/air/L/reuse_joint_pose", "solver": "highs-ds", "status": 0, "iterations": 16, "time": "2026-12-01T14:13:35+08:00"}

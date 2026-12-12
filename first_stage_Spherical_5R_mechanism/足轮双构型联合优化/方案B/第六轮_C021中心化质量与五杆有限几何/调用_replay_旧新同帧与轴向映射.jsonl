@@ -1,0 +1,15 @@
+{"call": 1, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 12, "key": "E0/legacy", "timestamp": "2026-12-01T13:31:07+08:00"}
+{"call": 2, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 12, "key": "E0/center", "timestamp": "2026-12-01T13:31:08+08:00"}
+{"call": 3, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 12, "key": "E0/center_mirror", "timestamp": "2026-12-01T13:31:09+08:00"}
+{"call": 4, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 18, "key": "ground/legacy", "timestamp": "2026-12-01T13:31:09+08:00"}
+{"call": 5, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 19, "key": "ground/center", "timestamp": "2026-12-01T13:31:09+08:00"}
+{"call": 6, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 17, "key": "ground/center_mirror", "timestamp": "2026-12-01T13:31:10+08:00"}
+{"call": 7, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 26, "key": "air/legacy", "timestamp": "2026-12-01T13:31:10+08:00"}
+{"call": 8, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 26, "key": "air/center", "timestamp": "2026-12-01T13:31:10+08:00"}
+{"call": 9, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 29, "key": "air/center_mirror", "timestamp": "2026-12-01T13:31:10+08:00"}
+{"call": 10, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 35, "key": "partial/legacy", "timestamp": "2026-12-01T13:31:11+08:00"}
+{"call": 11, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 35, "key": "partial/center", "timestamp": "2026-12-01T13:31:12+08:00"}
+{"call": 12, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 33, "key": "partial/center_mirror", "timestamp": "2026-12-01T13:31:13+08:00"}
+{"call": 13, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 26, "key": "air_refined/legacy", "timestamp": "2026-12-01T13:31:13+08:00"}
+{"call": 14, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 26, "key": "air_refined/center", "timestamp": "2026-12-01T13:31:13+08:00"}
+{"call": 15, "package": "replay", "variant": null, "method": "highs-ipm", "status": 0, "iterations": 25, "key": "air_refined/center_mirror", "timestamp": "2026-12-01T13:31:13+08:00"}

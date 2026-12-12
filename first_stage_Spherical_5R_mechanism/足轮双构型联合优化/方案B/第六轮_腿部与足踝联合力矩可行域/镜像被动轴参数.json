@@ -1,0 +1,78 @@
+{
+  "coordinate_sign": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "reference_intrinsic_rad": [
+    0.0,
+    -0.07280536565114093
+  ],
+  "source_A": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/六概念固定筛选.json",
+  "classic_paired_projection": [
+    [
+      1.6868822388078244,
+      15.525590071130251
+    ],
+    [
+      -2.6029580513137422,
+      0.9813007456596138
+    ]
+  ],
+  "calibrated_details": [
+    {
+      "x": [
+        0.11168716503461347,
+        1.598755935846377
+      ],
+      "least_squares_cost": 0.5925471857990547,
+      "status": 3,
+      "bounds": [
+        [
+          -4.0,
+          0.0
+        ],
+        [
+          4.0,
+          24.0
+        ]
+      ],
+      "used_as": "registered mirrored hypothesis; fit does not pass contact checks"
+    },
+    {
+      "x": [
+        -3.877157212206975,
+        41.99999999999999
+      ],
+      "least_squares_cost": 306.6174607791167,
+      "status": 1,
+      "bounds": [
+        [
+          -18.0,
+          0.0
+        ],
+        [
+          18.0,
+          42.0
+        ]
+      ],
+      "used_as": "registered mirrored hypothesis; fit does not pass contact checks"
+    }
+  ],
+  "convention": "world foot rotation has opposite sign to the intrinsic coordinate at fixed CPE. U=b*d+0.5*k*d^2, d=mirror_sign*(u-u0). Foot torque=mirror_sign*(b+k*d).",
+  "roll_mechanical_bounds_deg": [
+    -30.0,
+    30.0
+  ],
+  "pitch_mechanical_bounds_deg": [
+    -110.0,
+    110.0
+  ],
+  "yaw_locked": true,
+  "capacity_metadata": "structural travel and actuator capacity are hypotheses"
+}

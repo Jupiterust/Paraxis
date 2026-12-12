@@ -1,0 +1,4 @@
+{"call": 1, "package": "path", "label": "B2_OC/archived_flat_start/0", "method": "HiGHS-IPM", "status": 0}
+{"call": 2, "package": "path", "label": "B2_OC/archived_flat_start/1", "method": "HiGHS-IPM", "status": 2}
+{"call": 3, "package": "path", "label": "B2_OC/archived_flat_start/joint", "method": "HiGHS-IPM", "status": 0}
+{"call": 4, "package": "path", "label": "B2_OC/adjust_17/outer", "method": "path pose/load least_squares", "status": "exception"}

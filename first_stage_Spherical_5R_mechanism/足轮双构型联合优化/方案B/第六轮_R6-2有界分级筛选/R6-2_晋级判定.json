@@ -1,0 +1,62 @@
+{
+  "status": "awaiting_joint_review",
+  "phase": "R6-2",
+  "promotion_count": 0,
+  "promotion": [],
+  "scope": "The tested family did not join E0–E5. This result does not exclude all poses or routes.",
+  "no_R63_or_solidworks": true,
+  "budget": {
+    "light": 1998,
+    "detailed": 1347,
+    "review": 52,
+    "total": 3397,
+    "remaining_by_stage": {
+      "light": 6002,
+      "detailed": 12653,
+      "review": 1948
+    },
+    "detailed_source_logs": [
+      {
+        "file": "R6-2_调用_详细.jsonl",
+        "number_of_calls": 126,
+        "sha256": "5ab21336339739a9aaff91aad50efa68e12efde9a3b0aea894aa27e3fba3c8fe"
+      },
+      {
+        "file": "R6-2_调用_详细续跑.jsonl",
+        "number_of_calls": 3,
+        "sha256": "28fe134a60bf0b0ea4d1c2607f1762ed760100cfb1b6719effffc0f3d5958f0d"
+      },
+      {
+        "file": "R6-2_调用_详细接续_001.jsonl",
+        "number_of_calls": 12,
+        "sha256": "bf27e10913363e6538f955d6e4e973c6d65be9f0f552efde0cb5a5e18da97171"
+      },
+      {
+        "file": "R6-2_调用_详细接续_002.jsonl",
+        "number_of_calls": 518,
+        "sha256": "dc41e3b0454916ff2ca32a1e41fc46c2f262ea8ec5f7fa376c951e010a88aa41"
+      },
+      {
+        "file": "R6-2_调用_详细接续_003.jsonl",
+        "number_of_calls": 254,
+        "sha256": "0a5c73bc8235fa76f0ca1ac782b47d092deb7a5edaab7cc6456d209c87c3b5df"
+      },
+      {
+        "file": "R6-2_调用_详细卸载补偿.jsonl",
+        "number_of_calls": 434,
+        "sha256": "f08879454ba79ed4fb9948ee45c8b30aea44a40de05707bb2f86d46b62a63cd5"
+      }
+    ]
+  },
+  "detail_configurations": 39,
+  "pair_cases": 45,
+  "regular_max_valid_samples": 9,
+  "refined_max_valid_samples": 13,
+  "source_sha256": {
+    "R6-2_入库与预算.json": "42fa71d0c2a51e2aca12ef99ff47c097d0d8959bef66ced1eee646fb2475f221",
+    "R6-2_轻筛验收.json": "dfc30bc5de51f9d6465e8e6e879a5e3cd9f7266cbda04ba805379bc3923fdd7e",
+    "R6-2_详细验收.json": "578056c385157edb6d7aac07d43ac1ba36d14eb93dc1647137414596a53700b0",
+    "R6-2_卸载局部补偿.json": "593a02238020f3d324dc364ca1e52fcec915bcae609825083e16839691635b99",
+    "R6-2_独立复核.json": "481b018fe1ab059807dd112c3638151a2901ff7d3170c075af75a604038815a9"
+  }
+}

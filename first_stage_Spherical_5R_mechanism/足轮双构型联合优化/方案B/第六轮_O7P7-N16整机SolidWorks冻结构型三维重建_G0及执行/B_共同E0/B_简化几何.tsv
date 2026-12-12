@@ -1,0 +1,102 @@
+part	Body_hip_reference
++	cyl	0.0	0.0	0	0	0	1	9	250.0
+part	L_OC
++	cyl	0.0	0.0	0	0	0	1	5	381.295425199762
+part	L_OD
++	cyl	0.0	0.0	0	0	0	1	5	149.99999999999997
+part	L_clamp1
++	cyl	0.0	0.0	-5	0	0	1	9	4
+-	cyl	0.0	0.0	-5.5	0	0	1	6	5
+part	L_clamp2
++	cyl	0.0	0.0	1	0	0	1	9	4
+-	cyl	0.0	0.0	0.5	0	0	1	6	5
+part	L_bridge
++	cyl	0.0	0.0	0	0	0	1	4	24.000000000000004
+part	L_bridge_cross
++	cyl	0.0	0.0	0	0	0	1	3	120.00000000000001
+part	L_N1_case
++	cyl	0.0	0.0	0	0	0	1	14	30.0
+part	L_N1_shaft
++	cyl	0.0	0.0	0	0	0	1	3.5	13.0
+part	L_N1_crank
++	cyl	0.0	0.0	0	0	0	1	3.5	24.000000000000004
+part	L_N1_rod
++	cyl	0.0	0.0	0	0	0	1	4	315.7064308802319
+part	L_N1_Ueye
++	cyl	0.0	0.0	-4	0	0	1	7	8
+-	cyl	0.0	0.0	-5	0	0	1	3	10
+part	L_N1_Upin
++	cyl	0.0	0.0	0	0	0	1	3	12.0
+part	L_N1_Veye
++	cyl	0.0	0.0	-4	0	0	1	7	8
+-	cyl	0.0	0.0	-5	0	0	1	3	10
+part	L_N1_Vpin
++	cyl	0.0	0.0	0	0	0	1	3	12.0
+part	L_N2_case
++	cyl	0.0	0.0	0	0	0	1	14	30.0
+part	L_N2_shaft
++	cyl	0.0	0.0	0	0	0	1	3.5	13.0
+part	L_N2_crank
++	cyl	0.0	0.0	0	0	0	1	3.5	24.000000000000004
+part	L_N2_rod
++	cyl	0.0	0.0	0	0	0	1	4	315.7064308802319
+part	L_N2_Ueye
++	cyl	0.0	0.0	-4	0	0	1	7	8
+-	cyl	0.0	0.0	-5	0	0	1	3	10
+part	L_N2_Upin
++	cyl	0.0	0.0	0	0	0	1	3	12.0
+part	L_N2_Veye
++	cyl	0.0	0.0	-4	0	0	1	7	8
+-	cyl	0.0	0.0	-5	0	0	1	3	10
+part	L_N2_Vpin
++	cyl	0.0	0.0	0	0	0	1	3	12.0
+part	R_OC
++	cyl	0.0	0.0	0	0	0	1	5	381.295425199762
+part	R_OD
++	cyl	0.0	0.0	0	0	0	1	5	149.99999999999997
+part	R_clamp1
++	cyl	0.0	0.0	-5	0	0	1	9	4
+-	cyl	0.0	0.0	-5.5	0	0	1	6	5
+part	R_clamp2
++	cyl	0.0	0.0	1	0	0	1	9	4
+-	cyl	0.0	0.0	0.5	0	0	1	6	5
+part	R_bridge
++	cyl	0.0	0.0	0	0	0	1	4	24.000000000000004
+part	R_bridge_cross
++	cyl	0.0	0.0	0	0	0	1	3	120.00000000000001
+part	R_N1_case
++	cyl	0.0	0.0	0	0	0	1	14	30.0
+part	R_N1_shaft
++	cyl	0.0	0.0	0	0	0	1	3.5	13.0
+part	R_N1_crank
++	cyl	0.0	0.0	0	0	0	1	3.5	24.000000000000004
+part	R_N1_rod
++	cyl	0.0	0.0	0	0	0	1	4	315.7064308802319
+part	R_N1_Ueye
++	cyl	0.0	0.0	-4	0	0	1	7	8
+-	cyl	0.0	0.0	-5	0	0	1	3	10
+part	R_N1_Upin
++	cyl	0.0	0.0	0	0	0	1	3	12.0
+part	R_N1_Veye
++	cyl	0.0	0.0	-4	0	0	1	7	8
+-	cyl	0.0	0.0	-5	0	0	1	3	10
+part	R_N1_Vpin
++	cyl	0.0	0.0	0	0	0	1	3	12.0
+part	R_N2_case
++	cyl	0.0	0.0	0	0	0	1	14	30.0
+part	R_N2_shaft
++	cyl	0.0	0.0	0	0	0	1	3.5	13.0
+part	R_N2_crank
++	cyl	0.0	0.0	0	0	0	1	3.5	24.000000000000004
+part	R_N2_rod
++	cyl	0.0	0.0	0	0	0	1	4	315.7064308802319
+part	R_N2_Ueye
++	cyl	0.0	0.0	-4	0	0	1	7	8
+-	cyl	0.0	0.0	-5	0	0	1	3	10
+part	R_N2_Upin
++	cyl	0.0	0.0	0	0	0	1	3	12.0
+part	R_N2_Veye
++	cyl	0.0	0.0	-4	0	0	1	7	8
+-	cyl	0.0	0.0	-5	0	0	1	3	10
+part	R_N2_Vpin
++	cyl	0.0	0.0	0	0	0	1	3	12.0

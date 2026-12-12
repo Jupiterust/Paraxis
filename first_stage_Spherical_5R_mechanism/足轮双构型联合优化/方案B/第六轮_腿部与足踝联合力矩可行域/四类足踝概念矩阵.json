@@ -1,0 +1,426 @@
+[
+  {
+    "concept": "P1",
+    "family": "passive",
+    "active": [
+      false,
+      false
+    ],
+    "caps": [
+      null,
+      null
+    ],
+    "net_added_kg": 0.4,
+    "mass_evidence": "budget hypothesis only",
+    "main_pair_independently_verified": false,
+    "available_mounting": "local CPE / sole; projected 14 mm offset pivots; bracket shell not designed",
+    "proof": "bounded physics model, nominal ankle capacities not measured",
+    "15kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "15kg_13Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "14kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    },
+    "13kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    }
+  },
+  {
+    "concept": "P2",
+    "family": "passive",
+    "active": [
+      false,
+      false
+    ],
+    "caps": [
+      null,
+      null
+    ],
+    "net_added_kg": 0.52,
+    "mass_evidence": "budget hypothesis only",
+    "main_pair_independently_verified": false,
+    "available_mounting": "local CPE / sole; projected 14 mm offset pivots; bracket shell not designed",
+    "proof": "bounded physics model, nominal ankle capacities not measured",
+    "15kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "15kg_13Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "14kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    },
+    "13kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    }
+  },
+  {
+    "concept": "AP1",
+    "family": "active_pitch",
+    "active": [
+      false,
+      true
+    ],
+    "caps": [
+      null,
+      16.0
+    ],
+    "net_added_kg": 1.1,
+    "mass_evidence": "budget hypothesis only",
+    "main_pair_independently_verified": false,
+    "available_mounting": "local CPE / sole; projected 14 mm offset pivots; bracket shell not designed",
+    "proof": "bounded physics model, nominal ankle capacities not measured",
+    "15kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": 31.27989034325617,
+      "tested": 5
+    },
+    "15kg_13Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": 31.279890343256177,
+      "tested": 5
+    },
+    "14kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": 32.40046516465506,
+      "tested": 6
+    },
+    "13kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    }
+  },
+  {
+    "concept": "AP2",
+    "family": "active_pitch",
+    "active": [
+      false,
+      true
+    ],
+    "caps": [
+      null,
+      21.0
+    ],
+    "net_added_kg": 1.34,
+    "mass_evidence": "budget hypothesis only",
+    "main_pair_independently_verified": false,
+    "available_mounting": "local CPE / sole; projected 14 mm offset pivots; bracket shell not designed",
+    "proof": "bounded physics model, nominal ankle capacities not measured",
+    "15kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": 12.542347958690506,
+      "tested": 5
+    },
+    "15kg_13Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": 12.542347958690508,
+      "tested": 5
+    },
+    "14kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": 13.662922780089374,
+      "tested": 6
+    },
+    "13kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": 14.783497601488259,
+      "tested": 6
+    }
+  },
+  {
+    "concept": "AR1",
+    "family": "active_roll",
+    "active": [
+      true,
+      false
+    ],
+    "caps": [
+      2.0,
+      null
+    ],
+    "net_added_kg": 0.9,
+    "mass_evidence": "budget hypothesis only",
+    "main_pair_independently_verified": false,
+    "available_mounting": "local CPE / sole; projected 14 mm offset pivots; bracket shell not designed",
+    "proof": "bounded physics model, nominal ankle capacities not measured",
+    "15kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "15kg_13Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "14kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    },
+    "13kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    }
+  },
+  {
+    "concept": "AR2",
+    "family": "active_roll",
+    "active": [
+      true,
+      false
+    ],
+    "caps": [
+      5.0,
+      null
+    ],
+    "net_added_kg": 1.12,
+    "mass_evidence": "budget hypothesis only",
+    "main_pair_independently_verified": false,
+    "available_mounting": "local CPE / sole; projected 14 mm offset pivots; bracket shell not designed",
+    "proof": "bounded physics model, nominal ankle capacities not measured",
+    "15kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "15kg_13Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "14kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    },
+    "13kg_11.16Nm": {
+      "E0_pass": false,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    }
+  },
+  {
+    "concept": "AA1",
+    "family": "dual_active",
+    "active": [
+      true,
+      true
+    ],
+    "caps": [
+      2.0,
+      16.0
+    ],
+    "net_added_kg": 1.44,
+    "mass_evidence": "budget hypothesis only",
+    "main_pair_independently_verified": false,
+    "available_mounting": "local CPE / sole; projected 14 mm offset pivots; bracket shell not designed",
+    "proof": "bounded physics model, nominal ankle capacities not measured",
+    "15kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "15kg_13Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "14kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    },
+    "13kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": null,
+      "tested": 6
+    }
+  },
+  {
+    "concept": "AA2",
+    "family": "dual_active",
+    "active": [
+      true,
+      true
+    ],
+    "caps": [
+      5.0,
+      21.0
+    ],
+    "net_added_kg": 1.74,
+    "mass_evidence": "budget hypothesis only",
+    "main_pair_independently_verified": false,
+    "available_mounting": "local CPE / sole; projected 14 mm offset pivots; bracket shell not designed",
+    "proof": "bounded physics model, nominal ankle capacities not measured",
+    "15kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": 4.701291991523336,
+      "tested": 5
+    },
+    "15kg_13Nm": {
+      "E0_pass": true,
+      "E1_pass": true,
+      "min_E1_leg_peak": 12.522955228875448,
+      "min_E1_pitch_abs": 18.443539021006643,
+      "min_E1_roll_abs": 1.3603035667570584,
+      "partial_left_N": null,
+      "tested": 5
+    },
+    "14kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": false,
+      "min_E1_leg_peak": null,
+      "min_E1_pitch_abs": null,
+      "min_E1_roll_abs": null,
+      "partial_left_N": 2.3942379465971926,
+      "tested": 6
+    },
+    "13kg_11.16Nm": {
+      "E0_pass": true,
+      "E1_pass": true,
+      "min_E1_leg_peak": 10.875577975861756,
+      "min_E1_pitch_abs": 15.70604493094887,
+      "min_E1_roll_abs": 2.3134560691219965,
+      "partial_left_N": null,
+      "tested": 6
+    }
+  }
+]

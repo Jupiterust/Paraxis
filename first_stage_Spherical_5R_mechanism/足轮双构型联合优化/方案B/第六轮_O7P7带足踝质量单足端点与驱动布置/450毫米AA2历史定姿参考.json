@@ -1,0 +1,4421 @@
+[
+  {
+    "candidate": "AA2",
+    "wheel_mass_fit_success": true,
+    "wheel_leg_data": {
+      "peak_Nm": 2.3821541804485094,
+      "torques_Nm": [
+        2.3821541804485067,
+        2.3821541804485067,
+        -2.382154180448507,
+        -2.382154178584635,
+        2.382154180448505,
+        2.382154180448505,
+        -2.38215417858464,
+        -2.3821541804485094
+      ],
+      "forces_N": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.2362688015244377e-08,
+            52.91328843916043
+          ],
+          [
+            0.0,
+            0.0,
+            20.661711560839603
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.2362688015244377e-08,
+            52.91328843916046
+          ],
+          [
+            0.0,
+            0.0,
+            20.661711560839578
+          ]
+        ]
+      ],
+      "normal_bands_N": [
+        [
+          10.330855622853713,
+          10.33085593798589
+        ],
+        [
+          12.91356992248231,
+          7.748141638357266
+        ]
+      ],
+      "force_error_N": 5.684341886080802e-14,
+      "moment_error_Nm": 3.219646771412954e-15,
+      "signed_passive_error_Nm": null,
+      "CoP_world_m": [
+        null,
+        null
+      ],
+      "max_friction_utilization": 5.19201146711272e-10,
+      "peak_pressure_kPa": [
+        0.0,
+        0.0
+      ],
+      "active_pressure_area_mm2": [
+        0.0,
+        0.0
+      ],
+      "wheel_torque_Nm": [
+        1.0656704456564142e-25,
+        -1.0656696876535613e-25
+      ]
+    },
+    "solver_status": 0,
+    "missing_reference": null,
+    "body_H_mm": 450.0,
+    "grade": 0,
+    "pose": null,
+    "stance_relative_pitch_change_deg": null,
+    "intrinsic_angles_deg": [
+      [
+        7.458049316219737e-15,
+        -58.185986317017424,
+        4.711896303272351e-15
+      ],
+      [
+        7.458049316219737e-15,
+        -58.185986317017424,
+        4.711896303272351e-15
+      ]
+    ],
+    "absolute_active_max_deg": 45.19186225753591,
+    "plate_ground_gap_mm": [
+      21.779030974820575,
+      21.779030974820575
+    ],
+    "plate_WA_proxy_mm": [
+      [
+        -13.664226882745641,
+        354.88337166782657
+      ],
+      [
+        -13.664226882745641,
+        354.88337166782657
+      ]
+    ],
+    "plate_WA_proxy_lower_mm": [
+      [
+        -17.726246085063625,
+        350.8213524655086
+      ],
+      [
+        -17.726246085063625,
+        350.8213524655086
+      ]
+    ],
+    "hardware_proxy": {
+      "all_pairs": [
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 81.15277403787577,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07977903097482059
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 49.779030974820586
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 473.6848177944926,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07977903097482059
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 49.779030974820586
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 230.865749335391,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07977903097482059
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 49.779030974820586
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 523.7132793031707,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07977903097482059
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 49.779030974820586
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 230.865749335391,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07977903097482059
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 49.779030974820586
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 523.7132793031707,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07977903097482059
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 49.779030974820586
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 81.15277403787577,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07977903097482059
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 49.779030974820586
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 473.6848177944926,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07977903097482059
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 49.779030974820586
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 87.4125262835499,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07277903097482058
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 48.779030974820586
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 479.53547424686104,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07277903097482058
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 48.779030974820586
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 236.9765334524978,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07277903097482058
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 48.779030974820586
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 529.5774325467137,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07277903097482058
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 48.779030974820586
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 236.9765334524978,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07277903097482058
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 48.779030974820586
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 529.5774325467137,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07277903097482058
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 48.779030974820586
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 87.4125262835499,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07277903097482058
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 48.779030974820586
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 479.53547424686104,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07277903097482058
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 48.779030974820586
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 95.10063848951893,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.06977903097482058
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 53.27903097482057
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 486.99788255974283,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.06977903097482058
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 53.27903097482057
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 244.5568951613197,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.06977903097482058
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 53.27903097482057
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 537.0432392705602,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.06977903097482058
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 53.27903097482057
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 244.55689516131974,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.06977903097482058
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 53.27903097482057
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 537.0432392705602,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.06977903097482058
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 53.27903097482057
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 95.10063848951893,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.06977903097482058
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 53.27903097482057
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 486.99788255974283,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.06977903097482058
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 53.27903097482057
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 72.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 465.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 222.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 515.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 222.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 515.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 72.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 465.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 80.27268616673098,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 472.39559124968304,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 229.80222175534539,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 522.4321156924676,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 229.80222175534539,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 522.4321156924676,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 80.27268616673098,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 472.39559124968304,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 90.15063848951893,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.06977903097482058
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 48.32903097482057
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 482.04788255974285,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.06977903097482058
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 48.32903097482057
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 239.6068951613197,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.06977903097482058
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 48.32903097482057
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 532.0932392705602,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.06977903097482058
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 48.32903097482057
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 239.60689516131976,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.06977903097482058
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 48.32903097482057
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 532.0932392705602,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.06977903097482058
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 48.32903097482057
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 90.15063848951893,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.06977903097482058
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 48.32903097482057
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 482.04788255974285,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.06977903097482058
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 48.32903097482057
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 85.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 478.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 235.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 528.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 235.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 528.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 85.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 478.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 88.23333105453551,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07677903097482058
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 480.6102507756821,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07677903097482058
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 237.9000842036811,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07677903097482058
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 530.6454503437606,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07677903097482058
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 237.9000842036811,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07677903097482058
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 530.6454503437606,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07677903097482058
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 88.23333105453551,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07677903097482058
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 480.6102507756821,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07677903097482058
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 86.17449355804024,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07877903097482059
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 478.65820210277667,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07877903097482059
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 235.87500458627062,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07877903097482059
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 528.6890684720094,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07877903097482059
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 235.87500458627062,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07877903097482059
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 528.6890684720094,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07877903097482059
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 86.17449355804024,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07877903097482059
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 478.65820210277667,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07877903097482059
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 53.779030974820586
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 95.48037911666813,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 487.6717513899088,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 245.00550746678897,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 537.7013934858554,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 245.00550746678897,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 537.7013934858554,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 95.48037911666813,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 487.6717513899088,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 96.15277403787577,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07977903097482059
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 64.77903097482059
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 488.6848177944926,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07977903097482059
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 64.77903097482059
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 245.865749335391,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07977903097482059
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 64.77903097482059
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 538.7132793031707,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            -0.12499999999999992,
+            0.07977903097482059
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 64.77903097482059
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 245.865749335391,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07977903097482059
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 64.77903097482059
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 538.7132793031707,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07977903097482059
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 64.77903097482059
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 96.15277403787577,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07977903097482059
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 64.77903097482059
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 488.6848177944926,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3729067725613708,
+            0.12500000000000008,
+            0.07977903097482059
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 64.77903097482059
+        }
+      ],
+      "worst_pair": {
+        "part": "Pitch_motor_stator_rotor",
+        "owner": "L",
+        "wheel": "LW",
+        "proxy_clearance_mm": 72.6341744276913,
+        "host": "CPE",
+        "sphere_center_m": [
+          0.3733879837078305,
+          -0.12499999999999992,
+          0.07976454509931644
+        ],
+        "radius_mm": 39.0,
+        "ground_clearance_mm": 40.764545099316436
+      },
+      "worst_floor": {
+        "part": "Pitch_motor_stator_rotor",
+        "owner": "L",
+        "wheel": "LW",
+        "proxy_clearance_mm": 72.6341744276913,
+        "host": "CPE",
+        "sphere_center_m": [
+          0.3733879837078305,
+          -0.12499999999999992,
+          0.07976454509931644
+        ],
+        "radius_mm": 39.0,
+        "ground_clearance_mm": 40.764545099316436
+      },
+      "meaning": "assumed individual spherical envelope and finite full cylinders; A includes central void in conservative proxy"
+    },
+    "ankle_engaged": {
+      "pitch_roll_yaw_required_Nm": [
+        [
+          -0.0,
+          0.04414500000000004,
+          -3.029211496533916e-18
+        ],
+        [
+          -0.0,
+          0.04414500000000004,
+          -3.029211496533916e-18
+        ]
+      ],
+      "active_axis_Nm": [
+        [
+          -0.0,
+          0.04414500000000004
+        ],
+        [
+          -0.0,
+          0.04414500000000004
+        ]
+      ],
+      "passive_axis_Nm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "passive_residual_Nm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "range_deg": [
+        [
+          29.999999999999993,
+          51.814013682982576
+        ],
+        [
+          29.999999999999993,
+          51.814013682982576
+        ]
+      ],
+      "locked_yaw_reaction_on_upstream_Nm": [
+        3.029211496533916e-18,
+        3.029211496533916e-18
+      ],
+      "max_combined_norm": 0.002102142857142859,
+      "terminal_engaged_allowed": true,
+      "needed_additional_stop_or_latch_Nm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "latch_geometry_and_release_condition": "unconfirmed",
+      "mode_enabled": "pinned engaged per foot hypothesis"
+    },
+    "remaining_budget_kg": 2.1686025082797897,
+    "CoM_m": [
+      0.07353149253820905,
+      2.5155803366298335e-17,
+      0.33175300727053825
+    ],
+    "actual_stow_validation": "pending; dimensions, rates, supports, latch and sweep are unverified",
+    "allowed_proxy_full": false
+  },
+  {
+    "candidate": "AA2",
+    "wheel_mass_fit_success": true,
+    "wheel_leg_data": {
+      "peak_Nm": 2.3821541804540445,
+      "torques_Nm": [
+        2.3821541804540343,
+        2.3821541804540414,
+        -2.382154178588328,
+        -2.3821541804540445,
+        2.382154180454036,
+        2.382154180454034,
+        -2.382154180454034,
+        -2.3821541785883147
+      ],
+      "forces_N": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.2374957725914562e-08,
+            53.16593348551281
+          ],
+          [
+            0.0,
+            0.0,
+            20.409066514487233
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.2374957725914562e-08,
+            53.165933485512696
+          ],
+          [
+            0.0,
+            0.0,
+            20.40906651448723
+          ]
+        ]
+      ],
+      "normal_bands_N": [
+        [
+          12.75566676870773,
+          7.653399745779503
+        ],
+        [
+          10.204533099521129,
+          10.2045334149661
+        ]
+      ],
+      "force_error_N": 2.842170943040401e-14,
+      "moment_error_Nm": 8.43769498715119e-15,
+      "signed_passive_error_Nm": null,
+      "CoP_world_m": [
+        null,
+        null
+      ],
+      "max_friction_utilization": 5.172467453257719e-10,
+      "peak_pressure_kPa": [
+        0.0,
+        0.0
+      ],
+      "active_pressure_area_mm2": [
+        0.0,
+        0.0
+      ],
+      "wheel_torque_Nm": [
+        -1.066726581027002e-25,
+        1.0667273426490907e-25
+      ]
+    },
+    "solver_status": 0,
+    "missing_reference": null,
+    "body_H_mm": 450.0,
+    "grade": 20,
+    "pose": 86.0,
+    "stance_relative_pitch_change_deg": [
+      144.1859863170174,
+      144.1859863170174
+    ],
+    "intrinsic_angles_deg": [
+      [
+        0.0,
+        86.0,
+        0.0
+      ],
+      [
+        0.0,
+        86.0,
+        0.0
+      ]
+    ],
+    "absolute_active_max_deg": 45.19186225753591,
+    "plate_ground_gap_mm": [
+      24.551662401635888,
+      24.551662401635888
+    ],
+    "plate_WA_proxy_mm": [
+      [
+        115.40582978051737,
+        506.79919015949525
+      ],
+      [
+        115.40582978051737,
+        506.79919015949525
+      ]
+    ],
+    "plate_WA_proxy_lower_mm": [
+      [
+        111.34381057819938,
+        502.7371709571773
+      ],
+      [
+        111.34381057819938,
+        502.7371709571773
+      ]
+    ],
+    "hardware_proxy": {
+      "all_pairs": [
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 77.30725612107308,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            -0.12499999999999992,
+            0.06529166519152639
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 35.29166519152639
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 468.7900056093154,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            -0.12499999999999992,
+            0.06529166519152639
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 35.29166519152639
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 229.25054911462303,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            -0.12499999999999992,
+            0.06529166519152639
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 35.29166519152639
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 519.2644806427418,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            -0.12499999999999992,
+            0.06529166519152639
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 35.29166519152639
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 229.25054911462303,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            0.12500000000000008,
+            0.06529166519152639
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 35.29166519152639
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 519.2644806427418,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            0.12500000000000008,
+            0.06529166519152639
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 35.29166519152639
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 77.30725612107308,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            0.12500000000000008,
+            0.06529166519152639
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 35.29166519152639
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 468.7900056093154,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            0.12500000000000008,
+            0.06529166519152639
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 35.29166519152639
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 86.93663788414423,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3723216165299123,
+            -0.12499999999999992,
+            0.0709681102519088
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9681102519088
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 478.92577210242627,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3723216165299123,
+            -0.12499999999999992,
+            0.0709681102519088
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9681102519088
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 236.77372878616,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3723216165299123,
+            -0.12499999999999992,
+            0.0709681102519088
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9681102519088
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 529.0229039061778,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3723216165299123,
+            -0.12499999999999992,
+            0.0709681102519088
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9681102519088
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 236.77372878616,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3723216165299123,
+            0.12500000000000008,
+            0.0709681102519088
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9681102519088
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 529.0229039061778,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3723216165299123,
+            0.12500000000000008,
+            0.0709681102519088
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9681102519088
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 86.93663788414423,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3723216165299123,
+            0.12500000000000008,
+            0.0709681102519088
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9681102519088
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 478.92577210242627,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3723216165299123,
+            0.12500000000000008,
+            0.0709681102519088
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9681102519088
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 96.04803672328345,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37407708462428774,
+            -0.12499999999999992,
+            0.07340087242064412
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 56.90087242064412
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 488.21540707275034,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37407708462428774,
+            -0.12499999999999992,
+            0.07340087242064412
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 56.90087242064412
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 244.96330635533843,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37407708462428774,
+            -0.12499999999999992,
+            0.07340087242064412
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 56.90087242064412
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 538.1509191704383,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37407708462428774,
+            -0.12499999999999992,
+            0.07340087242064412
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 56.90087242064412
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 244.96330635533843,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37407708462428774,
+            0.12500000000000008,
+            0.07340087242064412
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 56.90087242064412
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 538.1509191704383,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37407708462428774,
+            0.12500000000000008,
+            0.07340087242064412
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 56.90087242064412
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 96.04803672328345,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37407708462428774,
+            0.12500000000000008,
+            0.07340087242064412
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 56.90087242064412
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 488.21540707275034,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37407708462428774,
+            0.12500000000000008,
+            0.07340087242064412
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 56.90087242064412
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 72.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 465.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 222.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 515.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 222.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 515.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 72.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 465.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 80.27268616673098,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 472.39559124968304,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 229.80222175534539,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 522.4321156924676,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 229.80222175534539,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 522.4321156924676,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 80.27268616673098,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 472.39559124968304,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 91.09803672328344,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37407708462428774,
+            -0.12499999999999992,
+            0.07340087242064412
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 51.95087242064412
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 483.26540707275035,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37407708462428774,
+            -0.12499999999999992,
+            0.07340087242064412
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 51.95087242064412
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 240.01330635533844,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37407708462428774,
+            -0.12499999999999992,
+            0.07340087242064412
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 51.95087242064412
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 533.2009191704383,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37407708462428774,
+            -0.12499999999999992,
+            0.07340087242064412
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 51.95087242064412
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 240.01330635533844,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37407708462428774,
+            0.12500000000000008,
+            0.07340087242064412
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 51.95087242064412
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 533.2009191704383,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37407708462428774,
+            0.12500000000000008,
+            0.07340087242064412
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 51.95087242064412
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 91.09803672328344,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37407708462428774,
+            0.12500000000000008,
+            0.07340087242064412
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 51.95087242064412
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 483.26540707275035,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37407708462428774,
+            0.12500000000000008,
+            0.07340087242064412
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 51.95087242064412
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 85.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 478.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 235.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 528.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 235.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 528.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 85.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 478.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 85.8398988041365,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36998099240407833,
+            -0.12499999999999992,
+            0.06772442736026171
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.724427360261714
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 477.5555610915209,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36998099240407833,
+            -0.12499999999999992,
+            0.06772442736026171
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.724427360261714
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 236.88867534329898,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36998099240407833,
+            -0.12499999999999992,
+            0.06772442736026171
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.724427360261714
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 527.8682871064982,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36998099240407833,
+            -0.12499999999999992,
+            0.06772442736026171
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.724427360261714
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 236.88867534329898,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36998099240407833,
+            0.12500000000000008,
+            0.06772442736026171
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.724427360261714
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 527.8682871064982,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36998099240407833,
+            0.12500000000000008,
+            0.06772442736026171
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.724427360261714
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 85.8398988041365,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36998099240407833,
+            0.12500000000000008,
+            0.06772442736026171
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.724427360261714
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 477.5555610915209,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36998099240407833,
+            0.12500000000000008,
+            0.06772442736026171
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.724427360261714
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 82.8142744417082,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3688106803411614,
+            -0.12499999999999992,
+            0.06610258591443817
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 41.102585914438166
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 474.37736421799707,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3688106803411614,
+            -0.12499999999999992,
+            0.06610258591443817
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 41.102585914438166
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 234.46082126863,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3688106803411614,
+            -0.12499999999999992,
+            0.06610258591443817
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 41.102585914438166
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 524.7979191424009,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3688106803411614,
+            -0.12499999999999992,
+            0.06610258591443817
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 41.102585914438166
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 234.46082126863,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3688106803411614,
+            0.12500000000000008,
+            0.06610258591443817
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 41.102585914438166
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 524.7979191424009,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3688106803411614,
+            0.12500000000000008,
+            0.06610258591443817
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 41.102585914438166
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 82.8142744417082,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3688106803411614,
+            0.12500000000000008,
+            0.06610258591443817
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 41.102585914438166
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 474.37736421799707,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3688106803411614,
+            0.12500000000000008,
+            0.06610258591443817
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 41.102585914438166
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 95.48037911666813,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 487.6717513899088,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 245.00550746678897,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 537.7013934858554,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 245.00550746678897,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 537.7013934858554,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 95.48037911666813,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 487.6717513899088,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 92.30725612107308,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            -0.12499999999999992,
+            0.06529166519152639
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 50.29166519152639
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 483.7900056093154,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            -0.12499999999999992,
+            0.06529166519152639
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 50.29166519152639
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 244.25054911462303,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            -0.12499999999999992,
+            0.06529166519152639
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 50.29166519152639
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 534.2644806427418,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            -0.12499999999999992,
+            0.06529166519152639
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 50.29166519152639
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 244.25054911462303,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            0.12500000000000008,
+            0.06529166519152639
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 50.29166519152639
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 534.2644806427418,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            0.12500000000000008,
+            0.06529166519152639
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 50.29166519152639
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 92.30725612107308,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            0.12500000000000008,
+            0.06529166519152639
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 50.29166519152639
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 483.7900056093154,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.36822552430970285,
+            0.12500000000000008,
+            0.06529166519152639
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 50.29166519152639
+        }
+      ],
+      "worst_pair": {
+        "part": "Pitch_motor_stator_rotor",
+        "owner": "L",
+        "wheel": "LW",
+        "proxy_clearance_mm": 72.6341744276913,
+        "host": "CPE",
+        "sphere_center_m": [
+          0.3733879837078305,
+          -0.12499999999999992,
+          0.07976454509931644
+        ],
+        "radius_mm": 39.0,
+        "ground_clearance_mm": 40.764545099316436
+      },
+      "worst_floor": {
+        "part": "Roll_motor_stator_rotor",
+        "owner": "L",
+        "wheel": "LW",
+        "proxy_clearance_mm": 77.30725612107308,
+        "host": "carrier",
+        "sphere_center_m": [
+          0.36822552430970285,
+          -0.12499999999999992,
+          0.06529166519152639
+        ],
+        "radius_mm": 30.0,
+        "ground_clearance_mm": 35.29166519152639
+      },
+      "meaning": "assumed individual spherical envelope and finite full cylinders; A includes central void in conservative proxy"
+    },
+    "ankle_engaged": {
+      "pitch_roll_yaw_required_Nm": [
+        [
+          5.074485717270378e-18,
+          -0.0500945133681078,
+          3.0889767751904315e-18
+        ],
+        [
+          5.074485717270378e-18,
+          -0.0500945133681078,
+          3.0889767751904315e-18
+        ]
+      ],
+      "active_axis_Nm": [
+        [
+          5.074485717270378e-18,
+          -0.0500945133681078
+        ],
+        [
+          5.074485717270378e-18,
+          -0.0500945133681078
+        ]
+      ],
+      "passive_axis_Nm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "passive_residual_Nm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "range_deg": [
+        [
+          30.0,
+          24.0
+        ],
+        [
+          30.0,
+          24.0
+        ]
+      ],
+      "locked_yaw_reaction_on_upstream_Nm": [
+        -3.0889767751904315e-18,
+        -3.0889767751904315e-18
+      ],
+      "max_combined_norm": 0.0023854530175289428,
+      "terminal_engaged_allowed": true,
+      "needed_additional_stop_or_latch_Nm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "latch_geometry_and_release_condition": "unconfirmed",
+      "mode_enabled": "pinned engaged per foot hypothesis"
+    },
+    "remaining_budget_kg": 2.1686025082797897,
+    "CoM_m": [
+      0.07481235578480243,
+      2.5155803366298335e-17,
+      0.33200326005971803
+    ],
+    "actual_stow_validation": "pending; dimensions, rates, supports, latch and sweep are unverified",
+    "allowed_proxy_full": true
+  },
+  {
+    "candidate": "AA2",
+    "wheel_mass_fit_success": true,
+    "wheel_leg_data": {
+      "peak_Nm": 2.382154180454069,
+      "torques_Nm": [
+        2.3821541804540547,
+        2.3821541804540542,
+        -2.3821541804540547,
+        -2.3821541785883715,
+        2.3821541804540547,
+        2.382154180454069,
+        -2.3821541785883453,
+        -2.3821541804540223
+      ],
+      "forces_N": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.2374707343597829e-08,
+            53.16688461297717
+          ],
+          [
+            0.0,
+            0.0,
+            20.408115387022885
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.2374707343597829e-08,
+            53.166884612976915
+          ],
+          [
+            0.0,
+            0.0,
+            20.408115387023024
+          ]
+        ]
+      ],
+      "normal_bands_N": [
+        [
+          12.755071919740198,
+          7.653043467282687
+        ],
+        [
+          10.204057851231054,
+          10.204057535791968
+        ]
+      ],
+      "force_error_N": 0.0,
+      "moment_error_Nm": 2.6645352591003757e-15,
+      "signed_passive_error_Nm": null,
+      "CoP_world_m": [
+        null,
+        null
+      ],
+      "max_friction_utilization": 5.172270267971956e-10,
+      "peak_pressure_kPa": [
+        0.0,
+        0.0
+      ],
+      "active_pressure_area_mm2": [
+        0.0,
+        0.0
+      ],
+      "wheel_torque_Nm": [
+        1.066706521207974e-25,
+        -1.06670575957226e-25
+      ]
+    },
+    "solver_status": 0,
+    "missing_reference": null,
+    "body_H_mm": 450.0,
+    "grade": 39,
+    "pose": 92.0,
+    "stance_relative_pitch_change_deg": [
+      150.1859863170174,
+      150.1859863170174
+    ],
+    "intrinsic_angles_deg": [
+      [
+        0.0,
+        92.0,
+        0.0
+      ],
+      [
+        0.0,
+        92.0,
+        0.0
+      ]
+    ],
+    "absolute_active_max_deg": 45.19186225753591,
+    "plate_ground_gap_mm": [
+      40.583296454847954,
+      40.583296454847954
+    ],
+    "plate_WA_proxy_mm": [
+      [
+        110.06930551158764,
+        501.40532562179686
+      ],
+      [
+        110.06930551158764,
+        501.40532562179686
+      ]
+    ],
+    "plate_WA_proxy_lower_mm": [
+      [
+        106.00728630926966,
+        497.3433064194789
+      ],
+      [
+        106.00728630926966,
+        497.3433064194789
+      ]
+    ],
+    "hardware_proxy": {
+      "all_pairs": [
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 78.05150603337427,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            -0.12499999999999992,
+            0.06483787997415033
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 34.837879974150326
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 469.49303909174836,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            -0.12499999999999992,
+            0.06483787997415033
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 34.837879974150326
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 229.55948827981666,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            -0.12499999999999992,
+            0.06483787997415033
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 34.837879974150326
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 519.9029878997848,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            -0.12499999999999992,
+            0.06483787997415033
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 34.837879974150326
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 229.55948827981666,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            0.12500000000000008,
+            0.06483787997415033
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 34.837879974150326
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 519.9029878997848,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            0.12500000000000008,
+            0.06483787997415033
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 34.837879974150326
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 78.05150603337427,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            0.12500000000000008,
+            0.06483787997415033
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 34.837879974150326
+        },
+        {
+          "part": "Roll_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 469.49303909174836,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            0.12500000000000008,
+            0.06483787997415033
+          ],
+          "radius_mm": 30.0,
+          "ground_clearance_mm": 34.837879974150326
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 87.028089189717,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37240958637287636,
+            -0.12499999999999992,
+            0.0709113870997368
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9113870997368
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 479.01305814490104,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37240958637287636,
+            -0.12499999999999992,
+            0.0709113870997368
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9113870997368
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 236.81264652834557,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37240958637287636,
+            -0.12499999999999992,
+            0.0709113870997368
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9113870997368
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 529.1022840888344,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37240958637287636,
+            -0.12499999999999992,
+            0.0709113870997368
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9113870997368
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 236.81264652834557,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37240958637287636,
+            0.12500000000000008,
+            0.0709113870997368
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9113870997368
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 529.1022840888344,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37240958637287636,
+            0.12500000000000008,
+            0.0709113870997368
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9113870997368
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 87.028089189717,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37240958637287636,
+            0.12500000000000008,
+            0.0709113870997368
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9113870997368
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 479.01305814490104,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37240958637287636,
+            0.12500000000000008,
+            0.0709113870997368
+          ],
+          "radius_mm": 24.0,
+          "ground_clearance_mm": 46.9113870997368
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 95.86651071339155,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37390114493835963,
+            -0.12499999999999992,
+            0.07351431872498815
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 57.014318724988144
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 488.04134414960095,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37390114493835963,
+            -0.12499999999999992,
+            0.07351431872498815
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 57.014318724988144
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 244.8852190348619,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37390114493835963,
+            -0.12499999999999992,
+            0.07351431872498815
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 57.014318724988144
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 537.9925319211126,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37390114493835963,
+            -0.12499999999999992,
+            0.07351431872498815
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 57.014318724988144
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 244.8852190348619,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37390114493835963,
+            0.12500000000000008,
+            0.07351431872498815
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 57.014318724988144
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 537.9925319211126,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37390114493835963,
+            0.12500000000000008,
+            0.07351431872498815
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 57.014318724988144
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 95.86651071339155,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37390114493835963,
+            0.12500000000000008,
+            0.07351431872498815
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 57.014318724988144
+        },
+        {
+          "part": "Roll_driven_flange",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 488.04134414960095,
+          "host": "sole",
+          "sphere_center_m": [
+            0.37390114493835963,
+            0.12500000000000008,
+            0.07351431872498815
+          ],
+          "radius_mm": 16.5,
+          "ground_clearance_mm": 57.014318724988144
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 72.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 465.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 222.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 515.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 222.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 515.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 72.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 465.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 39.0,
+          "ground_clearance_mm": 40.764545099316436
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 80.27268616673098,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 472.39559124968304,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 229.80222175534539,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 522.4321156924676,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            -0.12499999999999992,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 229.80222175534539,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 522.4321156924676,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 80.27268616673098,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 472.39559124968304,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.37296692395467823,
+            0.12500000000000008,
+            0.07277722024038256
+          ],
+          "radius_mm": 31.200000000000003,
+          "ground_clearance_mm": 41.57722024038256
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 90.91651071339155,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37390114493835963,
+            -0.12499999999999992,
+            0.07351431872498815
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 52.06431872498814
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 483.09134414960096,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37390114493835963,
+            -0.12499999999999992,
+            0.07351431872498815
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 52.06431872498814
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 239.93521903486192,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37390114493835963,
+            -0.12499999999999992,
+            0.07351431872498815
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 52.06431872498814
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 533.0425319211125,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37390114493835963,
+            -0.12499999999999992,
+            0.07351431872498815
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 52.06431872498814
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 239.93521903486192,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37390114493835963,
+            0.12500000000000008,
+            0.07351431872498815
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 52.06431872498814
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 533.0425319211125,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37390114493835963,
+            0.12500000000000008,
+            0.07351431872498815
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 52.06431872498814
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 90.91651071339155,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37390114493835963,
+            0.12500000000000008,
+            0.07351431872498815
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 52.06431872498814
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 483.09134414960096,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.37390114493835963,
+            0.12500000000000008,
+            0.07351431872498815
+          ],
+          "radius_mm": 21.450000000000003,
+          "ground_clearance_mm": 52.06431872498814
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 85.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 478.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 235.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 528.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            -0.12499999999999992,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 235.07123338306002,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 528.1505213871723,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 85.6341744276913,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 478.165449385095,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3733879837078305,
+            0.12500000000000008,
+            0.07976454509931644
+          ],
+          "radius_mm": 26.0,
+          "ground_clearance_mm": 53.764545099316436
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 86.30169415049338,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3704208416188987,
+            -0.12499999999999992,
+            0.06744081159940167
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.44081159940167
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 477.9936868338709,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3704208416188987,
+            -0.12499999999999992,
+            0.06744081159940167
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.44081159940167
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 237.08241067816942,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3704208416188987,
+            -0.12499999999999992,
+            0.06744081159940167
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.44081159940167
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 528.2664276440157,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3704208416188987,
+            -0.12499999999999992,
+            0.06744081159940167
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.44081159940167
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 237.08241067816937,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3704208416188987,
+            0.12500000000000008,
+            0.06744081159940167
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.44081159940167
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 528.2664276440157,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3704208416188987,
+            0.12500000000000008,
+            0.06744081159940167
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.44081159940167
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 86.30169415049338,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3704208416188987,
+            0.12500000000000008,
+            0.06744081159940167
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.44081159940167
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 477.9936868338709,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3704208416188987,
+            0.12500000000000008,
+            0.06744081159940167
+          ],
+          "radius_mm": 23.0,
+          "ground_clearance_mm": 44.44081159940167
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 83.46393096989587,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3694264692419099,
+            -0.12499999999999992,
+            0.06570552384923412
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 40.70552384923411
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 474.99192597435314,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3694264692419099,
+            -0.12499999999999992,
+            0.06570552384923412
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 40.70552384923411
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 234.73144653938675,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3694264692419099,
+            -0.12499999999999992,
+            0.06570552384923412
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 40.70552384923411
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 525.3561810678092,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3694264692419099,
+            -0.12499999999999992,
+            0.06570552384923412
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 40.70552384923411
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 234.73144653938675,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3694264692419099,
+            0.12500000000000008,
+            0.06570552384923412
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 40.70552384923411
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 525.3561810678092,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3694264692419099,
+            0.12500000000000008,
+            0.06570552384923412
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 40.70552384923411
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 83.46393096989587,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3694264692419099,
+            0.12500000000000008,
+            0.06570552384923412
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 40.70552384923411
+        },
+        {
+          "part": "sole_side_seat",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 474.99192597435314,
+          "host": "sole",
+          "sphere_center_m": [
+            0.3694264692419099,
+            0.12500000000000008,
+            0.06570552384923412
+          ],
+          "radius_mm": 25.0,
+          "ground_clearance_mm": 40.70552384923411
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 95.48037911666813,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 487.6717513899088,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 245.00550746678897,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 537.7013934858554,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            -0.12499999999999992,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 245.00550746678897,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 537.7013934858554,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 95.48037911666813,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 487.6717513899088,
+          "host": "CPE",
+          "sphere_center_m": [
+            0.3730270753479857,
+            0.12500000000000008,
+            0.07377540950594455
+          ],
+          "radius_mm": 16.0,
+          "ground_clearance_mm": 57.77540950594455
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "LW",
+          "proxy_clearance_mm": 93.05150603337427,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            -0.12499999999999992,
+            0.06483787997415033
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 49.837879974150326
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "LA",
+          "proxy_clearance_mm": 484.49303909174836,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            -0.12499999999999992,
+            0.06483787997415033
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 49.837879974150326
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "RW",
+          "proxy_clearance_mm": 244.55948827981666,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            -0.12499999999999992,
+            0.06483787997415033
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 49.837879974150326
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "L",
+          "wheel": "RA",
+          "proxy_clearance_mm": 534.9029878997848,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            -0.12499999999999992,
+            0.06483787997415033
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 49.837879974150326
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "LW",
+          "proxy_clearance_mm": 244.55948827981666,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            0.12500000000000008,
+            0.06483787997415033
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 49.837879974150326
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "LA",
+          "proxy_clearance_mm": 534.9029878997848,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            0.12500000000000008,
+            0.06483787997415033
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 49.837879974150326
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "RW",
+          "proxy_clearance_mm": 93.05150603337427,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            0.12500000000000008,
+            0.06483787997415033
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 49.837879974150326
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "owner": "R",
+          "wheel": "RA",
+          "proxy_clearance_mm": 484.49303909174836,
+          "host": "carrier",
+          "sphere_center_m": [
+            0.3689292830534155,
+            0.12500000000000008,
+            0.06483787997415033
+          ],
+          "radius_mm": 15.0,
+          "ground_clearance_mm": 49.837879974150326
+        }
+      ],
+      "worst_pair": {
+        "part": "Pitch_motor_stator_rotor",
+        "owner": "L",
+        "wheel": "LW",
+        "proxy_clearance_mm": 72.6341744276913,
+        "host": "CPE",
+        "sphere_center_m": [
+          0.3733879837078305,
+          -0.12499999999999992,
+          0.07976454509931644
+        ],
+        "radius_mm": 39.0,
+        "ground_clearance_mm": 40.764545099316436
+      },
+      "worst_floor": {
+        "part": "Roll_motor_stator_rotor",
+        "owner": "L",
+        "wheel": "LW",
+        "proxy_clearance_mm": 78.05150603337427,
+        "host": "carrier",
+        "sphere_center_m": [
+          0.3689292830534155,
+          -0.12499999999999992,
+          0.06483787997415033
+        ],
+        "radius_mm": 30.0,
+        "ground_clearance_mm": 34.837879974150326
+      },
+      "meaning": "assumed individual spherical envelope and finite full cylinders; A includes central void in conservative proxy"
+    },
+    "ankle_engaged": {
+      "pitch_roll_yaw_required_Nm": [
+        [
+          4.518495400740877e-18,
+          -0.05044929487156224,
+          3.110853658520644e-18
+        ],
+        [
+          4.518495400740877e-18,
+          -0.05044929487156224,
+          3.110853658520644e-18
+        ]
+      ],
+      "active_axis_Nm": [
+        [
+          4.518495400740877e-18,
+          -0.05044929487156224
+        ],
+        [
+          4.518495400740877e-18,
+          -0.05044929487156224
+        ]
+      ],
+      "passive_axis_Nm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "passive_residual_Nm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "range_deg": [
+        [
+          30.0,
+          18.0
+        ],
+        [
+          30.0,
+          18.0
+        ]
+      ],
+      "locked_yaw_reaction_on_upstream_Nm": [
+        -3.110853658520644e-18,
+        -3.110853658520644e-18
+      ],
+      "max_combined_norm": 0.002402347374836297,
+      "terminal_engaged_allowed": true,
+      "needed_additional_stop_or_latch_Nm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "latch_geometry_and_release_condition": "unconfirmed",
+      "mode_enabled": "pinned engaged per foot hypothesis"
+    },
+    "remaining_budget_kg": 2.1686025082797897,
+    "CoM_m": [
+      0.07481717782358537,
+      2.5155803366298335e-17,
+      0.3320748778335611
+    ],
+    "actual_stow_validation": "pending; dimensions, rates, supports, latch and sweep are unverified",
+    "allowed_proxy_full": true
+  }
+]

@@ -1,0 +1,1970 @@
+[
+  {
+    "case": "000_L",
+    "t0": 0.0,
+    "t1": 0.5,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.17524950000370154,
+    "router_inverse_error_infinity_upper": 3.8375465999385154e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -4.746805162478276e-12,
+      4.796933249923143e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -1.6209280505022003e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.640830682859705e-28,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -1.3477880245791645e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -2.3008180763611136e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -2.3008180763611126e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.3477880245791655e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 1.7107248162936883,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "000_L",
+    "t0": 0.5,
+    "t1": 1.0,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.1725741999980528,
+    "router_inverse_error_infinity_upper": 3.3688052347713463e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -4.211006543464182e-12,
+      4.1682629570161136e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.3322676295501882e-15,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.4432899320127039e-15,
+        "correction_sensitive_near_active_rows": 0
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.466486783675878,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "000_L",
+    "t0": 0.0,
+    "t1": 0.5,
+    "depth": 0,
+    "precision_bit": 128,
+    "batch": "独立向外舍入复核固定路由最坏单项",
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "high_precision_error_interval": [
+      -1.353545097185216e-14,
+      -1.3535450971852157e-14
+    ],
+    "elapsed_s": 0.019230400001106318,
+    "termination": "仅适用于常系数编码；姿态和式右端仍待包络"
+  },
+  {
+    "case": "000_L",
+    "t0": 0.0,
+    "t1": 0.5,
+    "depth": 0,
+    "precision_bit": 256,
+    "batch": "独立向外舍入复核固定路由最坏单项",
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "high_precision_error_interval": [
+      -1.353545097185216e-14,
+      -1.3535450971852157e-14
+    ],
+    "elapsed_s": 0.019461700001556892,
+    "termination": "仅适用于常系数编码；姿态和式右端仍待包络"
+  },
+  {
+    "case": "000_R",
+    "t0": 0.0,
+    "t1": 0.5,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.17371959999582032,
+    "router_inverse_error_infinity_upper": 3.835444201821805e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -4.750321555384298e-12,
+      4.794305252277256e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -1.6209280505022003e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.640830682859705e-28,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -1.3477880245791645e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -2.3008180763611136e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -2.3008180763611126e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.3477880245791655e-13,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 1.710724816293689,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "000_R",
+    "t0": 0.5,
+    "t1": 1.0,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.18781360000139102,
+    "router_inverse_error_infinity_upper": 3.2099767288684714e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -3.9494241210746874e-12,
+      4.0124709110855885e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.3322676295501882e-15,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.3322676295501882e-15,
+        "correction_sensitive_near_active_rows": 0
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.30094587705306786,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "000_R",
+    "t0": 0.0,
+    "t1": 0.5,
+    "depth": 0,
+    "precision_bit": 128,
+    "batch": "独立向外舍入复核固定路由最坏单项",
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "high_precision_error_interval": [
+      -1.106460843086632e-14,
+      -1.1064608430866317e-14
+    ],
+    "elapsed_s": 0.024749399999564048,
+    "termination": "仅适用于常系数编码；姿态和式右端仍待包络"
+  },
+  {
+    "case": "000_R",
+    "t0": 0.0,
+    "t1": 0.5,
+    "depth": 0,
+    "precision_bit": 256,
+    "batch": "独立向外舍入复核固定路由最坏单项",
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "high_precision_error_interval": [
+      -1.106460843086632e-14,
+      -1.1064608430866317e-14
+    ],
+    "elapsed_s": 0.021784399999887682,
+    "termination": "仅适用于常系数编码；姿态和式右端仍待包络"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.0,
+    "t1": 0.125,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.11986370000522584,
+    "router_inverse_error_infinity_upper": 1.4906023787934616e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -1.8067002569208509e-12,
+      1.8632529734918267e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.3322676295501882e-15,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.3322676295501882e-15,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.03269394330882868,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.125,
+    "t1": 0.25,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.10059430000546854,
+    "router_inverse_error_infinity_upper": 1.5767049085685155e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -1.970881135710644e-12,
+      1.697295739344941e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.110223024625157e-15,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.3322676295501882e-15,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.028334757524723492,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.25,
+    "t1": 0.5,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.13281089999509277,
+    "router_inverse_error_infinity_upper": 1.5316301415905296e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -1.88508960926524e-12,
+      1.9145376769881616e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -9.992007221626413e-16,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -9.992007221626413e-16,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -9.992007221626413e-16,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.110223024625157e-15,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.021795982565414315,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.5,
+    "t1": 0.75,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.12228020000475226,
+    "router_inverse_error_infinity_upper": 1.5598826470417638e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -1.9498533088022043e-12,
+      1.8941829052124673e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -4.440892098500628e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -6.106226635438363e-16,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -3.885780586188049e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -6.661338147750941e-16,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -4.440892098500628e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -6.106226635438363e-16,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -3.885780586188049e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -6.661338147750941e-16,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.013077611919735692,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.75,
+    "t1": 0.875,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.12300279999908525,
+    "router_inverse_error_infinity_upper": 1.793823585765493e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -2.2422794822068657e-12,
+      1.6017567453603324e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -2.220446049250314e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -3.0531133177191815e-16,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -1.9428902930940244e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -3.3306690738754706e-16,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -2.220446049250314e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -3.0531133177191815e-16,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -1.9428902930940244e-16,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -3.3306690738754706e-16,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.006538820714135095,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.875,
+    "t1": 0.9375,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.09810209999704966,
+    "router_inverse_error_infinity_upper": 1.4584742539115055e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -1.8230928173893815e-12,
+      1.5910650821480104e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -1.110223024625157e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.5265566588595907e-16,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -9.714451465470122e-17,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.6653345369377353e-16,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -1.110223024625157e-16,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.5265566588595907e-16,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -9.714451465470122e-17,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.6653345369377353e-16,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.003269414890628548,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.9375,
+    "t1": 0.96875,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.0956573000003118,
+    "router_inverse_error_infinity_upper": 1.3149736399591112e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      3
+    ],
+    "identity_entry_interval_binary64": [
+      -1.6158978045606807e-12,
+      1.6437170499488888e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -5.551115123125785e-17,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -7.632783294297954e-17,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -4.857225732735061e-17,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -8.326672684688677e-17,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -5.551115123125785e-17,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -7.632783294297954e-17,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -4.857225732735061e-17,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -8.326672684688677e-17,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.0016347086844192365,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.96875,
+    "t1": 0.984375,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.10811069999908796,
+    "router_inverse_error_infinity_upper": 1.2237702875800983e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -1.4225922618182034e-12,
+      1.5297128594751227e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -2.7755575615628926e-17,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -3.816391647148977e-17,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -2.4286128663675305e-17,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -4.163336342344338e-17,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -2.7755575615628926e-17,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -3.816391647148977e-17,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -2.4286128663675305e-17,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -4.163336342344338e-17,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.0008173546652230676,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.984375,
+    "t1": 0.9921875,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.09546799999952782,
+    "router_inverse_error_infinity_upper": 1.552526228236485e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -1.940657785295606e-12,
+      1.0045419086401198e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -1.3877787807814463e-17,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.9081958235744884e-17,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -1.2143064331837653e-17,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -2.081668171172169e-17,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -1.3877787807814463e-17,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.9081958235744884e-17,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -1.2143064331837653e-17,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -2.081668171172169e-17,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.00040867741502760964,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.9921875,
+    "t1": 1.0,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.09667220000119414,
+    "router_inverse_error_infinity_upper": 1.2287992997260528e-11,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -1.5359991246575658e-12,
+      1.4163059966357603e-12
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -7.806255641895635e-18,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -9.540979117872442e-18,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -6.071532165918826e-18,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.0408340855860846e-17,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -6.938893903907231e-18,
+        "correction_sensitive_near_active_rows": 6
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -9.540979117872442e-18,
+        "correction_sensitive_near_active_rows": 11
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -6.071532165918826e-18,
+        "correction_sensitive_near_active_rows": 18
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.0408340855860846e-17,
+        "correction_sensitive_near_active_rows": 14
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.00013622581610059793,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.75,
+    "t1": 0.875,
+    "depth": 0,
+    "precision_bit": 128,
+    "batch": "独立向外舍入复核固定路由最坏单项",
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "high_precision_error_interval": [
+      -3.140427721650535e-13,
+      -3.140427721650534e-13
+    ],
+    "elapsed_s": 0.0018222000071546063,
+    "termination": "仅适用于常系数编码；姿态和式右端仍待包络"
+  },
+  {
+    "case": "063_L",
+    "t0": 0.75,
+    "t1": 0.875,
+    "depth": 0,
+    "precision_bit": 256,
+    "batch": "独立向外舍入复核固定路由最坏单项",
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "high_precision_error_interval": [
+      -3.140427721650535e-13,
+      -3.140427721650534e-13
+    ],
+    "elapsed_s": 0.0017298999955528416,
+    "termination": "仅适用于常系数编码；姿态和式右端仍待包络"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.0,
+    "t1": 0.125,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.09632409999903757,
+    "router_inverse_error_infinity_upper": 2.7760016507727426e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      2,
+      4
+    ],
+    "identity_entry_interval_binary64": [
+      -3.442246487850299e-13,
+      3.470002063465928e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.3322676295501882e-15,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -9.992007221626413e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.3322676295501882e-15,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.23137972583288047,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.125,
+    "t1": 0.25,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.14961840000614757,
+    "router_inverse_error_infinity_upper": 3.168354467675273e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      2,
+      4
+    ],
+    "identity_entry_interval_binary64": [
+      -3.9604430845940907e-13,
+      3.842759443983824e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.110223024625157e-15,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.2212453270876726e-15,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -9.992007221626413e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.110223024625157e-15,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.3322676295501882e-15,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.7255642920770486,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.25,
+    "t1": 0.5,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.10714359999838052,
+    "router_inverse_error_infinity_upper": 3.2024938256824965e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      2,
+      4
+    ],
+    "identity_entry_interval_binary64": [
+      -4.00311728210312e-13,
+      3.957736915971567e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -9.992007221626413e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -9.992007221626413e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -8.881784197001256e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -9.992007221626413e-16,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -7.771561172376098e-16,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.110223024625157e-15,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.5580643180288294,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.5,
+    "t1": 0.75,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.11539810000249417,
+    "router_inverse_error_infinity_upper": 3.2102931424304882e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      2,
+      4
+    ],
+    "identity_entry_interval_binary64": [
+      -4.01286642803811e-13,
+      3.8722150486059103e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -4.440892098500628e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -6.106226635438363e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -3.885780586188049e-16,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -6.661338147750941e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -4.996003610813206e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -6.106226635438363e-16,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -3.885780586188049e-16,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -6.661338147750941e-16,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.3347387337553172,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.75,
+    "t1": 0.875,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.09201690000190865,
+    "router_inverse_error_infinity_upper": 3.3182514895535603e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      5
+    ],
+    "identity_entry_interval_binary64": [
+      -4.1173471966929347e-13,
+      4.14781436194195e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -2.220446049250314e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -3.0531133177191815e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -1.9428902930940244e-16,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -3.3306690738754706e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -2.498001805406603e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -3.0531133177191815e-16,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -1.9428902930940244e-16,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -3.3306690738754706e-16,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.16735366492768755,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.875,
+    "t1": 0.9375,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.10835479999514064,
+    "router_inverse_error_infinity_upper": 3.1175062531474408e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      2,
+      4
+    ],
+    "identity_entry_interval_binary64": [
+      -3.8968828164343005e-13,
+      3.846506446691934e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -1.110223024625157e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.5265566588595907e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -9.714451465470122e-17,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.6653345369377353e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -1.110223024625157e-16,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.5265566588595907e-16,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -9.714451465470122e-17,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.6653345369377353e-16,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.08367564984058778,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.9375,
+    "t1": 0.96875,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.10616480000317097,
+    "router_inverse_error_infinity_upper": 3.1726629786885135e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      5
+    ],
+    "identity_entry_interval_binary64": [
+      -3.743640732698299e-13,
+      3.9658287233606414e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -5.551115123125785e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -7.632783294297954e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -4.857225732735061e-17,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -8.326672684688677e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -5.551115123125785e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -7.632783294297954e-17,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -4.857225732735061e-17,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -8.326672684688677e-17,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.04183680993478963,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.96875,
+    "t1": 0.984375,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.10295559999940451,
+    "router_inverse_error_infinity_upper": 3.0618779809765006e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      5
+    ],
+    "identity_entry_interval_binary64": [
+      -3.8273474762206253e-13,
+      3.742176822596218e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -2.7755575615628926e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -3.816391647148977e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -2.4286128663675305e-17,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -4.163336342344338e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -2.7755575615628926e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -3.816391647148977e-17,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -2.4286128663675305e-17,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -4.163336342344338e-17,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.020918010615929416,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.984375,
+    "t1": 0.9921875,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.10005590000218945,
+    "router_inverse_error_infinity_upper": 3.039014633883119e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      5
+    ],
+    "identity_entry_interval_binary64": [
+      -3.7987682923538984e-13,
+      3.7773996246814395e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -1.3877787807814463e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -1.9081958235744884e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -1.2143064331837653e-17,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -2.081668171172169e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -1.3877787807814463e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -1.9081958235744884e-17,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -1.2143064331837653e-17,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -2.081668171172169e-17,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.010458866938355705,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.9921875,
+    "t1": 1.0,
+    "depth": 0,
+    "precision_bit": 53,
+    "batch": "常系数秩和接触基线方向界",
+    "elapsed_s": 0.1017162999996799,
+    "router_inverse_error_infinity_upper": 3.617442283221363e-12,
+    "encoded_row_rank_eight": true,
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "identity_entry_interval_binary64": [
+      -4.5218028540267034e-13,
+      2.240001803835435e-13
+    ],
+    "contact_endpoint_lower": [
+      {
+        "facet": 0,
+        "base_endpoint_slack_lower_N": -3.5e-323,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 1,
+        "base_endpoint_slack_lower_N": -8.881784197001254e-16,
+        "correction_sensitive_near_active_rows": 0
+      },
+      {
+        "facet": 2,
+        "base_endpoint_slack_lower_N": -6.938893903907231e-18,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 3,
+        "base_endpoint_slack_lower_N": -9.540979117872442e-18,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 4,
+        "base_endpoint_slack_lower_N": -6.071532165918826e-18,
+        "correction_sensitive_near_active_rows": 9
+      },
+      {
+        "facet": 5,
+        "base_endpoint_slack_lower_N": -1.0408340855860846e-17,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 6,
+        "base_endpoint_slack_lower_N": -6.938893903907231e-18,
+        "correction_sensitive_near_active_rows": 14
+      },
+      {
+        "facet": 7,
+        "base_endpoint_slack_lower_N": -9.540979117872442e-18,
+        "correction_sensitive_near_active_rows": 15
+      },
+      {
+        "facet": 8,
+        "base_endpoint_slack_lower_N": -6.071532165918826e-18,
+        "correction_sensitive_near_active_rows": 13
+      },
+      {
+        "facet": 9,
+        "base_endpoint_slack_lower_N": -1.0408340855860846e-17,
+        "correction_sensitive_near_active_rows": 9
+      }
+    ],
+    "positive_slack_rows_candidate_scaled_factor_radius_N": 0.003486193920014441,
+    "exact_zero_material_routing": true,
+    "interval_frozen_pose_targets_enclosed": false,
+    "all_constraints_certified": false,
+    "termination": "无源闭环分支、CoM 与上游力矩的严格区间拓展；活动面数值零也需独立恒等式"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.9921875,
+    "t1": 1.0,
+    "depth": 0,
+    "precision_bit": 128,
+    "batch": "独立向外舍入复核固定路由最坏单项",
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "high_precision_error_interval": [
+      -1.13701225757284e-13,
+      -1.1370122575728394e-13
+    ],
+    "elapsed_s": 0.002407899999525398,
+    "termination": "仅适用于常系数编码；姿态和式右端仍待包络"
+  },
+  {
+    "case": "063_R",
+    "t0": 0.9921875,
+    "t1": 1.0,
+    "depth": 0,
+    "precision_bit": 256,
+    "batch": "独立向外舍入复核固定路由最坏单项",
+    "identity_worst_entry": [
+      1,
+      7
+    ],
+    "high_precision_error_interval": [
+      -1.13701225757284e-13,
+      -1.1370122575728394e-13
+    ],
+    "elapsed_s": 0.0025936000020010397,
+    "termination": "仅适用于常系数编码；姿态和式右端仍待包络"
+  }
+]

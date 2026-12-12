@@ -1,0 +1,44 @@
+{
+  "prior": 11747,
+  "cumulative": 11747,
+  "calls": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 0
+  },
+  "budget": {
+    "A": 0,
+    "B": 116,
+    "C": 8,
+    "D": 36
+  },
+  "geometry_block": null,
+  "directions": {
+    "L": {
+      "status": "严格下降",
+      "failed": null,
+      "prefix_end": 64,
+      "prefix_count": 65,
+      "max_upward_exact_step_N": -1.1465322889509793,
+      "exact_rises": [],
+      "smallest_witness_decrease_N": 1.1465322889509793
+    },
+    "R": {
+      "status": "严格下降",
+      "failed": null,
+      "prefix_end": 64,
+      "prefix_count": 65,
+      "max_upward_exact_step_N": -1.1465322889509935,
+      "exact_rises": [],
+      "smallest_witness_decrease_N": 1.1465322889509935
+    }
+  },
+  "indexed_frames": 130,
+  "archive_witnesses_replayed": 18,
+  "gate_pass": true,
+  "robot_promoted": 0,
+  "stop": "A 包提交",
+  "remaining_eligible_if_continued": true,
+  "proven_continuous_intervals": 0
+}

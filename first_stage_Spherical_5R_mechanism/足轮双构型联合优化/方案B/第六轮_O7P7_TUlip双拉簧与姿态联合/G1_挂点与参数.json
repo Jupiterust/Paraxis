@@ -1,0 +1,65 @@
+{
+  "representatives": [
+    [
+      "平行式",
+      [
+        0.0,
+        0.0,
+        26.0,
+        26.0,
+        -12.0,
+        -56.0,
+        4.0,
+        4.0,
+        40.0
+      ]
+    ],
+    [
+      "上窄下宽",
+      [
+        0.0,
+        0.0,
+        19.0,
+        33.0,
+        -12.0,
+        -56.0,
+        4.0,
+        4.0,
+        42.17358552246078
+      ]
+    ],
+    [
+      "上宽下窄",
+      [
+        0.0,
+        0.0,
+        34.0,
+        20.0,
+        -12.0,
+        -56.0,
+        4.0,
+        4.0,
+        42.17358552246078
+      ]
+    ]
+  ],
+  "units": "mm, N, rad",
+  "board_material": {
+    "profile": "HPT_slot32",
+    "physical_leg": "L",
+    "units": "mm",
+    "z_contact_mm": -50,
+    "native_corners": "exact straight edges",
+    "edge_rounding_R_mm": 0,
+    "sole_reflect_local_Y": false
+  },
+  "S": "x=0、y=±a_l，板上面；z=-56 mm。孔、有限眼座与安装强度未证",
+  "I": "x=0、y=±a_u、z=-12 mm。逻辑宿主明确，原F1没有此处可确认的承力面；条件性占位",
+  "CPE": "两端反力仅经 S/I 闭合；净内部合力和合矩为0，整机外力不重计",
+  "analytical_positive_increment_bound_Nm_rad": 12.0,
+  "coefficient_evaluations": 726,
+  "q_coverage_rad": [
+    -0.5235987755982988,
+    0.5235987755982988
+  ]
+}

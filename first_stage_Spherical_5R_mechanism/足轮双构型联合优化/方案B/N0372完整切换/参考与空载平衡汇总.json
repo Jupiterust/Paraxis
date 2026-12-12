@@ -1,0 +1,4813 @@
+{
+  "397": {
+    "airborne": [
+      {
+        "model": "free",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -45.0,
+        "absolute_foot_pitch_deg": [
+          79.4839447032938,
+          79.4839447032938
+        ],
+        "relative_foot_pitch_deg": [
+          -80.05517127032378,
+          -80.05517127032378
+        ],
+        "reaction_Nm": [
+          7.28583859910259e-17,
+          7.28583859910259e-17
+        ],
+        "clearance_mm": [
+          -3.3725792684248384,
+          -3.3725792684248384
+        ],
+        "spring_foot_Nm": [
+          0.02890102184233869,
+          0.02890102184233869
+        ],
+        "equilibrium_curvature": [
+          4.108490706259759,
+          4.108490706259759
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 0.011004607542444804
+      },
+      {
+        "model": "horizontal",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -45.0,
+        "absolute_foot_pitch_deg": [
+          0.0,
+          0.0
+        ],
+        "relative_foot_pitch_deg": [
+          -0.5712265670299921,
+          -0.5712265670299921
+        ],
+        "reaction_Nm": [
+          -5.688334256863597,
+          -5.688334256863597
+        ],
+        "clearance_mm": [
+          44.24131522335704,
+          44.24131522335704
+        ],
+        "spring_foot_Nm": [
+          5.608873256863597,
+          5.608873256863597
+        ],
+        "equilibrium_curvature": [
+          4.108490706259759,
+          4.108490706259759
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.135683965910023
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -45.0,
+        "absolute_foot_pitch_deg": [
+          17.09038869647111,
+          17.09038869647111
+        ],
+        "relative_foot_pitch_deg": [
+          -17.6616152635011,
+          -17.6616152635011
+        ],
+        "reaction_Nm": [
+          -4.472063968911298,
+          -4.472063968911298
+        ],
+        "clearance_mm": [
+          19.99999999999954,
+          19.99999999999954
+        ],
+        "spring_foot_Nm": [
+          4.409085113886867,
+          4.409085113886867
+        ],
+        "equilibrium_curvature": [
+          4.108490706259759,
+          4.108490706259759
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 11.120363645091286
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -45.0,
+        "absolute_foot_pitch_deg": [
+          3.3945593409125046,
+          3.3945593409125046
+        ],
+        "relative_foot_pitch_deg": [
+          -3.965785907942496,
+          -3.965785907942496
+        ],
+        "reaction_Nm": [
+          -5.447274365577145,
+          -5.447274365577145
+        ],
+        "clearance_mm": [
+          38.999999999999886,
+          38.999999999999886
+        ],
+        "spring_foot_Nm": [
+          5.370566678810245,
+          5.370566678810245
+        ],
+        "equilibrium_curvature": [
+          4.108490706259759,
+          4.108490706259759
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.755060674699788
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -45.0,
+        "absolute_foot_pitch_deg": [
+          4.0,
+          4.0
+        ],
+        "relative_foot_pitch_deg": [
+          -4.571226567029992,
+          -4.571226567029992
+        ],
+        "reaction_Nm": [
+          -5.404251263781398,
+          -5.404251263781398
+        ],
+        "clearance_mm": [
+          38.085030073394556,
+          38.085030073394556
+        ],
+        "spring_foot_Nm": [
+          5.328063226317137,
+          5.328063226317137
+        ],
+        "equilibrium_curvature": [
+          4.108490706259759,
+          4.108490706259759
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.028760266222051
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -45.0,
+        "absolute_foot_pitch_deg": [
+          3.3945593409125046,
+          3.3945593409125046
+        ],
+        "relative_foot_pitch_deg": [
+          -3.965785907942496,
+          -3.965785907942496
+        ],
+        "reaction_Nm": [
+          -5.447274365577145,
+          -5.447274365577145
+        ],
+        "clearance_mm": [
+          38.999999999999886,
+          38.999999999999886
+        ],
+        "spring_foot_Nm": [
+          5.370566678810245,
+          5.370566678810245
+        ],
+        "equilibrium_curvature": [
+          4.108490706259759,
+          4.108490706259759
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.755060674699788
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -45.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -3.8933685398238476,
+          -3.8933685398238476
+        ],
+        "clearance_mm": [
+          10.687110653689693,
+          10.687110653689693
+        ],
+        "spring_foot_Nm": [
+          3.8402571702165416,
+          3.8402571702165416
+        ],
+        "equilibrium_curvature": [
+          4.108490706259759,
+          4.108490706259759
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.4888058176759535
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -45.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -3.8933685398238476,
+          -3.8933685398238476
+        ],
+        "clearance_mm": [
+          10.687110653689693,
+          10.687110653689693
+        ],
+        "spring_foot_Nm": [
+          3.8402571702165416,
+          3.8402571702165416
+        ],
+        "equilibrium_curvature": [
+          4.108490706259759,
+          4.108490706259759
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.4888058176759535
+      },
+      {
+        "model": "body",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -45.0,
+        "absolute_foot_pitch_deg": [
+          19.042201256379485,
+          19.042201256379485
+        ],
+        "relative_foot_pitch_deg": [
+          -19.613427823409477,
+          -19.613427823409477
+        ],
+        "reaction_Nm": [
+          -4.332772808502621,
+          -4.332772808502621
+        ],
+        "clearance_mm": [
+          17.61358516619362,
+          17.61358516619362
+        ],
+        "spring_foot_Nm": [
+          4.272062977744658,
+          4.272062977744658
+        ],
+        "equilibrium_curvature": [
+          4.108490706259759,
+          4.108490706259759
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.6266683137762648
+      },
+      {
+        "model": "free",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -25.0,
+        "absolute_foot_pitch_deg": [
+          79.39329131707831,
+          79.39329131707831
+        ],
+        "relative_foot_pitch_deg": [
+          -79.9645178841083,
+          -79.9645178841083
+        ],
+        "reaction_Nm": [
+          3.885780586188048e-16,
+          3.885780586188048e-16
+        ],
+        "clearance_mm": [
+          -3.4242491130953567,
+          -3.4242491130953567
+        ],
+        "spring_foot_Nm": [
+          0.035265116880416385,
+          0.035265116880416385
+        ],
+        "equilibrium_curvature": [
+          4.073823741670456,
+          4.073823741670456
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 0.013427856403295399
+      },
+      {
+        "model": "horizontal",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -25.0,
+        "absolute_foot_pitch_deg": [
+          0.0,
+          0.0
+        ],
+        "relative_foot_pitch_deg": [
+          -0.5712265670299921,
+          -0.5712265670299921
+        ],
+        "reaction_Nm": [
+          -5.653018256863597,
+          -5.653018256863597
+        ],
+        "clearance_mm": [
+          44.24131522335704,
+          44.24131522335704
+        ],
+        "spring_foot_Nm": [
+          5.608873256863597,
+          5.608873256863597
+        ],
+        "equilibrium_curvature": [
+          4.073823741670456,
+          4.073823741670456
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.135683965910023
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -25.0,
+        "absolute_foot_pitch_deg": [
+          17.09038869647111,
+          17.09038869647111
+        ],
+        "relative_foot_pitch_deg": [
+          -17.6616152635011,
+          -17.6616152635011
+        ],
+        "reaction_Nm": [
+          -4.438307441316076,
+          -4.438307441316076
+        ],
+        "clearance_mm": [
+          19.99999999999954,
+          19.99999999999954
+        ],
+        "spring_foot_Nm": [
+          4.409085113886867,
+          4.409085113886867
+        ],
+        "equilibrium_curvature": [
+          4.073823741670456,
+          4.073823741670456
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 11.023751265688695
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -25.0,
+        "absolute_foot_pitch_deg": [
+          3.3945593409125046,
+          3.3945593409125046
+        ],
+        "relative_foot_pitch_deg": [
+          -3.965785907942496,
+          -3.965785907942496
+        ],
+        "reaction_Nm": [
+          -5.412020329088254,
+          -5.412020329088254
+        ],
+        "clearance_mm": [
+          38.999999999999886,
+          38.999999999999886
+        ],
+        "spring_foot_Nm": [
+          5.370566678810245,
+          5.370566678810245
+        ],
+        "equilibrium_curvature": [
+          4.073823741670456,
+          4.073823741670456
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.672220742181961
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -25.0,
+        "absolute_foot_pitch_deg": [
+          4.0,
+          4.0
+        ],
+        "relative_foot_pitch_deg": [
+          -4.571226567029992,
+          -4.571226567029992
+        ],
+        "reaction_Nm": [
+          -5.369021291782422,
+          -5.369021291782422
+        ],
+        "clearance_mm": [
+          38.085030073394556,
+          38.085030073394556
+        ],
+        "spring_foot_Nm": [
+          5.328063226317137,
+          5.328063226317137
+        ],
+        "equilibrium_curvature": [
+          4.073823741670456,
+          4.073823741670456
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.028760266222051
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -25.0,
+        "absolute_foot_pitch_deg": [
+          3.3945593409125046,
+          3.3945593409125046
+        ],
+        "relative_foot_pitch_deg": [
+          -3.965785907942496,
+          -3.965785907942496
+        ],
+        "reaction_Nm": [
+          -5.412020329088254,
+          -5.412020329088254
+        ],
+        "clearance_mm": [
+          38.999999999999886,
+          38.999999999999886
+        ],
+        "spring_foot_Nm": [
+          5.370566678810245,
+          5.370566678810245
+        ],
+        "equilibrium_curvature": [
+          4.073823741670456,
+          4.073823741670456
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.672220742181961
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -25.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -3.8614118468978647,
+          -3.8614118468978647
+        ],
+        "clearance_mm": [
+          10.687110653689693,
+          10.687110653689693
+        ],
+        "spring_foot_Nm": [
+          3.8402571702165416,
+          3.8402571702165416
+        ],
+        "equilibrium_curvature": [
+          4.073823741670456,
+          4.073823741670456
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.4728274712135019
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -25.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -3.8614118468978647,
+          -3.8614118468978647
+        ],
+        "clearance_mm": [
+          10.687110653689693,
+          10.687110653689693
+        ],
+        "spring_foot_Nm": [
+          3.8402571702165416,
+          3.8402571702165416
+        ],
+        "equilibrium_curvature": [
+          4.073823741670456,
+          4.073823741670456
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.4728274712135019
+      },
+      {
+        "model": "body",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -25.0,
+        "absolute_foot_pitch_deg": [
+          19.042201256379485,
+          19.042201256379485
+        ],
+        "relative_foot_pitch_deg": [
+          -19.613427823409477,
+          -19.613427823409477
+        ],
+        "reaction_Nm": [
+          -4.299389352232469,
+          -4.299389352232469
+        ],
+        "clearance_mm": [
+          17.61358516619362,
+          17.61358516619362
+        ],
+        "spring_foot_Nm": [
+          4.272062977744658,
+          4.272062977744658
+        ],
+        "equilibrium_curvature": [
+          4.073823741670456,
+          4.073823741670456
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.6266683137762648
+      },
+      {
+        "model": "free",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          79.27778058233207,
+          79.27778058233207
+        ],
+        "relative_foot_pitch_deg": [
+          -79.84900714936207,
+          -79.84900714936207
+        ],
+        "reaction_Nm": [
+          2.8449465006019636e-16,
+          2.8449465006019636e-16
+        ],
+        "clearance_mm": [
+          -3.4897326772041493,
+          -3.4897326772041493
+        ],
+        "spring_foot_Nm": [
+          0.043374260118549855,
+          0.043374260118549855
+        ],
+        "equilibrium_curvature": [
+          4.03052047279098,
+          4.03052047279098
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 0.016515565181481204
+      },
+      {
+        "model": "horizontal",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          0.0,
+          0.0
+        ],
+        "relative_foot_pitch_deg": [
+          -0.5712265670299921,
+          -0.5712265670299921
+        ],
+        "reaction_Nm": [
+          -5.608873256863597,
+          -5.608873256863597
+        ],
+        "clearance_mm": [
+          44.24131522335704,
+          44.24131522335704
+        ],
+        "spring_foot_Nm": [
+          5.608873256863597,
+          5.608873256863597
+        ],
+        "equilibrium_curvature": [
+          4.03052047279098,
+          4.03052047279098
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.135683965910023
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          17.09038869647111,
+          17.09038869647111
+        ],
+        "relative_foot_pitch_deg": [
+          -17.6616152635011,
+          -17.6616152635011
+        ],
+        "reaction_Nm": [
+          -4.396111781822048,
+          -4.396111781822048
+        ],
+        "clearance_mm": [
+          19.99999999999954,
+          19.99999999999954
+        ],
+        "spring_foot_Nm": [
+          4.409085113886867,
+          4.409085113886867
+        ],
+        "equilibrium_curvature": [
+          4.03052047279098,
+          4.03052047279098
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.902985791435455
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          3.3945593409125046,
+          3.3945593409125046
+        ],
+        "relative_foot_pitch_deg": [
+          -3.965785907942496,
+          -3.965785907942496
+        ],
+        "reaction_Nm": [
+          -5.36795278347714,
+          -5.36795278347714
+        ],
+        "clearance_mm": [
+          38.999999999999886,
+          38.999999999999886
+        ],
+        "spring_foot_Nm": [
+          5.370566678810245,
+          5.370566678810245
+        ],
+        "equilibrium_curvature": [
+          4.03052047279098,
+          4.03052047279098
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.56867082653468
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          4.0,
+          4.0
+        ],
+        "relative_foot_pitch_deg": [
+          -4.571226567029992,
+          -4.571226567029992
+        ],
+        "reaction_Nm": [
+          -5.324983826783702,
+          -5.324983826783702
+        ],
+        "clearance_mm": [
+          38.085030073394556,
+          38.085030073394556
+        ],
+        "spring_foot_Nm": [
+          5.328063226317137,
+          5.328063226317137
+        ],
+        "equilibrium_curvature": [
+          4.03052047279098,
+          4.03052047279098
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.028760266222051
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          3.3945593409125046,
+          3.3945593409125046
+        ],
+        "relative_foot_pitch_deg": [
+          -3.965785907942496,
+          -3.965785907942496
+        ],
+        "reaction_Nm": [
+          -5.36795278347714,
+          -5.36795278347714
+        ],
+        "clearance_mm": [
+          38.999999999999886,
+          38.999999999999886
+        ],
+        "spring_foot_Nm": [
+          5.370566678810245,
+          5.370566678810245
+        ],
+        "equilibrium_curvature": [
+          4.03052047279098,
+          4.03052047279098
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.56867082653468
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -3.8214659807403857,
+          -3.8214659807403857
+        ],
+        "clearance_mm": [
+          10.687110653689693,
+          10.687110653689693
+        ],
+        "spring_foot_Nm": [
+          3.8402571702165416,
+          3.8402571702165416
+        ],
+        "equilibrium_curvature": [
+          4.03052047279098,
+          4.03052047279098
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.462250132567387
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -3.8214659807403857,
+          -3.8214659807403857
+        ],
+        "clearance_mm": [
+          10.687110653689693,
+          10.687110653689693
+        ],
+        "spring_foot_Nm": [
+          3.8402571702165416,
+          3.8402571702165416
+        ],
+        "equilibrium_curvature": [
+          4.03052047279098,
+          4.03052047279098
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.462250132567387
+      },
+      {
+        "model": "body",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          19.042201256379485,
+          19.042201256379485
+        ],
+        "relative_foot_pitch_deg": [
+          -19.613427823409477,
+          -19.613427823409477
+        ],
+        "reaction_Nm": [
+          -4.25766003189478,
+          -4.25766003189478
+        ],
+        "clearance_mm": [
+          17.61358516619362,
+          17.61358516619362
+        ],
+        "spring_foot_Nm": [
+          4.272062977744658,
+          4.272062977744658
+        ],
+        "equilibrium_curvature": [
+          4.03052047279098,
+          4.03052047279098
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.6266683137762648
+      },
+      {
+        "model": "free",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          79.18356822777295,
+          79.18356822777295
+        ],
+        "relative_foot_pitch_deg": [
+          -79.75479479480295,
+          -79.75479479480295
+        ],
+        "reaction_Nm": [
+          2.0122792321330962e-16,
+          2.0122792321330962e-16
+        ],
+        "clearance_mm": [
+          -3.5428479931935986,
+          -3.5428479931935986
+        ],
+        "spring_foot_Nm": [
+          0.04998820365895009,
+          0.04998820365895009
+        ],
+        "equilibrium_curvature": [
+          3.9959032253558893,
+          3.9959032253558893
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 0.019033948557925267
+      },
+      {
+        "model": "horizontal",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          0.0,
+          0.0
+        ],
+        "relative_foot_pitch_deg": [
+          -0.5712265670299921,
+          -0.5712265670299921
+        ],
+        "reaction_Nm": [
+          -5.573557256863597,
+          -5.573557256863597
+        ],
+        "clearance_mm": [
+          44.24131522335704,
+          44.24131522335704
+        ],
+        "spring_foot_Nm": [
+          5.608873256863597,
+          5.608873256863597
+        ],
+        "equilibrium_curvature": [
+          3.9959032253558893,
+          3.9959032253558893
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.135683965910023
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          17.09038869647111,
+          17.09038869647111
+        ],
+        "relative_foot_pitch_deg": [
+          -17.6616152635011,
+          -17.6616152635011
+        ],
+        "reaction_Nm": [
+          -4.362355254226825,
+          -4.362355254226825
+        ],
+        "clearance_mm": [
+          19.99999999999954,
+          19.99999999999954
+        ],
+        "spring_foot_Nm": [
+          4.409085113886867,
+          4.409085113886867
+        ],
+        "equilibrium_curvature": [
+          3.9959032253558893,
+          3.9959032253558893
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.806373412032864
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          3.3945593409125046,
+          3.3945593409125046
+        ],
+        "relative_foot_pitch_deg": [
+          -3.965785907942496,
+          -3.965785907942496
+        ],
+        "reaction_Nm": [
+          -5.332698746988249,
+          -5.332698746988249
+        ],
+        "clearance_mm": [
+          38.999999999999886,
+          38.999999999999886
+        ],
+        "spring_foot_Nm": [
+          5.370566678810245,
+          5.370566678810245
+        ],
+        "equilibrium_curvature": [
+          3.9959032253558893,
+          3.9959032253558893
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.485830894016853
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          4.0,
+          4.0
+        ],
+        "relative_foot_pitch_deg": [
+          -4.571226567029992,
+          -4.571226567029992
+        ],
+        "reaction_Nm": [
+          -5.289753854784727,
+          -5.289753854784727
+        ],
+        "clearance_mm": [
+          38.085030073394556,
+          38.085030073394556
+        ],
+        "spring_foot_Nm": [
+          5.328063226317137,
+          5.328063226317137
+        ],
+        "equilibrium_curvature": [
+          3.9959032253558893,
+          3.9959032253558893
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.028760266222051
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          3.3945593409125046,
+          3.3945593409125046
+        ],
+        "relative_foot_pitch_deg": [
+          -3.965785907942496,
+          -3.965785907942496
+        ],
+        "reaction_Nm": [
+          -5.332698746988249,
+          -5.332698746988249
+        ],
+        "clearance_mm": [
+          38.999999999999886,
+          38.999999999999886
+        ],
+        "spring_foot_Nm": [
+          5.370566678810245,
+          5.370566678810245
+        ],
+        "equilibrium_curvature": [
+          3.9959032253558893,
+          3.9959032253558893
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 10.485830894016853
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -3.7895092878144028,
+          -3.7895092878144028
+        ],
+        "clearance_mm": [
+          10.687110653689693,
+          10.687110653689693
+        ],
+        "spring_foot_Nm": [
+          3.8402571702165416,
+          3.8402571702165416
+        ],
+        "equilibrium_curvature": [
+          3.9959032253558893,
+          3.9959032253558893
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.462250132567387
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -3.7895092878144028,
+          -3.7895092878144028
+        ],
+        "clearance_mm": [
+          10.687110653689693,
+          10.687110653689693
+        ],
+        "spring_foot_Nm": [
+          3.8402571702165416,
+          3.8402571702165416
+        ],
+        "equilibrium_curvature": [
+          3.9959032253558893,
+          3.9959032253558893
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.462250132567387
+      },
+      {
+        "model": "body",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          19.042201256379485,
+          19.042201256379485
+        ],
+        "relative_foot_pitch_deg": [
+          -19.613427823409477,
+          -19.613427823409477
+        ],
+        "reaction_Nm": [
+          -4.2242765756246285,
+          -4.2242765756246285
+        ],
+        "clearance_mm": [
+          17.61358516619362,
+          17.61358516619362
+        ],
+        "spring_foot_Nm": [
+          4.272062977744658,
+          4.272062977744658
+        ],
+        "equilibrium_curvature": [
+          3.9959032253558893,
+          3.9959032253558893
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 1.6266683137762648
+      }
+    ],
+    "dense_pass": [
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4211654819268733,
+        "schedule_start": -0.17941895065363495,
+        "schedule_width": 0.1675132283102721,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -0.8926151616306973,
+            -0.8926151616306973
+          ],
+          "relative_foot_pitch_deg": [
+            0.3213885946007052,
+            0.3213885946007052
+          ],
+          "reaction_Nm": [
+            3.677613769070831e-16,
+            3.677613769070831e-16
+          ],
+          "clearance_mm": [
+            42.845322888489676,
+            42.845322888489676
+          ],
+          "spring_foot_Nm": [
+            -0.044827353327521344,
+            -0.044827353327521344
+          ],
+          "equilibrium_curvature": [
+            4.0657593313781515,
+            4.0657593313781515
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01706885774582567
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.388747932408005,
+        "schedule_start": -0.19866060035768895,
+        "schedule_width": 0.17327425939030947,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            0.9446017901079055,
+            0.9446017901079055
+          ],
+          "relative_foot_pitch_deg": [
+            -1.5158283571378977,
+            -1.5158283571378977
+          ],
+          "reaction_Nm": [
+            -1.942890293094024e-16,
+            -1.942890293094024e-16
+          ],
+          "clearance_mm": [
+            42.764400305871376,
+            42.764400305871376
+          ],
+          "spring_foot_Nm": [
+            -0.04341124113093864,
+            -0.04341124113093864
+          ],
+          "equilibrium_curvature": [
+            4.067174159265124,
+            4.067174159265124
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016529646397366263
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.463403733866289,
+        "schedule_start": -0.18826630410272627,
+        "schedule_width": 0.14127709341701122,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -3.2873838770502095,
+            -3.2873838770502095
+          ],
+          "relative_foot_pitch_deg": [
+            2.7161573100202174,
+            2.7161573100202174
+          ],
+          "reaction_Nm": [
+            -1.8735013540549517e-16,
+            -1.8735013540549517e-16
+          ],
+          "clearance_mm": [
+            39.162614041162,
+            39.162614041162
+          ],
+          "spring_foot_Nm": [
+            -0.04660381758419418,
+            -0.04660381758419418
+          ],
+          "equilibrium_curvature": [
+            4.063848297173244,
+            4.063848297173244
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017745279917488355
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4417071743309497,
+        "schedule_start": -0.19513744807336478,
+        "schedule_width": 0.1587915196409449,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -2.0571203435191125,
+            -2.0571203435191125
+          ],
+          "relative_foot_pitch_deg": [
+            1.4858937764891205,
+            1.4858937764891205
+          ],
+          "reaction_Nm": [
+            -1.249000902703301e-16,
+            -1.249000902703301e-16
+          ],
+          "clearance_mm": [
+            41.04291544036163,
+            41.04291544036163
+          ],
+          "spring_foot_Nm": [
+            -0.045701170744178524,
+            -0.045701170744178524
+          ],
+          "equilibrium_curvature": [
+            4.064839328496573,
+            4.064839328496573
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01740158015912035
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3619714032392949,
+        "schedule_start": -0.18802960835862903,
+        "schedule_width": 0.15702872858382763,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            2.461647276624016,
+            2.461647276624016
+          ],
+          "relative_foot_pitch_deg": [
+            -3.0328738436540084,
+            -3.0328738436540084
+          ],
+          "reaction_Nm": [
+            3.677613769070831e-16,
+            3.677613769070831e-16
+          ],
+          "clearance_mm": [
+            40.42189842527597,
+            40.42189842527597
+          ],
+          "spring_foot_Nm": [
+            -0.04220820709334484,
+            -0.04220820709334484
+          ],
+          "equilibrium_curvature": [
+            4.068307717333224,
+            4.068307717333224
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016071568564819595
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4043292235583067,
+        "schedule_start": -0.20371967516373843,
+        "schedule_width": 0.13994081533513963,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            0.06163479176642496,
+            0.06163479176642496
+          ],
+          "relative_foot_pitch_deg": [
+            -0.632861358796417,
+            -0.632861358796417
+          ],
+          "reaction_Nm": [
+            -4.163336342344337e-17,
+            -4.163336342344337e-17
+          ],
+          "clearance_mm": [
+            44.14452846739575,
+            44.14452846739575
+          ],
+          "spring_foot_Nm": [
+            -0.044097486363909616,
+            -0.044097486363909616
+          ],
+          "equilibrium_curvature": [
+            4.06649986136468,
+            4.06649986136468
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016790947174477752
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3510668098647147,
+        "schedule_start": -0.20526470922864973,
+        "schedule_width": 0.15473761171102524,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            3.0793355832241738,
+            3.0793355832241738
+          ],
+          "relative_foot_pitch_deg": [
+            -3.6505621502541663,
+            -3.6505621502541663
+          ],
+          "reaction_Nm": [
+            4.440892098500626e-16,
+            4.440892098500626e-16
+          ],
+          "clearance_mm": [
+            39.47882898339799,
+            39.47882898339799
+          ],
+          "spring_foot_Nm": [
+            -0.041709848542869576,
+            -0.041709848542869576
+          ],
+          "equilibrium_curvature": [
+            4.068760069183256,
+            4.068760069183256
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.015881809175227083
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3983168346714228,
+        "schedule_start": -0.1919781597983092,
+        "schedule_width": 0.17008026360534131,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            0.4023646687390103,
+            0.4023646687390103
+          ],
+          "relative_foot_pitch_deg": [
+            -0.9735912357690024,
+            -0.9735912357690024
+          ],
+          "reaction_Nm": [
+            -2.7755575615628914e-17,
+            -2.7755575615628914e-17
+          ],
+          "clearance_mm": [
+            43.61052038820588,
+            43.61052038820588
+          ],
+          "spring_foot_Nm": [
+            -0.043833901849846306,
+            -0.043833901849846306
+          ],
+          "equilibrium_curvature": [
+            4.066761319884317,
+            4.066761319884317
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016690582414111966
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3728246273100375,
+        "schedule_start": -0.20801109876483678,
+        "schedule_width": 0.16433034726418555,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            1.8468001672055994,
+            1.8468001672055994
+          ],
+          "relative_foot_pitch_deg": [
+            -2.4180267342355912,
+            -2.4180267342355912
+          ],
+          "reaction_Nm": [
+            -3.7470027081099033e-16,
+            -3.7470027081099033e-16
+          ],
+          "clearance_mm": [
+            41.36684209651113,
+            41.36684209651113
+          ],
+          "spring_foot_Nm": [
+            -0.04269940167977015,
+            -0.04269940167977015
+          ],
+          "equilibrium_curvature": [
+            4.067852136666965,
+            4.067852136666965
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016258600140383654
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4481074814777821,
+        "schedule_start": -0.18340192416682838,
+        "schedule_width": 0.15131618367042393,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -2.4200068466525297,
+            -2.4200068466525297
+          ],
+          "relative_foot_pitch_deg": [
+            1.8487802796225379,
+            1.8487802796225379
+          ],
+          "reaction_Nm": [
+            3.7470027081099033e-16,
+            3.7470027081099033e-16
+          ],
+          "clearance_mm": [
+            40.48570016230217,
+            40.48570016230217
+          ],
+          "spring_foot_Nm": [
+            -0.04596963102811015,
+            -0.04596963102811015
+          ],
+          "equilibrium_curvature": [
+            4.064549026067835,
+            4.064549026067835
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017503801460551045
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4554927135445177,
+        "schedule_start": -0.20332970798015593,
+        "schedule_width": 0.17863730182405563,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -2.838769228045987,
+            -2.838769228045987
+          ],
+          "relative_foot_pitch_deg": [
+            2.267542661015995,
+            2.267542661015995
+          ],
+          "reaction_Nm": [
+            4.3021142204224816e-16,
+            4.3021142204224816e-16
+          ],
+          "clearance_mm": [
+            39.845368373413635,
+            39.845368373413635
+          ],
+          "spring_foot_Nm": [
+            -0.04627713533439029,
+            -0.04627713533439029
+          ],
+          "equilibrium_curvature": [
+            4.064211918798791,
+            4.064211918798791
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01762088950770332
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3751671402622014,
+        "schedule_start": -0.17543674608692525,
+        "schedule_width": 0.13538876314647497,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            1.714085165524872,
+            1.714085165524872
+          ],
+          "relative_foot_pitch_deg": [
+            -2.285311732554864,
+            -2.285311732554864
+          ],
+          "reaction_Nm": [
+            4.163336342344337e-17,
+            4.163336342344337e-17
+          ],
+          "clearance_mm": [
+            41.57161129896233,
+            41.57161129896233
+          ],
+          "spring_foot_Nm": [
+            -0.04280478294009006,
+            -0.04280478294009006
+          ],
+          "equilibrium_curvature": [
+            4.067753109363596,
+            4.067753109363596
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016298726036916834
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4298995261080563,
+        "schedule_start": -0.19447225750423966,
+        "schedule_width": 0.15248753431253137,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -1.3877145088766938,
+            -1.3877145088766938
+          ],
+          "relative_foot_pitch_deg": [
+            0.8164879418467017,
+            0.8164879418467017
+          ],
+          "reaction_Nm": [
+            -2.636779683484747e-16,
+            -2.636779683484747e-16
+          ],
+          "clearance_mm": [
+            42.07637620356457,
+            42.07637620356457
+          ],
+          "spring_foot_Nm": [
+            -0.045201148153132115,
+            -0.045201148153132115
+          ],
+          "equilibrium_curvature": [
+            4.065370355697491,
+            4.065370355697491
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01721118715478854
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.423532114578411,
+        "schedule_start": -0.18524251691065727,
+        "schedule_width": 0.14478614419698715,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -1.0267657818086193,
+            -1.0267657818086193
+          ],
+          "relative_foot_pitch_deg": [
+            0.45553921477862724,
+            0.45553921477862724
+          ],
+          "reaction_Nm": [
+            2.0816681711721685e-16,
+            2.0816681711721685e-16
+          ],
+          "clearance_mm": [
+            42.63658997117256,
+            42.63658997117256
+          ],
+          "spring_foot_Nm": [
+            -0.044928967414576394,
+            -0.044928967414576394
+          ],
+          "equilibrium_curvature": [
+            4.065654254951097,
+            4.065654254951097
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017107549220297568
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3815148490667344,
+        "schedule_start": -0.20230507045984267,
+        "schedule_width": 0.15027522107586266,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            1.3544396284764453,
+            1.3544396284764453
+          ],
+          "relative_foot_pitch_deg": [
+            -1.9256661955064376,
+            -1.9256661955064376
+          ],
+          "reaction_Nm": [
+            1.734723475976807e-16,
+            1.734723475976807e-16
+          ],
+          "clearance_mm": [
+            42.127934495220366,
+            42.127934495220366
+          ],
+          "spring_foot_Nm": [
+            -0.043089200468956625,
+            -0.043089200468956625
+          ],
+          "equilibrium_curvature": [
+            4.067483530264718,
+            4.067483530264718
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016407023359428227
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4612541753333061,
+        "schedule_start": -0.17659813990816473,
+        "schedule_width": 0.16539875975344331,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -3.1654836867369123,
+            -3.1654836867369123
+          ],
+          "relative_foot_pitch_deg": [
+            2.59425711970692,
+            2.59425711970692
+          ],
+          "reaction_Nm": [
+            -1.5959455978986625e-16,
+            -1.5959455978986625e-16
+          ],
+          "clearance_mm": [
+            39.347803682519135,
+            39.347803682519135
+          ],
+          "spring_foot_Nm": [
+            -0.04651533143416946,
+            -0.04651533143416946
+          ],
+          "equilibrium_curvature": [
+            4.063947355484044,
+            4.063947355484044
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01771158715190809
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.444162850920111,
+        "schedule_start": -0.20917242165654898,
+        "schedule_width": 0.13640771033708007,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -2.1963499557227926,
+            -2.1963499557227926
+          ],
+          "relative_foot_pitch_deg": [
+            1.6251233886928005,
+            1.6251233886928005
+          ],
+          "reaction_Nm": [
+            -2.7755575615628914e-16,
+            -2.7755575615628914e-16
+          ],
+          "clearance_mm": [
+            40.828873668106,
+            40.828873668106
+          ],
+          "spring_foot_Nm": [
+            -0.045804388943881606,
+            -0.045804388943881606
+          ],
+          "equilibrium_curvature": [
+            4.064728148493724,
+            4.064728148493724
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017440882429647895
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3695035046804696,
+        "schedule_start": -0.18237721571698784,
+        "schedule_width": 0.17754687393084168,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            2.226218695118099,
+            2.226218695118099
+          ],
+          "relative_foot_pitch_deg": [
+            -2.797445262148091,
+            -2.797445262148091
+          ],
+          "reaction_Nm": [
+            -1.734723475976807e-16,
+            -1.734723475976807e-16
+          ],
+          "clearance_mm": [
+            40.78299662343895,
+            40.78299662343895
+          ],
+          "spring_foot_Nm": [
+            -0.04239686573033743,
+            -0.04239686573033743
+          ],
+          "equilibrium_curvature": [
+            4.068133895801538,
+            4.068133895801538
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.004857714376833359
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4016561818309128,
+        "schedule_start": -0.20024636250920594,
+        "schedule_width": 0.16088472347706556,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            0.21312223872305416,
+            0.21312223872305416
+          ],
+          "relative_foot_pitch_deg": [
+            -0.7843488057530462,
+            -0.7843488057530462
+          ],
+          "reaction_Nm": [
+            -3.8163916471489756e-16,
+            -3.8163916471489756e-16
+          ],
+          "clearance_mm": [
+            43.906890266570265,
+            43.906890266570265
+          ],
+          "spring_foot_Nm": [
+            -0.043980489498301044,
+            -0.043980489498301044
+          ],
+          "equilibrium_curvature": [
+            4.066616298522727,
+            4.066616298522727
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01674639841780257
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.347140142843127,
+        "schedule_start": -0.1785349394287914,
+        "schedule_width": 0.14143314245156946,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            3.3017440192630896,
+            3.3017440192630896
+          ],
+          "relative_foot_pitch_deg": [
+            -3.8729705862930817,
+            -3.8729705862930817
+          ],
+          "reaction_Nm": [
+            1.457167719820518e-16,
+            1.457167719820518e-16
+          ],
+          "clearance_mm": [
+            39.140814644579976,
+            39.140814644579976
+          ],
+          "spring_foot_Nm": [
+            -0.041529216658732104,
+            -0.041529216658732104
+          ],
+          "equilibrium_curvature": [
+            4.06892162640189,
+            4.06892162640189
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.015813030188607545
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4106965386588126,
+        "schedule_start": -0.17808793643023818,
+        "schedule_width": 0.14779606584459545,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -0.2992331755387155,
+            -0.2992331755387155
+          ],
+          "relative_foot_pitch_deg": [
+            -0.2719933914912766,
+            -0.2719933914912766
+          ],
+          "reaction_Nm": [
+            -3.400058012914542e-16,
+            -3.400058012914542e-16
+          ],
+          "clearance_mm": [
+            43.77196487540851,
+            43.77196487540851
+          ],
+          "spring_foot_Nm": [
+            -0.044374948772698986,
+            -0.044374948772698986
+          ],
+          "equilibrium_curvature": [
+            4.066221245961903,
+            4.066221245961903
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016896596204230584
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3556235598959028,
+        "schedule_start": -0.19629993921611458,
+        "schedule_width": 0.14229604588821532,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            2.821227824564589,
+            2.821227824564589
+          ],
+          "relative_foot_pitch_deg": [
+            -3.392454391594581,
+            -3.392454391594581
+          ],
+          "reaction_Nm": [
+            -3.3306690738754696e-16,
+            -3.3306690738754696e-16
+          ],
+          "clearance_mm": [
+            39.87213295557649,
+            39.87213295557649
+          ],
+          "spring_foot_Nm": [
+            -0.041918686009488636,
+            -0.041918686009488636
+          ],
+          "equilibrium_curvature": [
+            4.068571702690121,
+            4.068571702690121
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.015961327967774913
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4359455883968621,
+        "schedule_start": -0.18700393192935733,
+        "schedule_width": 0.1721838369453326,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -1.7304703481578891,
+            -1.7304703481578891
+          ],
+          "relative_foot_pitch_deg": [
+            1.159243781127897,
+            1.159243781127897
+          ],
+          "reaction_Nm": [
+            1.8735013540549517e-16,
+            1.8735013540549517e-16
+          ],
+          "clearance_mm": [
+            41.54631488935659,
+            41.54631488935659
+          ],
+          "spring_foot_Nm": [
+            -0.04545794980644806,
+            -0.04545794980644806
+          ],
+          "equilibrium_curvature": [
+            4.06509918364831,
+            4.06509918364831
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01730896921337489
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3920688569825141,
+        "schedule_start": -0.18942873266059904,
+        "schedule_width": 0.1598599266819656,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            0.7564225313549314,
+            0.7564225313549314
+          ],
+          "relative_foot_pitch_deg": [
+            -1.3276490983849234,
+            -1.3276490983849234
+          ],
+          "reaction_Nm": [
+            -2.7755575615628914e-17,
+            -2.7755575615628914e-17
+          ],
+          "clearance_mm": [
+            43.05752130386839,
+            43.05752130386839
+          ],
+          "spring_foot_Nm": [
+            -0.04355836476822863,
+            -0.04355836476822863
+          ],
+          "equilibrium_curvature": [
+            4.067031339926399,
+            4.067031339926399
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016585666488885018
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4178259725123643,
+        "schedule_start": -0.20628512966912238,
+        "schedule_width": 0.17651104755699637,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -0.7033237135067595,
+            -0.7033237135067595
+          ],
+          "relative_foot_pitch_deg": [
+            0.13209714647676746,
+            0.13209714647676746
+          ],
+          "reaction_Nm": [
+            -1.734723475976807e-16,
+            -1.734723475976807e-16
+          ],
+          "clearance_mm": [
+            43.1403316990598,
+            43.1403316990598
+          ],
+          "spring_foot_Nm": [
+            -0.04468355423360234,
+            -0.04468355423360234
+          ],
+          "equilibrium_curvature": [
+            4.065907192746568,
+            4.065907192746568
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017014103536712562
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4143356739077717,
+        "schedule_start": -0.18877739812247454,
+        "schedule_width": 0.14960535152815282,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -0.5054925149902941,
+            -0.5054925149902941
+          ],
+          "relative_foot_pitch_deg": [
+            -0.0657340520396979,
+            -0.0657340520396979
+          ],
+          "reaction_Nm": [
+            1.1102230246251565e-16,
+            1.1102230246251565e-16
+          ],
+          "clearance_mm": [
+            43.449245642152796,
+            43.449245642152796
+          ],
+          "spring_foot_Nm": [
+            -0.04453274655689606,
+            -0.04453274655689606
+          ],
+          "equilibrium_curvature": [
+            4.066061216178987,
+            4.066061216178987
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016956680677908682
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3907355379126964,
+        "schedule_start": -0.20693699624389408,
+        "schedule_width": 0.1438526886049658,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            0.8319754761872931,
+            0.8319754761872931
+          ],
+          "relative_foot_pitch_deg": [
+            -1.4032020432172854,
+            -1.4032020432172854
+          ],
+          "reaction_Nm": [
+            -3.8163916471489756e-16,
+            -3.8163916471489756e-16
+          ],
+          "clearance_mm": [
+            42.93976831034085,
+            42.93976831034085
+          ],
+          "spring_foot_Nm": [
+            -0.04349935179528472,
+            -0.04349935179528472
+          ],
+          "equilibrium_curvature": [
+            4.067088739161262,
+            4.067088739161262
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016563196189713476
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4346488927677274,
+        "schedule_start": -0.20451275825500487,
+        "schedule_width": 0.1541111866151914,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -1.6569577662024928,
+            -1.6569577662024928
+          ],
+          "relative_foot_pitch_deg": [
+            1.0857311991725007,
+            1.0857311991725007
+          ],
+          "reaction_Nm": [
+            -1.0408340855860843e-16,
+            -1.0408340855860843e-16
+          ],
+          "clearance_mm": [
+            41.65984161720652,
+            41.65984161720652
+          ],
+          "spring_foot_Nm": [
+            -0.04540300897948181,
+            -0.04540300897948181
+          ],
+          "equilibrium_curvature": [
+            4.065157472623976,
+            4.065157472623976
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017288049460359955
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3593799342121928,
+        "schedule_start": -0.1788082309626043,
+        "schedule_width": 0.1614893645513803,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            2.608446700628036,
+            2.608446700628036
+          ],
+          "relative_foot_pitch_deg": [
+            -3.179673267658028,
+            -3.179673267658028
+          ],
+          "reaction_Nm": [
+            -1.8041124150158794e-16,
+            -1.8041124150158794e-16
+          ],
+          "clearance_mm": [
+            40.19719837837861,
+            40.19719837837861
+          ],
+          "spring_foot_Nm": [
+            -0.04209020973652992,
+            -0.04209020973652992
+          ],
+          "equilibrium_curvature": [
+            4.068415709282282,
+            4.068415709282282
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016026638852303623
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4117661471292375,
+        "schedule_start": -0.1955801808927208,
+        "schedule_width": 0.17859088229946793,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -0.35985572922216036,
+            -0.35985572922216036
+          ],
+          "relative_foot_pitch_deg": [
+            -0.21137083780783172,
+            -0.21137083780783172
+          ],
+          "reaction_Nm": [
+            1.3877787807814457e-17,
+            1.3877787807814457e-17
+          ],
+          "clearance_mm": [
+            43.67704504829694,
+            43.67704504829694
+          ],
+          "spring_foot_Nm": [
+            -0.044421387549209386,
+            -0.044421387549209386
+          ],
+          "equilibrium_curvature": [
+            4.066174269891296,
+            4.066174269891296
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01691427864165567
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3484735000226646,
+        "schedule_start": -0.19602612196933478,
+        "schedule_width": 0.16236195612698795,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            3.226222974053034,
+            3.226222974053034
+          ],
+          "relative_foot_pitch_deg": [
+            -3.797449541083026,
+            -3.797449541083026
+          ],
+          "reaction_Nm": [
+            3.608224830031759e-16,
+            3.608224830031759e-16
+          ],
+          "clearance_mm": [
+            39.25549800768315,
+            39.25549800768315
+          ],
+          "spring_foot_Nm": [
+            -0.04159062235416245,
+            -0.04159062235416245
+          ],
+          "equilibrium_curvature": [
+            4.068866846642524,
+            4.068866846642524
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.015836411561860303
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4005298095103353,
+        "schedule_start": -0.18275517938192934,
+        "schedule_width": 0.14281201313249767,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            0.27695506113988066,
+            0.27695506113988066
+          ],
+          "relative_foot_pitch_deg": [
+            -0.8481816281698727,
+            -0.8481816281698727
+          ],
+          "reaction_Nm": [
+            1.249000902703301e-16,
+            1.249000902703301e-16
+          ],
+          "clearance_mm": [
+            43.806861058810235,
+            43.806861058810235
+          ],
+          "spring_foot_Nm": [
+            -0.043931097982608705,
+            -0.043931097982608705
+          ],
+          "equilibrium_curvature": [
+            4.06666526936648,
+            4.06666526936648
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01672759166940849
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.365766050107777,
+        "schedule_start": -0.19986786680761723,
+        "schedule_width": 0.1485757907945663,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            2.2466841718218094,
+            2.2466841718218094
+          ],
+          "relative_foot_pitch_deg": [
+            -2.8179107388518014,
+            -2.8179107388518014
+          ],
+          "reaction_Nm": [
+            2.636779683484747e-16,
+            2.636779683484747e-16
+          ],
+          "clearance_mm": [
+            40.751570955312104,
+            40.751570955312104
+          ],
+          "spring_foot_Nm": [
+            -0.0423804942618557,
+            -0.0423804942618557
+          ],
+          "equilibrium_curvature": [
+            4.068149036612249,
+            4.068149036612249
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016137170144044158
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4455163080897182,
+        "schedule_start": -0.19166467544157056,
+        "schedule_width": 0.16720259485300631,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -2.2730886103492947,
+            -2.2730886103492947
+          ],
+          "relative_foot_pitch_deg": [
+            1.7018620433193026,
+            1.7018620433193026
+          ],
+          "reaction_Nm": [
+            2.42861286636753e-16,
+            2.42861286636753e-16
+          ],
+          "clearance_mm": [
+            40.711035824846036,
+            40.711035824846036
+          ],
+          "spring_foot_Nm": [
+            -0.045861163743729144,
+            -0.045861163743729144
+          ],
+          "equilibrium_curvature": [
+            4.064666762713652,
+            4.064666762713652
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01746250050232475
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4574800234101712,
+        "schedule_start": -0.19409039890859275,
+        "schedule_width": 0.13849308082368225,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -2.9514609460037224,
+            -2.9514609460037224
+          ],
+          "relative_foot_pitch_deg": [
+            2.3802343789737304,
+            2.3802343789737304
+          ],
+          "reaction_Nm": [
+            2.498001805406602e-16,
+            2.498001805406602e-16
+          ],
+          "clearance_mm": [
+            39.67354563654952,
+            39.67354563654952
+          ],
+          "spring_foot_Nm": [
+            -0.04635946532023119,
+            -0.04635946532023119
+          ],
+          "equilibrium_curvature": [
+            4.064120818013292,
+            4.064120818013292
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017652238198005574
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3828292483929545,
+        "schedule_start": -0.1847957267658785,
+        "schedule_width": 0.17610425979830324,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            1.2922913414054995,
+            1.2922913414054995
+          ],
+          "relative_foot_pitch_deg": [
+            -1.8635179084354916,
+            -1.8635179084354916
+          ],
+          "reaction_Nm": [
+            -3.95516952522712e-16,
+            -3.95516952522712e-16
+          ],
+          "clearance_mm": [
+            42.224278203100305,
+            42.224278203100305
+          ],
+          "spring_foot_Nm": [
+            -0.0431381773098358,
+            -0.0431381773098358
+          ],
+          "equilibrium_curvature": [
+            4.0674367651766214,
+            4.0674367651766214
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.010848963581535646
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4270791770331561,
+        "schedule_start": -0.20275132439564914,
+        "schedule_width": 0.15901359996758402,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -1.227834594335232,
+            -1.227834594335232
+          ],
+          "relative_foot_pitch_deg": [
+            0.6566080273052399,
+            0.6566080273052399
+          ],
+          "reaction_Nm": [
+            4.3021142204224816e-16,
+            4.3021142204224816e-16
+          ],
+          "clearance_mm": [
+            42.32426519057207,
+            42.32426519057207
+          ],
+          "spring_foot_Nm": [
+            -0.045080808123464974,
+            -0.045080808123464974
+          ],
+          "equilibrium_curvature": [
+            4.065496318560226,
+            4.065496318560226
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01716536542553075
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4310058290418237,
+        "schedule_start": -0.1769810561230406,
+        "schedule_width": 0.17372430849820375,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -1.0964056488800673,
+            -1.0964056488800673
+          ],
+          "relative_foot_pitch_deg": [
+            0.5251790818500753,
+            0.5251790818500753
+          ],
+          "reaction_Nm": [
+            1.1796119636642288e-16,
+            1.1796119636642288e-16
+          ],
+          "clearance_mm": [
+            42.52834464020682,
+            42.52834464020682
+          ],
+          "spring_foot_Nm": [
+            -0.044981619932984766,
+            -0.044981619932984766
+          ],
+          "equilibrium_curvature": [
+            4.065599614258752,
+            4.065599614258752
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.014318889501474703
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3788845289126037,
+        "schedule_start": -0.19292741125915197,
+        "schedule_width": 0.1682270351238549,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            1.5034699786303949,
+            1.5034699786303949
+          ],
+          "relative_foot_pitch_deg": [
+            -2.074696545660387,
+            -2.074696545660387
+          ],
+          "reaction_Nm": [
+            -3.95516952522712e-16,
+            -3.95516952522712e-16
+          ],
+          "clearance_mm": [
+            41.89715422810632,
+            41.89715422810632
+          ],
+          "spring_foot_Nm": [
+            -0.04297154854651943,
+            -0.04297154854651943
+          ],
+          "equilibrium_curvature": [
+            4.067595455356761,
+            4.067595455356761
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016362225177547377
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.45415939389728,
+        "schedule_start": -0.18582197480369358,
+        "schedule_width": 0.14749085614923388,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -2.763163872080934,
+            -2.763163872080934
+          ],
+          "relative_foot_pitch_deg": [
+            2.1919373050509416,
+            2.1919373050509416
+          ],
+          "reaction_Nm": [
+            -3.2612801348363973e-16,
+            -3.2612801348363973e-16
+          ],
+          "clearance_mm": [
+            39.96076297108379,
+            39.96076297108379
+          ],
+          "spring_foot_Nm": [
+            -0.04622179943182868,
+            -0.04622179943182868
+          ],
+          "equilibrium_curvature": [
+            4.064272947865536,
+            4.064272947865536
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01759981932222616
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.451863856371492,
+        "schedule_start": -0.20089416908565907,
+        "schedule_width": 0.1750578041234985,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -2.6329989945940926,
+            -2.6329989945940926
+          ],
+          "relative_foot_pitch_deg": [
+            2.0617724275641005,
+            2.0617724275641005
+          ],
+          "reaction_Nm": [
+            1.5265566588595902e-16,
+            1.5265566588595902e-16
+          ],
+          "clearance_mm": [
+            40.15965174745903,
+            40.15965174745903
+          ],
+          "spring_foot_Nm": [
+            -0.04612634266338816,
+            -0.04612634266338816
+          ],
+          "equilibrium_curvature": [
+            4.0643778464276465,
+            4.0643778464276465
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01756347236260347
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3715279334131627,
+        "schedule_start": -0.19050174203235654,
+        "schedule_width": 0.13955600006505847,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            1.9202629334296764,
+            1.9202629334296764
+          ],
+          "relative_foot_pitch_deg": [
+            -2.491489500459668,
+            -2.491489500459668
+          ],
+          "reaction_Nm": [
+            -3.191891195797325e-16,
+            -3.191891195797325e-16
+          ],
+          "clearance_mm": [
+            41.25361651584881,
+            41.25361651584881
+          ],
+          "spring_foot_Nm": [
+            -0.04264097063122764,
+            -0.04264097063122764
+          ],
+          "equilibrium_curvature": [
+            4.067906846985357,
+            4.067906846985357
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016236351419870877
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.394787471871823,
+        "schedule_start": -0.20948698449414221,
+        "schedule_width": 0.15620437435805798,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            0.6023680552908233,
+            0.6023680552908233
+          ],
+          "relative_foot_pitch_deg": [
+            -1.1735946223208154,
+            -1.1735946223208154
+          ],
+          "reaction_Nm": [
+            2.42861286636753e-16,
+            2.42861286636753e-16
+          ],
+          "clearance_mm": [
+            43.29789833966203,
+            43.29789833966203
+          ],
+          "spring_foot_Nm": [
+            -0.04367845901967351,
+            -0.04367845901967351
+          ],
+          "equilibrium_curvature": [
+            4.066914060509024,
+            4.066914060509024
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016631394633462887
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.35484092425555,
+        "schedule_start": -0.18775588290300219,
+        "schedule_width": 0.1714696069713682,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            2.865559465476336,
+            2.865559465476336
+          ],
+          "relative_foot_pitch_deg": [
+            -3.4367860325063275,
+            -3.4367860325063275
+          ],
+          "reaction_Nm": [
+            8.326672684688674e-17,
+            8.326672684688674e-17
+          ],
+          "clearance_mm": [
+            39.8045018090797,
+            39.8045018090797
+          ],
+          "spring_foot_Nm": [
+            -0.041882877242373606,
+            -0.041882877242373606
+          ],
+          "equilibrium_curvature": [
+            4.0686041227132606,
+            4.0686041227132606
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.01594769310632159
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.407839666614309,
+        "schedule_start": -0.18621192744933068,
+        "schedule_width": 0.16368245020508768,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -0.13731672164844352,
+            -0.13731672164844352
+          ],
+          "relative_foot_pitch_deg": [
+            -0.43390984538154853,
+            -0.43390984538154853
+          ],
+          "reaction_Nm": [
+            -1.0408340855860843e-16,
+            -1.0408340855860843e-16
+          ],
+          "clearance_mm": [
+            44.0257624235562,
+            44.0257624235562
+          ],
+          "spring_foot_Nm": [
+            -0.04425067230135555,
+            -0.04425067230135555
+          ],
+          "equilibrium_curvature": [
+            4.0663464729503485,
+            4.0663464729503485
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016849275600780814
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.3633248609863222,
+        "schedule_start": -0.2055378922820091,
+        "schedule_width": 0.1691687805019319,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            2.38497615542573,
+            2.38497615542573
+          ],
+          "relative_foot_pitch_deg": [
+            -2.956202722455722,
+            -2.956202722455722
+          ],
+          "reaction_Nm": [
+            -8.326672684688674e-17,
+            -8.326672684688674e-17
+          ],
+          "clearance_mm": [
+            40.53939640630635,
+            40.53939640630635
+          ],
+          "spring_foot_Nm": [
+            -0.04226972523176264,
+            -0.04226972523176264
+          ],
+          "equilibrium_curvature": [
+            4.068251194681736,
+            4.068251194681736
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016094992752854285
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4379697214905172,
+        "schedule_start": -0.1776462655328214,
+        "schedule_width": 0.14491560256574304,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -1.8452250993954198,
+            -1.8452250993954198
+          ],
+          "relative_foot_pitch_deg": [
+            1.2739985323654277,
+            1.2739985323654277
+          ],
+          "reaction_Nm": [
+            -3.191891195797325e-16,
+            -3.191891195797325e-16
+          ],
+          "clearance_mm": [
+            41.36927064566627,
+            41.36927064566627
+          ],
+          "spring_foot_Nm": [
+            -0.04554356402514772,
+            -0.04554356402514772
+          ],
+          "equilibrium_curvature": [
+            4.065008052506875,
+            4.065008052506875
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017341568437097235
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4647181314602493,
+        "schedule_start": -0.20577511008828878,
+        "schedule_width": 0.1625138102704659,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -3.3619240505397934,
+            -3.3619240505397934
+          ],
+          "relative_foot_pitch_deg": [
+            2.7906974835098013,
+            2.7906974835098013
+          ],
+          "reaction_Nm": [
+            -2.5673907444456745e-16,
+            -2.5673907444456745e-16
+          ],
+          "clearance_mm": [
+            39.049496082824234,
+            39.049496082824234
+          ],
+          "spring_foot_Nm": [
+            -0.04665782165272522,
+            -0.04665782165272522
+          ],
+          "equilibrium_curvature": [
+            4.0637876317995625,
+            4.0637876317995625
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017765842982113592
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.38497377990745,
+        "schedule_start": -0.18116887280717492,
+        "schedule_width": 0.15302625725045801,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            1.158455074980494,
+            1.158455074980494
+          ],
+          "relative_foot_pitch_deg": [
+            -1.7296816420104861,
+            -1.7296816420104861
+          ],
+          "reaction_Nm": [
+            2.0122792321330962e-16,
+            2.0122792321330962e-16
+          ],
+          "clearance_mm": [
+            42.43196193152268,
+            42.43196193152268
+          ],
+          "spring_foot_Nm": [
+            -0.04324347646809123,
+            -0.04324347646809123
+          ],
+          "equilibrium_curvature": [
+            4.067335876390533,
+            4.067335876390533
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.016465766847217567
+        }
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.4200780987367034,
+        "schedule_start": -0.1969112102407962,
+        "schedule_width": 0.13636685337871313,
+        "peak_motor_Nm": 10.768246248736752,
+        "highest_friction": 1.0,
+        "minimum_cop_mm": 2.999999999999982,
+        "terminal": {
+          "model": "free",
+          "clear_target_mm": 0.0,
+          "foot_com_x_mm": -25.0,
+          "absolute_foot_pitch_deg": [
+            -0.8309789038074474,
+            -0.8309789038074474
+          ],
+          "relative_foot_pitch_deg": [
+            0.25975233677745535,
+            0.25975233677745535
+          ],
+          "reaction_Nm": [
+            4.85722573273506e-17,
+            4.85722573273506e-17
+          ],
+          "clearance_mm": [
+            42.94132093746955,
+            42.94132093746955
+          ],
+          "spring_foot_Nm": [
+            -0.04478058373688494,
+            -0.04478058373688494
+          ],
+          "equilibrium_curvature": [
+            4.065807529504537,
+            4.065807529504537
+          ],
+          "peak_pitch_system_motor_reaction_Nm": 0.017051049344701235
+        }
+      }
+    ],
+    "staged_flat_levels": [
+      [
+        "body",
+        0.8,
+        7.936178547553022
+      ],
+      [
+        "body",
+        0.7825000000000001,
+        8.155678574960366
+      ],
+      [
+        "body",
+        0.765,
+        8.35590030110018
+      ],
+      [
+        "body",
+        0.7475,
+        8.537549802334926
+      ],
+      [
+        "body",
+        0.73,
+        8.701102903238485
+      ],
+      [
+        "body",
+        0.7125,
+        8.846826388313842
+      ],
+      [
+        "body",
+        0.6950000000000001,
+        8.974791105123455
+      ],
+      [
+        "body",
+        0.6775,
+        9.084878025412822
+      ],
+      [
+        "body",
+        0.66,
+        9.176777978082507
+      ],
+      [
+        "body",
+        0.6425000000000001,
+        9.249985350420097
+      ],
+      [
+        "body",
+        0.625,
+        9.303785712684983
+      ],
+      [
+        "body",
+        0.6075,
+        9.32955312660258
+      ],
+      [
+        "body",
+        0.5900000000000001,
+        9.332778616280981
+      ],
+      [
+        "body",
+        0.5725,
+        9.334286596613756
+      ],
+      [
+        "body",
+        0.555,
+        9.302055944531615
+      ],
+      [
+        "body",
+        0.5375000000000001,
+        9.24961793715613
+      ],
+      [
+        "body",
+        0.52,
+        9.159156341406591
+      ],
+      [
+        "body",
+        0.5025,
+        9.031537767960314
+      ],
+      [
+        "body",
+        0.485,
+        8.845608321242317
+      ],
+      [
+        "body",
+        0.4675,
+        8.608592914079932
+      ],
+      [
+        "body",
+        0.45,
+        8.316158615465334
+      ],
+      [
+        "horizontal",
+        0.8,
+        7.936178547553022
+      ],
+      [
+        "horizontal",
+        0.7825000000000001,
+        8.155678574960366
+      ],
+      [
+        "horizontal",
+        0.765,
+        8.35590030110018
+      ],
+      [
+        "horizontal",
+        0.7475,
+        8.537549802334926
+      ],
+      [
+        "horizontal",
+        0.73,
+        8.701102903238485
+      ],
+      [
+        "horizontal",
+        0.7125,
+        8.846826388313842
+      ],
+      [
+        "horizontal",
+        0.6950000000000001,
+        8.974791105123455
+      ],
+      [
+        "horizontal",
+        0.6775,
+        9.084878025412822
+      ],
+      [
+        "horizontal",
+        0.66,
+        9.176777978082507
+      ],
+      [
+        "horizontal",
+        0.6425000000000001,
+        9.249985350420097
+      ],
+      [
+        "horizontal",
+        0.625,
+        9.303785712684983
+      ],
+      [
+        "horizontal",
+        0.6075,
+        9.32955312660258
+      ],
+      [
+        "horizontal",
+        0.5900000000000001,
+        9.332778616280981
+      ],
+      [
+        "horizontal",
+        0.5725,
+        9.334286596613756
+      ],
+      [
+        "horizontal",
+        0.555,
+        9.302055944531615
+      ],
+      [
+        "horizontal",
+        0.5375000000000001,
+        9.24961793715613
+      ],
+      [
+        "horizontal",
+        0.52,
+        9.159156341406591
+      ],
+      [
+        "horizontal",
+        0.5025,
+        9.031537767960314
+      ],
+      [
+        "horizontal",
+        0.485,
+        8.845608321242317
+      ],
+      [
+        "horizontal",
+        0.4675,
+        8.608592914079932
+      ],
+      [
+        "horizontal",
+        0.45,
+        8.316158615465334
+      ]
+    ],
+    "cx_mm": -25.0,
+    "counts": {
+      "CE": {
+        "total": 128,
+        "touch_pass": 2,
+        "both20": 0,
+        "both39": 0
+      },
+      "OC": {
+        "total": 128,
+        "touch_pass": 0,
+        "both20": 0,
+        "both39": 0
+      },
+      "CE_OC": {
+        "total": 128,
+        "touch_pass": 0,
+        "both20": 0,
+        "both39": 0
+      },
+      "body": {
+        "total": 128,
+        "touch_pass": 0,
+        "both20": 0,
+        "both39": 0
+      },
+      "config": {
+        "total": 128,
+        "touch_pass": 128,
+        "both20": 128,
+        "both39": 50
+      }
+    }
+  },
+  "450": {
+    "airborne": [
+      {
+        "model": "free",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -75.0,
+        "absolute_foot_pitch_deg": [
+          89.0153578526542,
+          89.0153578526542
+        ],
+        "relative_foot_pitch_deg": [
+          -89.5865844196842,
+          -89.5865844196842
+        ],
+        "reaction_Nm": [
+          -5.898059818321144e-16,
+          -5.898059818321144e-16
+        ],
+        "clearance_mm": [
+          -56.5957554442541,
+          -56.5957554442541
+        ],
+        "spring_foot_Nm": [
+          0.041862665210390004,
+          0.041862665210390004
+        ],
+        "equilibrium_curvature": [
+          5.934972893103814,
+          5.934972893103814
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 0.015939996995061986
+      },
+      {
+        "model": "horizontal",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -75.0,
+        "absolute_foot_pitch_deg": [
+          0.0,
+          0.0
+        ],
+        "relative_foot_pitch_deg": [
+          -0.5712265670299921,
+          -0.5712265670299921
+        ],
+        "reaction_Nm": [
+          -9.188036628609233,
+          -9.188036628609233
+        ],
+        "clearance_mm": [
+          44.24131522335704,
+          44.24131522335704
+        ],
+        "spring_foot_Nm": [
+          9.055601628609233,
+          9.055601628609233
+        ],
+        "equilibrium_curvature": [
+          5.934972893103814,
+          5.934972893103814
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 3.448090608255968
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -75.0,
+        "absolute_foot_pitch_deg": [
+          9.569706748369606,
+          9.569706748369606
+        ],
+        "relative_foot_pitch_deg": [
+          -10.140933315399598,
+          -10.140933315399598
+        ],
+        "reaction_Nm": [
+          -8.209821463798203,
+          -8.209821463798203
+        ],
+        "clearance_mm": [
+          19.999999999999797,
+          19.999999999999797
+        ],
+        "spring_foot_Nm": [
+          8.086568411567484,
+          8.086568411567484
+        ],
+        "equilibrium_curvature": [
+          5.934972893103814,
+          5.934972893103814
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.927093347147244
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -75.0,
+        "absolute_foot_pitch_deg": [
+          2.0142505336089718,
+          2.0142505336089718
+        ],
+        "relative_foot_pitch_deg": [
+          -2.585477100638964,
+          -2.585477100638964
+        ],
+        "reaction_Nm": [
+          -8.982439187139455,
+          -8.982439187139455
+        ],
+        "clearance_mm": [
+          38.99999999999999,
+          38.99999999999999
+        ],
+        "spring_foot_Nm": [
+          8.851637627847799,
+          8.851637627847799
+        ],
+        "equilibrium_curvature": [
+          5.934972893103814,
+          5.934972893103814
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 9.007591300721199
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -75.0,
+        "absolute_foot_pitch_deg": [
+          4.0,
+          4.0
+        ],
+        "relative_foot_pitch_deg": [
+          -4.571226567029992,
+          -4.571226567029992
+        ],
+        "reaction_Nm": [
+          -8.779592654648248,
+          -8.779592654648248
+        ],
+        "clearance_mm": [
+          33.899641648747036,
+          33.899641648747036
+        ],
+        "spring_foot_Nm": [
+          8.650559659185522,
+          8.650559659185522
+        ],
+        "equilibrium_curvature": [
+          5.934972893103814,
+          5.934972893103814
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 3.293863261692149
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -75.0,
+        "absolute_foot_pitch_deg": [
+          2.0142505336089718,
+          2.0142505336089718
+        ],
+        "relative_foot_pitch_deg": [
+          -2.585477100638964,
+          -2.585477100638964
+        ],
+        "reaction_Nm": [
+          -8.982439187139455,
+          -8.982439187139455
+        ],
+        "clearance_mm": [
+          38.99999999999999,
+          38.99999999999999
+        ],
+        "spring_foot_Nm": [
+          8.851637627847799,
+          8.851637627847799
+        ],
+        "equilibrium_curvature": [
+          5.934972893103814,
+          5.934972893103814
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 9.007591300721199
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -75.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -6.605586234378876,
+          -6.605586234378876
+        ],
+        "clearance_mm": [
+          -14.853072120562208,
+          -14.853072120562208
+        ],
+        "spring_foot_Nm": [
+          6.5045398253825955,
+          6.5045398253825955
+        ],
+        "equilibrium_curvature": [
+          5.934972893103814,
+          5.934972893103814
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.527249059657949
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -75.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -6.605586234378876,
+          -6.605586234378876
+        ],
+        "clearance_mm": [
+          -14.853072120562208,
+          -14.853072120562208
+        ],
+        "spring_foot_Nm": [
+          6.5045398253825955,
+          6.5045398253825955
+        ],
+        "equilibrium_curvature": [
+          5.934972893103814,
+          5.934972893103814
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.527249059657949
+      },
+      {
+        "model": "body",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -75.0,
+        "absolute_foot_pitch_deg": [
+          19.042201256379485,
+          19.042201256379485
+        ],
+        "relative_foot_pitch_deg": [
+          -19.613427823409477,
+          -19.613427823409477
+        ],
+        "reaction_Nm": [
+          -7.238163969010774,
+          -7.238163969010774
+        ],
+        "clearance_mm": [
+          -1.9622841506639899,
+          -1.9622841506639899
+        ],
+        "spring_foot_Nm": [
+          7.127378953847584,
+          7.127378953847584
+        ],
+        "equilibrium_curvature": [
+          5.934972893103814,
+          5.934972893103814
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.7138835651295623
+      },
+      {
+        "model": "free",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -55.0,
+        "absolute_foot_pitch_deg": [
+          89.00946397314725,
+          89.00946397314725
+        ],
+        "relative_foot_pitch_deg": [
+          -89.58069054017724,
+          -89.58069054017724
+        ],
+        "reaction_Nm": [
+          4.649058915617843e-16,
+          4.649058915617843e-16
+        ],
+        "clearance_mm": [
+          -56.60063210912627,
+          -56.60063210912627
+        ],
+        "spring_foot_Nm": [
+          0.042459482351150095,
+          0.042459482351150095
+        ],
+        "equilibrium_curvature": [
+          5.899666476183775,
+          5.899666476183775
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 0.01616724634439286
+      },
+      {
+        "model": "horizontal",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -55.0,
+        "absolute_foot_pitch_deg": [
+          0.0,
+          0.0
+        ],
+        "relative_foot_pitch_deg": [
+          -0.5712265670299921,
+          -0.5712265670299921
+        ],
+        "reaction_Nm": [
+          -9.152720628609233,
+          -9.152720628609233
+        ],
+        "clearance_mm": [
+          44.24131522335704,
+          44.24131522335704
+        ],
+        "spring_foot_Nm": [
+          9.055601628609233,
+          9.055601628609233
+        ],
+        "equilibrium_curvature": [
+          5.899666476183775,
+          5.899666476183775
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 3.448090608255968
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -55.0,
+        "absolute_foot_pitch_deg": [
+          9.569706748369606,
+          9.569706748369606
+        ],
+        "relative_foot_pitch_deg": [
+          -10.140933315399598,
+          -10.140933315399598
+        ],
+        "reaction_Nm": [
+          -8.174996918685974,
+          -8.174996918685974
+        ],
+        "clearance_mm": [
+          19.999999999999797,
+          19.999999999999797
+        ],
+        "spring_foot_Nm": [
+          8.086568411567484,
+          8.086568411567484
+        ],
+        "equilibrium_curvature": [
+          5.899666476183775,
+          5.899666476183775
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.876165239148225
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -55.0,
+        "absolute_foot_pitch_deg": [
+          2.0142505336089718,
+          2.0142505336089718
+        ],
+        "relative_foot_pitch_deg": [
+          -2.585477100638964,
+          -2.585477100638964
+        ],
+        "reaction_Nm": [
+          -8.947145008332601,
+          -8.947145008332601
+        ],
+        "clearance_mm": [
+          38.99999999999999,
+          38.99999999999999
+        ],
+        "spring_foot_Nm": [
+          8.851637627847799,
+          8.851637627847799
+        ],
+        "equilibrium_curvature": [
+          5.899666476183775,
+          5.899666476183775
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.958955067399584
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -55.0,
+        "absolute_foot_pitch_deg": [
+          4.0,
+          4.0
+        ],
+        "relative_foot_pitch_deg": [
+          -4.571226567029992,
+          -4.571226567029992
+        ],
+        "reaction_Nm": [
+          -8.744362682649271,
+          -8.744362682649271
+        ],
+        "clearance_mm": [
+          33.899641648747036,
+          33.899641648747036
+        ],
+        "spring_foot_Nm": [
+          8.650559659185522,
+          8.650559659185522
+        ],
+        "equilibrium_curvature": [
+          5.899666476183775,
+          5.899666476183775
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 3.293863261692149
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -55.0,
+        "absolute_foot_pitch_deg": [
+          2.0142505336089718,
+          2.0142505336089718
+        ],
+        "relative_foot_pitch_deg": [
+          -2.585477100638964,
+          -2.585477100638964
+        ],
+        "reaction_Nm": [
+          -8.947145008332601,
+          -8.947145008332601
+        ],
+        "clearance_mm": [
+          38.99999999999999,
+          38.99999999999999
+        ],
+        "spring_foot_Nm": [
+          8.851637627847799,
+          8.851637627847799
+        ],
+        "equilibrium_curvature": [
+          5.899666476183775,
+          5.899666476183775
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.958955067399584
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": -55.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -6.573629541452893,
+          -6.573629541452893
+        ],
+        "clearance_mm": [
+          -14.853072120562208,
+          -14.853072120562208
+        ],
+        "spring_foot_Nm": [
+          6.5045398253825955,
+          6.5045398253825955
+        ],
+        "equilibrium_curvature": [
+          5.899666476183775,
+          5.899666476183775
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.5112707131954974
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": -55.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -6.573629541452893,
+          -6.573629541452893
+        ],
+        "clearance_mm": [
+          -14.853072120562208,
+          -14.853072120562208
+        ],
+        "spring_foot_Nm": [
+          6.5045398253825955,
+          6.5045398253825955
+        ],
+        "equilibrium_curvature": [
+          5.899666476183775,
+          5.899666476183775
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.5112707131954974
+      },
+      {
+        "model": "body",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": -55.0,
+        "absolute_foot_pitch_deg": [
+          19.042201256379485,
+          19.042201256379485
+        ],
+        "relative_foot_pitch_deg": [
+          -19.613427823409477,
+          -19.613427823409477
+        ],
+        "reaction_Nm": [
+          -7.204780512740623,
+          -7.204780512740623
+        ],
+        "clearance_mm": [
+          -1.9622841506639899,
+          -1.9622841506639899
+        ],
+        "spring_foot_Nm": [
+          7.127378953847584,
+          7.127378953847584
+        ],
+        "equilibrium_curvature": [
+          5.899666476183775,
+          5.899666476183775
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.7138835651295623
+      },
+      {
+        "model": "free",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          88.99288595627057,
+          88.99288595627057
+        ],
+        "relative_foot_pitch_deg": [
+          -89.56411252330055,
+          -89.56411252330055
+        ],
+        "reaction_Nm": [
+          6.38378239159465e-16,
+          6.38378239159465e-16
+        ],
+        "clearance_mm": [
+          -56.61434039518912,
+          -56.61434039518912
+        ],
+        "spring_foot_Nm": [
+          0.04413818050236853,
+          0.04413818050236853
+        ],
+        "equilibrium_curvature": [
+          5.802574760249888,
+          5.802574760249888
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 0.016806442232938357
+      },
+      {
+        "model": "horizontal",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          0.0,
+          0.0
+        ],
+        "relative_foot_pitch_deg": [
+          -0.5712265670299921,
+          -0.5712265670299921
+        ],
+        "reaction_Nm": [
+          -9.055601628609233,
+          -9.055601628609233
+        ],
+        "clearance_mm": [
+          44.24131522335704,
+          44.24131522335704
+        ],
+        "spring_foot_Nm": [
+          9.055601628609233,
+          9.055601628609233
+        ],
+        "equilibrium_curvature": [
+          5.802574760249888,
+          5.802574760249888
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 3.448090608255968
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          9.569706748369606,
+          9.569706748369606
+        ],
+        "relative_foot_pitch_deg": [
+          -10.140933315399598,
+          -10.140933315399598
+        ],
+        "reaction_Nm": [
+          -8.079229419627346,
+          -8.079229419627346
+        ],
+        "clearance_mm": [
+          19.999999999999797,
+          19.999999999999797
+        ],
+        "spring_foot_Nm": [
+          8.086568411567484,
+          8.086568411567484
+        ],
+        "equilibrium_curvature": [
+          5.802574760249888,
+          5.802574760249888
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.736112942150921
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          2.0142505336089718,
+          2.0142505336089718
+        ],
+        "relative_foot_pitch_deg": [
+          -2.585477100638964,
+          -2.585477100638964
+        ],
+        "reaction_Nm": [
+          -8.850086016613753,
+          -8.850086016613753
+        ],
+        "clearance_mm": [
+          38.99999999999999,
+          38.99999999999999
+        ],
+        "spring_foot_Nm": [
+          8.851637627847799,
+          8.851637627847799
+        ],
+        "equilibrium_curvature": [
+          5.802574760249888,
+          5.802574760249888
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.825205425765143
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          4.0,
+          4.0
+        ],
+        "relative_foot_pitch_deg": [
+          -4.571226567029992,
+          -4.571226567029992
+        ],
+        "reaction_Nm": [
+          -8.647480259652086,
+          -8.647480259652086
+        ],
+        "clearance_mm": [
+          33.899641648747036,
+          33.899641648747036
+        ],
+        "spring_foot_Nm": [
+          8.650559659185522,
+          8.650559659185522
+        ],
+        "equilibrium_curvature": [
+          5.802574760249888,
+          5.802574760249888
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 3.293863261692149
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          2.0142505336089718,
+          2.0142505336089718
+        ],
+        "relative_foot_pitch_deg": [
+          -2.585477100638964,
+          -2.585477100638964
+        ],
+        "reaction_Nm": [
+          -8.850086016613753,
+          -8.850086016613753
+        ],
+        "clearance_mm": [
+          38.99999999999999,
+          38.99999999999999
+        ],
+        "spring_foot_Nm": [
+          8.851637627847799,
+          8.851637627847799
+        ],
+        "equilibrium_curvature": [
+          5.802574760249888,
+          5.802574760249888
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.825205425765143
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -6.48574863590644,
+          -6.48574863590644
+        ],
+        "clearance_mm": [
+          -14.853072120562208,
+          -14.853072120562208
+        ],
+        "spring_foot_Nm": [
+          6.5045398253825955,
+          6.5045398253825955
+        ],
+        "equilibrium_curvature": [
+          5.802574760249888,
+          5.802574760249888
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.4767258546435404
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -6.48574863590644,
+          -6.48574863590644
+        ],
+        "clearance_mm": [
+          -14.853072120562208,
+          -14.853072120562208
+        ],
+        "spring_foot_Nm": [
+          6.5045398253825955,
+          6.5045398253825955
+        ],
+        "equilibrium_curvature": [
+          5.802574760249888,
+          5.802574760249888
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.4767258546435404
+      },
+      {
+        "model": "body",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 0.0,
+        "absolute_foot_pitch_deg": [
+          19.042201256379485,
+          19.042201256379485
+        ],
+        "relative_foot_pitch_deg": [
+          -19.613427823409477,
+          -19.613427823409477
+        ],
+        "reaction_Nm": [
+          -7.112976007997706,
+          -7.112976007997706
+        ],
+        "clearance_mm": [
+          -1.9622841506639899,
+          -1.9622841506639899
+        ],
+        "spring_foot_Nm": [
+          7.127378953847584,
+          7.127378953847584
+        ],
+        "equilibrium_curvature": [
+          5.802574760249888,
+          5.802574760249888
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.7138835651295623
+      },
+      {
+        "model": "free",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          88.98671918604914,
+          88.98671918604914
+        ],
+        "relative_foot_pitch_deg": [
+          -89.55794575307914,
+          -89.55794575307914
+        ],
+        "reaction_Nm": [
+          -5.967448757360216e-16,
+          -5.967448757360216e-16
+        ],
+        "clearance_mm": [
+          -56.619436446495975,
+          -56.619436446495975
+        ],
+        "spring_foot_Nm": [
+          0.04476263069123547,
+          0.04476263069123547
+        ],
+        "equilibrium_curvature": [
+          5.767269033469822,
+          5.767269033469822
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 0.017044213384967984
+      },
+      {
+        "model": "horizontal",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          0.0,
+          0.0
+        ],
+        "relative_foot_pitch_deg": [
+          -0.5712265670299921,
+          -0.5712265670299921
+        ],
+        "reaction_Nm": [
+          -9.020285628609233,
+          -9.020285628609233
+        ],
+        "clearance_mm": [
+          44.24131522335704,
+          44.24131522335704
+        ],
+        "spring_foot_Nm": [
+          9.055601628609233,
+          9.055601628609233
+        ],
+        "equilibrium_curvature": [
+          5.767269033469822,
+          5.767269033469822
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 3.448090608255968
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          9.569706748369606,
+          9.569706748369606
+        ],
+        "relative_foot_pitch_deg": [
+          -10.140933315399598,
+          -10.140933315399598
+        ],
+        "reaction_Nm": [
+          -8.044404874515116,
+          -8.044404874515116
+        ],
+        "clearance_mm": [
+          19.999999999999797,
+          19.999999999999797
+        ],
+        "spring_foot_Nm": [
+          8.086568411567484,
+          8.086568411567484
+        ],
+        "equilibrium_curvature": [
+          5.767269033469822,
+          5.767269033469822
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.685184834151901
+      },
+      {
+        "model": "limit",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          2.0142505336089718,
+          2.0142505336089718
+        ],
+        "relative_foot_pitch_deg": [
+          -2.585477100638964,
+          -2.585477100638964
+        ],
+        "reaction_Nm": [
+          -8.8147918378069,
+          -8.8147918378069
+        ],
+        "clearance_mm": [
+          38.99999999999999,
+          38.99999999999999
+        ],
+        "spring_foot_Nm": [
+          8.851637627847799,
+          8.851637627847799
+        ],
+        "equilibrium_curvature": [
+          5.767269033469822,
+          5.767269033469822
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.776569192443528
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          4.0,
+          4.0
+        ],
+        "relative_foot_pitch_deg": [
+          -4.571226567029992,
+          -4.571226567029992
+        ],
+        "reaction_Nm": [
+          -8.612250287653112,
+          -8.612250287653112
+        ],
+        "clearance_mm": [
+          33.899641648747036,
+          33.899641648747036
+        ],
+        "spring_foot_Nm": [
+          8.650559659185522,
+          8.650559659185522
+        ],
+        "equilibrium_curvature": [
+          5.767269033469822,
+          5.767269033469822
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 3.293863261692149
+      },
+      {
+        "model": "cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          2.0142505336089718,
+          2.0142505336089718
+        ],
+        "relative_foot_pitch_deg": [
+          -2.585477100638964,
+          -2.585477100638964
+        ],
+        "reaction_Nm": [
+          -8.8147918378069,
+          -8.8147918378069
+        ],
+        "clearance_mm": [
+          38.99999999999999,
+          38.99999999999999
+        ],
+        "spring_foot_Nm": [
+          8.851637627847799,
+          8.851637627847799
+        ],
+        "equilibrium_curvature": [
+          5.767269033469822,
+          5.767269033469822
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 8.776569192443528
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 20.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -6.453791942980456,
+          -6.453791942980456
+        ],
+        "clearance_mm": [
+          -14.853072120562208,
+          -14.853072120562208
+        ],
+        "spring_foot_Nm": [
+          6.5045398253825955,
+          6.5045398253825955
+        ],
+        "equilibrium_curvature": [
+          5.767269033469822,
+          5.767269033469822
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.4767258546435404
+      },
+      {
+        "model": "oc_cam",
+        "clear_target_mm": 39.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          25.193061418857553,
+          25.193061418857553
+        ],
+        "relative_foot_pitch_deg": [
+          -25.764287985887545,
+          -25.764287985887545
+        ],
+        "reaction_Nm": [
+          -6.453791942980456,
+          -6.453791942980456
+        ],
+        "clearance_mm": [
+          -14.853072120562208,
+          -14.853072120562208
+        ],
+        "spring_foot_Nm": [
+          6.5045398253825955,
+          6.5045398253825955
+        ],
+        "equilibrium_curvature": [
+          5.767269033469822,
+          5.767269033469822
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.4767258546435404
+      },
+      {
+        "model": "body",
+        "clear_target_mm": 0.0,
+        "foot_com_x_mm": 20.0,
+        "absolute_foot_pitch_deg": [
+          19.042201256379485,
+          19.042201256379485
+        ],
+        "relative_foot_pitch_deg": [
+          -19.613427823409477,
+          -19.613427823409477
+        ],
+        "reaction_Nm": [
+          -7.079592551727555,
+          -7.079592551727555
+        ],
+        "clearance_mm": [
+          -1.9622841506639899,
+          -1.9622841506639899
+        ],
+        "spring_foot_Nm": [
+          7.127378953847584,
+          7.127378953847584
+        ],
+        "equilibrium_curvature": [
+          5.767269033469822,
+          5.767269033469822
+        ],
+        "peak_pitch_system_motor_reaction_Nm": 2.7138835651295623
+      }
+    ],
+    "dense_pass": [],
+    "staged_flat_levels": [
+      [
+        "body",
+        0.8,
+        7.655731469477692
+      ],
+      [
+        "body",
+        0.7825000000000001,
+        7.809719939164278
+      ],
+      [
+        "body",
+        0.765,
+        8.006666334642851
+      ],
+      [
+        "body",
+        0.7475,
+        8.18111397934539
+      ],
+      [
+        "body",
+        0.73,
+        8.337288745355224
+      ],
+      [
+        "body",
+        0.7125,
+        8.475623481259078
+      ],
+      [
+        "body",
+        0.6950000000000001,
+        8.599489183625048
+      ],
+      [
+        "body",
+        0.6775,
+        8.712027022697955
+      ],
+      [
+        "body",
+        0.66,
+        8.806904709005213
+      ],
+      [
+        "body",
+        0.6425000000000001,
+        8.883685667786134
+      ],
+      [
+        "body",
+        0.625,
+        8.934284235298367
+      ],
+      [
+        "body",
+        0.6075,
+        8.961826155084932
+      ],
+      [
+        "body",
+        0.5900000000000001,
+        8.968663047741861
+      ],
+      [
+        "body",
+        0.5725,
+        8.965690861404788
+      ],
+      [
+        "body",
+        0.555,
+        8.939300039837459
+      ],
+      [
+        "body",
+        0.5375000000000001,
+        8.872735395298164
+      ],
+      [
+        "body",
+        0.52,
+        8.781408651633642
+      ],
+      [
+        "body",
+        0.5025,
+        8.665132319350178
+      ],
+      [
+        "body",
+        0.485,
+        8.502048127300633
+      ],
+      [
+        "body",
+        0.4675,
+        8.294590814240308
+      ],
+      [
+        "body",
+        0.45,
+        8.055165352194393
+      ],
+      [
+        "horizontal",
+        0.8,
+        7.655731469477692
+      ],
+      [
+        "horizontal",
+        0.7825000000000001,
+        7.809719939164278
+      ],
+      [
+        "horizontal",
+        0.765,
+        8.006666334642851
+      ],
+      [
+        "horizontal",
+        0.7475,
+        8.18111397934539
+      ],
+      [
+        "horizontal",
+        0.73,
+        8.337288745355224
+      ],
+      [
+        "horizontal",
+        0.7125,
+        8.475623481259078
+      ],
+      [
+        "horizontal",
+        0.6950000000000001,
+        8.599489183625048
+      ],
+      [
+        "horizontal",
+        0.6775,
+        8.712027022697955
+      ],
+      [
+        "horizontal",
+        0.66,
+        8.806904709005213
+      ],
+      [
+        "horizontal",
+        0.6425000000000001,
+        8.883685667786134
+      ],
+      [
+        "horizontal",
+        0.625,
+        8.934284235298367
+      ],
+      [
+        "horizontal",
+        0.6075,
+        8.961826155084932
+      ],
+      [
+        "horizontal",
+        0.5900000000000001,
+        8.968663047741861
+      ],
+      [
+        "horizontal",
+        0.5725,
+        8.965690861404788
+      ],
+      [
+        "horizontal",
+        0.555,
+        8.939300039837459
+      ],
+      [
+        "horizontal",
+        0.5375000000000001,
+        8.872735395298164
+      ],
+      [
+        "horizontal",
+        0.52,
+        8.781408651633642
+      ],
+      [
+        "horizontal",
+        0.5025,
+        8.665132319350178
+      ],
+      [
+        "horizontal",
+        0.485,
+        8.502048127300633
+      ],
+      [
+        "horizontal",
+        0.4675,
+        8.294590814240308
+      ],
+      [
+        "horizontal",
+        0.45,
+        8.055165352194393
+      ]
+    ],
+    "cx_mm": -55.0,
+    "counts": {
+      "CE": {
+        "total": 128,
+        "touch_pass": 5,
+        "both20": 0,
+        "both39": 0
+      },
+      "OC": {
+        "total": 128,
+        "touch_pass": 0,
+        "both20": 0,
+        "both39": 0
+      },
+      "CE_OC": {
+        "total": 128,
+        "touch_pass": 1,
+        "both20": 0,
+        "both39": 0
+      },
+      "body": {
+        "total": 128,
+        "touch_pass": 0,
+        "both20": 0,
+        "both39": 0
+      },
+      "config": {
+        "total": 128,
+        "touch_pass": 128,
+        "both20": 42,
+        "both39": 0
+      }
+    }
+  }
+}

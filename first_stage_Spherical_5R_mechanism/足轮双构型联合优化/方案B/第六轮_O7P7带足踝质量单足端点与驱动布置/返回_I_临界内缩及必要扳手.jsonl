@@ -1,0 +1,12 @@
+{"number": 1, "part": "I", "kind": "SLSQP_guarded_independent_boundary", "label": "R/0.000/guards", "timestamp": "2026-12-01T21:01:50+08:00", "status": 0, "iterations": 4}
+{"number": 2, "part": "I", "kind": "highs-ipm", "label": "R/ground/inward IPM", "timestamp": "2026-12-01T21:01:50+08:00", "status": 0, "iterations": 9}
+{"number": 3, "part": "I", "kind": "highs-ds", "label": "R/ground/inward DS", "timestamp": "2026-12-01T21:01:51+08:00", "status": 0, "iterations": 25}
+{"number": 4, "part": "I", "kind": "SLSQP_guarded_independent_boundary", "label": "R/0.005/guards", "timestamp": "2026-12-01T21:01:51+08:00", "status": 0, "iterations": 4}
+{"number": 5, "part": "I", "kind": "highs-ipm", "label": "R/air/inward IPM", "timestamp": "2026-12-01T21:01:51+08:00", "status": 0, "iterations": 9}
+{"number": 6, "part": "I", "kind": "highs-ds", "label": "R/air/inward DS", "timestamp": "2026-12-01T21:01:52+08:00", "status": 0, "iterations": 30}
+{"number": 7, "part": "I", "kind": "SLSQP_guarded_independent_boundary", "label": "L/0.000/guards", "timestamp": "2026-12-01T21:01:52+08:00", "status": 0, "iterations": 4}
+{"number": 8, "part": "I", "kind": "highs-ipm", "label": "L/ground/inward IPM", "timestamp": "2026-12-01T21:01:52+08:00", "status": 0, "iterations": 9}
+{"number": 9, "part": "I", "kind": "highs-ds", "label": "L/ground/inward DS", "timestamp": "2026-12-01T21:01:53+08:00", "status": 0, "iterations": 19}
+{"number": 10, "part": "I", "kind": "SLSQP_guarded_independent_boundary", "label": "L/0.005/guards", "timestamp": "2026-12-01T21:01:53+08:00", "status": 0, "iterations": 3}
+{"number": 11, "part": "I", "kind": "highs-ipm", "label": "L/air/inward IPM", "timestamp": "2026-12-01T21:01:53+08:00", "status": 0, "iterations": 10}
+{"number": 12, "part": "I", "kind": "highs-ds", "label": "L/air/inward DS", "timestamp": "2026-12-01T21:01:54+08:00", "status": 0, "iterations": 65}

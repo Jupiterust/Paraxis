@@ -1,0 +1,20 @@
+{
+  "gates": {
+    "E0": "未通过",
+    "mid": "未开启",
+    "K": "未开启",
+    "robot_promoted": 0
+  },
+  "prior_calls": 11927,
+  "cumulative": 11929,
+  "optimization_used": 2,
+  "interval_used": 6,
+  "optimization_by_pack": {
+    "E0": 1,
+    "independent": 1
+  },
+  "interval_by_pack": {
+    "E0": 6
+  },
+  "phase_stop": "提交三方联合审核"
+}

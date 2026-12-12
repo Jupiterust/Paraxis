@@ -1,0 +1,113 @@
+{
+  "new_frame_id": "C-L-balanced-2/L/064/strict_reflect",
+  "group": "L_mother",
+  "mother_frame_id": "C-L-balanced-2/L/064",
+  "mother_source_path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-L-balanced-2_路径与节点.json",
+  "mother_source_sha256": "0e64852599e6e75495452bca6aa9b43494966fcb00edb6b2b85be3fb521b02ac",
+  "mother_pose_sha256": "17af672458cb2567b4084c94c4a489c185e72a076eef875020ba3020c9054e54",
+  "target_support_leg": "R",
+  "body_pose_m_rad": [
+    -0.11925675520092908,
+    0.14640087930326312,
+    -0.07198682248311514,
+    0.21661808966432936,
+    -0.11999999665521076,
+    0.8560048721380421
+  ],
+  "reflection_origin_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "S": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "axial_detS_S": [
+    [
+      -1.0,
+      -0.0,
+      -0.0
+    ],
+    [
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    [
+      -0.0,
+      -0.0,
+      -1.0
+    ]
+  ],
+  "theta_target": "same branch, independently reconstructed in the opposite-side model",
+  "contact_force_prediction": "母帧镜像逐格，仅用于预测；独立 LP 另存",
+  "expected_target_support_Fz_N": [
+    0.0,
+    147.15
+  ],
+  "predicted_grid_residuals": {
+    "eq": 8.526512829121202e-14,
+    "ub": 0.0,
+    "bounds": 0.0
+  },
+  "foot_floor_mm": [
+    0.0,
+    0.0
+  ],
+  "wheel_gap_mm": [
+    [
+      133.35510817605476,
+      450.82270537143756
+    ],
+    [
+      132.43829102238703,
+      447.8084726291343
+    ]
+  ],
+  "stance_error_world_m": 0.0,
+  "closed_chain_mm": 1.2690380080983277e-05,
+  "theta_deg": [
+    [
+      98.49741462911805,
+      91.65569789648326
+    ],
+    [
+      99.04526605711172,
+      91.2337000645902
+    ]
+  ],
+  "max_active_deg": 48.66215573953038,
+  "transfer_consistency": {
+    "q_local_error_deg": 2.5444437451708134e-14,
+    "axes_world_error": 4.440892098500626e-16,
+    "geometry_max_mm": 2.7755575615628914e-13,
+    "rigid_max_reflect_error": 4.996003610813204e-16,
+    "motor_angle_error_deg": 5.684341886080802e-14,
+    "CoM_max_mm": 4.163336342344337e-14,
+    "reflection_roundtrip_error": 0.0,
+    "shift_error_Nm": 0.0,
+    "virtual_work_error": 0.0
+  },
+  "roll_prediction_error_Nm": 4.440892098500626e-16,
+  "E_F_predict_N": 0.0,
+  "E_M_predict_Nm": 1.4849232954361469e-15,
+  "output_leg_torque_diff_Nm": 1.4820167315576782e-08,
+  "installed_item_centroid_mirror_error_mm": 2.774473359390406e-13,
+  "baseline_item_centroid_mirror_error_mm": 434.890074521577,
+  "baseline_mass_change_kg": 0.0,
+  "shaft_or_source_CAD_asym": "数学源保留所有输入；实际两侧硬件装配、公差和F1板外仍待实证"
+}

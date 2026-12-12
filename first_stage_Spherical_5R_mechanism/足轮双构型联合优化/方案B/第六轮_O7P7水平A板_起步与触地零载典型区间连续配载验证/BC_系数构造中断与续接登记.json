@@ -1,0 +1,7 @@
+{
+  "initial_accounted_calls": 18,
+  "reason": "第一版路由在触边格仅取严格内部自由度，出现秩或条件数问题。18 次锚点返回已记账，未持久化原始锚点向量。",
+  "recovery": "复用已持久化的全部归档向量。用 B 包余量各侧增加一个中点宽裕锚点。末段沿用九个原始内点。路由允许共同活跃面的切向自由度。",
+  "old_source_sha256": "f278db0aea0cf2f5ed697fbe61e584e32fcf19b164e71724eec71d6c95f2bc94",
+  "current_source_sha256": "f278db0aea0cf2f5ed697fbe61e584e32fcf19b164e71724eec71d6c95f2bc94"
+}

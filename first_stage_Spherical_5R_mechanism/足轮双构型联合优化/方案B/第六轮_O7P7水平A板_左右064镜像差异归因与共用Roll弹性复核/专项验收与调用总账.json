@@ -1,0 +1,24 @@
+{
+  "used": 6,
+  "budget": 32,
+  "prior": 11696,
+  "cumulative": 11702,
+  "limit": 24000,
+  "by_pack": {
+    "对侧": 2,
+    "联立": 2,
+    "独立": 2
+  },
+  "original_pass": false,
+  "original_gap_Nm": 0.00016363683140907526,
+  "mirror_group_pass": {
+    "L_mother": true,
+    "R_mother": true
+  },
+  "cross_group_required_fit_infeasible": true,
+  "cross_group_reason": "两个严格镜像组同时包含各自原始母帧，先前两原064固定扳手解析下界仍适用",
+  "promoted": 0,
+  "no_pose_search": true,
+  "no_CAD_changes": true,
+  "stop": "提交三方审核"
+}

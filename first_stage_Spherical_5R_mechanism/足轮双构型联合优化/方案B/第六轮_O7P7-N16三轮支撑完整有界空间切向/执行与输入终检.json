@@ -1,0 +1,58 @@
+{
+  "task_SHA256": "C62259F91DAEC53BB5A4C39E5FF1089621B9BDA4D3A0F1D1D7E8D2AFA2280C02",
+  "prior": 12377,
+  "cumulative": 12377,
+  "used": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "new_physical_poses": 0,
+  "finite_targets": 0,
+  "strict_boxes": 0,
+  "explicit_geometry_trials": 0,
+  "finite_differences": 0,
+  "new_loads": 0,
+  "solvers": 0,
+  "prior_sealed": 12,
+  "original_certificate": 1,
+  "promotion": 0,
+  "source_count": 424,
+  "source_pre_post_match": true,
+  "algebra": {
+    "A_explicit_upper_ledger_conservative": 112,
+    "A_note": "重复启动和回归记入保守上界，正式四历史方向，六独立列及仿射常数，不生成试点。",
+    "B_queries_by_domain": {
+      "D0": 12,
+      "D1": 12,
+      "D2": 12
+    },
+    "B_activity_attempts": {
+      "D0": 173,
+      "D1": 3704,
+      "D2": 9328
+    },
+    "B_symbolic_domain_pieces": 1,
+    "C_feature_attempts_main": {
+      "L": 20536,
+      "R": 20536
+    },
+    "C_same_index_preliminary_reconstruction": 41072,
+    "C_feature_attempts_total": 82144,
+    "C_scale_rows": {
+      "D0": 61950,
+      "D1": 59472,
+      "D2": 59472
+    },
+    "C_witness_independent_rows": 9499,
+    "C_total_rows": 190393,
+    "per_domain_original_direction_pieces": 64,
+    "cumulative_effective_wall_s_conservative": {
+      "A": 30,
+      "B": 35,
+      "C": 55
+    },
+    "wallclock_note": "各包累计取覆盖原运行、准备脚本及独立证书复核的保守整数上界。收尾读表独立计时。",
+    "final_readback_s": 0.5481976000000941
+  }
+}

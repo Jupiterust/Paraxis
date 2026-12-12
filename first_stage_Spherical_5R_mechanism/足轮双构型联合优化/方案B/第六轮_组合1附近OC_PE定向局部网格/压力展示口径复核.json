@@ -1,0 +1,5 @@
+{
+  "correction": "The 80-kPa ceiling was enforced in the LP. Early displayed values applied the 0.8 scale twice. Rebuilt pressure and loaded area from certified force and original geometric cell area.",
+  "additional_solver_calls": 0,
+  "old_records_preserved": true
+}

@@ -1,0 +1,199 @@
+{
+  "recorded_at": "2026-12-01T10:15:11+08:00",
+  "prior_bill": 6458,
+  "limits": {
+    "fixed": 650,
+    "path": 900,
+    "wheel": 750,
+    "mass": 300,
+    "verify": 200
+  },
+  "per_label_limits": {
+    "fixed": 100,
+    "path": 380,
+    "wheel": 235,
+    "mass": 110,
+    "verify": 100
+  },
+  "models": [
+    {
+      "name": "A_CPE",
+      "basis": "CPE",
+      "topology": "offset14_C2",
+      "pivot_fraction": 0.0,
+      "shoe_x": 0.0,
+      "shoe_z": 0.0,
+      "adaptive_roll": true,
+      "engagement": null,
+      "stop_deg": null,
+      "part_masses_kg": [
+        0.1,
+        0.045,
+        0.045
+      ]
+    },
+    {
+      "name": "B1_OC",
+      "basis": "OC",
+      "topology": "offset14_C2",
+      "pivot_fraction": 0.8,
+      "shoe_x": -0.034,
+      "shoe_z": 0.025,
+      "adaptive_roll": false,
+      "engagement": null,
+      "stop_deg": null,
+      "part_masses_kg": [
+        0.11,
+        0.075,
+        0.065
+      ]
+    },
+    {
+      "name": "B2_OC",
+      "basis": "OC",
+      "topology": "offset14_C2",
+      "pivot_fraction": 0.68,
+      "shoe_x": -0.061,
+      "shoe_z": 0.013,
+      "adaptive_roll": true,
+      "engagement": null,
+      "stop_deg": null,
+      "part_masses_kg": [
+        0.13,
+        0.09,
+        0.065
+      ]
+    },
+    {
+      "name": "C1_OC",
+      "basis": "OC",
+      "topology": "offset14_C2",
+      "pivot_fraction": 0.8,
+      "shoe_x": 0.029,
+      "shoe_z": 0.025,
+      "adaptive_roll": false,
+      "engagement": -0.022,
+      "stop_deg": -60.0,
+      "part_masses_kg": [
+        0.12,
+        0.083,
+        0.116
+      ]
+    },
+    {
+      "name": "C2_OC",
+      "basis": "OC",
+      "topology": "offset14_C2",
+      "pivot_fraction": 0.68,
+      "shoe_x": 0.044,
+      "shoe_z": 0.018,
+      "adaptive_roll": true,
+      "engagement": -0.02,
+      "stop_deg": -65.0,
+      "part_masses_kg": [
+        0.14,
+        0.096,
+        0.128
+      ]
+    },
+    {
+      "name": "C3_OD",
+      "basis": "OD",
+      "topology": "offset14_C2",
+      "pivot_fraction": 0.78,
+      "shoe_x": 0.037,
+      "shoe_z": 0.022,
+      "adaptive_roll": true,
+      "engagement": -0.025,
+      "stop_deg": -60.0,
+      "part_masses_kg": [
+        0.13,
+        0.096,
+        0.123
+      ]
+    }
+  ],
+  "parameters": {
+    "order": [
+      "roll_bias_Nm",
+      "roll_k_Nm_rad",
+      "pitch_bias_Nm_or_preload_N",
+      "pitch_k_Nm_rad_or_N_m"
+    ],
+    "roll_bounds": [
+      [
+        -4.0,
+        4.0
+      ],
+      [
+        0.0,
+        24.0
+      ]
+    ],
+    "local_pitch_bounds": [
+      [
+        -10.0,
+        12.0
+      ],
+      [
+        0.0,
+        42.0
+      ]
+    ],
+    "axial_preload_N": [
+      -230.0,
+      230.0
+    ],
+    "axial_stiffness_N_per_m": [
+      0.0,
+      5800.0
+    ],
+    "one_way_engagement_stiffness_N_per_m": [
+      0.0,
+      5800.0
+    ],
+    "pinned_geometry": [
+      "OC",
+      "OD",
+      "CP",
+      "DP",
+      "PE",
+      "W",
+      "A",
+      "G1/G2 assembly and phase"
+    ]
+  },
+  "inputs": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_足踝机械拓扑有限筛选_正式任务书_v1.0_待三方审核.md": "ae10981e8372852f7ed4086aff38eecb8580ca1f2443c173c7119e5eda67f331",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_足踝机械拓扑有限筛选_v1.0_三方签批记录.md": "1c2a14238c0e6b0d5733cb3ef22e00408b5bd0949f57efb9b29ea3b13a9692c6",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\专题验收与追溯.json": "8a22c6aaf90f2c1291daff8bd83c84c2b76e5e3fdd0b4b2f0d4b53479f8d3219",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\同角可行集交集.jsonl": "93e50784d2f8da9e5481fc07c77f66802d20e583b558ac884bbd6bd90d059c23",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\水平与俯仰站立联合可行集.jsonl": "5b75c5028c7c4726e0f2616bfeb8466f23d4e4beb961bac7b23e337b88d19e6b",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\卸载逐帧联合可行集.jsonl": "ad20dfabd836fd28d3c2c649ce0008e6d807db7a4e53bfaf2e2e906f9af9a5ae",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\切换候选逐事件.jsonl": "f4247c382cadacc8b44a3811d1efdc7e1360fef35e94a3f300fd532c3119fadd",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\抬脚摆动再落脚代表姿态.jsonl": "3d2fb99e0fe9ae599cfd1fa90aef945e7006c97c4d85f2e9a184ff14f16ff39b",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\切换精确配载与收纳反力.jsonl": "4d52901aecc36a3a3cd998b550e67aeb9079e246c6c829d16f0a15dd758f4c51",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\C021收纳板轮净距代理.csv": "62d6c2b9f5e3649ac0707938ec8f8525c6ce5042e82362a8183db9498ceb9d1d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\质量敏感性对照.csv": "72e651655bd2c03f6829fdaa0d0882768aff61c6a9711a9f776a42f503344a64",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2A单足卸载\\R62A_路径逐节点原始.jsonl": "97da8c4f92113199c3448d5644024f3971efa337d58bea3f70d19b2b28f5dbaf",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2A单足卸载\\R62A_路径搜索实时摘要.jsonl": "bdcce5ef4d4a39b8086a12c477abc28e36a6893dcf2a81c86f19b6a31495a6f7",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2有界分级筛选\\R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_阶段E整机工作空间\\SolidWorks_第三轮实体边界\\E5_逐对净距最近点与交体.csv": "f2b8aff1c6508733a0a80ba443c30b1fa0e22fd02f0136ee9293e92a7f781b36",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_阶段E整机工作空间\\SolidWorks_第三轮实体边界\\E5_原生本体扫掠.csv": "903e9a39f0109db1ade707d0661e7a185fe2b37c46717061327a22a71147f501",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_足踝力学需求反求\\ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2有界分级筛选\\r62_detailed.py": "c797ce8f5ae32d8a57c3cda466731d630c30cf91f5a9ea72b66ce9b8b9a1304a",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2有界分级筛选\\r62_model.py": "62caafd99e79a91d8e459c78d3f193141620e03f4cf3f99bf28aed3870c21daa"
+  },
+  "deterministic": true,
+  "seed_order": [
+    "bounded convex combinations of archived wrench samples",
+    "stored unload path with horizontal start",
+    "geometrically mapped longitudinal corrections near E1",
+    "archived wheel snapshots with changing parked ankle angle"
+  ],
+  "mass": "concept allowance only. Source 15 kg chassis budget at O+[0,0,75] mm; preserve motors 6.24 kg",
+  "init_script_fingerprints": {
+    "top_fixed.py": "045ffc307557f4c1d054b617f982af9ee4f41075909a74a2c8343eba1395e621",
+    "top_model.py": "300f07af09c744e169c9c9dece63b1d171d81abaea953b8e1d97674d3a4d5fde"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "previous_failure_charged": true,
+  "prior_C_51_s": 16.0377796,
+  "C_51_before_report_s": 31.2784456,
+  "new_stage_time_before_receipt_s": {
+    "C/51": 15.240666,
+    "D/51": 0.0,
+    "D/common": 0.0
+  },
+  "operations": {
+    "empty_only": 4,
+    "read_only": 2,
+    "synthetic_certificate": 8,
+    "synthetic_structure": 2,
+    "CZ_normal_report": 1
+  },
+  "empty": {
+    "run": "64ba1266d16140b8bf0a81f9e8acc9f0",
+    "evidence": "C51B39C8A41DC9BEA9E8B98734C4A68A1F08BE7BAE2A158AF27CE53535A54D96",
+    "event": "CZ_normal_empty_pass"
+  },
+  "archive": {
+    "run": "2877b72d41654d51b567c9f6341b832c",
+    "evidence": "F6F4A997E5483917C5B921AECDD4F47B901FCF364B25422F5F351180B3A92D3C",
+    "event": "CZ_normal_archive_pass"
+  },
+  "synthetic": {
+    "run": "55a208ebfc214acf849d3efc67490119",
+    "evidence": "71661B1B35FBD1DA46A3E51B8AFBDAD98766A0442C835864FD6EE34BF0CF6A9B",
+    "event": "CZ_normal_synthetic_pass"
+  },
+  "registered_sources": {
+    "supervise_reduction.py": "92365726816BD8E03FFD75B5C270431E0336AE323EF0843110BE75A1BE1DAC22",
+    "reduction_entry.py": "04F4912ABEED4E82864DF444C2164846D52A93046ADDC57766F9525DC099B2DA",
+    "meter_lp.py": "BB3A995D8DAED3AE6D96E9B696FBC0BE1247B0329D277949AFDB5CE406D85BCD",
+    "normal_cz.py": "090ACD9AF9CDF773137BB0BFF458508E91E052A1061674C67C5D619AB12E867C",
+    "mechanics.py": "0B371A27E1AC907AD8A380BD370B48DFB8FDC42E304F9CF06D0EBF58C310762F",
+    "static_lp_candidate.py": "BA36A69BB0B6E3DC0078E75321DDD45407207518394CE93B200FC8D365FD005E",
+    "synthetic_checks.py": "190B0FCBE3D1B3CAB0D151F24E2CD6938D12DBBD55B5FE5C22CBF966BDD550C5"
+  },
+  "retained_old_manifest_records": 22,
+  "new_LP": 0,
+  "new_F1_vectors": 0,
+  "new_pose": 0,
+  "new_geometry": 0,
+  "unchanged_round_total": 12524,
+  "remaining": 11476,
+  "sealed_slots": [
+    "D-Z",
+    "C-P",
+    "D-P"
+  ],
+  "C_Z_replacement_authorized": false
+}

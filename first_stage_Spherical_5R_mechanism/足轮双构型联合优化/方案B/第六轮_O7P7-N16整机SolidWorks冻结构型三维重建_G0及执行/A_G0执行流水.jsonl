@@ -1,0 +1,52 @@
+{"event": "A_open", "clock_ns": 93124850249600, "start_ns": 93124849894400, "package": "A", "wall_cap_s": 7200, "kernel_cap": 0, "pair_cap": 0, "retry_cap": 2, "math_calls": 0, "policy": "A门下单调包络计时，含子任务；各子任务独立预占，父层包络内不重复计时。"}
+{"event": "reserve", "clock_ns": 93124852873800, "id": "A01", "scope": "签批登记与输入入口核对", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93124854557600, "id": "A01", "sha": "8C77287F6AD45E67ED63F77FD0E752EE76C82D5D825AB929970A153829FAC6BC", "authorization": "Paraxis_O7P7-N16整机SolidWorks冻结构型三维重建_正式执行任务书_v1.0_三方签批与JP原始执行授权关联.md"}
+{"event": "reserve", "clock_ns": 93159228072600, "id": "A02", "scope": "核验源清单和注册入口，读取关键资料的可用字段", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93159254281400, "id": "A02"}
+{"event": "reserve", "clock_ns": 93172917682600, "id": "A03", "scope": "注册缺项溯源：原生组件树、左右对应、从动关节零位与世界基准", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93172976578900, "id": "A03"}
+{"event": "reserve", "clock_ns": 93185073526600, "id": "A04", "scope": "检查髋部实例注册证据与两侧E0同源锚点", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93185159109900, "id": "A04"}
+{"event": "reserve", "clock_ns": 93218721414500, "id": "A05", "scope": "排查主轮宿主、分带辅轮、髋部方向和零件基准的直接源证据", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93218757588800, "id": "A05"}
+{"event": "reserve", "clock_ns": 93240196033600, "id": "A06", "scope": "对照上部物理轴向、旧原生驱动的定姿映射及同手安装证据", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93240241274100, "id": "A06"}
+{"event": "reserve", "clock_ns": 93250419088800, "id": "A07", "scope": "核对旧原生驱动记录、O7P7球面支及物理零位来源", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93250435959700, "id": "A07"}
+{"event": "reserve", "clock_ns": 93262092297000, "id": "A08", "scope": "查找左右髋既有原生装配实例、宿主定位及可替代的直接证据", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93262106646400, "id": "A08"}
+{"event": "reserve", "clock_ns": 93345467898900, "id": "A09", "scope": "核对历史骨架定位证据及任务书注册条款", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93345568762300, "id": "A09"}
+{"event": "reserve", "clock_ns": 93353340257400, "id": "A10", "scope": "查找同手右髋假设及从动件源定位记录", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93353419943000, "id": "A10"}
+{"event": "reserve", "clock_ns": 93363813808800, "id": "A11", "scope": "核对实例局部基准、上部件定位线索及可降级项", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93363830139000, "id": "A11"}
+{"event": "reserve", "clock_ns": 93372791095400, "id": "A12", "scope": "定位冻结交接中的缺口及原生定姿交叉资料", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93372804183800, "id": "A12"}
+{"event": "reserve", "clock_ns": 93380566261200, "id": "A13", "scope": "核对历史双侧骨架的左右手、安装面及壳体周向定位来源", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93380582773200, "id": "A13"}
+{"event": "reserve", "clock_ns": 93390074013800, "id": "A14", "scope": "追溯共同E0主动角的零位和5R输出方向的同帧数据", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93390084822300, "id": "A14"}
+{"event": "reserve", "clock_ns": 93401801955300, "id": "A15", "scope": "比对历史主动角零位在共同E0对实际输出射线的回归", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93402858954900, "id": "A15"}
+{"event": "reserve", "clock_ns": 93411987464500, "id": "A16", "scope": "取E0机身至四髋、两侧接口与原生件坐标的注册输入", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93412038893600, "id": "A16"}
+{"event": "reserve", "clock_ns": 93424304220600, "id": "A17", "scope": "逐字段比对签批E0指标与N16种子冻结值", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93424356765500, "id": "A17"}
+{"event": "reserve", "clock_ns": 93438847439600, "id": "A18", "scope": "核对右腿原生E0键、上下部的D点及当前髋驱动接口依据", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93438902527800, "id": "A18"}
+{"event": "reserve", "clock_ns": 93452346816500, "id": "A19", "scope": "查找JP关节驱动版本与参考法兰的对应说明", "kernel": 0, "pairs": 0}
+{"event": "interrupt", "clock_ns": 93452648673900, "id": "A19", "error": "KeyError(0)"}
+{"event": "reserve", "clock_ns": 93462112743600, "id": "A20", "scope": "核实关节电机手册适用范围，按实例名读取右踝原生记录（文件读取复验1）", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93462163165300, "id": "A20"}
+{"event": "reserve", "clock_ns": 93468000123100, "id": "A21", "scope": "确认既有原生设计目录中的髋驱动件与接口文件", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93468519433500, "id": "A21"}
+{"event": "reserve", "clock_ns": 93480491909000, "id": "A22", "scope": "比对四轮逐轮宿主与冻结接触卡、核对装配资源角色", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93480518111500, "id": "A22"}
+{"event": "reserve", "clock_ns": 93492386068700, "id": "A23", "scope": "从历史原生DP原点和杆轴反读四组5R共同E0的对位误差", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93492420855300, "id": "A23"}
+{"event": "reserve", "clock_ns": 93504829672400, "id": "A24", "scope": "核验四组有向5R输出与宿主射线、左右N16长度及两轴夹持站位", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93504989155200, "id": "A24"}
+{"event": "reserve", "clock_ns": 93546567668900, "id": "A25", "scope": "固化G0放行卡、按物理侧的E0数值注册链和展示类别", "kernel": 0, "pairs": 0}
+{"event": "end", "clock_ns": 93546728847400, "id": "A25"}
+{"event": "A_close", "clock_ns": 93555108663400, "wall_envelope_s": 430.258769, "kernel": 0, "pairs": 0, "math_solves": 0, "approval": "G0_\u653e\u884c\u5361.md", "interrupted": ["A19"]}

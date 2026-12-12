@@ -1,0 +1,46 @@
+{
+  "task": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16十二轴整机模型集成与双侧卸载_正式执行任务书_v1.0_待三方签批.md",
+  "task_sha256": "875CFC1A48466E805111930465B9AC30D41C57E58F36B1CAFBDD448EB928E1CE",
+  "sign": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16十二轴整机模型集成与双侧卸载_v1.0_三方签批记录.md",
+  "signature_sha256": "4E4247B8B2C07B03E713523A11AF10E685951C166FACD1FFD7ACE90007B5E040",
+  "files": {
+    "a0_dependencies.py": "5CF499384B46F5C4D61A96FA2D2538B5808AFC1955B77B2A7C324A59D43D92F5",
+    "a0_seals.py": "F37ACC67EF5F930B2E85917BAD6485B83753A7E10152A2DB8940D55A07CD2C65",
+    "a0_trace.py": "E1CDDA75075EDE5DD8B97E373BF102258538C78BE59F85937773E12C995ECF3B",
+    "n16_baseline.py": "1F6C95C53F5A10B4090CEE4BF35B26D53B7B29BF6069EF72470F10FBF0A310F1",
+    "n16_model.py": "D819777177AD8E166960B81F560162D467E5704B0DE793A760075CD1AE617D92",
+    "n16_preflight.py": "A377EEF2BC0B2120B0AE179195B302438697DC0614474063DB79B7AC7936EEF8",
+    "n16_report.py": "1339B692D368E4F5A2E4A7FF3AC5AA3FD279CE1D15544B2072F0CAFD3C872E09",
+    "n16_run.py": "EF80C6C5EE33870BF2FE2557B03549761F006723144CB2C9729659C7EB636D0E",
+    "n16_stages.py": "11A57FDD40F03B86B767F21DB65FBB329F1BD9D91AAE1C5A4739D2B42BC6BCA4",
+    "n16_verify.py": "90E8649B5A7BA9D712BEE6862F1248AAD1DAEA1A43F3928B84179DB59FFBF2DA"
+  },
+  "prior": 12018,
+  "addon_source_set": 135,
+  "appendix_count": 34,
+  "budget": {
+    "A": [
+      48,
+      24,
+      24
+    ],
+    "B": [
+      0,
+      112,
+      112
+    ],
+    "C": [
+      0,
+      96,
+      96
+    ],
+    "D": [
+      8,
+      28,
+      28
+    ]
+  },
+  "leg_axis_cap_deg": 49.0,
+  "N16": "真实物理外向与E0，止挡待证",
+  "tolerances": "签批表；保留旧矩阵行缩放，高级目标为最大化十二轴最小相对力矩余量"
+}

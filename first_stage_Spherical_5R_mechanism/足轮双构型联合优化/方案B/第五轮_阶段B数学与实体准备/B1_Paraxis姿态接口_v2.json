@@ -1,0 +1,1901 @@
+{
+  "schema": "paraxis.pose-exchange/2.0",
+  "angles_are_named": true,
+  "units": {
+    "length": "mm",
+    "angle": "degree",
+    "force": "N",
+    "torque": "N m",
+    "mass": "kg"
+  },
+  "conventions": {
+    "math_world": [
+      "X forward",
+      "Y lateral",
+      "Z up"
+    ],
+    "R_world_from_body": "active, column vector",
+    "R_original_CAD_from_math_body": [
+      [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        0.832782966460542,
+        0.0,
+        0.5535996123311323
+      ],
+      [
+        -0.5535996123311323,
+        0.0,
+        0.832782966460542
+      ]
+    ],
+    "leg_order": [
+      "L (Y negative)",
+      "R (Y positive)"
+    ],
+    "mirror": "same-hand copies in historical CAD; Y reflection only for symmetric point positions; do not reflect an axial vector as a polar vector",
+    "actuator_order": [
+      "G1.J1/M1",
+      "G1.J5/M2",
+      "G2.J1/M3",
+      "G2.J5/M4"
+    ],
+    "positive_active_rotation": "original CAD +X = body -Y; exact hardware channel signs null",
+    "theta_definition": "polar angle from mathematical body +Y",
+    "phi_definition": "atan2(body X, -body Z)",
+    "standing_math_phi0_deg": [
+      -70.0,
+      65.0
+    ]
+  },
+  "hardware_per_leg": {
+    "L": {
+      "M1": {
+        "hard_limit_deg": null,
+        "soft_limit_deg": null,
+        "encoder_zero_deg": null,
+        "positive_hardware_sign": null
+      },
+      "M2": {
+        "hard_limit_deg": null,
+        "soft_limit_deg": null,
+        "encoder_zero_deg": null,
+        "positive_hardware_sign": null
+      },
+      "M3": {
+        "hard_limit_deg": null,
+        "soft_limit_deg": null,
+        "encoder_zero_deg": null,
+        "positive_hardware_sign": null
+      },
+      "M4": {
+        "hard_limit_deg": null,
+        "soft_limit_deg": null,
+        "encoder_zero_deg": null,
+        "positive_hardware_sign": null
+      }
+    },
+    "R": {
+      "M1": {
+        "hard_limit_deg": null,
+        "soft_limit_deg": null,
+        "encoder_zero_deg": null,
+        "positive_hardware_sign": null
+      },
+      "M2": {
+        "hard_limit_deg": null,
+        "soft_limit_deg": null,
+        "encoder_zero_deg": null,
+        "positive_hardware_sign": null
+      },
+      "M3": {
+        "hard_limit_deg": null,
+        "soft_limit_deg": null,
+        "encoder_zero_deg": null,
+        "positive_hardware_sign": null
+      },
+      "M4": {
+        "hard_limit_deg": null,
+        "soft_limit_deg": null,
+        "encoder_zero_deg": null,
+        "positive_hardware_sign": null
+      }
+    }
+  },
+  "envelope": {
+    "kind": "mathematical coupled same-branch gate",
+    "theta_deg": [
+      85.0,
+      95.0
+    ],
+    "active_relative_deg": [
+      -40.0,
+      40.0
+    ],
+    "continuous_native_full_leg_verified": false,
+    "archived_per_group_section_max_error_deg": 4.7678089032388016e-08
+  },
+  "mass_reference": {
+    "system_kg": 15.0,
+    "joint_motor_measured_kg": 0.78,
+    "motor_count": 8,
+    "adopt_cad_proxy_mass": false
+  },
+  "wheel_and_links": {
+    "main_radius_mm": 96.4348582457751,
+    "main_CE_ratio": 0.5896550372429191,
+    "aux_radius_mm": 62.08052624575794,
+    "aux_signed_c_forward_and_n_cross_forward_mm": [
+      -44.62213074788451,
+      -37.95314810615709
+    ],
+    "center_track_mm": 400.0,
+    "ankle_from_flat_sole_mm": 50.0,
+    "sole_length_mm": 180.0,
+    "sole_width_mm": 100.0,
+    "candidate_link_lengths_mm": {
+      "OC": 403.83882922679186,
+      "OD": 150.0,
+      "CP": 166.6050466202107,
+      "PE": 369.58466863264107,
+      "DP": 429.526671629102,
+      "CE": 536.1897152528518
+    }
+  },
+  "sources": {
+    "source": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\数值研究\\第五轮_CAD数学姿态交换.json",
+      "sha256": "d8548bb769e0f252657091e9f7a032eacdf96017d3cda105704491446d79b7c7"
+    },
+    "p0": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P0_03_上部关节窗口与候选姿态.json",
+      "sha256": "323d731f01842423b6259b9749607d70bb2d0b4c08303c8d127c7ae88951faeb"
+    },
+    "p1": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\N0372_原生骨架\\N0372_骨架参数与姿态边界.json",
+      "sha256": "5d1e9401a2483c425a01f5acc81fe4d4f276724feb99e11b5f7bf023a9754444"
+    },
+    "native": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\N0372_原生骨架\\P1_实体姿态回读.json",
+      "sha256": "3dbbbe87a9fd18b20e1b2d4c758ad1939b106155c1954594da81fbc6c3571332"
+    },
+    "joint": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P0_02_关节安装面与质量.json",
+      "sha256": "a64bea30fc75b1a19e58e3c266d7d6319359d948b24d503d6cf8581b4657ce6e"
+    }
+  },
+  "poses": [
+    {
+      "pose_id": "800_parallel",
+      "body_origin_world_mm": [
+        38.0,
+        0.0,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            38.0,
+            -200.0,
+            800.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -254.7408499838628,
+              -199.99999999999997,
+              521.8119435669614
+            ],
+            "D": [
+              127.4638842411629,
+              -200.0,
+              679.5997781709527
+            ],
+            "P": [
+              -175.58768836900498,
+              -199.99999999999997,
+              375.21037957225235
+            ],
+            "E": [
+              2.0816681711721685e-14,
+              -199.99999999999994,
+              50.00000000000038
+            ],
+            "W": [
+              -104.53162459933529,
+              -199.99999999999994,
+              243.605654411331
+            ],
+            "A": [
+              -309.3368768275578,
+              -199.99999999999997,
+              543.0451688643986
+            ]
+          },
+          "leg_plane_normal_world": [
+            -7.020013412031913e-18,
+            -1.0,
+            -8.150224735302905e-17
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -104.53162459933529,
+              -199.99999999999994,
+              147.17079616555586
+            ],
+            "auxiliary_point": [
+              -309.3368768275578,
+              -199.99999999999997,
+              480.96464261864077
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -46.4601347536753,
+              "output_axis_unit_math_body": [
+                -0.724895252257832,
+                7.037884268043641e-17,
+                -0.6888591098722976
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043641e-17,
+                -0.985032554724513,
+                -0.17236840236220619
+              ],
+              "active_j1_relative_deg": 23.5398652463247,
+              "active_j5_relative_deg": 23.5398652463247,
+              "active_j1_cad_reference_deg": 70.67965027112689,
+              "active_j5_cad_reference_deg": 35.17307560318966,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 36.61434780353489,
+              "output_axis_unit_math_body": [
+                0.5964258949410862,
+                0.0,
+                -0.8026681455269821
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.05233655186863516,
+                -0.9986295035389761
+              ],
+              "active_j1_relative_deg": -28.385652196465074,
+              "active_j5_relative_deg": -28.385652196465127,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            38.0,
+            200.0,
+            800.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -254.7408499838628,
+              200.00000000000003,
+              521.8119435669614
+            ],
+            "D": [
+              127.4638842411629,
+              200.0,
+              679.5997781709527
+            ],
+            "P": [
+              -175.58768836900498,
+              200.00000000000003,
+              375.21037957225235
+            ],
+            "E": [
+              2.0816681711721685e-14,
+              200.00000000000006,
+              50.00000000000038
+            ],
+            "W": [
+              -104.53162459933529,
+              200.00000000000006,
+              243.605654411331
+            ],
+            "A": [
+              -309.3368768275578,
+              200.00000000000003,
+              543.0451688643986
+            ]
+          },
+          "leg_plane_normal_world": [
+            -7.020013412031913e-18,
+            -1.0,
+            -8.150224735302905e-17
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -104.53162459933529,
+              200.00000000000006,
+              147.17079616555586
+            ],
+            "auxiliary_point": [
+              -309.3368768275578,
+              200.00000000000003,
+              480.96464261864077
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -46.4601347536753,
+              "output_axis_unit_math_body": [
+                -0.724895252257832,
+                7.037884268043641e-17,
+                -0.6888591098722976
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043641e-17,
+                -0.985032554724513,
+                -0.17236840236220619
+              ],
+              "active_j1_relative_deg": 23.5398652463247,
+              "active_j5_relative_deg": 23.5398652463247,
+              "active_j1_cad_reference_deg": 70.67965027112689,
+              "active_j5_cad_reference_deg": 35.17307560318966,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 36.61434780353489,
+              "output_axis_unit_math_body": [
+                0.5964258949410862,
+                0.0,
+                -0.8026681455269821
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.05233655186863516,
+                -0.9986295035389761
+              ],
+              "active_j1_relative_deg": -28.385652196465074,
+              "active_j5_relative_deg": -28.385652196465127,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "lateral_transfer_half",
+      "body_origin_world_mm": [
+        51.92446453504759,
+        117.3005886511967,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          0.9995387509215318,
+          -0.0025452991172726608,
+          0.030262300947353306
+        ],
+        [
+          -0.0016408746267060769,
+          0.9904996313243101,
+          0.13750559216579417
+        ],
+        [
+          -0.030324790793738413,
+          -0.13749182447989367,
+          0.9900385877653994
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            52.433524358502126,
+            -80.79933761366533,
+            827.4983648959789
+          ],
+          "points_world_mm": {
+            "C": [
+              -220.2854244833485,
+              -119.64255284144507,
+              532.1995678028811
+            ],
+            "D": [
+              131.86341316603966,
+              -102.26326116643203,
+              702.0782997160277
+            ],
+            "P": [
+              -151.83826413732405,
+              -144.61124554346526,
+              382.3703577514351
+            ],
+            "E": [
+              -3.0531133177191805e-13,
+              -200.00000000000006,
+              49.9999999999996
+            ],
+            "W": [
+              -90.39301430554755,
+              -167.0257263384687,
+              247.86816369155352
+            ],
+            "A": [
+              -273.20686421314645,
+              -114.48552921057112,
+              556.7821292610604
+            ]
+          },
+          "leg_plane_normal_world": [
+            -0.025126313493104187,
+            -0.9878834774373548,
+            0.15314993756618292
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -90.76853466909101,
+              -181.7899440454424,
+              152.57095101017237
+            ],
+            "auxiliary_point": [
+              -273.20686421314645,
+              -114.48552921057112,
+              494.70160301530245
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 89.59974073591185,
+              "phi_deg": -40.74461471627864,
+              "output_axis_unit_math_body": [
+                -0.6526726191557419,
+                0.006985785199589215,
+                -0.7576078477745126
+              ],
+              "output_axis_unit_original_cad": [
+                -0.006985785199589215,
+                -0.962946050735084,
+                -0.26960360193968186
+              ],
+              "active_j1_relative_deg": 29.69604225028595,
+              "active_j5_relative_deg": 28.809363646107204,
+              "active_j1_cad_reference_deg": 76.83582727508815,
+              "active_j5_cad_reference_deg": 40.442574002972165,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -109.55397836238586,
+                -30.440656966564585
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 91.61134970657878,
+              "phi_deg": 33.717480898108036,
+              "output_axis_unit_math_body": [
+                0.5548787245999238,
+                -0.028119650691178777,
+                -0.8314558835147947
+              ],
+              "output_axis_unit_original_cad": [
+                0.028119650691178777,
+                0.001799895513937223,
+                -0.9996029439838325
+              ],
+              "active_j1_relative_deg": -33.33767516759852,
+              "active_j5_relative_deg": -29.313892781335806,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                27.05515606570655,
+                103.03137367944383
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            51.41540471159306,
+            315.40051491605874,
+            772.5016351040213
+          ],
+          "points_world_mm": {
+            "C": [
+              -256.4168088672851,
+              259.82178613322884,
+              517.0879839784822
+            ],
+            "D": [
+              141.8644372656902,
+              301.4656170994603,
+              653.6538705778476
+            ],
+            "P": [
+              -176.742892750871,
+              241.23394085363242,
+              371.9542502779431
+            ],
+            "E": [
+              0.0,
+              200.00000000000006,
+              50.00000000000027
+            ],
+            "W": [
+              -105.21934588493565,
+              224.54756860290186,
+              241.66720138993037
+            ],
+            "A": [
+              -311.03313762598634,
+              260.33951787101194,
+              538.2626053545152
+            ]
+          },
+          "leg_plane_normal_world": [
+            0.05036230870766891,
+            -0.986782090068598,
+            0.15402838888167167
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -104.46224403200323,
+              209.71317026012508,
+              146.38315599158025
+            ],
+            "auxiliary_point": [
+              -311.03313762598634,
+              260.33951787101194,
+              476.18207910875725
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 92.71796514192532,
+              "phi_deg": -48.01709806998772,
+              "output_axis_unit_math_body": [
+                -0.7425082515370407,
+                -0.04741965118540053,
+                -0.66815632383512
+              ],
+              "output_axis_unit_original_cad": [
+                0.04741965118540053,
+                -0.9882393061881639,
+                -0.14537692521920917
+              ],
+              "active_j1_relative_deg": 18.83887379156232,
+              "active_j5_relative_deg": 24.87809671661689,
+              "active_j1_cad_reference_deg": 65.97865881636451,
+              "active_j5_cad_reference_deg": 36.51130707348185,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -106.85597186155005,
+                -32.895194786604605
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 89.11842572657382,
+              "phi_deg": 38.826850243441655,
+              "output_axis_unit_math_body": [
+                0.6268947469133062,
+                0.015385766583064094,
+                -0.7789520232203992
+              ],
+              "output_axis_unit_original_cad": [
+                -0.015385766583064094,
+                0.09083972891362958,
+                -0.9957466654915547
+              ],
+              "active_j1_relative_deg": -25.08616455341658,
+              "active_j5_relative_deg": -27.285994869620055,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                26.112845113061706,
+                103.91301479685823
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "ideal_single_24Nm",
+      "body_origin_world_mm": [
+        65.8489290700952,
+        234.6011773023934,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          0.9981554341440608,
+          -0.01336001127052609,
+          0.05922195021723759
+        ],
+        [
+          -0.0032772162916629224,
+          0.9622062469399513,
+          0.2723020348861007
+        ],
+        [
+          -0.060621688710058304,
+          -0.2719938389901231,
+          0.9603876105038819
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            68.5209313242004,
+            42.15992791440315,
+            854.3987677980247
+          ],
+          "points_world_mm": {
+            "C": [
+              -164.33968178479947,
+              -42.99486365405783,
+              535.6349111161564
+            ],
+            "D": [
+              131.96671916162444,
+              -0.5923785738891698,
+              725.3760089699028
+            ],
+            "P": [
+              -113.27600121346374,
+              -91.77955182770722,
+              384.7382700480698
+            ],
+            "E": [
+              -1.6653345369377348e-13,
+              -200.0,
+              50.00000000000004
+            ],
+            "W": [
+              -67.43596060149416,
+              -135.57373317345397,
+              249.27783951549753
+            ],
+            "A": [
+              -214.09246630224249,
+              -31.598373548122172,
+              564.3813274088944
+            ]
+          },
+          "leg_plane_normal_world": [
+            -0.0501815258191031,
+            -0.9551561885328582,
+            0.29181924195270237
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -68.91241112434723,
+              -163.67652261531737,
+              157.04045444673815
+            ],
+            "auxiliary_point": [
+              -214.09246630224249,
+              -31.598373548122172,
+              502.30080116313644
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 88.8824491977541,
+              "phi_deg": -31.81056628795966,
+              "output_axis_unit_math_body": [
+                -0.5270122559000304,
+                0.019503704328863964,
+                -0.8496338550508761
+              ],
+              "output_axis_unit_original_cad": [
+                -0.019503704328863964,
+                -0.90924380260906,
+                -0.41580682165456234
+              ],
+              "active_j1_relative_deg": 39.40689864637127,
+              "active_j5_relative_deg": 36.93011077507244,
+              "active_j1_cad_reference_deg": 86.54668367117347,
+              "active_j5_cad_reference_deg": 48.5633211319374,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -108.74067706303211,
+                -31.217464934330938
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 92.63300970329712,
+              "phi_deg": 28.409621152368008,
+              "output_axis_unit_math_body": [
+                0.47526962653997923,
+                -0.04593851549296016,
+                -0.8786401054372897
+              ],
+              "output_axis_unit_original_cad": [
+                0.04593851549296016,
+                -0.09061837229011097,
+                -0.9948255944625639
+              ],
+              "active_j1_relative_deg": -39.99954867723678,
+              "active_j5_relative_deg": -33.413115132374365,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                28.409169829604778,
+                101.82273628474236
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            63.17692681598998,
+            427.04242669038365,
+            745.6012322019753
+          ],
+          "points_world_mm": {
+            "C": [
+              -247.1530631601646,
+              319.70426423316354,
+              510.52759226552223
+            ],
+            "D": [
+              151.13856294457946,
+              398.91634059936473,
+              627.3993969760272
+            ],
+            "P": [
+              -170.35758119030027,
+              282.50971544589424,
+              367.4323056595328
+            ],
+            "E": [
+              -2.498001805406602e-13,
+              200.0,
+              50.00000000000004
+            ],
+            "W": [
+              -101.41801449775632,
+              249.12004184862127,
+              238.975177696804
+            ],
+            "A": [
+              -301.1855318519668,
+              321.1347514670827,
+              533.1112597487323
+            ]
+          },
+          "leg_plane_normal_world": [
+            0.10047044959777127,
+            -0.9484883024708264,
+            0.30045903020816644
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -98.36588652969888,
+              220.30651820125863,
+              146.99611891290354
+            ],
+            "auxiliary_point": [
+              -301.1855318519668,
+              321.1347514670827,
+              471.0307335029744
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 94.9999976364618,
+              "phi_deg": -47.19458548314402,
+              "output_axis_unit_math_body": [
+                -0.7308738365718774,
+                -0.08715570165310889,
+                -0.6769248988507209
+              ],
+              "output_axis_unit_original_cad": [
+                0.08715570165310889,
+                -0.9834046433097755,
+                -0.15912005274674698
+              ],
+              "active_j1_relative_deg": 16.781302040649,
+              "active_j5_relative_deg": 27.974969274128643,
+              "active_j1_cad_reference_deg": 63.92108706545119,
+              "active_j5_cad_reference_deg": 39.608179630993604,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -103.97588752379302,
+                -35.169554757272664
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 88.50559225694674,
+              "phi_deg": 39.34066844719445,
+              "output_axis_unit_math_body": [
+                0.6337143681702494,
+                0.026079378333216285,
+                -0.7731273928663597
+              ],
+              "output_axis_unit_original_cad": [
+                -0.026079378333216285,
+                0.09974350644009264,
+                -0.9946713522308703
+              ],
+              "active_j1_relative_deg": -23.83092251454487,
+              "active_j5_relative_deg": -27.562143306147945,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                26.902811753342394,
+                103.17159096173931
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "ideal_single_22Nm",
+      "body_origin_world_mm": [
+        -65.59667992277386,
+        238.14808972714533,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          0.9793841047833992,
+          0.17165427791973323,
+          -0.10649687398921498
+        ],
+        [
+          -0.1418548383765418,
+          0.9597498099307575,
+          0.24239947847930707
+        ],
+        [
+          0.14381926201585427,
+          -0.222295099383072,
+          0.9643136982660182
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            -99.92753550672052,
+            46.1981277409938,
+            844.4590198766144
+          ],
+          "points_world_mm": {
+            "C": [
+              -260.66505697280166,
+              -9.863393473552238,
+              478.25367444413973
+            ],
+            "D": [
+              -11.852126692703038,
+              -8.118003140147199,
+              735.865832759068
+            ],
+            "P": [
+              -179.67112379238992,
+              -68.94270307875263,
+              345.1865503155164
+            ],
+            "E": [
+              -1.1102230246251565e-13,
+              -199.9999999999999,
+              50.00000000000004
+            ],
+            "W": [
+              -106.96259309557672,
+              -121.97840127614698,
+              225.73173809036362
+            ],
+            "A": [
+              -314.03845821204277,
+              9.074470706572122,
+              493.2274296210928
+            ]
+          },
+          "leg_plane_normal_world": [
+            -0.25863038080019773,
+            -0.9314073115445375,
+            0.2561069037111683
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -113.57053636637549,
+              -145.7756313527181,
+              132.51313044524062
+            ],
+            "auxiliary_point": [
+              -314.03845821204277,
+              9.074470706572122,
+              431.1469033753349
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 89.99867540786268,
+              "phi_deg": -30.035907992918023,
+              "output_axis_unit_math_body": [
+                -0.5005426507612231,
+                2.31184940402665e-05,
+                -0.8657118771476243
+              ],
+              "output_axis_unit_original_cad": [
+                -2.31184940402665e-05,
+                -0.8961011531203361,
+                -0.4438498877345124
+              ],
+              "active_j1_relative_deg": 39.96555903845963,
+              "active_j5_relative_deg": 39.96262491695974,
+              "active_j1_cad_reference_deg": 87.10534406326182,
+              "active_j5_cad_reference_deg": 51.5958352738247,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -109.99853290987777,
+                -30.001467031377647
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 94.92265918210944,
+              "phi_deg": 31.617510109104426,
+              "output_axis_unit_math_body": [
+                0.5223124623395777,
+                -0.08581094842849481,
+                -0.8484257025895487
+              ],
+              "output_axis_unit_original_cad": [
+                0.08581094842849481,
+                -0.03471521823887911,
+                -0.9957064500908033
+              ],
+              "active_j1_relative_deg": -39.99449895434312,
+              "active_j5_relative_deg": -27.59348488453546,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                31.612009063447537,
+                99.21099499363987
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            -31.265824338827215,
+            430.09805171329685,
+            755.5409801233857
+          ],
+          "points_world_mm": {
+            "C": [
+              -299.8912079906344,
+              372.8990764247927,
+              459.47598645623424
+            ],
+            "D": [
+              69.62101828614402,
+              383.7366091451993,
+              654.6823581410817
+            ],
+            "P": [
+              -206.70891212225953,
+              319.17581790469984,
+              332.24347178327616
+            ],
+            "E": [
+              -1.942890293094024e-13,
+              200.0,
+              50.00000000000004
+            ],
+            "W": [
+              -123.05884657409301,
+              270.9482650762652,
+              218.0264084123025
+            ],
+            "A": [
+              -355.9095053230912,
+              384.6984382718556,
+              471.8977990302404
+            ]
+          },
+          "leg_plane_normal_world": [
+            -0.13188323574050936,
+            -0.9441214940917962,
+            0.3020619415359831
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -127.0887569436977,
+              242.09907148585842,
+              126.09618630619136
+            ],
+            "auxiliary_point": [
+              -355.9095053230912,
+              384.6984382718556,
+              409.81727278448244
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 94.9995345182307,
+              "phi_deg": -47.699571218417624,
+              "output_axis_unit_math_body": [
+                -0.7368120815987784,
+                -0.08714764947029359,
+                -0.6704574882883164
+              ],
+              "output_axis_unit_original_cad": [
+                0.08714764947029359,
+                -0.9847695566387142,
+                -0.15044669324844986
+              ],
+              "active_j1_relative_deg": 16.27692676144377,
+              "active_j5_relative_deg": 27.46953473430911,
+              "active_j1_cad_reference_deg": 63.41671178624597,
+              "active_j5_cad_reference_deg": 39.10274509117407,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -103.9764979798614,
+                -35.16910595272674
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 91.81747869283814,
+              "phi_deg": 37.312309651319545,
+              "output_axis_unit_math_body": [
+                0.6058543493976731,
+                -0.031715667821734905,
+                -0.7949431575468423
+              ],
+              "output_axis_unit_original_cad": [
+                0.031715667821734905,
+                0.0644649584911978,
+                -0.9974158538650515
+              ],
+              "active_j1_relative_deg": -30.01266413763259,
+              "active_j5_relative_deg": -25.472867426187793,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                27.324973788952164,
+                102.78517707750734
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "800_staggered",
+      "body_origin_world_mm": [
+        0.0,
+        0.0,
+        800.0
+      ],
+      "R_world_from_body": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            0.0,
+            -200.0,
+            800.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -208.1576481563823,
+              -199.99999999999997,
+              453.9419217742927
+            ],
+            "D": [
+              113.50424955165948,
+              -200.0,
+              701.9347904009041
+            ],
+            "P": [
+              -98.59608391416951,
+              -199.99999999999997,
+              328.4289535195261
+            ],
+            "E": [
+              144.4474206900899,
+              -199.99999999999994,
+              50.0
+            ],
+            "W": [
+              -0.24229315367366167,
+              -199.99999999999994,
+              215.75553284649584
+            ],
+            "A": [
+              -266.0939646953339,
+              -199.99999999999997,
+              462.5998216089868
+            ]
+          },
+          "leg_plane_normal_world": [
+            1.2623712423526507e-17,
+            -1.0,
+            -7.90495020620267e-17
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -0.24229315367366167,
+              -199.99999999999994,
+              119.32067460072062
+            ],
+            "auxiliary_point": [
+              -266.0939646953339,
+              -199.99999999999997,
+              400.5192953632289
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -31.02736014507374,
+              "output_axis_unit_math_body": [
+                -0.5154473346580624,
+                7.03788426804364e-17,
+                -0.8569212596230177
+              ],
+              "output_axis_unit_original_cad": [
+                -7.03788426804364e-17,
+                -0.903647037536329,
+                -0.42827798396814215
+              ],
+              "active_j1_relative_deg": 38.97263985492626,
+              "active_j5_relative_deg": 38.97263985492626,
+              "active_j1_cad_reference_deg": 86.11242487972845,
+              "active_j5_cad_reference_deg": 50.605850211791214,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 49.1736960794761,
+              "output_axis_unit_math_body": [
+                0.7566949970110634,
+                0.0,
+                -0.6537680639939725
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.2682369575351862,
+                -0.9633529647082978
+              ],
+              "active_j1_relative_deg": -15.826303920523898,
+              "active_j5_relative_deg": -15.826303920523898,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            0.0,
+            200.0,
+            800.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -325.68656598843705,
+              200.00000000000003,
+              561.2238271394622
+            ],
+            "D": [
+              64.69892188677284,
+              200.0,
+              664.6705889073286
+            ],
+            "P": [
+              -275.4404755960893,
+              200.00000000000003,
+              402.3761895756426
+            ],
+            "E": [
+              -163.97815771040268,
+              200.00000000000006,
+              50.000000000000114
+            ],
+            "W": [
+              -230.33438848275952,
+              200.00000000000006,
+              259.778122308075
+            ],
+            "A": [
+              -375.33005337141066,
+              200.00000000000003,
+              592.3220612389368
+            ]
+          },
+          "leg_plane_normal_world": [
+            -1.9375557719262907e-17,
+            -1.0,
+            -7.713348195868766e-17
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -230.33438848275952,
+              200.00000000000006,
+              163.3432640622999
+            ],
+            "auxiliary_point": [
+              -375.33005337141066,
+              200.00000000000003,
+              530.2415349931789
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -53.753100396829716,
+              "output_axis_unit_math_body": [
+                -0.8064766001129987,
+                7.03788426804364e-17,
+                -0.5912660090603706
+              ],
+              "output_axis_unit_original_cad": [
+                -7.03788426804364e-17,
+                -0.9989446088235123,
+                -0.04593112781589545
+              ],
+              "active_j1_relative_deg": 16.246899603170277,
+              "active_j5_relative_deg": 16.246899603170277,
+              "active_j1_cad_reference_deg": 63.38668462797247,
+              "active_j5_cad_reference_deg": 27.880109960035234,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 25.551750169446663,
+              "output_axis_unit_math_body": [
+                0.431326145911819,
+                0.0,
+                -0.902196073951143
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                -0.14025432948158514,
+                -0.9901155099591518
+              ],
+              "active_j1_relative_deg": -39.44824983055334,
+              "active_j5_relative_deg": -39.44824983055334,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "394_touch",
+      "body_origin_world_mm": [
+        0.0,
+        0.0,
+        394.0
+      ],
+      "R_world_from_body": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            0.0,
+            -200.0,
+            394.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -331.3592377713098,
+              -199.99999999999997,
+              163.1605416422865
+            ],
+            "D": [
+              148.00815465702362,
+              -200.0,
+              418.3636236020541
+            ],
+            "P": [
+              -168.5067711987428,
+              -199.99999999999994,
+              127.9992605144102
+            ],
+            "E": [
+              192.75344339387507,
+              -199.9999999999999,
+              50.0
+            ],
+            "W": [
+              -22.31355523936651,
+              -199.99999999999991,
+              96.4348582457751
+            ],
+            "A": [
+              -382.98615748804826,
+              -199.99999999999997,
+              135.4795524220538
+            ]
+          },
+          "leg_plane_normal_world": [
+            1.0434555362391643e-16,
+            -1.0,
+            -2.5690521029098963e-16
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -22.31355523936651,
+              -199.9999999999999,
+              0.0
+            ],
+            "auxiliary_point": [
+              -382.98615748804826,
+              -199.99999999999997,
+              73.39902617629588
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -55.13722955870365,
+              "output_axis_unit_math_body": [
+                -0.8205234707265401,
+                7.037884268043641e-17,
+                -0.5716128357436288
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043641e-17,
+                -0.9997626142733198,
+                -0.021787957714693877
+              ],
+              "active_j1_relative_deg": 14.862770441296343,
+              "active_j5_relative_deg": 14.862770441296343,
+              "active_j1_cad_reference_deg": 62.002555466098535,
+              "active_j5_cad_reference_deg": 26.495980798161302,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 99.34763108594328,
+              "output_axis_unit_math_body": [
+                0.9867210310468243,
+                0.0,
+                0.1624241573470272
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.9116424178447039,
+                -0.410984308686186
+              ],
+              "active_j1_relative_deg": 34.34763108594328,
+              "active_j5_relative_deg": 34.34763108594328,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            0.0,
+            200.0,
+            394.0
+          ],
+          "points_world_mm": {
+            "C": [
+              -385.8658618517866,
+              200.00000000000003,
+              513.1357907962336
+            ],
+            "D": [
+              123.31451840778777,
+              200.0,
+              308.59783638656825
+            ],
+            "P": [
+              -301.9111772001056,
+              200.00000000000006,
+              369.2300838754884
+            ],
+            "E": [
+              -115.6721350066181,
+              200.00000000000014,
+              49.99999999999983
+            ],
+            "W": [
+              -226.54476978609563,
+              200.00000000000009,
+              240.04543882575152
+            ],
+            "A": [
+              -441.13376465727094,
+              200.00000000000003,
+              532.5531779307769
+            ]
+          },
+          "leg_plane_normal_world": [
+            -1.7555373790883264e-16,
+            -1.0,
+            -3.61035064381794e-16
+          ],
+          "sole_world_pitch_deg": 0.0,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              -226.54476978609563,
+              200.0000000000001,
+              143.6105805799764
+            ],
+            "auxiliary_point": [
+              -441.13376465727094,
+              200.00000000000003,
+              470.47265168501895
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -107.15803274709312,
+              "output_axis_unit_math_body": [
+                -0.9554947021577466,
+                7.037884268043641e-17,
+                0.29500826115293655
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043641e-17,
+                -0.632403253491513,
+                0.7746393515522879
+              ],
+              "active_j1_relative_deg": -37.15803274709312,
+              "active_j5_relative_deg": -37.15803274709312,
+              "active_j1_cad_reference_deg": 9.981752277709077,
+              "active_j5_cad_reference_deg": -25.52482239022816,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 55.29524458985773,
+              "output_axis_unit_math_body": [
+                0.8220967893852518,
+                0.0,
+                -0.5693477574228784
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.36943750519103236,
+                -0.9292555782766255
+              ],
+              "active_j1_relative_deg": -9.70475541014227,
+              "active_j5_relative_deg": -9.70475541014227,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pose_id": "450_four_wheels",
+      "body_origin_world_mm": [
+        0.0,
+        0.0,
+        450.00000000000006
+      ],
+      "R_world_from_body": [
+        [
+          0.94527852163754,
+          -0.0,
+          -0.3262644886142936
+        ],
+        [
+          0.0,
+          0.9999999999999999,
+          -0.0
+        ],
+        [
+          0.3262644886142936,
+          0.0,
+          0.94527852163754
+        ]
+      ],
+      "legs": [
+        {
+          "leg": "L",
+          "ball_center_world_mm": [
+            0.0,
+            -199.99999999999997,
+            450.00000000000006
+          ],
+          "points_world_mm": {
+            "C": [
+              -200.73981945379475,
+              -199.99999999999994,
+              99.58692250870007
+            ],
+            "D": [
+              145.02834882003683,
+              -199.99999999999997,
+              488.29853833416786
+            ],
+            "P": [
+              -34.143052752620456,
+              -199.99999999999994,
+              97.92593363544671
+            ],
+            "E": [
+              335.4232483023544,
+              -199.9999999999999,
+              94.24131522335739
+            ],
+            "W": [
+              115.41143423223517,
+              -199.99999999999991,
+              96.43485824577527
+            ],
+            "A": [
+              -245.73811101043495,
+              -199.99999999999994,
+              62.08052624575856
+            ]
+          },
+          "leg_plane_normal_world": [
+            9.657698375499485e-17,
+            -0.9999999999999999,
+            -1.2589382530298196e-16
+          ],
+          "sole_world_pitch_deg": 3.394559340912656,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              115.41143423223517,
+              -199.99999999999991,
+              2.2737367544323206e-13
+            ],
+            "auxiliary_point": [
+              -245.73811101043495,
+              -199.99999999999994,
+              6.252776074688882e-13
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -48.84913983752207,
+              "output_axis_unit_math_body": [
+                -0.7529795584063564,
+                7.037884268043642e-17,
+                -0.658043907822395
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043642e-17,
+                -0.9913614026011356,
+                -0.13115856599059542
+              ],
+              "active_j1_relative_deg": 21.15086016247793,
+              "active_j5_relative_deg": 21.15086016247793,
+              "active_j1_cad_reference_deg": 68.29064518728012,
+              "active_j5_cad_reference_deg": 32.78407051934289,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 85.75055889639152,
+              "output_axis_unit_math_body": [
+                0.9972509079494006,
+                0.0,
+                -0.0740987624329594
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.7894725232704677,
+                -0.6137859032276328
+              ],
+              "active_j1_relative_deg": 20.750558896391528,
+              "active_j5_relative_deg": 20.750558896391528,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        },
+        {
+          "leg": "R",
+          "ball_center_world_mm": [
+            0.0,
+            199.99999999999997,
+            450.00000000000006
+          ],
+          "points_world_mm": {
+            "C": [
+              -200.73981945379475,
+              200.0,
+              99.58692250870007
+            ],
+            "D": [
+              145.02834882003683,
+              199.99999999999997,
+              488.29853833416786
+            ],
+            "P": [
+              -34.143052752620456,
+              200.0,
+              97.92593363544671
+            ],
+            "E": [
+              335.4232483023544,
+              200.00000000000006,
+              94.24131522335739
+            ],
+            "W": [
+              115.41143423223517,
+              200.00000000000003,
+              96.43485824577527
+            ],
+            "A": [
+              -245.73811101043495,
+              200.0,
+              62.08052624575856
+            ]
+          },
+          "leg_plane_normal_world": [
+            9.657698375499485e-17,
+            -0.9999999999999999,
+            -1.2589382530298196e-16
+          ],
+          "sole_world_pitch_deg": 3.394559340912656,
+          "contact_points_world_mm": {
+            "primary_wheel_thin": [
+              115.41143423223517,
+              200.00000000000003,
+              2.2737367544323206e-13
+            ],
+            "auxiliary_point": [
+              -245.73811101043495,
+              200.0,
+              6.252776074688882e-13
+            ]
+          },
+          "outputs": [
+            {
+              "group": "G1",
+              "theta_deg": 90.0,
+              "phi_deg": -48.84913983752207,
+              "output_axis_unit_math_body": [
+                -0.7529795584063564,
+                7.037884268043642e-17,
+                -0.658043907822395
+              ],
+              "output_axis_unit_original_cad": [
+                -7.037884268043642e-17,
+                -0.9913614026011356,
+                -0.13115856599059542
+              ],
+              "active_j1_relative_deg": 21.15086016247793,
+              "active_j5_relative_deg": 21.15086016247793,
+              "active_j1_cad_reference_deg": 68.29064518728012,
+              "active_j5_cad_reference_deg": 32.78407051934289,
+              "G2_simulation_reference_equals_relative": false,
+              "allowed_phi_math_at_theta_deg": [
+                -110.0,
+                -30.0
+              ],
+              "inside_math_coupled_window": true
+            },
+            {
+              "group": "G2",
+              "theta_deg": 90.0,
+              "phi_deg": 85.75055889639152,
+              "output_axis_unit_math_body": [
+                0.9972509079494006,
+                0.0,
+                -0.0740987624329594
+              ],
+              "output_axis_unit_original_cad": [
+                0.0,
+                0.7894725232704677,
+                -0.6137859032276328
+              ],
+              "active_j1_relative_deg": 20.750558896391528,
+              "active_j5_relative_deg": 20.750558896391528,
+              "active_j1_cad_reference_deg": null,
+              "active_j5_cad_reference_deg": null,
+              "G2_simulation_reference_equals_relative": true,
+              "allowed_phi_math_at_theta_deg": [
+                25.0,
+                104.99999999999997
+              ],
+              "inside_math_coupled_window": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

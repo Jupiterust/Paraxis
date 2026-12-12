@@ -1,0 +1,87 @@
+{
+  "previous": 9341,
+  "used": 453,
+  "total_R6": 9794,
+  "packages": {
+    "compat": 18,
+    "diag": 207,
+    "replay": 11,
+    "screen": 103,
+    "verify": 114
+  },
+  "limits": {
+    "replay": 40,
+    "screen": 200,
+    "diag": 320,
+    "compat": 100,
+    "verify": 140
+  },
+  "per_point_formal": {
+    "O4P4": 18,
+    "O4P5": 11,
+    "O4P6": 8,
+    "O5P4": 14,
+    "O5P5": 13,
+    "O5P6": 9,
+    "O6P4": 13,
+    "O6P5": 8,
+    "O6P6": 9
+  },
+  "formal": {
+    "ground": [
+      "O4P4",
+      "O4P5",
+      "O4P6",
+      "O5P4",
+      "O5P5",
+      "O5P6",
+      "O6P4",
+      "O6P5",
+      "O6P6"
+    ],
+    "air": [
+      "O4P4",
+      "O4P5",
+      "O4P6",
+      "O5P4",
+      "O5P5",
+      "O5P6",
+      "O6P4",
+      "O6P5",
+      "O6P6"
+    ]
+  },
+  "both_events_16": [],
+  "tier_both": [],
+  "promoted": 0,
+  "config_count": 9,
+  "edges": 12,
+  "verified_independent_joint": 0,
+  "original_input_hashes": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_OC与PE有限扩展网格及足踝联合裕量专项_正式任务书_v1.0_待三方签批.md": "3f169129278be6b0a9e4f37f1d68045df457246638417c53b2a3fb5b51ecc8ca",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_OC与PE有限扩展网格及足踝联合裕量专项_v1.0_三方签批记录.md": "4c6c07feb4e1b88e1999c6d146c639b1bc113fe2cf4552532d0bb27e5bdbcdbf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/结项文件_SHA256.json": "73920b27f2059f08a6889ddbc0c91441dd73ee03e5862bff36625777f5ad8c4e",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/验收与追溯.json": "5836c0bb1dcaeae056c7d16ca6bbd599da4421328ec84335a02de5dd4f45b1c6",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/合并调用账.jsonl": "48172b5761c27e3e10cbe3607858aba9fea2d77475e7551325eaab3f5a1e1069",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/独立双侧验收与汇总.json": "e62c8a950cfe2564f3263c66acd29011b65f57cd1f9a7c657df20d6c24833d39",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/代表点诊断逐案.jsonl": "0a937101429b17b97b6b43fde0e4e2e9bfe0b5b2f1a69b3438aa2502d92c8b10",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/450轮式收纳与四轮见证.jsonl": "b6f0c24d18bf287e9fb7b1deb6b7265742fc44bff7ef3b8ab6f0180222a47deb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/轮式Pitch等步距扫描.jsonl": "1a680099a17cf54b831208ec508f811cc55092a73ee59d73f373529183bf32fb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_腿部与足踝联合力矩可行域/典型踝轴上限联合前沿独立复核.json": "ad2421d11defdaf2623b788a6b3c06e524ae42fdfdec0cc924a9663415d35c1d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/CAD电机中心映射.json": "c23fa0757e6c31901e1fed32145804c586e3cfb4b79e76c56b89ba3db0bd5fde",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_core.py": "b031b095ca1d08b1a55276fe484df1d2517fad8aa304ea82a9b5515ab635e52a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_search.py": "44d268195c7df12a8bbde2178d20b335d4445470ba71316852819215f066ae2d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_replay.py": "2609aa3ec4cacc0241f4a5eb28981b32df762dbf22f052c56690a3c07fbb7b93",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_wheel.py": "7c9d7afa872b9791c4a715890dd4d83d5d301f9f7ea96c75ca8f87e74ef48885",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_组合1附近OC_PE定向局部网格/grid_diag.py": "fc0fdac7e3f32b74c29824e43f8ccca917f450b8f4967aa13c28f1bef5d8d75b",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_verify.py": "fcba6395b6a37be909084a1bc70a6d5d457c6ce83e4000dea997cd2c5ad380f8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2"
+  },
+  "runtime": {
+    "scipy": "1.16.3",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.7"
+  },
+  "stopped_at": "−6% endpoints, sign-off next"
+}

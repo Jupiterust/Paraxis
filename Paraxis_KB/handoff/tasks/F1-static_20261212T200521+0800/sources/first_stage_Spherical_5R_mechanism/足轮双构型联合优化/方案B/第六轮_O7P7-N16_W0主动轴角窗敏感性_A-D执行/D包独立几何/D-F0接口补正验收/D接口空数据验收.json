@@ -1,0 +1,41 @@
+{
+  "versions": {
+    "entry_d_candidate.py": "D2F058D0D67D84F7EEFEA13888125FD17961E9141262546817D729481E6743A1",
+    "independent_geometry.py": "1307E6D1AAEA32E9C9D9967FC48D363FA15B9789A499F35DDD36D125C7D5890A",
+    "d_handoff.py": "A392ED1048C45D2DA633B86982D26B0F9BEBB4F954CCE9CF024EDD466BE8F10C",
+    "meter_d.py": "0584CDE6D4BD70674353CA702724C6FBE7469366C92BAB925D854AC99653C5D9",
+    "synthetic_acceptance.py": "F3F303DBFE578F92909F2D9211D9AAE320F079E0A074E8263D16A2F9DBF3B9B3",
+    "supervise_repair.py": "7B6B4177E5DAB38A3F85E335CE775C96CA7C1F4CE36C1288AE0BC1078D236BAD"
+  },
+  "caps": {
+    "circle_frame": 8,
+    "spherical_closure": 1,
+    "wheel_material_geometry": 1,
+    "lower_proxy": 1,
+    "crank_closure": 2,
+    "frozen_component_proxy": 2,
+    "closure_error": 1
+  },
+  "negative_case_denials": [
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "D primitive outside parent, nested or exceeds quota",
+    "JP approval is limited to empty and synthetic acceptance",
+    "JP approval is limited to empty and synthetic acceptance",
+    "JP approval is limited to empty and synthetic acceptance",
+    "physical verdict disabled by current approval"
+  ],
+  "debit_after_failure": [
+    "D primitive stage already used",
+    "D primitive outside parent, nested or exceeds quota"
+  ],
+  "physical_geometry": 0
+}

@@ -1,0 +1,86 @@
+{
+  "eligible": [
+    [
+      "O4P4",
+      "ground"
+    ],
+    [
+      "O4P4",
+      "air"
+    ],
+    [
+      "O4P5",
+      "ground"
+    ],
+    [
+      "O4P5",
+      "air"
+    ],
+    [
+      "O4P6",
+      "ground"
+    ],
+    [
+      "O4P6",
+      "air"
+    ],
+    [
+      "O5P4",
+      "ground"
+    ],
+    [
+      "O5P4",
+      "air"
+    ],
+    [
+      "O5P5",
+      "ground"
+    ],
+    [
+      "O5P5",
+      "air"
+    ],
+    [
+      "O5P6",
+      "ground"
+    ],
+    [
+      "O5P6",
+      "air"
+    ],
+    [
+      "O6P4",
+      "ground"
+    ],
+    [
+      "O6P4",
+      "air"
+    ],
+    [
+      "O6P5",
+      "ground"
+    ],
+    [
+      "O6P5",
+      "air"
+    ],
+    [
+      "O6P6",
+      "ground"
+    ],
+    [
+      "O6P6",
+      "air"
+    ]
+  ],
+  "baseline_limit": 16,
+  "finite_initial_order": [
+    "previous formally matched",
+    "same-posture current 21",
+    "joint21 prior O4P4",
+    "lower-pitch previous C021 reference"
+  ],
+  "extensions": "12 only after both 16; 8 only after both 12",
+  "refine_limit": 42,
+  "full_side_outer_limit": 210
+}

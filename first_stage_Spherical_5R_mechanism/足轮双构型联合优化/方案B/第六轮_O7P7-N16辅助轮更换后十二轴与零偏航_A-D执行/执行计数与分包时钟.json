@@ -1,0 +1,102 @@
+{
+  "task_sha": "88606BDB52CD907067C350569902562307C43CEB8BBEAB10D2BE0BF77C22BEA9",
+  "starting": 12485,
+  "added_LP": 36,
+  "cumulative": 12521,
+  "remaining": 11479,
+  "frozen_prior_allowance": 18,
+  "original_certificate": 1,
+  "promotions": 0,
+  "additional_poses": 0,
+  "CAD_calls": 0,
+  "new_static_loads": 0,
+  "packages": {
+    "A": {
+      "seconds": 25.965341900000002,
+      "counts": {
+        "test": 4,
+        "read": 38
+      }
+    },
+    "B": {
+      "seconds": 0.10547709999999999,
+      "counts": {
+        "read": 1,
+        "assembly": 13,
+        "svd": 12
+      }
+    },
+    "C": {
+      "seconds": 20.997888,
+      "counts": {
+        "lp": 24
+      }
+    },
+    "D": {
+      "seconds": 10.7358068,
+      "counts": {
+        "read": 5,
+        "assembly": 6,
+        "svd": 6,
+        "lp": 12,
+        "check": 8
+      }
+    }
+  },
+  "abnormal_events": [
+    {
+      "event": "end",
+      "pack": "A",
+      "session": "265400e0be554e6fb13a56fa02123bb2",
+      "t_ns": 106267750610700,
+      "task_sha256": "88606BDB52CD907067C350569902562307C43CEB8BBEAB10D2BE0BF77C22BEA9",
+      "id": "d94dee13408145ed95b76264fb1e6f80",
+      "category": "test",
+      "model": null,
+      "slot": "空数据故障测试",
+      "status": "ValueError: empty retry rehearsal",
+      "remaining": 9,
+      "source": "88606BDB52CD907067C350569902562307C43CEB8BBEAB10D2BE0BF77C22BEA9"
+    },
+    {
+      "event": "end",
+      "pack": "D",
+      "session": "832aee7dc386437787e4aa6d0f6c0284",
+      "t_ns": 106743743426300,
+      "task_sha256": "88606BDB52CD907067C350569902562307C43CEB8BBEAB10D2BE0BF77C22BEA9",
+      "id": "037c27883b4c40b1bf11d90adaa815d1",
+      "category": "check",
+      "model": null,
+      "slot": "保存原物理范围内的有号排除证书",
+      "status": "AssertionError: ",
+      "remaining": 49,
+      "source": "88606BDB52CD907067C350569902562307C43CEB8BBEAB10D2BE0BF77C22BEA9"
+    },
+    {
+      "event": "pack_end",
+      "pack": "D",
+      "session": "832aee7dc386437787e4aa6d0f6c0284",
+      "t_ns": 106743743807100,
+      "task_sha256": "88606BDB52CD907067C350569902562307C43CEB8BBEAB10D2BE0BF77C22BEA9",
+      "elapsed_s": 0.0401855,
+      "cumulative_s": 10.5797378,
+      "status": "AssertionError: "
+    }
+  ],
+  "zero_budget_rejections": [
+    {
+      "event": "reject",
+      "pack": "A",
+      "session": "265400e0be554e6fb13a56fa02123bb2",
+      "t_ns": 106267749928500,
+      "task_sha256": "88606BDB52CD907067C350569902562307C43CEB8BBEAB10D2BE0BF77C22BEA9",
+      "category": "physical",
+      "model": null,
+      "slot": "零额度伪调用",
+      "reserve": 0,
+      "remaining": 0,
+      "source": "88606BDB52CD907067C350569902562307C43CEB8BBEAB10D2BE0BF77C22BEA9"
+    }
+  ],
+  "diagnostic": "保留空数据测试失败/重试、辅助排除算术的首轮保守假设不满足及修正，不重跑LP。"
+}

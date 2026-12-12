@@ -1,0 +1,25 @@
+{
+  "physical_key": "A/F1/+16mm/W0/51",
+  "ratio": 0.4,
+  "one_shot_reserve": [
+    {
+      "event": "generation_reserve",
+      "physical_key": "A/F1/+16mm/W0/51",
+      "ratio": 0.4,
+      "monotonic_ns": 176546480546800,
+      "id": "f4fdd12b33874566b87ee5882355ab60",
+      "generation_limit": 1,
+      "LP": 0,
+      "arithmetic_correction": 0
+    }
+  ],
+  "generated": 1,
+  "right_positive_witness_pending_review": true,
+  "new_LP": 0,
+  "arithmetic_corrections": 0,
+  "cumulative": 12529,
+  "remaining": 11471,
+  "sealed": [
+    "D-P"
+  ]
+}

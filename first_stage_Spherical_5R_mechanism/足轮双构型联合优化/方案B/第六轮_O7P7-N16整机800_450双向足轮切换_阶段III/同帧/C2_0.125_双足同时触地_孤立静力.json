@@ -1,0 +1,12 @@
+{
+  "key": "C2_0.125_双足同时触地_孤立静力",
+  "passed": false,
+  "call": 34,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "foot": [
+    true,
+    true
+  ],
+  "wheels": []
+}

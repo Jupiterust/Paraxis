@@ -1,0 +1,10 @@
+{"call": 1, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "ground/R/21", "status": 0, "iterations": 16, "time": "2026-12-01T17:25:36+08:00"}
+{"call": 2, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "ground/R/16", "status": 0, "iterations": 22, "time": "2026-12-01T17:25:36+08:00"}
+{"call": 3, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "ground/L/21", "status": 0, "iterations": 14, "time": "2026-12-01T17:25:36+08:00"}
+{"call": 4, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "ground/L/16", "status": 0, "iterations": 20, "time": "2026-12-01T17:25:36+08:00"}
+{"call": 5, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "air/R/21", "status": 0, "iterations": 20, "time": "2026-12-01T17:25:37+08:00"}
+{"call": 6, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "air/R/16", "status": 0, "iterations": 19, "time": "2026-12-01T17:25:37+08:00"}
+{"call": 7, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "air/L/21", "status": 0, "iterations": 16, "time": "2026-12-01T17:25:37+08:00"}
+{"call": 8, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "air/L/16", "status": 0, "iterations": 19, "time": "2026-12-01T17:25:37+08:00"}
+{"call": 9, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "R/residual", "status": 0, "iterations": 3366, "time": "2026-12-01T17:25:38+08:00"}
+{"call": 10, "package": "replay", "point": "O6P6", "solver": "highs-ds", "key": "L/residual", "status": 0, "iterations": 3475, "time": "2026-12-01T17:25:39+08:00"}

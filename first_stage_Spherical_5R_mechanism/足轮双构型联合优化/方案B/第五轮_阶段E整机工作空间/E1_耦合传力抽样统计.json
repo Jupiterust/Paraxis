@@ -1,0 +1,90 @@
+{
+  "point_feedback": "E/W/A centre translations at fixed body",
+  "finite_difference_max_error_m_per_rad": 3.8883154882858994e-09,
+  "summaries": [
+    {
+      "path": "394mm_C2",
+      "samples": 70,
+      "point": "E",
+      "min_sigma_m_rad": 0.18146346983268216,
+      "max_unit100_Nm": 20.4154170492521
+    },
+    {
+      "path": "394mm_C2",
+      "samples": 70,
+      "point": "W",
+      "min_sigma_m_rad": 0.09809057568782488,
+      "max_unit100_Nm": 18.92896509189668
+    },
+    {
+      "path": "394mm_C2",
+      "samples": 70,
+      "point": "A",
+      "min_sigma_m_rad": 0.0007617263110121403,
+      "max_unit100_Nm": 21.39075848658288
+    },
+    {
+      "path": "D05",
+      "samples": 66,
+      "point": "E",
+      "min_sigma_m_rad": 0.18146346983268216,
+      "max_unit100_Nm": 20.4154170492521
+    },
+    {
+      "path": "D05",
+      "samples": 66,
+      "point": "W",
+      "min_sigma_m_rad": 0.09809057568782488,
+      "max_unit100_Nm": 18.92896509189668
+    },
+    {
+      "path": "D05",
+      "samples": 66,
+      "point": "A",
+      "min_sigma_m_rad": 0.0007617263110121403,
+      "max_unit100_Nm": 21.390758486276592
+    },
+    {
+      "path": "D06",
+      "samples": 66,
+      "point": "E",
+      "min_sigma_m_rad": 0.18146346983268216,
+      "max_unit100_Nm": 20.4154170492521
+    },
+    {
+      "path": "D06",
+      "samples": 66,
+      "point": "W",
+      "min_sigma_m_rad": 0.09809057568782488,
+      "max_unit100_Nm": 18.92896509189668
+    },
+    {
+      "path": "D06",
+      "samples": 66,
+      "point": "A",
+      "min_sigma_m_rad": 0.0007617263110121403,
+      "max_unit100_Nm": 21.39075848658288
+    },
+    {
+      "path": "E2_horizontal",
+      "samples": 74,
+      "point": "E",
+      "min_sigma_m_rad": 0.198056353246742,
+      "max_unit100_Nm": 20.415417052721548
+    },
+    {
+      "path": "E2_horizontal",
+      "samples": 74,
+      "point": "W",
+      "min_sigma_m_rad": 0.11784355967958988,
+      "max_unit100_Nm": 18.436461259735417
+    },
+    {
+      "path": "E2_horizontal",
+      "samples": 74,
+      "point": "A",
+      "min_sigma_m_rad": 0.003098176080998703,
+      "max_unit100_Nm": 21.260529308852334
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "assemblies": [
+    {
+      "assembly": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\P2_A_Pitch.SLDASM",
+      "concept": "A_Pitch",
+      "refs": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_A_B_ankle_sole.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_pitch_pin.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_A_pitch_anchor.SLDPRT"
+      ],
+      "native_neutral_interference": [],
+      "neutral_gaps": [
+        {
+          "a": "sole",
+          "b": "pitch_pin",
+          "mm": 0.08000000000000021,
+          "xyz_a_mm": [
+            3.7719121413738484e-16,
+            6.999999999999999,
+            -3.08
+          ],
+          "xyz_b_mm": [
+            3.67394039744206e-16,
+            6.999999999999999,
+            -3
+          ]
+        },
+        {
+          "a": "sole",
+          "b": "upper_anchor",
+          "mm": 0.34999999999999964,
+          "xyz_a_mm": [
+            8.572527594031473e-16,
+            7,
+            -7
+          ],
+          "xyz_b_mm": [
+            8.572527594031473e-16,
+            7.35,
+            -7
+          ]
+        }
+      ],
+      "native_motion_checks": [
+        {
+          "case": "standing",
+          "roll_deg": 0,
+          "pitch_delta_deg": 0,
+          "interference": []
+        },
+        {
+          "case": "24Nm_L",
+          "roll_deg": 0,
+          "pitch_delta_deg": 10.271548706212464,
+          "interference": []
+        },
+        {
+          "case": "24Nm_R",
+          "roll_deg": 0,
+          "pitch_delta_deg": 0.2165260410446166,
+          "interference": []
+        },
+        {
+          "case": "22Nm_L",
+          "roll_deg": 0,
+          "pitch_delta_deg": -5.046704087464576,
+          "interference": []
+        },
+        {
+          "case": "22Nm_R",
+          "roll_deg": 0,
+          "pitch_delta_deg": -6.708863774195812,
+          "interference": []
+        }
+      ],
+      "mass_kg": 0.15676365530153852,
+      "density_kg_m3": 1000,
+      "CoM_mm": [
+        3.1716343794568596e-06,
+        1.9112639839545247e-07,
+        -42.58824133300894
+      ],
+      "config": "Default",
+      "solidworks_inertial_api_kg_m2": [
+        [
+          0.00014551779039918649,
+          9.70576515330272e-13,
+          1.1524749903096499e-11
+        ],
+        [
+          9.70576515330272e-13,
+          0.00041352554041150654,
+          4.781746443923687e-13
+        ],
+        [
+          1.1524749903096499e-11,
+          4.781746443923687e-13,
+          0.0005098532830611895
+        ]
+      ],
+      "inertia_about_com_concept_kg_m2": [
+        [
+          0.00014551779039918649,
+          -9.70576515330272e-13,
+          -1.1524749903096499e-11
+        ],
+        [
+          -9.70576515330272e-13,
+          0.00041352554041150654,
+          -4.781746443923687e-13
+        ],
+        [
+          -1.1524749903096499e-11,
+          -4.781746443923687e-13,
+          0.0005098532830611895
+        ]
+      ]
+    },
+    {
+      "assembly": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\P2_B_Pitch_RollFree.SLDASM",
+      "concept": "B_Pitch_RollFree",
+      "refs": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_A_B_ankle_sole.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_pitch_pin.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_B_roll_anchor.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_B_roll_pitch_gimbal.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_roll_pin.SLDPRT"
+      ],
+      "native_neutral_interference": [],
+      "neutral_gaps": [
+        {
+          "a": "sole",
+          "b": "pitch_pin",
+          "mm": 0.08000000000000021,
+          "xyz_a_mm": [
+            3.7719121413738484e-16,
+            6.999999999999999,
+            -3.08
+          ],
+          "xyz_b_mm": [
+            3.67394039744206e-16,
+            6.999999999999999,
+            -3
+          ]
+        },
+        {
+          "a": "sole",
+          "b": "gimbal_body",
+          "mm": 0.34999999999999964,
+          "xyz_a_mm": [
+            8.572527594031473e-16,
+            7,
+            -7
+          ],
+          "xyz_b_mm": [
+            8.572527594031473e-16,
+            7.35,
+            -7
+          ]
+        },
+        {
+          "a": "gimbal_body",
+          "b": "roll_upper",
+          "mm": 1,
+          "xyz_a_mm": [
+            6,
+            7.34788079488412e-16,
+            8
+          ],
+          "xyz_b_mm": [
+            7,
+            7.34788079488412e-16,
+            8
+          ]
+        }
+      ],
+      "native_motion_checks": [
+        {
+          "case": "standing",
+          "roll_deg": 0,
+          "pitch_delta_deg": 0,
+          "interference": []
+        },
+        {
+          "case": "24Nm_L",
+          "roll_deg": -8.142959757949724,
+          "pitch_delta_deg": 10.271548706212464,
+          "interference": []
+        },
+        {
+          "case": "24Nm_R",
+          "roll_deg": -28.45583435672683,
+          "pitch_delta_deg": 0.2165260410446166,
+          "interference": []
+        },
+        {
+          "case": "22Nm_L",
+          "roll_deg": 8.570533238522081,
+          "pitch_delta_deg": -5.046704087464576,
+          "interference": []
+        },
+        {
+          "case": "22Nm_R",
+          "roll_deg": -6.818837037030321,
+          "pitch_delta_deg": -6.708863774195812,
+          "interference": []
+        }
+      ],
+      "mass_kg": 0.16171308781388086,
+      "density_kg_m3": 999.9999999999997,
+      "CoM_mm": [
+        3.0745625189730087e-06,
+        1.852767345184857e-07,
+        -40.68216603380961
+      ],
+      "config": "Default",
+      "solidworks_inertial_api_kg_m2": [
+        [
+          0.0001642242345398995,
+          9.705765182255068e-13,
+          1.0577054987658187e-11
+        ],
+        [
+          9.705765182255068e-13,
+          0.0004331172306336422,
+          4.2106543994104925e-13
+        ],
+        [
+          1.0577054987658187e-11,
+          4.2106543994104925e-13,
+          0.0005104898137690763
+        ]
+      ],
+      "inertia_about_com_concept_kg_m2": [
+        [
+          0.0001642242345398995,
+          -9.705765182255068e-13,
+          -1.0577054987658187e-11
+        ],
+        [
+          -9.705765182255068e-13,
+          0.0004331172306336422,
+          -4.2106543994104925e-13
+        ],
+        [
+          -1.0577054987658187e-11,
+          -4.2106543994104925e-13,
+          0.0005104898137690763
+        ]
+      ]
+    },
+    {
+      "assembly": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\P2_B_RollSpring.SLDASM",
+      "concept": "B_RollSpring",
+      "refs": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_A_B_ankle_sole.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_pitch_pin.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_B_roll_anchor.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_B_roll_pitch_gimbal.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_roll_pin.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_B_roll_spring_space.SLDPRT"
+      ],
+      "native_neutral_interference": [],
+      "neutral_gaps": [
+        {
+          "a": "sole",
+          "b": "pitch_pin",
+          "mm": 0.08000000000000021,
+          "xyz_a_mm": [
+            3.7719121413738484e-16,
+            6.999999999999999,
+            -3.08
+          ],
+          "xyz_b_mm": [
+            3.67394039744206e-16,
+            6.999999999999999,
+            -3
+          ]
+        },
+        {
+          "a": "sole",
+          "b": "gimbal_body",
+          "mm": 0.35000000000000137,
+          "xyz_a_mm": [
+            8.572527594031473e-16,
+            7,
+            7
+          ],
+          "xyz_b_mm": [
+            8.572527594031473e-16,
+            7.350000000000001,
+            7
+          ]
+        },
+        {
+          "a": "gimbal_body",
+          "b": "roll_upper",
+          "mm": 1,
+          "xyz_a_mm": [
+            -6,
+            7.34788079488412e-16,
+            20
+          ],
+          "xyz_b_mm": [
+            -7,
+            7.34788079488412e-16,
+            20
+          ]
+        }
+      ],
+      "native_motion_checks": [
+        {
+          "case": "standing",
+          "roll_deg": 0,
+          "pitch_delta_deg": 0,
+          "interference": []
+        },
+        {
+          "case": "24Nm_L",
+          "roll_deg": -8.142959757949724,
+          "pitch_delta_deg": 10.271548706212464,
+          "interference": []
+        },
+        {
+          "case": "24Nm_R",
+          "roll_deg": -28.45583435672683,
+          "pitch_delta_deg": 0.2165260410446166,
+          "interference": []
+        },
+        {
+          "case": "22Nm_L",
+          "roll_deg": 8.570533238522081,
+          "pitch_delta_deg": -5.046704087464576,
+          "interference": []
+        },
+        {
+          "case": "22Nm_R",
+          "roll_deg": -6.818837037030321,
+          "pitch_delta_deg": -6.708863774195812,
+          "interference": []
+        }
+      ],
+      "mass_kg": 0.16413591548425585,
+      "density_kg_m3": 999.9999999999997,
+      "CoM_mm": [
+        0.3616501296870618,
+        1.8254184496299248e-07,
+        -39.87499677684426
+      ],
+      "config": "Default",
+      "solidworks_inertial_api_kg_m2": [
+        [
+          0.00017147320535398442,
+          9.597409674776436e-13,
+          3.197991082574239e-06
+        ],
+        [
+          9.597409674776436e-13,
+          0.00044176780805685225,
+          3.968812986532673e-13
+        ],
+        [
+          3.197991082574239e-06,
+          3.968812986532673e-13,
+          0.0005120027371955169
+        ]
+      ],
+      "inertia_about_com_concept_kg_m2": [
+        [
+          0.00017147320535398442,
+          -9.597409674776436e-13,
+          -3.197991082574239e-06
+        ],
+        [
+          -9.597409674776436e-13,
+          0.00044176780805685225,
+          -3.968812986532673e-13
+        ],
+        [
+          -3.197991082574239e-06,
+          -3.968812986532673e-13,
+          0.0005120027371955169
+        ]
+      ]
+    },
+    {
+      "assembly": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\P2_B_RollStops.SLDASM",
+      "concept": "B_RollStops",
+      "refs": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_A_B_ankle_sole.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_pitch_pin.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_B_roll_anchor.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_B_roll_pitch_gimbal.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_roll_pin.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_B_stop_space.SLDPRT"
+      ],
+      "native_neutral_interference": [],
+      "neutral_gaps": [
+        {
+          "a": "sole",
+          "b": "pitch_pin",
+          "mm": 0.08000000000000021,
+          "xyz_a_mm": [
+            3.7719121413738484e-16,
+            6.999999999999999,
+            -3.08
+          ],
+          "xyz_b_mm": [
+            3.67394039744206e-16,
+            6.999999999999999,
+            -3
+          ]
+        },
+        {
+          "a": "sole",
+          "b": "gimbal_body",
+          "mm": 0.35000000000000137,
+          "xyz_a_mm": [
+            8.572527594031473e-16,
+            7,
+            7
+          ],
+          "xyz_b_mm": [
+            8.572527594031473e-16,
+            7.350000000000001,
+            7
+          ]
+        },
+        {
+          "a": "gimbal_body",
+          "b": "roll_upper",
+          "mm": 1,
+          "xyz_a_mm": [
+            -6,
+            7.34788079488412e-16,
+            20
+          ],
+          "xyz_b_mm": [
+            -7,
+            7.34788079488412e-16,
+            20
+          ]
+        }
+      ],
+      "native_motion_checks": [
+        {
+          "case": "standing",
+          "roll_deg": 0,
+          "pitch_delta_deg": 0,
+          "interference": []
+        },
+        {
+          "case": "24Nm_L",
+          "roll_deg": -8.142959757949724,
+          "pitch_delta_deg": 10.271548706212464,
+          "interference": [
+            {
+              "pair": [
+                "gimbal_body",
+                "roll_stop_left_reserved"
+              ],
+              "volume_mm3": 5.228329125989563
+            }
+          ]
+        },
+        {
+          "case": "24Nm_R",
+          "roll_deg": -28.45583435672683,
+          "pitch_delta_deg": 0.2165260410446166,
+          "interference": [
+            {
+              "pair": [
+                "gimbal_body",
+                "roll_stop_left_reserved"
+              ],
+              "volume_mm3": 237.75729588469176
+            }
+          ]
+        },
+        {
+          "case": "22Nm_L",
+          "roll_deg": 8.570533238522081,
+          "pitch_delta_deg": -5.046704087464576,
+          "interference": [
+            {
+              "pair": [
+                "gimbal_body",
+                "roll_stop_right_reserved"
+              ],
+              "volume_mm3": 8.384811008506832
+            }
+          ]
+        },
+        {
+          "case": "22Nm_R",
+          "roll_deg": -6.818837037030321,
+          "pitch_delta_deg": -6.708863774195812,
+          "interference": [
+            {
+              "pair": [
+                "gimbal_body",
+                "roll_stop_left_reserved"
+              ],
+              "volume_mm3": 0.035979699964977484
+            }
+          ]
+        }
+      ],
+      "mass_kg": 0.16228908781388088,
+      "density_kg_m3": 999.9999999999997,
+      "CoM_mm": [
+        3.0636502140610148e-06,
+        1.8461914626519148e-07,
+        -40.47743922140939
+      ],
+      "config": "Default",
+      "solidworks_inertial_api_kg_m2": [
+        [
+          0.0001662669742987032,
+          9.705765185526915e-13,
+          1.047526542959669e-11
+        ],
+        [
+          9.705765185526915e-13,
+          0.00043503171439244586,
+          4.149314821515703e-13
+        ],
+        [
+          1.047526542959669e-11,
+          4.149314821515703e-13,
+          0.0005106242137690762
+        ]
+      ],
+      "inertia_about_com_concept_kg_m2": [
+        [
+          0.0001662669742987032,
+          -9.705765185526915e-13,
+          -1.047526542959669e-11
+        ],
+        [
+          -9.705765185526915e-13,
+          0.00043503171439244586,
+          -4.149314821515703e-13
+        ],
+        [
+          -1.047526542959669e-11,
+          -4.149314821515703e-13,
+          0.0005106242137690762
+        ]
+      ]
+    },
+    {
+      "assembly": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\P2_C_Parallel4bar.SLDASM",
+      "concept": "C_Parallel4bar",
+      "refs": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_C_fixed_parallel_axes.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_C_sole_axis_bridge.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_C_link_arm.SLDPRT",
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P2_脚掌概念\\零件\\R5_C_pin.SLDPRT"
+      ],
+      "native_neutral_interference": [],
+      "neutral_gaps": [
+        {
+          "a": "front_arm",
+          "b": "front_pinA",
+          "mm": 0.08000000000000021,
+          "xyz_a_mm": [
+            -20,
+            6,
+            12.58
+          ],
+          "xyz_b_mm": [
+            -20,
+            6.000000000000002,
+            12.5
+          ]
+        },
+        {
+          "a": "front_arm",
+          "b": "front_pinB",
+          "mm": 0.0799999999999898,
+          "xyz_a_mm": [
+            -20,
+            6,
+            -23.42
+          ],
+          "xyz_b_mm": [
+            -20,
+            6.000000000000002,
+            -23.499999999999993
+          ]
+        },
+        {
+          "a": "front_arm",
+          "b": "leg_reference",
+          "mm": 8.673617379884035e-16,
+          "xyz_a_mm": [
+            -20,
+            6,
+            12.58
+          ],
+          "xyz_b_mm": [
+            -20,
+            6.000000000000001,
+            12.58
+          ]
+        },
+        {
+          "a": "rear_arm",
+          "b": "rear_pinA",
+          "mm": 0.08000000000000021,
+          "xyz_a_mm": [
+            20,
+            6,
+            12.58
+          ],
+          "xyz_b_mm": [
+            20,
+            6.000000000000002,
+            12.5
+          ]
+        },
+        {
+          "a": "rear_arm",
+          "b": "rear_pinB",
+          "mm": 0.0799999999999898,
+          "xyz_a_mm": [
+            20,
+            6,
+            -23.42
+          ],
+          "xyz_b_mm": [
+            20,
+            6.000000000000002,
+            -23.499999999999993
+          ]
+        },
+        {
+          "a": "rear_arm",
+          "b": "leg_reference",
+          "mm": 8.673617379884035e-16,
+          "xyz_a_mm": [
+            20,
+            6,
+            12.58
+          ],
+          "xyz_b_mm": [
+            20,
+            6.000000000000001,
+            12.58
+          ]
+        }
+      ],
+      "native_motion_checks": [
+        {
+          "case": "C_local_-25",
+          "roll_deg": 0,
+          "pitch_delta_deg": -25,
+          "interference": []
+        },
+        {
+          "case": "C_local_0",
+          "roll_deg": 0,
+          "pitch_delta_deg": 0,
+          "interference": []
+        },
+        {
+          "case": "C_local_25",
+          "roll_deg": 0,
+          "pitch_delta_deg": 25,
+          "interference": []
+        }
+      ],
+      "mass_kg": 0.16364932304461222,
+      "density_kg_m3": 1000,
+      "CoM_mm": [
+        8.28144406828635e-17,
+        0.13018724512924984,
+        -42.581268045584665
+      ],
+      "config": "Default",
+      "solidworks_inertial_api_kg_m2": [
+        [
+          0.0001433093945280938,
+          4.2599801546480925e-23,
+          1.6781840267475825e-20
+        ],
+        [
+          4.2599801546480925e-23,
+          0.00041728342448343463,
+          7.367558015814339e-07
+        ],
+        [
+          1.6781840267475825e-20,
+          7.367558015814339e-07,
+          0.000514859850612125
+        ]
+      ],
+      "inertia_about_com_concept_kg_m2": [
+        [
+          0.0001433093945280938,
+          -4.2599801546480925e-23,
+          -1.6781840267475825e-20
+        ],
+        [
+          -4.2599801546480925e-23,
+          0.00041728342448343463,
+          -7.367558015814339e-07
+        ],
+        [
+          -1.6781840267475825e-20,
+          -7.367558015814339e-07,
+          0.000514859850612125
+        ]
+      ]
+    }
+  ],
+  "unmeasured": [],
+  "assumptions": [
+    "fixed position envelopes",
+    "real spring and stops reserved",
+    "native neutral verification only"
+  ],
+  "roll_stop_boundary": [
+    {
+      "sign": -1,
+      "last_no_volume_deg": -6.7099609375,
+      "first_volume_deg": -6.710205078125,
+      "intersection_threshold_mm3": 1e-07,
+      "meaning": "candidate local gimbal and stop blocks only"
+    },
+    {
+      "sign": 1,
+      "last_no_volume_deg": 6.7099609375,
+      "first_volume_deg": 6.710205078125,
+      "intersection_threshold_mm3": 1e-07,
+      "meaning": "candidate local gimbal and stop blocks only"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "side": "L",
+    "source": "A_C_450",
+    "feature": {
+      "piece": "横桥试算",
+      "rod": 1,
+      "section": [
+        8,
+        24.0
+      ],
+      "obstacle": "CPE.0",
+      "sample": 0,
+      "sample_t": 0.0,
+      "point_comp_mm": [
+        -151.87576317905416,
+        1.531785276606859e-14,
+        264.4541748544444
+      ],
+      "signed_sample_mm": 2.000000000000052,
+      "lower_mm": 1.656250000000052,
+      "uncertainty_mm": 0.34375,
+      "shape_proxy_outer_radius_mm": 2.0,
+      "residual_proxy_lower_mm": -0.34374999999994804,
+      "axis_witness_in_obstacle": false
+    },
+    "centerline_sdf_explicit_mm": 2.00000000000005,
+    "feature_local_comp_m": [
+      -0.15187576317905416,
+      1.531785276606859e-17,
+      0.2644541748544444
+    ],
+    "world_witness_point": [
+      0.06811981097228048,
+      -0.1249999999999999,
+      0.08213113628995236
+    ],
+    "obstacle_cylinder": [
+      "CPE.0",
+      [
+        -0.2545831431066361,
+        2.6714197714439193e-17,
+        0.4715198506880101
+      ],
+      [
+        0.4750946218051469,
+        5.498303682719619e-17,
+        -0.879934713675864
+      ],
+      0.0,
+      0.2428804573070513,
+      0.006,
+      0.0
+    ],
+    "actual_CPE_native_axis_m": [
+      -0.2536329538630258,
+      2.6824163788093584e-17,
+      0.4697599812606584
+    ],
+    "active_endpoints": [
+      224,
+      228,
+      230,
+      234
+    ],
+    "nominal_pad_total_mm": 10.0,
+    "classification": "包络未分离",
+    "reason": "代理外半径与横桥根点名义距离相等。采样包界跨零。具名横桥实体及该接合面定义缺证。",
+    "design_contact_permission": "只保留原夹持斑定义，横桥根点未被批准为正常设计接触",
+    "native_interference_evidence": false
+  },
+  {
+    "side": "R",
+    "source": "A_C_450",
+    "feature": {
+      "piece": "横桥试算",
+      "rod": 1,
+      "section": [
+        8,
+        24.0
+      ],
+      "obstacle": "CPE.0",
+      "sample": 0,
+      "sample_t": 0.0,
+      "point_comp_mm": [
+        -151.87576317905416,
+        -1.531785276606859e-14,
+        264.4541748544444
+      ],
+      "signed_sample_mm": 2.000000000000052,
+      "lower_mm": 1.656250000000052,
+      "uncertainty_mm": 0.34375,
+      "shape_proxy_outer_radius_mm": 2.0,
+      "residual_proxy_lower_mm": -0.34374999999994804,
+      "axis_witness_in_obstacle": false
+    },
+    "centerline_sdf_explicit_mm": 2.00000000000005,
+    "feature_local_comp_m": [
+      -0.15187576317905416,
+      -1.531785276606859e-17,
+      0.2644541748544444
+    ],
+    "world_witness_point": [
+      0.06811981097228048,
+      0.12500000000000006,
+      0.08213113628995236
+    ],
+    "obstacle_cylinder": [
+      "CPE.0",
+      [
+        -0.2545831431066361,
+        2.6714197714439193e-17,
+        0.4715198506880101
+      ],
+      [
+        0.4750946218051469,
+        5.498303682719619e-17,
+        -0.879934713675864
+      ],
+      0.0,
+      0.2428804573070513,
+      0.006,
+      0.0
+    ],
+    "actual_CPE_native_axis_m": [
+      -0.2536329538630258,
+      2.6824163788093584e-17,
+      0.4697599812606584
+    ],
+    "active_endpoints": [
+      224,
+      228,
+      230,
+      234
+    ],
+    "nominal_pad_total_mm": 10.0,
+    "classification": "包络未分离",
+    "reason": "代理外半径与横桥根点名义距离相等。采样包界跨零。具名横桥实体及该接合面定义缺证。",
+    "design_contact_permission": "只保留原夹持斑定义，横桥根点未被批准为正常设计接触",
+    "native_interference_evidence": false
+  }
+]

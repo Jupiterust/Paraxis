@@ -1,0 +1,83 @@
+{
+  "version": "1.1",
+  "verified_at": "2026-12-12T20:18:19+08:00",
+  "research_cutoff": "A_package_close 2026-12-12T20:11:33.222+08:00",
+  "backup": "D:\\Paraxis_Backups\\20261212T201656+0800_14912",
+  "backup_summary_sha256": "81C61871E4161B6E7CDDDE78B413320CBF4C996CB8E1CA45D75C1F8BDC3CC4E0",
+  "disk_mapping": [
+    {
+      "DiskNumber": 1,
+      "DriveLetter": "E"
+    },
+    {
+      "DiskNumber": 0,
+      "DriveLetter": "D"
+    }
+  ],
+  "layers": {
+    "A_KB": 3885,
+    "B_key_research": 933,
+    "C_full_engineering": 7736
+  },
+  "manifests": {
+    "A_KB": "65CF9FFA480D1B6E518EF1EFEE2106ED262F76453CB0C0D21CDFD39FF5505EE3",
+    "B_key_research": "8F62C00F2767807871BDD305CB4138B968E96CE44F9BBEBA386FC16364E40525",
+    "C_full_engineering": "14065F9389C5D41D9991AE78C2396415EF201E8E926F10E7C89AA10863393635"
+  },
+  "restore_AB": {
+    "A-KB": 3885,
+    "B-key-research": 933
+  },
+  "commands": {
+    "check": 0,
+    "selftest": 0,
+    "coldstart": 0
+  },
+  "restore_AC": {
+    "snapshot": "\\\\?\\D:\\Paraxis_Backups\\20261212T201656+0800_14912",
+    "target": "\\\\?\\D:\\Paraxis_Backups\\drill_20261212_201740_082741\\Paraxis",
+    "scope": "full",
+    "counts": {
+      "A_KB": 3885,
+      "C_full_engineering": 7736
+    },
+    "passed": true
+  },
+  "full_restored_check": {
+    "checked": 54,
+    "hashed": 49,
+    "failures": [],
+    "passed": true,
+    "time": "2026-12-12T20:18:18+08:00",
+    "task_expected": 483,
+    "pending": []
+  },
+  "delivery_sha256": "41218814A81FB9202344CBD244D1C8EEC60C2A94FC8834BAE57E2EFC04EC8325",
+  "delivery_count": 3882,
+  "delivery_mismatches": 0,
+  "task": {
+    "package": "E:\\Paraxis\\Paraxis_KB\\handoff\\tasks\\F1-static_20261212T201616+0800",
+    "files": 933,
+    "errors": [],
+    "passed": true,
+    "isolated_check": {
+      "checked": 54,
+      "hashed": 49,
+      "failures": [],
+      "passed": true,
+      "time": "2026-12-12T20:16:34+08:00",
+      "task_expected": 483,
+      "pending": []
+    },
+    "manifest_sha256": "660128A46DBADC351FF8E2E86484CB0D7721379781D04B35B9747DC3BF2C6E83",
+    "bytes": 79294904,
+    "checked_at": "2026-12-12T20:16:39+08:00"
+  },
+  "research_calls": 0,
+  "failed_attempts": [
+    "185006 missing DP authorization",
+    "192030 directory as file",
+    "201506 absolute path mapping"
+  ],
+  "pending": "同版分析 Agent 2 原件、三方确认和后续放行。备份同机异盘，未做异地恢复。"
+}

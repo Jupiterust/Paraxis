@@ -1,0 +1,531 @@
+{
+  "direction_nodes": 130,
+  "physical_rows": 260,
+  "phases": {
+    "L": 65,
+    "R": 65
+  },
+  "special_CoP_rows": 4,
+  "new_optimizations": 0,
+  "cumulative": 11931,
+  "continuous_certificate_count": 1,
+  "robot_promotions": 0,
+  "critical_064": [
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "node": 64,
+      "direction": "L",
+      "version": "归档起步节点_v1.0",
+      "path_parameter_s": 1.0,
+      "allocation_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_全段解析分载与双侧卸载接续\\A_既有配载见证只读回放.json",
+      "force_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_双足法向分载反求\\逐材料格坐标有效面积及三向力.npz",
+      "force_key": "064_L_A_replay",
+      "geometry_key": "C-L-balanced-2/L/064",
+      "geometry_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-L-balanced-2_路径与节点.json",
+      "physical_leg": "L",
+      "role": "单足承载",
+      "world_ground_F_N": [
+        0.0,
+        0.0,
+        147.14999999999998
+      ],
+      "normal_Fz_N": 147.14999999999998,
+      "local_Roll_axis_deg": 10.484945374073904,
+      "local_Pitch_axis_deg": -1.1351177073850907,
+      "local_Yaw_axis_deg": 0.0,
+      "mirror_Roll_deg": 10.484945374073904,
+      "mirror_Roll_rad": 0.18299681866933812,
+      "mirror_Roll_demand_Nm": -3.098890934966669,
+      "physical_Roll_net_Nm": -3.098890934966669,
+      "mirror_Roll_elastic_Nm": -3.098890934966669,
+      "Roll_elastic_minus_demand_Nm": 0.0,
+      "Pitch_net_actuator_output_Nm": -15.841211412709177,
+      "Yaw_reaction_on_CPE_Nm": -2.985252456754097,
+      "E_force_on_CPE_world_N": [
+        0.0,
+        0.0,
+        136.91228399999997
+      ],
+      "E_moment_on_CPE_about_E_world_Nm": [
+        2.735712083337004,
+        16.138259516461023,
+        0.0
+      ],
+      "E_world_m": [
+        -9.71445146547012e-17,
+        -0.12245233236310227,
+        0.050233759060226535
+      ],
+      "Roll_Pitch_Yaw_pivots_world_m": [
+        [
+          0.0,
+          -0.125,
+          0.064
+        ],
+        [
+          0.0,
+          -0.12245231967272219,
+          0.050233761408794285
+        ],
+        [
+          0.0,
+          -0.12245231967272219,
+          0.050233761408794285
+        ]
+      ],
+      "Roll_Pitch_Yaw_axes_world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9833027565146941,
+          0.1819771662341294
+        ],
+        [
+          -0.019810245421330332,
+          -0.18194145464062475,
+          0.9831097910506233
+        ]
+      ],
+      "all_eight_leg_torque_Nm": [
+        2.8870815871088347,
+        10.992267305717277,
+        -10.990279509538773,
+        -4.23743748787974,
+        -0.3580451264356604,
+        -1.5437876325550746,
+        2.3674919066414963,
+        1.3304478593056275
+      ],
+      "leg_axis_order": [
+        "L_M1",
+        "L_M2",
+        "L_M3",
+        "L_M4",
+        "R_M1",
+        "R_M2",
+        "R_M3",
+        "R_M4"
+      ],
+      "leg_margin_Nm": 0.16773269428272286,
+      "limiting_axis": "L_M2",
+      "local_CoP_edge_mm": 28.94059847117453,
+      "CoP_min_margin_mm": 23.94059847117453,
+      "node_min_Pitch_reserve_Nm": 0.15878858729082346,
+      "global_pressure_peak_kPa": 80.0,
+      "global_friction_facet": 0.0,
+      "angular_active_margin_deg": 0.33784426046962324,
+      "theta_margin_deg": 0.954733942888268,
+      "wrench_force_residual_N": 2.842170943040401e-14,
+      "wrench_moment_residual_Nm": 1.0658141036401503e-14,
+      "Pitch_at_pivot_E_resultant_axial_N": 24.91490946496233,
+      "Pitch_at_pivot_E_resultant_radial_N": 134.62622625792264,
+      "Pitch_at_pivot_E_resultant_overturn_Nm": 4.0135862281236045,
+      "Roll_E_resultant_axial_N": 0.0,
+      "Roll_E_resultant_radial_N": 136.91228399999997,
+      "Roll_E_resultant_overturn_Nm": 16.138259516461037,
+      "Roll_equivalent_48mm_station_1_2_N": [
+        267.7575979262716,
+        404.6698819262716
+      ],
+      "sole_contact_moment_world_at_E_Nm": [
+        2.7240016421971673,
+        16.147760149424943,
+        0.0
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "node": 64,
+      "direction": "L",
+      "version": "归档起步节点_v1.0",
+      "path_parameter_s": 1.0,
+      "allocation_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_全段解析分载与双侧卸载接续\\A_既有配载见证只读回放.json",
+      "force_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_双足法向分载反求\\逐材料格坐标有效面积及三向力.npz",
+      "force_key": "064_L_A_replay",
+      "geometry_key": "C-L-balanced-2/L/064",
+      "geometry_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-L-balanced-2_路径与节点.json",
+      "physical_leg": "R",
+      "role": "触地零载",
+      "world_ground_F_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal_Fz_N": 0.0,
+      "local_Roll_axis_deg": 10.46096285871526,
+      "local_Pitch_axis_deg": -0.5808441243894641,
+      "local_Yaw_axis_deg": -1.5107634736951704e-14,
+      "mirror_Roll_deg": -10.46096285871526,
+      "mirror_Roll_rad": -0.18257824481341967,
+      "mirror_Roll_demand_Nm": 0.0,
+      "physical_Roll_net_Nm": -0.0,
+      "mirror_Roll_elastic_Nm": -2.220446049250313e-16,
+      "Roll_elastic_minus_demand_Nm": -2.220446049250313e-16,
+      "Pitch_net_actuator_output_Nm": 0.03692851094450643,
+      "Yaw_reaction_on_CPE_Nm": 0.006728690120244109,
+      "E_force_on_CPE_world_N": [
+        0.0,
+        0.0,
+        -10.237715999999999
+      ],
+      "E_moment_on_CPE_about_E_world_Nm": [
+        0.011634552397192112,
+        -0.00934840876426831,
+        0.0
+      ],
+      "E_world_m": [
+        8.326672684688674e-17,
+        0.12754190604839255,
+        0.050232694031106195
+      ],
+      "Roll_Pitch_Yaw_pivots_world_m": [
+        [
+          0.0,
+          0.125,
+          0.064
+        ],
+        [
+          0.0,
+          0.12754191791669547,
+          0.050232696222397705
+        ],
+        [
+          0.0,
+          0.12754191791669547,
+          0.050232696222397705
+        ]
+      ],
+      "Roll_Pitch_Yaw_axes_world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9833788412573069,
+          0.18156556547824823
+        ],
+        [
+          -0.01013746876840291,
+          -0.18155623564873652,
+          0.9833283098863931
+        ]
+      ],
+      "all_eight_leg_torque_Nm": [
+        2.8870815871088347,
+        10.992267305717277,
+        -10.990279509538773,
+        -4.23743748787974,
+        -0.3580451264356604,
+        -1.5437876325550746,
+        2.3674919066414963,
+        1.3304478593056275
+      ],
+      "leg_axis_order": [
+        "L_M1",
+        "L_M2",
+        "L_M3",
+        "L_M4",
+        "R_M1",
+        "R_M2",
+        "R_M3",
+        "R_M4"
+      ],
+      "leg_margin_Nm": 0.16773269428272286,
+      "limiting_axis": "L_M2",
+      "local_CoP_edge_mm": null,
+      "CoP_min_margin_mm": 23.94059847117453,
+      "node_min_Pitch_reserve_Nm": 0.15878858729082346,
+      "global_pressure_peak_kPa": 80.0,
+      "global_friction_facet": 0.0,
+      "angular_active_margin_deg": 0.33784426046962324,
+      "theta_margin_deg": 0.954733942888268,
+      "wrench_force_residual_N": 2.842170943040401e-14,
+      "wrench_moment_residual_Nm": 1.0658141036401503e-14,
+      "Pitch_at_pivot_E_resultant_axial_N": -1.8588166947457094,
+      "Pitch_at_pivot_E_resultant_radial_N": 10.06755329720139,
+      "Pitch_at_pivot_E_resultant_overturn_Nm": 0.011757832744252267,
+      "Roll_E_resultant_axial_N": 0.0,
+      "Roll_E_resultant_radial_N": 10.237715999999999,
+      "Roll_E_resultant_overturn_Nm": 0.009348408764267459,
+      "Roll_equivalent_48mm_station_1_2_N": [
+        4.924099484077761,
+        5.313616515922238
+      ],
+      "sole_contact_moment_world_at_E_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064/strict_reflect",
+      "node": 64,
+      "direction": "R",
+      "version": "归档起步节点_v1.0",
+      "path_parameter_s": 1.0,
+      "allocation_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_全段解析分载与双侧卸载接续\\A_既有配载见证只读回放.json",
+      "force_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_双足法向分载反求\\逐材料格坐标有效面积及三向力.npz",
+      "force_key": "064_R_A_replay",
+      "geometry_key": "C-L-balanced-2/L/064/strict_reflect",
+      "geometry_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-L-balanced-2_路径与节点.json",
+      "physical_leg": "L",
+      "role": "触地零载",
+      "world_ground_F_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal_Fz_N": 0.0,
+      "local_Roll_axis_deg": -10.460962858715268,
+      "local_Pitch_axis_deg": -0.5808441243894387,
+      "local_Yaw_axis_deg": 7.951386703658792e-16,
+      "mirror_Roll_deg": -10.460962858715268,
+      "mirror_Roll_rad": -0.18257824481341983,
+      "mirror_Roll_demand_Nm": 0.0,
+      "physical_Roll_net_Nm": 0.0,
+      "mirror_Roll_elastic_Nm": 1.3322676295501878e-15,
+      "Roll_elastic_minus_demand_Nm": 1.3322676295501878e-15,
+      "Pitch_net_actuator_output_Nm": 0.03692851094450643,
+      "Yaw_reaction_on_CPE_Nm": -0.006728690120244118,
+      "E_force_on_CPE_world_N": [
+        0.0,
+        0.0,
+        -10.237715999999999
+      ],
+      "E_moment_on_CPE_about_E_world_Nm": [
+        -0.011634552397192112,
+        -0.009348408764266826,
+        0.0
+      ],
+      "E_world_m": [
+        -1.942890293094024e-16,
+        -0.12754190604839255,
+        0.050232694031106195
+      ],
+      "Roll_Pitch_Yaw_pivots_world_m": [
+        [
+          0.0,
+          -0.125,
+          0.064
+        ],
+        [
+          0.0,
+          -0.12754191791669547,
+          0.050232696222397705
+        ],
+        [
+          0.0,
+          -0.12754191791669547,
+          0.050232696222397705
+        ]
+      ],
+      "Roll_Pitch_Yaw_axes_world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9833788412573069,
+          -0.1815655654782484
+        ],
+        [
+          -0.010137468768402465,
+          0.18155623564873669,
+          0.9833283098863931
+        ]
+      ],
+      "all_eight_leg_torque_Nm": [
+        -1.543787632564168,
+        -0.3580451264524381,
+        1.3304478592971778,
+        2.3674919066498763,
+        10.99226730127587,
+        2.8870815722886682,
+        -4.237437484779446,
+        -10.990279506187292
+      ],
+      "leg_axis_order": [
+        "L_M1",
+        "L_M2",
+        "L_M3",
+        "L_M4",
+        "R_M1",
+        "R_M2",
+        "R_M3",
+        "R_M4"
+      ],
+      "leg_margin_Nm": 0.1677326987241301,
+      "limiting_axis": "R_M1",
+      "local_CoP_edge_mm": null,
+      "CoP_min_margin_mm": 23.940598471174543,
+      "node_min_Pitch_reserve_Nm": 0.1587885872908128,
+      "global_pressure_peak_kPa": 80.00000000000001,
+      "global_friction_facet": 0.0,
+      "angular_active_margin_deg": 0.33784426046962324,
+      "theta_margin_deg": 0.9547339428882822,
+      "wrench_force_residual_N": 0.0,
+      "wrench_moment_residual_Nm": 5.329070518200751e-15,
+      "Pitch_at_pivot_E_resultant_axial_N": 1.858816694745711,
+      "Pitch_at_pivot_E_resultant_radial_N": 10.06755329720139,
+      "Pitch_at_pivot_E_resultant_overturn_Nm": 0.011757832744252301,
+      "Roll_E_resultant_axial_N": 0.0,
+      "Roll_E_resultant_radial_N": 10.237715999999999,
+      "Roll_E_resultant_overturn_Nm": 0.009348408764268816,
+      "Roll_equivalent_48mm_station_1_2_N": [
+        4.924099484077733,
+        5.313616515922266
+      ],
+      "sole_contact_moment_world_at_E_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064/strict_reflect",
+      "node": 64,
+      "direction": "R",
+      "version": "归档起步节点_v1.0",
+      "path_parameter_s": 1.0,
+      "allocation_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_全段解析分载与双侧卸载接续\\A_既有配载见证只读回放.json",
+      "force_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_双足法向分载反求\\逐材料格坐标有效面积及三向力.npz",
+      "force_key": "064_R_A_replay",
+      "geometry_key": "C-L-balanced-2/L/064/strict_reflect",
+      "geometry_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-L-balanced-2_路径与节点.json",
+      "physical_leg": "R",
+      "role": "单足承载",
+      "world_ground_F_N": [
+        0.0,
+        0.0,
+        147.15
+      ],
+      "normal_Fz_N": 147.15,
+      "local_Roll_axis_deg": -10.48494537407391,
+      "local_Pitch_axis_deg": -1.1351177073850907,
+      "local_Yaw_axis_deg": -1.4312496066585827e-14,
+      "mirror_Roll_deg": 10.48494537407391,
+      "mirror_Roll_rad": 0.18299681866933823,
+      "mirror_Roll_demand_Nm": -3.0988909349666676,
+      "physical_Roll_net_Nm": 3.0988909349666676,
+      "mirror_Roll_elastic_Nm": -3.0988909349666702,
+      "Roll_elastic_minus_demand_Nm": -2.6645352591003757e-15,
+      "Pitch_net_actuator_output_Nm": -15.841211412709187,
+      "Yaw_reaction_on_CPE_Nm": 2.985252456754099,
+      "E_force_on_CPE_world_N": [
+        0.0,
+        0.0,
+        136.91228399999997
+      ],
+      "E_moment_on_CPE_about_E_world_Nm": [
+        -2.7357120833370043,
+        16.13825951646103,
+        0.0
+      ],
+      "E_world_m": [
+        -9.71445146547012e-17,
+        0.12245233236310227,
+        0.050233759060226535
+      ],
+      "Roll_Pitch_Yaw_pivots_world_m": [
+        [
+          0.0,
+          0.125,
+          0.064
+        ],
+        [
+          0.0,
+          0.12245231967272219,
+          0.050233761408794285
+        ],
+        [
+          0.0,
+          0.12245231967272219,
+          0.050233761408794285
+        ]
+      ],
+      "Roll_Pitch_Yaw_axes_world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9833027565146941,
+          -0.18197716623412952
+        ],
+        [
+          -0.019810245421330332,
+          0.18194145464062486,
+          0.9831097910506233
+        ]
+      ],
+      "all_eight_leg_torque_Nm": [
+        -1.543787632564168,
+        -0.3580451264524381,
+        1.3304478592971778,
+        2.3674919066498763,
+        10.99226730127587,
+        2.8870815722886682,
+        -4.237437484779446,
+        -10.990279506187292
+      ],
+      "leg_axis_order": [
+        "L_M1",
+        "L_M2",
+        "L_M3",
+        "L_M4",
+        "R_M1",
+        "R_M2",
+        "R_M3",
+        "R_M4"
+      ],
+      "leg_margin_Nm": 0.1677326987241301,
+      "limiting_axis": "R_M1",
+      "local_CoP_edge_mm": 28.940598471174543,
+      "CoP_min_margin_mm": 23.940598471174543,
+      "node_min_Pitch_reserve_Nm": 0.1587885872908128,
+      "global_pressure_peak_kPa": 80.00000000000001,
+      "global_friction_facet": 0.0,
+      "angular_active_margin_deg": 0.33784426046962324,
+      "theta_margin_deg": 0.9547339428882822,
+      "wrench_force_residual_N": 0.0,
+      "wrench_moment_residual_Nm": 5.329070518200751e-15,
+      "Pitch_at_pivot_E_resultant_axial_N": -24.914909464962346,
+      "Pitch_at_pivot_E_resultant_radial_N": 134.6262262579226,
+      "Pitch_at_pivot_E_resultant_overturn_Nm": 4.013586228123607,
+      "Roll_E_resultant_axial_N": 0.0,
+      "Roll_E_resultant_radial_N": 136.91228399999997,
+      "Roll_E_resultant_overturn_Nm": 16.138259516461044,
+      "Roll_equivalent_48mm_station_1_2_N": [
+        267.7575979262717,
+        404.6698819262717
+      ],
+      "sole_contact_moment_world_at_E_Nm": [
+        -2.724001642197168,
+        16.14776014942495,
+        0.0
+      ]
+    }
+  ],
+  "by_side_role": {
+    "('L', '单足承载')": 1,
+    "('L', '触地零载')": 1,
+    "('R', '触地零载')": 1,
+    "('R', '单足承载')": 1,
+    "('L', '共同双足承载')": 2,
+    "('R', '共同双足承载')": 2,
+    "('L', '主承载足')": 63,
+    "('L', '卸载足')": 63,
+    "('R', '卸载足')": 63,
+    "('R', '主承载足')": 63
+  }
+}

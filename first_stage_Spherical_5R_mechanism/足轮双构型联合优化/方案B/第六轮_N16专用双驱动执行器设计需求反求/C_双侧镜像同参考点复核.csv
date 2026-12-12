@@ -1,0 +1,5 @@
+﻿pair,left,right,left_version,right_version,force_keys,force_error_N,moment_error_Nm,torque_antiparity_error_Nm,convention
+共享 E0,B-explicit-0226,B-explicit-0227,归档起步节点_v1.0,归档起步节点_v1.0,"[""000_L_A_replay"", ""000_L_A_replay""]",3.72686540922787e-11,3.26988818655784e-13,3.239630785856207e-13,在计算系力按S、矩按det(S)S、物理外向扭矩换号；原生系独立换基
+064 强侧,B-explicit-0230,B-explicit-0233,归档起步节点_v1.0,归档起步节点_v1.0,"[""064_L_A_replay"", ""064_R_A_replay""]",9.19322587244316e-13,1.9860273225978185e-14,7.105427357601002e-15,在计算系力按S、矩按det(S)S、物理外向扭矩换号；原生系独立换基
+064 弱侧,B-explicit-0232,B-explicit-0231,归档起步节点_v1.0,归档起步节点_v1.0,"[""064_R_A_replay"", ""064_L_A_replay""]",2.5957399543172163e-15,8.973736445856391e-17,1.3877787807814457e-17,在计算系力按S、矩按det(S)S、物理外向扭矩换号；原生系独立换基
+450 隔离配载,B-explicit-0234,B-explicit-0235,450 mm A板孤立配载,450 mm A板孤立配载,"[""E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv"", ""E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv""]",3.7244476670305176e-16,4.654751537338637e-17,1.0408340855860843e-17,在计算系力按S、矩按det(S)S、物理外向扭矩换号；原生系独立换基

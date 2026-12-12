@@ -1,0 +1,7 @@
+﻿direction,reference_path_id,observed_path_id,first_known_frame,last_sampled_frame,physical_leg,support_leg,blocker,volume_mm3,archive_evidence,open_interval,result
+forward,C-L-balanced-2,C-L-balanced-2,C-L-balanced-2/L/028,C-L-balanced-2/L/080,R,L,中间架／CPE,1.224027783632159e-05,前项F1同姿态内核布尔，正体积；两种外壳共用件,5 mm离地末帧 → 首辅轮几何首触 → 450 mm四轮端点,未建立连续证据，028为首个已知阳性样点
+reverse,C-L-balanced-2,O7P7-AA2-JM-v1.0/wheel,O7P7-AA2-JM-v1.0/wheel/0,O7P7-AA2-JM-v1.0/wheel/0,L,四轮几何接地,Roll外壳／CPE；负侧支座／CPE；中间架／CPE（详见件对表）,3852.123338188999,共用轮式起点原生定姿；未定义反向运动,四轮起点 → 首次离轮 → 首足落地 → 5 mm单脚离地姿态；足式080→000仅可引用几何,起始定姿已阻断；无连续证据
+reverse,C-L-balanced-2,O7P7-AA2-JM-v1.0/wheel,O7P7-AA2-JM-v1.0/wheel/0,O7P7-AA2-JM-v1.0/wheel/0,R,四轮几何接地,Roll外壳／CPE；负侧支座／CPE；中间架／CPE（详见件对表）,3852.123338188993,共用轮式起点原生定姿；未定义反向运动,四轮起点 → 首次离轮 → 首足落地 → 5 mm单脚离地姿态；足式080→000仅可引用几何,起始定姿已阻断；无连续证据
+forward,C-R-balanced-2,C-R-balanced-2,C-R-balanced-2/R/028,C-R-balanced-2/R/080,L,R,中间架／CPE,4.378322525773089e-05,前项F1同姿态内核布尔，正体积；两种外壳共用件,5 mm离地末帧 → 首辅轮几何首触 → 450 mm四轮端点,未建立连续证据，028为首个已知阳性样点
+reverse,C-R-balanced-2,O7P7-AA2-JM-v1.0/wheel,O7P7-AA2-JM-v1.0/wheel/0,O7P7-AA2-JM-v1.0/wheel/0,L,四轮几何接地,Roll外壳／CPE；负侧支座／CPE；中间架／CPE（详见件对表）,3852.123338188999,共用轮式起点原生定姿；未定义反向运动,四轮起点 → 首次离轮 → 首足落地 → 5 mm单脚离地姿态；足式080→000仅可引用几何,起始定姿已阻断；无连续证据
+reverse,C-R-balanced-2,O7P7-AA2-JM-v1.0/wheel,O7P7-AA2-JM-v1.0/wheel/0,O7P7-AA2-JM-v1.0/wheel/0,R,四轮几何接地,Roll外壳／CPE；负侧支座／CPE；中间架／CPE（详见件对表）,3852.123338188993,共用轮式起点原生定姿；未定义反向运动,四轮起点 → 首次离轮 → 首足落地 → 5 mm单脚离地姿态；足式080→000仅可引用几何,起始定姿已阻断；无连续证据

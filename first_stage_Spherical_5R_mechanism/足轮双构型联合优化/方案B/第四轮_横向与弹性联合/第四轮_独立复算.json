@@ -1,0 +1,36 @@
+{
+  "anchor_max_residual_m": 2.498001805406602e-16,
+  "static_motor_independent_max_diff_Nm": 1.7763568394002505e-15,
+  "motor_sum_max_residual_Nm": 3.552713678800501e-15,
+  "normal_equilibrium_residual_N": 6.536993168992922e-13,
+  "maximum_loaded_wheel_axle_torque_Nm": 1.6295756616460588,
+  "stored_wheel_step_lateral_max_mm": 8.526512829121202e-14,
+  "original_input_hashes_pass": {
+    "397mm_错步站姿到首轮承载.csv": true,
+    "397mm_OC_同落点卸载.csv": true,
+    "397mm_左脚离地到辅助轮.csv": true,
+    "397mm_右主轮首触.csv": true,
+    "397mm_异相参考_右脚零载卸载.csv": true,
+    "397mm_双轮至四点轮式_39mm.csv": true
+  },
+  "geometric_theta_half_window_found_deg": 0.5,
+  "geometric_theta_example": [
+    0.06084195982758096,
+    0.22733426491142225,
+    -0.2900075261208638,
+    -0.052721067369178296,
+    0.03980257589577784,
+    -0.0524665661262285,
+    -0.054673228230511045
+  ],
+  "baseline_refined_endpoint": 22.116894765621264,
+  "adjusted_394": {
+    "max_contact_height_residual_mm": 6.600276947210659e-08,
+    "max_dual_foot_spread_drift_mm": 0.0005573963718363828,
+    "max_contact_component_delta_N": 2.5000000000000284,
+    "terminal_foot_clearance_mm": [
+      38.999999999999986,
+      38.999999999999986
+    ]
+  }
+}

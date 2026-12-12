@@ -1,0 +1,51 @@
+{
+  "b_Nm": -1.5476713930766144,
+  "k_Nm_per_rad": 8.476756881183793,
+  "q_star_rad": -0.1825782448134197,
+  "q_l_rad": -0.18257824481341983,
+  "q_u_rad": 0.18299681866933823,
+  "free_gravity_tangent_stiffness_Nm_per_rad": 0.071342244,
+  "conditional_free_064_total_curvature_Nm_per_rad": -8.405414637183792,
+  "endpoint_release_J": 0.5664386251382917,
+  "endpoint_reverse_absorption_J": 0.5664386251382917,
+  "q_star_to_zero_release_J": 0.1412855632479342,
+  "zero_to_high_release_J": 0.4251530618903575,
+  "forward_work_dual_at_nodes_J": [
+    0.2838674986424231,
+    0.28386749864242333
+  ],
+  "max_archive_roll_residual_260_Nm": 2.6645352591003757e-15,
+  "route_A_zero_rest_normalized_curve": {
+    "Q_lo_Nm": -0.01713985538300533,
+    "Q_hi_Nm": 3.064405743084656,
+    "dead_point_rad": -0.18058914223145942,
+    "dead_point_deg": -10.346995675750362,
+    "Q_error_upper_Nm": 0.034571913464633765,
+    "U_curvature_upper_Nm_per_rad": -8.053577553199217
+  },
+  "route_B_law_crosscheck_max_abs_float": 3.552713678800501e-15,
+  "route_B_energy_times_two_J": 1.1328772502765834,
+  "wheel_max_roll_balance_deficit_Nm": 1.5476713930766155,
+  "new_solve_calls": 0,
+  "new_entity_designs": 0,
+  "cumulative_solve_calls": 11931,
+  "frozen_interval_certificates": 1,
+  "robot_promotions": 0,
+  "formal_route_recommendations": 0,
+  "source_sha256": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7_Roll负刚度力律与被动机构可实现性_独立解析研究正式执行任务书_v1.0_待三方签批.md": "fcfef419a9b4ef3d55b258b0f6ba0c9e51e26f75121a4eae803707a49d90a1c6",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7_Roll负刚度力律与被动机构可实现性_独立解析研究_v1.0_三方签批记录.md": "71c8c78c8e6da8c8f1b6246c03b459b42c80bb49e96b63ddcf82a7c28531b100",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7_Roll负刚度力律与被动机构可实现性_独立研究提案_v1.0_待联合审核.md": "d64b06de3b8f1401e18fa3854279ae2d6e3cdea788c06f1004bc8d55c589676b",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7共同E0与左母中点_严格配载重建及纠偏目标一致性\\strict_model.py": "8862a855f27af9c04e2d4a47084d05b527f7d86a69d8924c3b4f61f9eb7af080",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7共同E0与左母中点_严格配载重建及纠偏目标一致性\\endpoint.py": "df430fb4fe27615026f7e3ef39ec6e60945d69afaecd14c40ecdf1cb0adc02f2",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\01_130节点260物理足侧同帧需求.csv": "12af693beb077a6763ff197a107c56ecf427c86124746a560b731f2d47f94743",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\01_450mm水平四轮孤立证据.csv": "c8929267caad80feed7191bda1a0432beae86d90333cf321d8c05ffb2bec94f9",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\专项交付_SHA256.json": "c29f8bd441d0b00848bbeecc2c28bb0dd5f54f3002f658f6c008044e39783c6e",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\签批与归档指纹.json": "2dc9701356a49ed2392240eecd8680aa9006f9cf6a59ad56fdf67c3d62f1cc75",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\第一关验收总账.json": "5b867d440d7dbd84578b28ca3e51575759b594b3268fd061bb5343d226287f90",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_真实足踝与执行器适配_第一关\\01_优先与边界工况.csv": "3c972002efe5f7d36c787db2649e55a53e55da32d8fd834a666be1db7ef60fe7",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7共同E0与左母中点_严格配载重建及纠偏目标一致性\\冻结参数与实际材料映射.json": "1652f5992700fcd89ce82feb6f0f4a46de4b941dd2629000b2139b9d91cc0b3d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\实体_路径变换同帧扳手和轮式定姿.json": "649904da03a07d69927e78d752daf6633adaf676f7f9908aaf7ed6ba4f194a32",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7左母起步首分段_全约束区间验证_CD补证\\补证验收与双账.json": "11e5239db929246d7988c15fb9edeeb8116cf98b04d4dc35d0494b9d6654589e"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "recorded_at": "2026-12-01T08:39:15+08:00",
+  "approval": "Project owner approved v1.0 in the execution chat. Two analysis approvals recorded in the review chat on 2026-12-01.",
+  "input_fingerprints": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_R6-2A_单足卸载有限补充任务书_v1.0_待联合审核.md": "d943ee670f36ce33f830560d3ff7f9d8ded7fe0122908120f6dfb6c43e7ba2c1",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_卸载局部补偿逐帧.csv": "d60ac8862921879889e1da50f657c8b018cfb2774cadfde0996ecc2dfce44433",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细实时逐帧.jsonl": "27287daa7023ef9a8b6eb771a8ee48efb0d32e649b0b7f2b02c8d3746c7acf3d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_全阶段合并调用.jsonl": "4dfed2f994703bc76d6b3a8eacf394f953aa01e700d32e27e0962b2e751c8177",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_独立复核.json": "481b018fe1ab059807dd112c3638151a2901ff7d3170c075af75a604038815a9",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_detailed.py": "c797ce8f5ae32d8a57c3cda466731d630c30cf91f5a9ea72b66ce9b8b9a1304a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_model.py": "62caafd99e79a91d8e459c78d3f193141620e03f4cf3f99bf28aed3870c21daa",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d"
+  },
+  "script_fingerprints": {
+    "r62a_common.py": "f48ca0b43a6c6e5269b885e0a38a8cd7dc8294274ced047b1a5e6e54acf0aec2",
+    "r62a_e0.py": "8e1ab1e5885e0382af132353d0d006805fcf5cb1d619b57629112617daf7aa47",
+    "r62a_path.py": "be49e87e5933c8deab734ebd1f8d1ac7cde58fbc9cedd4b72271f2328b1786b1",
+    "r62a_stance.py": "8b68537af3da657807cbf027b1d62c12c89f83e93181fadef06a752d69b74c9e"
+  },
+  "windows": {
+    "mu": 0.45,
+    "pressure_kPa": 100.0,
+    "torque_Nm": 11.16,
+    "short_Nm": 30.47,
+    "theta_half_deg": 10.0,
+    "active_deg": 50.0,
+    "cop_inset_mm": 5.0,
+    "axis_tol_Nm": 0.02,
+    "contact_m": 5e-05,
+    "force_N": 1e-05,
+    "moment_Nm": 1e-06,
+    "force_ramp_N_s": 220.0
+  },
+  "node_times_s": [
+    0.0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0,
+    1.125,
+    1.25,
+    1.375,
+    1.5,
+    1.625,
+    1.75,
+    1.875,
+    2.0
+  ],
+  "old_budget_used": 3397,
+  "maximum": {
+    "main": 1500,
+    "diagnostic": 300,
+    "review": 200
+  },
+  "first_round_cap_per_configuration": 150,
+  "extra_caps": [
+    250,
+    250,
+    100,
+    100,
+    50
+  ],
+  "angles": "theta and phi in legacy explicit order, hardware limits unknown, numerical only",
+  "unmodified_geometry": true,
+  "offset_roll_stiffness_Nm_rad": 0.0,
+  "random_seed": null
+}

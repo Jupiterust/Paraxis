@@ -1,0 +1,113 @@
+{
+  "package_usage": {
+    "A": {
+      "explicit": 4,
+      "decomposition": 0,
+      "lp": 0
+    },
+    "B": {
+      "explicit": 4,
+      "decomposition": 4,
+      "lp": 0
+    },
+    "C": {
+      "explicit": 0,
+      "decomposition": 0,
+      "lp": 1
+    },
+    "D": {
+      "explicit": 2,
+      "decomposition": 3,
+      "lp": 1
+    }
+  },
+  "signed_caps": {
+    "A": [
+      4,
+      0,
+      0,
+      1200
+    ],
+    "B": [
+      4,
+      12,
+      0,
+      1800
+    ],
+    "C": [
+      0,
+      0,
+      3,
+      900
+    ],
+    "D": [
+      2,
+      6,
+      3,
+      1200
+    ]
+  },
+  "seals": [
+    {
+      "event": "slot_sealed",
+      "pack": "C",
+      "run": "ddf130e646f04cb39dba843ad977b071",
+      "t_ns": 109669818879800,
+      "key": "C1",
+      "source": "DB134E9BCBED0E9AF582AD51B6CE2B1A178884C1642C718EC4125524174D2975",
+      "reason": "名义双端支解析下界严格高于0.29°/mm；世界零偏航仍在排除区域。",
+      "remaining_slot": 1,
+      "remaining_wall_s": 899.7922039
+    },
+    {
+      "event": "slot_sealed",
+      "pack": "C",
+      "run": "ddf130e646f04cb39dba843ad977b071",
+      "t_ns": 109669820784400,
+      "key": "C2",
+      "source": "DB134E9BCBED0E9AF582AD51B6CE2B1A178884C1642C718EC4125524174D2975",
+      "reason": "名义双端支解析下界严格高于0.29°/mm；世界零偏航仍在排除区域。",
+      "remaining_slot": 1,
+      "remaining_wall_s": 899.7902884
+    },
+    {
+      "event": "slot_sealed",
+      "pack": "D",
+      "run": "8b808832ee314c3d8ae421d6541868f1",
+      "t_ns": 109731675798000,
+      "key": "D-LP1",
+      "source": "93A60A4A23B16C36B142C195477EA3CAE80B5C7C4BB1D0AB1967F037A8FBF4CD",
+      "reason": "名义双端支解析下界严格高于0.29°/mm；世界零偏航仍在排除区域。",
+      "remaining_slot": 1,
+      "remaining_wall_s": 1199.5498727
+    },
+    {
+      "event": "slot_sealed",
+      "pack": "D",
+      "run": "8b808832ee314c3d8ae421d6541868f1",
+      "t_ns": 109731677919100,
+      "key": "D-LP2",
+      "source": "93A60A4A23B16C36B142C195477EA3CAE80B5C7C4BB1D0AB1967F037A8FBF4CD",
+      "reason": "名义双端支解析下界严格高于0.29°/mm；世界零偏航仍在排除区域。",
+      "remaining_slot": 1,
+      "remaining_wall_s": 1199.547758
+    }
+  ],
+  "previous": 12521,
+  "current": 12523,
+  "budget": 24000,
+  "remaining": 11477,
+  "old_sealed": 12,
+  "pending_unused": 18,
+  "new_load_solve": 0,
+  "new_pose": 0,
+  "cad": 0,
+  "certificate_original": 1,
+  "promoted": 0,
+  "route_recommendations": 0,
+  "execution_notes": [
+    "A 包资料字段展示末项曾退出一次，后续单独核查。",
+    "部分已经受监督读回的文本另作只读重复显示，未记录相应墙钟。"
+  ],
+  "actual_outer_wall": "见外层最终封账及原始流水。"
+}

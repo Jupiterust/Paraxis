@@ -1,0 +1,251 @@
+{
+  "signed_sha256": "36B83DBB0C41132788F2B1079FE5AE3AB2BB2743642D5926E8C57A1BBC6602AC",
+  "overall_cumulative": "12377/24000",
+  "frozen_allowance": 12,
+  "solver_calls": {
+    "physical_solve": 0,
+    "active_basis": 0,
+    "pose": 0,
+    "finite_target": 0,
+    "load": 0,
+    "finite_difference": 0,
+    "geometry_trial": 0,
+    "closure_root": 0,
+    "optimizer": 0,
+    "strict_box": 0
+  },
+  "zero_quota_rejects": {
+    "physical_solve": 1,
+    "active_basis": 1,
+    "pose": 1,
+    "finite_target": 1,
+    "load": 1,
+    "finite_difference": 1,
+    "geometry_trial": 1,
+    "closure_root": 1,
+    "optimizer": 1,
+    "strict_box": 1
+  },
+  "new_poses": 0,
+  "new_finite_targets": 0,
+  "original_interval_certificate": 1,
+  "promotions": 0,
+  "query_two_comparisons": {
+    "B01": 2,
+    "B02": 2,
+    "B03": 2,
+    "B04": 2,
+    "B05": 2,
+    "B06": 2
+  },
+  "digest_of_append_log": "608FF16870D32B3F1E2B82F5C9207DA7FEF17C907F5A547103AD661086B2A561",
+  "source_files_checked": 25,
+  "budgets": {
+    "A": {
+      "measured_seconds": 0.1581299,
+      "conservative_untimed_allowance_seconds": 1.0,
+      "time_limit_seconds": 900.0,
+      "remaining_at_least_seconds": 898.8418701,
+      "intervals": [
+        {
+          "key": "空输入启动验收",
+          "sequence_start": 1,
+          "sequence_end": 6,
+          "start_performance_ns": 76049546000000,
+          "end_performance_ns": 76049546000000,
+          "spent_seconds": 0.0,
+          "status": "pack_interrupt",
+          "error": "AssertionError: "
+        },
+        {
+          "key": "空输入启动验收",
+          "sequence_start": 7,
+          "sequence_end": 23,
+          "start_performance_ns": 76056964969000,
+          "end_performance_ns": 76056976003100,
+          "spent_seconds": 0.0110341,
+          "status": "pack_finish",
+          "error": null
+        },
+        {
+          "key": "实际依赖、物理行及同点回归",
+          "sequence_start": 24,
+          "sequence_end": 45,
+          "start_performance_ns": 76210654777700,
+          "end_performance_ns": 76210775214200,
+          "spent_seconds": 0.1204365,
+          "status": "pack_finish",
+          "error": null
+        },
+        {
+          "key": "终检输入原字节、流水配对及拒绝记录",
+          "sequence_start": 134,
+          "sequence_end": 149,
+          "start_performance_ns": 76494451310900,
+          "end_performance_ns": 76494477970200,
+          "spent_seconds": 0.0266593,
+          "status": "pack_finish",
+          "error": null
+        }
+      ],
+      "caps": {
+        "matrix": 16
+      },
+      "used": {
+        "matrix": 5
+      }
+    },
+    "B": {
+      "measured_seconds": 0.0403212,
+      "conservative_untimed_allowance_seconds": 0.0,
+      "time_limit_seconds": 1500.0,
+      "remaining_at_least_seconds": 1499.9596788,
+      "intervals": [
+        {
+          "key": "六具名净性能查询",
+          "sequence_start": 46,
+          "sequence_end": 103,
+          "start_performance_ns": 76294563820200,
+          "end_performance_ns": 76294604141400,
+          "spent_seconds": 0.0403212,
+          "status": "pack_finish",
+          "error": null
+        }
+      ],
+      "caps": {
+        "query": 6,
+        "comparison": 12
+      },
+      "used": {
+        "query": 6,
+        "comparison": 12
+      }
+    },
+    "C": {
+      "measured_seconds": 0.1102223,
+      "conservative_untimed_allowance_seconds": 0.0,
+      "time_limit_seconds": 900.0,
+      "remaining_at_least_seconds": 899.8897777,
+      "intervals": [
+        {
+          "key": "归档X_End至Q1的六个同输入对照",
+          "sequence_start": 104,
+          "sequence_end": 109,
+          "start_performance_ns": 76364667180300,
+          "end_performance_ns": 76364735649700,
+          "spent_seconds": 0.0684694,
+          "status": "pack_interrupt",
+          "error": "UnboundLocalError: cannot access local variable 'M' where it is not associated with a value"
+        },
+        {
+          "key": "归档X_End至Q1的六个同输入对照",
+          "sequence_start": 110,
+          "sequence_end": 133,
+          "start_performance_ns": 76371843231700,
+          "end_performance_ns": 76371884984600,
+          "spent_seconds": 0.0417529,
+          "status": "pack_finish",
+          "error": null
+        }
+      ],
+      "caps": {
+        "endpoint_comparison": 6
+      },
+      "used": {
+        "endpoint_comparison": 6
+      }
+    }
+  },
+  "failure_entries": [
+    {
+      "sequence": 4,
+      "event": "interrupt",
+      "session": "cfb8b876d9a14538823a6130e6b00463",
+      "time_ns": 76049546000000,
+      "id": "6140a0efcd9b427287255255f70515af",
+      "start_seq": 3,
+      "pack": "A",
+      "category": "control",
+      "key": "空输入嵌套计时",
+      "parent": "4820c466b5c8476193eac3677135a050",
+      "sha256": "36B83DBB0C41132788F2B1079FE5AE3AB2BB2743642D5926E8C57A1BBC6602AC",
+      "query": null,
+      "reserve": 0,
+      "remaining": null,
+      "end_ns": 76049546000000,
+      "error": "AssertionError"
+    },
+    {
+      "sequence": 5,
+      "event": "interrupt",
+      "session": "cfb8b876d9a14538823a6130e6b00463",
+      "time_ns": 76049546000000,
+      "id": "4820c466b5c8476193eac3677135a050",
+      "start_seq": 2,
+      "pack": "A",
+      "category": "control",
+      "key": "空输入落盘读回",
+      "parent": "69786d1329824dd68f53adb1be8783a3",
+      "sha256": "36B83DBB0C41132788F2B1079FE5AE3AB2BB2743642D5926E8C57A1BBC6602AC",
+      "query": null,
+      "reserve": 0,
+      "remaining": null,
+      "end_ns": 76049546000000,
+      "error": "AssertionError"
+    },
+    {
+      "sequence": 6,
+      "event": "pack_interrupt",
+      "session": "cfb8b876d9a14538823a6130e6b00463",
+      "time_ns": 76049546000000,
+      "id": "69786d1329824dd68f53adb1be8783a3",
+      "pack": "A",
+      "key": "空输入启动验收",
+      "start_ns": 76049546000000,
+      "end_ns": 76049546000000,
+      "spent_ns": 0,
+      "cumulative_ns": 0,
+      "balance_s": 900.0,
+      "error": "AssertionError: ",
+      "sha256": "36B83DBB0C41132788F2B1079FE5AE3AB2BB2743642D5926E8C57A1BBC6602AC"
+    },
+    {
+      "sequence": 108,
+      "event": "interrupt",
+      "session": "f063a6dbdd234c7b96ca71a73de6645e",
+      "time_ns": 76364735311400,
+      "id": "5d1bf952c85244b4a46e33403bf2e0f4",
+      "start_seq": 105,
+      "pack": "C",
+      "category": "readonly",
+      "key": "历史两端身份、接触原支和输入方向",
+      "parent": "b6dcbb7e9ccf4e44b11929de63fea87a",
+      "sha256": "36B83DBB0C41132788F2B1079FE5AE3AB2BB2743642D5926E8C57A1BBC6602AC",
+      "query": null,
+      "reserve": 0,
+      "remaining": null,
+      "end_ns": 76364735308000,
+      "error": "cannot access local variable 'M' where it is not associated with a value"
+    },
+    {
+      "sequence": 109,
+      "event": "pack_interrupt",
+      "session": "f063a6dbdd234c7b96ca71a73de6645e",
+      "time_ns": 76364735655500,
+      "id": "b6dcbb7e9ccf4e44b11929de63fea87a",
+      "pack": "C",
+      "key": "归档X_End至Q1的六个同输入对照",
+      "start_ns": 76364667180300,
+      "end_ns": 76364735649700,
+      "spent_ns": 68469400,
+      "cumulative_ns": 68469400,
+      "balance_s": 899.9315306,
+      "error": "UnboundLocalError: cannot access local variable 'M' where it is not associated with a value",
+      "sha256": "36B83DBB0C41132788F2B1079FE5AE3AB2BB2743642D5926E8C57A1BBC6602AC"
+    }
+  ],
+  "cache_hits": 45,
+  "normalization": "计时段井然分包；嵌套操作时间纳入同一活动时段，父子不重复计时。",
+  "clock_recovery": "首次启动用低分辨率单调时钟，空输入嵌套的不同时间读数测试失败。其实际用时无法精确读出，按1秒保守记入A的时间余额，同时保留原始0 ns。已改高分辨率单调时钟，重新通过启动验收。此后所有已运行段按实际计时。",
+  "other_recovery": "C首次运行在只读准备中遇局部变量重名。未占端点对照；用时计入C。成功重试才依次预占六项。"
+}

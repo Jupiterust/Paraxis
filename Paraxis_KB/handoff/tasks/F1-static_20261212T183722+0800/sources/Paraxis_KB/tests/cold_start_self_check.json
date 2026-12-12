@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-12T16:02:00+08:00",
+  "mode": "self_check_only",
+  "external_fresh_agent": false,
+  "cold_start_external_acceptance": "pending",
+  "checks": {
+    "core_entries_read": true,
+    "current_model_located": true,
+    "current_stop_located": true,
+    "budget_located": true,
+    "authorization_boundary_located": true,
+    "evidence_paths_resolve": true,
+    "d_p_source_present": true,
+    "convex_source_present": true
+  },
+  "passed": true,
+  "note": "This run used only the KB entries and indexed source paths. It is an executable cold-start self-check, not an independent new-agent interview."
+}

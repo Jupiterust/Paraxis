@@ -1,0 +1,38 @@
+[
+  {
+    "endpoint": "E0",
+    "orientation": "L",
+    "source_frame": "C-L-balanced-2/L/000",
+    "raw_representation_sha": "13b553ed7a7cac8e094618efa1b8116d9084330543634a08601e0f1883ed695e",
+    "matrix_roundtrip_difference": 2.7755575615628914e-17,
+    "motor_map_roundtrip_distance_Nm": 2.2656889697714178e-09,
+    "source_force_balance_N": 3.183231456205249e-12,
+    "source_moment_balance_Nm": 6.217248937900877e-15,
+    "strict_material_grid_matches_source": true,
+    "note": "辅助浮点交叉验证。严格验收依据独立区间文件"
+  },
+  {
+    "endpoint": "E0",
+    "orientation": "R",
+    "source_frame": "C-L-balanced-2/L/000/strict_reflect",
+    "raw_representation_sha": "13b553ed7a7cac8e094618efa1b8116d9084330543634a08601e0f1883ed695e",
+    "matrix_roundtrip_difference": 2.7755575615628914e-17,
+    "motor_map_roundtrip_distance_Nm": 2.2656889697714178e-09,
+    "source_force_balance_N": 3.183231456205249e-12,
+    "source_moment_balance_Nm": 6.217248937900877e-15,
+    "strict_material_grid_matches_source": true,
+    "note": "辅助浮点交叉验证。严格验收依据独立区间文件"
+  },
+  {
+    "endpoint": "mid",
+    "orientation": "L",
+    "source_frame": "C-L-balanced-2/L/000/to-001@0.500000000",
+    "raw_representation_sha": "e276d66cd80ed68e9e21de81237b053154d4ba6f06c9614f6ad9d1f6727d75f2",
+    "matrix_roundtrip_difference": 2.7755575615628914e-17,
+    "motor_map_roundtrip_distance_Nm": 4.5921249025582256e-09,
+    "source_force_balance_N": 1.6200374375330284e-12,
+    "source_moment_balance_Nm": 4.408027151625582e-09,
+    "strict_material_grid_matches_source": true,
+    "note": "辅助浮点交叉验证。严格验收依据独立区间文件"
+  }
+]

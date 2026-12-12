@@ -1,0 +1,4 @@
+{"event": "test_start", "monotonic_ns": 133226328366200, "original_deadline_ns": 133251328366200, "planned_request_ns": 133249328366200, "clock": "time.perf_counter_ns", "deadline_interval_s": 25.0, "lead_s": 2.0, "scope": "empty fixture"}
+{"event": "root_job_assigned", "monotonic_ns": 133226338895400, "pid": 14564, "launch_ack_ns": 133226337780000, "original_deadline_ns": 133251328366200}
+{"event": "test_failure", "monotonic_ns": 133226646786800, "error": "AssertionError: {'total': 6, 'active': 6}", "original_deadline_ns": 133251328366200}
+{"event": "cleanup_after_unconfirmed_test", "monotonic_ns": 133226647769900, "original_deadline_ns": 133251328366200}

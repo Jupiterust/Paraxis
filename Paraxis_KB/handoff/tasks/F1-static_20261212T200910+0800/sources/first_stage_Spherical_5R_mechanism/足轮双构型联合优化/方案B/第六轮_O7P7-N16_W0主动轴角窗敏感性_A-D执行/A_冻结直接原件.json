@@ -1,0 +1,419 @@
+{
+  "direct": {
+    "P01": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_正式研究提案_v1.1_待三方联合审核.md",
+    "S01": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\三方结项记录_W0双向足轮切换_R1_F1技术停点_v1.0.md",
+    "S02": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\分析Agent1_W0双向足轮切换_A-D联合审核意见_v1.0.md",
+    "S03": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\W0_A-D三方联合审核报告.md",
+    "S04": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\A_两路线起点与锁定节点.json",
+    "S05": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_R1_有限几何原窗排除.json",
+    "S06": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_F1_唯一目标几何.json",
+    "S07": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_F1_八腿轴归档窗校验.csv",
+    "S08": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_F1_冻结接口注册.json",
+    "S09": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\active_geometry.py",
+    "S10": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\外层最终封账.json",
+    "S11": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\执行总账与停点.json",
+    "S12": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0整机姿态窗口与接触顺序_双向足轮切换路径联合重构_A-D正式执行任务书_v1.0_待三方签批.md",
+    "S13": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\同帧见证\\C_L_080_初筛_x.json",
+    "S14": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\逐帧\\A_C_000.json",
+    "S15": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3_route.py",
+    "S16": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\A_四轮物理卡.json",
+    "S17": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0原关节角窗内右足纵向新落点可行域与准静态接载验证_正式研究提案_v1.0_待三方联合审核.md",
+    "S18": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-1基线回归\\R6-1_旧模型原样回归报告.md",
+    "S19": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_组合1附近OC与PE定向局部网格专项_正式任务书_v1.0_待三方签批.md",
+    "S20": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_OC与PE收尾扩展及足踝最低力矩需求专项_正式任务书_v1.0_待三方签批.md",
+    "S21": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\Paraxis_O7P7-N16阶段II三方审核报告.md",
+    "S22": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7固定足印双足Roll耦合与运动学可行域\\Paraxis_固定足印Roll耦合_三方审核报告.md",
+    "T01": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_W0主动轴角窗敏感性_v1.1_三方提案签批与任务书编制交接.md",
+    "T02": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\BC_首选两向粗扫_零偏差.json",
+    "T03": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3.py",
+    "T04": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\f_ctx.py",
+    "T05": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\D_冻结输入终检.json",
+    "T06": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\b_f1_final.py",
+    "T07": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7固定足印双足Roll耦合与运动学可行域\\readback.py",
+    "T08": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双侧单足连续卸载\\unload_model.py",
+    "T09": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_单足承载理论可行域\\single_core.py",
+    "T10": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2有界分级筛选\\r62_detailed.py",
+    "T11": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_round4_lateral.py",
+    "T12": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_stage_b_ankle.py",
+    "T13": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_contact_model.py",
+    "T14": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\search_footwheel.py",
+    "T15": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\A0_签批附录34项指纹.json",
+    "T16": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\n16_model.py",
+    "T17": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\phase2_a.py",
+    "T18": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\phase2_d.py",
+    "T19": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\differential.py",
+    "T20": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_CPE指定安装区高置同轴双驱动联合优化\\cpe_drive.py"
+  },
+  "actual": {
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_任务书待联合审核\\paraxis_o7p7-n16_w0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_a-d正式执行任务书_v1.0_待三方签批.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "sha256": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+      "size": 32610,
+      "id": "executed",
+      "use": "签批执行稿",
+      "expected": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_任务书待联合审核\\paraxis_w0主动轴角窗敏感性_a-d_v1.0_分析agent1签批与三方执行授权关联.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_W0主动轴角窗敏感性_A-D_v1.0_分析Agent1签批与三方执行授权关联.md",
+      "sha256": "4BE6D365116B90AB8D8FCA1B8A0C84099361C81734411F701D15AC07A0B7A98C",
+      "size": 1908,
+      "id": "approvals",
+      "use": "同指纹三方执行授权",
+      "expected": null
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_任务书待联合审核\\paraxis_o7p7-n16_w0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_正式研究提案_v1.1_待三方联合审核.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_正式研究提案_v1.1_待三方联合审核.md",
+      "sha256": "8D18A5A3C91DC49FB83A6505C4FB8B132D9F5EA91DA2C9644084EAFA2CC48B9C",
+      "size": 18587,
+      "id": "P01",
+      "use": "执行稿附录",
+      "expected": "8D18A5A3C91DC49FB83A6505C4FB8B132D9F5EA91DA2C9644084EAFA2CC48B9C"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\三方结项记录_w0双向足轮切换_r1_f1技术停点_v1.0.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\三方结项记录_W0双向足轮切换_R1_F1技术停点_v1.0.md",
+      "sha256": "A68F610551864877B5190716E5B4557A92CE5C473E3AD06C3B83A3D7EC72CAA3",
+      "size": 1650,
+      "id": "S01",
+      "use": "执行稿附录",
+      "expected": "A68F610551864877B5190716E5B4557A92CE5C473E3AD06C3B83A3D7EC72CAA3"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\分析agent1_w0双向足轮切换_a-d联合审核意见_v1.0.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\分析Agent1_W0双向足轮切换_A-D联合审核意见_v1.0.md",
+      "sha256": "4AC181312D2F89CB85E4FB54DEC5858528A5D8A49DF4D1DE4FBE2AD45B4AB102",
+      "size": 2917,
+      "id": "S02",
+      "use": "执行稿附录",
+      "expected": "4AC181312D2F89CB85E4FB54DEC5858528A5D8A49DF4D1DE4FBE2AD45B4AB102"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\w0_a-d三方联合审核报告.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\W0_A-D三方联合审核报告.md",
+      "sha256": "FC8D5D1F2C5E68C84B5C704111063D2CE51EC9CBC1DF50B73D4F4AF7BE143BF4",
+      "size": 4836,
+      "id": "S03",
+      "use": "执行稿附录",
+      "expected": "FC8D5D1F2C5E68C84B5C704111063D2CE51EC9CBC1DF50B73D4F4AF7BE143BF4"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\a_两路线起点与锁定节点.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\A_两路线起点与锁定节点.json",
+      "sha256": "56F5ED3DBB1744ABE28F3CA736933370F452D87B1D1CAC262EFBD43545678719",
+      "size": 33385,
+      "id": "S04",
+      "use": "执行稿附录",
+      "expected": "56F5ED3DBB1744ABE28F3CA736933370F452D87B1D1CAC262EFBD43545678719"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\b_r1_有限几何原窗排除.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_R1_有限几何原窗排除.json",
+      "sha256": "0D649AC4A4F997C18A00FB11DB33AE2D87E8311C614477559B180ADFABE2EA13",
+      "size": 1437,
+      "id": "S05",
+      "use": "执行稿附录",
+      "expected": "0D649AC4A4F997C18A00FB11DB33AE2D87E8311C614477559B180ADFABE2EA13"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\b_f1_唯一目标几何.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_F1_唯一目标几何.json",
+      "sha256": "54A84D446A92D69C644A50F9E60843224BBC4DFA7FA972DD60D98C249BE4E55B",
+      "size": 29431,
+      "id": "S06",
+      "use": "执行稿附录",
+      "expected": "54A84D446A92D69C644A50F9E60843224BBC4DFA7FA972DD60D98C249BE4E55B"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\b_f1_八腿轴归档窗校验.csv": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_F1_八腿轴归档窗校验.csv",
+      "sha256": "131FC85125DFC915927CDA466EF893CBC8CCF389DB9B3ED573161E7130B4BEC8",
+      "size": 463,
+      "id": "S07",
+      "use": "执行稿附录",
+      "expected": "131FC85125DFC915927CDA466EF893CBC8CCF389DB9B3ED573161E7130B4BEC8"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\b_f1_冻结接口注册.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_F1_冻结接口注册.json",
+      "sha256": "60C06EC945DAC3A4FC12D9CC00895EAE748C4BFF343033D5310C6855CD013DEB",
+      "size": 437,
+      "id": "S08",
+      "use": "执行稿附录",
+      "expected": "60C06EC945DAC3A4FC12D9CC00895EAE748C4BFF343033D5310C6855CD013DEB"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\active_geometry.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\active_geometry.py",
+      "sha256": "09F0359008BA3EF76ADA2BD90B7FB70F41BA63D3F68A53977B7BFC0BB6444EFA",
+      "size": 2258,
+      "id": "S09",
+      "use": "执行稿附录",
+      "expected": "09F0359008BA3EF76ADA2BD90B7FB70F41BA63D3F68A53977B7BFC0BB6444EFA"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\外层最终封账.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\外层最终封账.json",
+      "sha256": "A6A0E153D5ABCD26042E20A8CD8D457951D698C935B96F7F75F13775C3748918",
+      "size": 533,
+      "id": "S10",
+      "use": "执行稿附录",
+      "expected": "A6A0E153D5ABCD26042E20A8CD8D457951D698C935B96F7F75F13775C3748918"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\执行总账与停点.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\执行总账与停点.json",
+      "sha256": "A8C0CF1CF5846416BD288C9CBC72FB11CFBB8D42922D97B64DA98CE45FE2BA37",
+      "size": 2979,
+      "id": "S11",
+      "use": "执行稿附录",
+      "expected": "A8C0CF1CF5846416BD288C9CBC72FB11CFBB8D42922D97B64DA98CE45FE2BA37"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_任务书待联合审核\\paraxis_o7p7-n16_w0整机姿态窗口与接触顺序_双向足轮切换路径联合重构_a-d正式执行任务书_v1.0_待三方签批.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0整机姿态窗口与接触顺序_双向足轮切换路径联合重构_A-D正式执行任务书_v1.0_待三方签批.md",
+      "sha256": "021A1CD66F3FCE0152B69FB122364E863D902CF4F45A5B4A14B318554AC6686C",
+      "size": 36075,
+      "id": "S12",
+      "use": "执行稿附录",
+      "expected": "021A1CD66F3FCE0152B69FB122364E863D902CF4F45A5B4A14B318554AC6686C"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16单足支撑十二轴力矩可行域_阶段ii\\同帧见证\\c_l_080_初筛_x.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\同帧见证\\C_L_080_初筛_x.json",
+      "sha256": "79ED17703694C1821696F4D800781243095A36ABD5420FB666A54697D2E61EFF",
+      "size": 614229,
+      "id": "S13",
+      "use": "执行稿附录",
+      "expected": "79ED17703694C1821696F4D800781243095A36ABD5420FB666A54697D2E61EFF"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16十二轴整机与双侧卸载\\逐帧\\a_c_000.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\逐帧\\A_C_000.json",
+      "sha256": "BBA6CDE1E93F3A215D45FF04F6EA05773997B1E5FE0C07381786FFBE212C17B9",
+      "size": 244584,
+      "id": "S14",
+      "use": "执行稿附录",
+      "expected": "BBA6CDE1E93F3A215D45FF04F6EA05773997B1E5FE0C07381786FFBE212C17B9"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16整机800_450双向足轮切换_阶段iii\\phase3_route.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3_route.py",
+      "sha256": "9CD5A70959AFB626A49EBF5064197C15D17D0556C159E73C6223C46D29D6165A",
+      "size": 10286,
+      "id": "S15",
+      "use": "执行稿附录",
+      "expected": "9CD5A70959AFB626A49EBF5064197C15D17D0556C159E73C6223C46D29D6165A"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16整机800_450双向足轮切换_阶段iii\\a_四轮物理卡.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\A_四轮物理卡.json",
+      "sha256": "0B8AE61A6021D7B0837BF2E4856E873CB7C97254AC46BF8A88D273F7235290B0",
+      "size": 17451,
+      "id": "S16",
+      "use": "执行稿附录",
+      "expected": "0B8AE61A6021D7B0837BF2E4856E873CB7C97254AC46BF8A88D273F7235290B0"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_任务书待联合审核\\paraxis_o7p7-n16_w0原关节角窗内右足纵向新落点可行域与准静态接载验证_正式研究提案_v1.0_待三方联合审核.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0原关节角窗内右足纵向新落点可行域与准静态接载验证_正式研究提案_v1.0_待三方联合审核.md",
+      "sha256": "AAC8C670745E4737B9463B54A771D5ABB5B70A4893C76999E398C3CF8D7678FB",
+      "size": 16138,
+      "id": "S17",
+      "use": "执行稿附录",
+      "expected": "AAC8C670745E4737B9463B54A771D5ABB5B70A4893C76999E398C3CF8D7678FB"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_r6-1基线回归\\r6-1_旧模型原样回归报告.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-1基线回归\\R6-1_旧模型原样回归报告.md",
+      "sha256": "B62F1577C64D5B2C8D5BD65650E6991438898158A3DDB1189A16BEDEBF98DA8D",
+      "size": 7531,
+      "id": "S18",
+      "use": "执行稿附录",
+      "expected": "B62F1577C64D5B2C8D5BD65650E6991438898158A3DDB1189A16BEDEBF98DA8D"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_任务书待联合审核\\paraxis_组合1附近oc与pe定向局部网格专项_正式任务书_v1.0_待三方签批.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_组合1附近OC与PE定向局部网格专项_正式任务书_v1.0_待三方签批.md",
+      "sha256": "2D5EDC98B3F2198F4BA746FDA63BF5676FA4E44ACCB86FC9738AEA260BBFA007",
+      "size": 10059,
+      "id": "S19",
+      "use": "执行稿附录",
+      "expected": "2D5EDC98B3F2198F4BA746FDA63BF5676FA4E44ACCB86FC9738AEA260BBFA007"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_任务书待联合审核\\paraxis_oc与pe收尾扩展及足踝最低力矩需求专项_正式任务书_v1.0_待三方签批.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_OC与PE收尾扩展及足踝最低力矩需求专项_正式任务书_v1.0_待三方签批.md",
+      "sha256": "D0CEED7E8E5BFADA0A8E08DF064F7E0624E53FA8C22CE38DE86EA0A34D5C8A1E",
+      "size": 7826,
+      "id": "S20",
+      "use": "执行稿附录",
+      "expected": "D0CEED7E8E5BFADA0A8E08DF064F7E0624E53FA8C22CE38DE86EA0A34D5C8A1E"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16单足支撑十二轴力矩可行域_阶段ii\\paraxis_o7p7-n16阶段ii三方审核报告.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\Paraxis_O7P7-N16阶段II三方审核报告.md",
+      "sha256": "16A310D0F84DFDCBB765490EE58A33FF2E9672B9EE5573FE5D5A556D866B0FE2",
+      "size": 8727,
+      "id": "S21",
+      "use": "执行稿附录",
+      "expected": "16A310D0F84DFDCBB765490EE58A33FF2E9672B9EE5573FE5D5A556D866B0FE2"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7固定足印双足roll耦合与运动学可行域\\paraxis_固定足印roll耦合_三方审核报告.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7固定足印双足Roll耦合与运动学可行域\\Paraxis_固定足印Roll耦合_三方审核报告.md",
+      "sha256": "2749146782EAFC8A5D6E249C12125FE46F07394D1E261F5BBAC325689CCFF578",
+      "size": 13029,
+      "id": "S22",
+      "use": "执行稿附录",
+      "expected": "2749146782EAFC8A5D6E249C12125FE46F07394D1E261F5BBAC325689CCFF578"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_任务书待联合审核\\paraxis_w0主动轴角窗敏感性_v1.1_三方提案签批与任务书编制交接.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_W0主动轴角窗敏感性_v1.1_三方提案签批与任务书编制交接.md",
+      "sha256": "04DFFDC28D3A273611DA8ED24D5EFE50B6B3C2055296AA4F07D05476C9BA7CC8",
+      "size": 1849,
+      "id": "T01",
+      "use": "执行稿附录",
+      "expected": "04DFFDC28D3A273611DA8ED24D5EFE50B6B3C2055296AA4F07D05476C9BA7CC8"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16整机800_450双向足轮切换_阶段iii\\bc_首选两向粗扫_零偏差.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\BC_首选两向粗扫_零偏差.json",
+      "sha256": "A3853B1951EECE8701FEB25D8ECCED5EE814E3FDF27B5C8653613ED06285714F",
+      "size": 268772,
+      "id": "T02",
+      "use": "执行稿附录",
+      "expected": "A3853B1951EECE8701FEB25D8ECCED5EE814E3FDF27B5C8653613ED06285714F"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16整机800_450双向足轮切换_阶段iii\\phase3.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3.py",
+      "sha256": "D73F20B16A51322070127EA6FC3123FC5F947EDE654D87D3D94479EEA3AD4218",
+      "size": 8169,
+      "id": "T03",
+      "use": "执行稿附录",
+      "expected": "D73F20B16A51322070127EA6FC3123FC5F947EDE654D87D3D94479EEA3AD4218"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\f_ctx.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\f_ctx.py",
+      "sha256": "38824050DB38C95CE7D4127B3315A34D7B8B3BFC4406FABEBC439BA31D40C5AC",
+      "size": 3523,
+      "id": "T04",
+      "use": "执行稿附录",
+      "expected": "38824050DB38C95CE7D4127B3315A34D7B8B3BFC4406FABEBC439BA31D40C5AC"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\d_冻结输入终检.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\D_冻结输入终检.json",
+      "sha256": "8F0B6090CDA4D8C872B8344223AA1C46C31992A4391925B12C90E4769C7AFD33",
+      "size": 133433,
+      "id": "T05",
+      "use": "执行稿附录",
+      "expected": "8F0B6090CDA4D8C872B8344223AA1C46C31992A4391925B12C90E4769C7AFD33"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\b_f1_final.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\b_f1_final.py",
+      "sha256": "332DD3E41D4FBE6E1044183E6530CB67467E7F8C54B29D4BED1480732BB9C305",
+      "size": 4008,
+      "id": "T06",
+      "use": "执行稿附录",
+      "expected": "332DD3E41D4FBE6E1044183E6530CB67467E7F8C54B29D4BED1480732BB9C305"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7固定足印双足roll耦合与运动学可行域\\readback.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7固定足印双足Roll耦合与运动学可行域\\readback.py",
+      "sha256": "12731C7EE782BDE6D61B16EA300B3E81C52E3BDAC820885EBBECF43D23930B44",
+      "size": 27696,
+      "id": "T07",
+      "use": "执行稿附录",
+      "expected": "12731C7EE782BDE6D61B16EA300B3E81C52E3BDAC820885EBBECF43D23930B44"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7双侧单足连续卸载\\unload_model.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双侧单足连续卸载\\unload_model.py",
+      "sha256": "D81A0044FD5BCDD701C3A8DB073075313AC1DD46DC38BC58693F8BEDDF057855",
+      "size": 12971,
+      "id": "T08",
+      "use": "执行稿附录",
+      "expected": "D81A0044FD5BCDD701C3A8DB073075313AC1DD46DC38BC58693F8BEDDF057855"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_单足承载理论可行域\\single_core.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_单足承载理论可行域\\single_core.py",
+      "sha256": "D763E668DCF858D700E9E188F8A862F7849B15DB63459704324C37B4DFF083B7",
+      "size": 16523,
+      "id": "T09",
+      "use": "执行稿附录",
+      "expected": "D763E668DCF858D700E9E188F8A862F7849B15DB63459704324C37B4DFF083B7"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_r6-2有界分级筛选\\r62_detailed.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2有界分级筛选\\r62_detailed.py",
+      "sha256": "C797CE8F5AE32D8A57C3CDA466731D630C30CF91F5A9EA72B66CE9B8B9A1304A",
+      "size": 32558,
+      "id": "T10",
+      "use": "执行稿附录",
+      "expected": "C797CE8F5AE32D8A57C3CDA466731D630C30CF91F5A9EA72B66CE9B8B9A1304A"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\paraxis_round4_lateral.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_round4_lateral.py",
+      "sha256": "CE1DE77FF8D7A537B9D2C1C32838DDCE87DC5B130284101B10DF075D1562CB6E",
+      "size": 9626,
+      "id": "T11",
+      "use": "执行稿附录",
+      "expected": "CE1DE77FF8D7A537B9D2C1C32838DDCE87DC5B130284101B10DF075D1562CB6E"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\paraxis_stage_b_ankle.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_stage_b_ankle.py",
+      "sha256": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F",
+      "size": 16116,
+      "id": "T12",
+      "use": "执行稿附录",
+      "expected": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\paraxis_contact_model.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_contact_model.py",
+      "sha256": "C995CA5D905AEDDF46FB9D870D51DA0BE1343CDE22631552F55B07AC9BF249BE",
+      "size": 12184,
+      "id": "T13",
+      "use": "执行稿附录",
+      "expected": "C995CA5D905AEDDF46FB9D870D51DA0BE1343CDE22631552F55B07AC9BF249BE"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\search_footwheel.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\search_footwheel.py",
+      "sha256": "9A14CD68EDDE2707F179AF5D619262D8583C7D25884B06C63836DD3C7BCE522F",
+      "size": 10011,
+      "id": "T14",
+      "use": "执行稿附录",
+      "expected": "9A14CD68EDDE2707F179AF5D619262D8583C7D25884B06C63836DD3C7BCE522F"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16十二轴整机与双侧卸载\\a0_签批附录34项指纹.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\A0_签批附录34项指纹.json",
+      "sha256": "D7FC8A96BFFC29ABDD95345BE3BD370BD7210EB38D3849140416FAEA055230A0",
+      "size": 15498,
+      "id": "T15",
+      "use": "执行稿附录",
+      "expected": "D7FC8A96BFFC29ABDD95345BE3BD370BD7210EB38D3849140416FAEA055230A0"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16十二轴整机与双侧卸载\\n16_model.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\n16_model.py",
+      "sha256": "D819777177AD8E166960B81F560162D467E5704B0DE793A760075CD1AE617D92",
+      "size": 19962,
+      "id": "T16",
+      "use": "执行稿附录",
+      "expected": "D819777177AD8E166960B81F560162D467E5704B0DE793A760075CD1AE617D92"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16单足支撑十二轴力矩可行域_阶段ii\\phase2_a.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\phase2_a.py",
+      "sha256": "0EB2260C24511EEEB9457E994B670A677423BD0934374BA47BB69773835EBCD7",
+      "size": 13328,
+      "id": "T17",
+      "use": "执行稿附录",
+      "expected": "0EB2260C24511EEEB9457E994B670A677423BD0934374BA47BB69773835EBCD7"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16单足支撑十二轴力矩可行域_阶段ii\\phase2_d.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\phase2_d.py",
+      "sha256": "010746AC98423B62E7CE0DF57FEC4DB329367B1C1DB91C5A14E855CF2D812207",
+      "size": 12696,
+      "id": "T18",
+      "use": "执行稿附录",
+      "expected": "010746AC98423B62E7CE0DF57FEC4DB329367B1C1DB91C5A14E855CF2D812207"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7双电机并联差动主动足踝候选\\differential.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\differential.py",
+      "sha256": "1731CE65910F6CF557F715512A7F2DBBB958B03A2EC9BCC9A83611E67B3A7442",
+      "size": 8837,
+      "id": "T19",
+      "use": "执行稿附录",
+      "expected": "1731CE65910F6CF557F715512A7F2DBBB958B03A2EC9BCC9A83611E67B3A7442"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_cpe指定安装区高置同轴双驱动联合优化\\cpe_drive.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_CPE指定安装区高置同轴双驱动联合优化\\cpe_drive.py",
+      "sha256": "6658E1D003EBE669306CB872AEC13BDFF60815DCA3BB4F86B3E61EE5B41A92B9",
+      "size": 62161,
+      "id": "T20",
+      "use": "执行稿附录",
+      "expected": "6658E1D003EBE669306CB872AEC13BDFF60815DCA3BB4F86B3E61EE5B41A92B9"
+    },
+    "e:\\paraxis\\first_stage_spherical_5r_mechanism\\足轮双构型联合优化\\方案b\\第六轮_o7p7-n16_w0双向足轮切换联合重构_a-d执行\\a_现有依赖候选索引.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\A_现有依赖候选索引.json",
+      "sha256": "299D798614EA620D4A2F5DE3CF322EC5EBE0DEE883C892A6C7CDDC555561C544",
+      "size": 649984,
+      "id": "prior index",
+      "use": "原阶段依赖来源索引",
+      "expected": null
+    }
+  },
+  "authorization": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_W0主动轴角窗敏感性_A-D_v1.0_分析Agent1签批与三方执行授权关联.md",
+  "prior": 12523
+}

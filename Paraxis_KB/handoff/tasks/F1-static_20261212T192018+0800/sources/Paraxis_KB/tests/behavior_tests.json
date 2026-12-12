@@ -1,0 +1,65 @@
+{
+  "time": "2026-12-12T19:20:18+08:00",
+  "version": "1.1",
+  "tests": [
+    {
+      "test_id": "A-old-snapshot-protection",
+      "input_condition": "current state version 2, stale expected hash",
+      "function": "publish_if_unchanged",
+      "actual_result": true,
+      "expected_result": true,
+      "status": "PASS",
+      "log": ""
+    },
+    {
+      "test_id": "B-role-correction-history",
+      "input_condition": "original role plus correction event",
+      "function": "append_jsonl",
+      "actual_result": true,
+      "expected_result": true,
+      "status": "PASS",
+      "log": ""
+    },
+    {
+      "test_id": "C-missing-dependency",
+      "input_condition": "one reference to absent source",
+      "function": "read_jsonl plus existence check",
+      "actual_result": [
+        "missing/source.json"
+      ],
+      "expected_result": [
+        "missing/source.json"
+      ],
+      "status": "PASS",
+      "log": ""
+    },
+    {
+      "test_id": "D-same-name-different-hash",
+      "input_condition": "three receipt.json files, two contents",
+      "function": "same_name_different_hashes",
+      "actual_result": true,
+      "expected_result": true,
+      "status": "PASS",
+      "log": ""
+    },
+    {
+      "test_id": "E-atomic-write-interruption",
+      "input_condition": "old final file plus incomplete .writing file",
+      "function": "atomic_write",
+      "actual_result": true,
+      "expected_result": true,
+      "status": "PASS",
+      "log": ""
+    },
+    {
+      "test_id": "F-duplicate-receipt",
+      "input_condition": "same event ID repeated, distinct event ID retained",
+      "function": "append_jsonl identity deduplication",
+      "actual_result": true,
+      "expected_result": true,
+      "status": "PASS",
+      "log": ""
+    }
+  ],
+  "passed": true
+}

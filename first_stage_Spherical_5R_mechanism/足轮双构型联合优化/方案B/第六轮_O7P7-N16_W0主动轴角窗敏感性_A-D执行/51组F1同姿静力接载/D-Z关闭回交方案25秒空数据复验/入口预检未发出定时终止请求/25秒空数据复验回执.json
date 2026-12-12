@@ -1,0 +1,37 @@
+{
+  "passed": false,
+  "error": "AssertionError: {'total': 6, 'active': 6}",
+  "start_ns": 133226328366200,
+  "original_deadline_ns": 133251328366200,
+  "monotonic_clock": "time.perf_counter_ns",
+  "source_fingerprints": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_D-Z回交硬限只读诊断_独立审核意见_v1.0.md": {
+      "sha256": "19540E7C3C0F3583BE1ABACA5AD2C994092EB9357843C272517821BA6A628198",
+      "bytes": 2300
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\D-Z回交硬限只读诊断\\交付指纹.json": {
+      "sha256": "5423213318B3F6BA9A3D462839A2B8EB504896890A33096BBFA124EDC0CC79E0",
+      "bytes": 2433
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\D-Z回交硬限只读诊断\\空数据边界与看门狗验收.json": {
+      "sha256": "8B2C630AAB20EE438F9B1F450F9322461900DD0DBF694F8E99AD6DCE3C556772",
+      "bytes": 1226
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\D-Z原预留槽独立零载\\D-Z原预留槽持久流水.jsonl": {
+      "sha256": "29D27902D488076941B0A7B8FDE597B0092F1C7562F8D75F24F8B1DFF841DF38",
+      "bytes": 1980484
+    }
+  },
+  "study_LP": 0,
+  "synthetic_LP": 0,
+  "actual_corrections": 0,
+  "new_poses": 0,
+  "old_D_Z_ledger_unchanged": true,
+  "round_total": 12526,
+  "remaining": 11474,
+  "sealed": [
+    "replacement D-Z",
+    "C-P",
+    "D-P"
+  ]
+}

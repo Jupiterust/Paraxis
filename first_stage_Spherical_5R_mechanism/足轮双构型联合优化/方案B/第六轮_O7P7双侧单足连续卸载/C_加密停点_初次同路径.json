@@ -1,0 +1,26 @@
+{
+  "R": {
+    "path_id": "R1",
+    "C33_pass": true,
+    "last_C33": 32,
+    "first_C33_fail": null,
+    "area_contact_changes": null,
+    "extra32_pass": 32,
+    "extra32_coverage": 32,
+    "lift_pass": false,
+    "lift_last_mm": 0.0,
+    "lift_first_fail": "LP_2"
+  },
+  "L": {
+    "path_id": "L2",
+    "C33_pass": true,
+    "last_C33": 32,
+    "first_C33_fail": null,
+    "area_contact_changes": null,
+    "extra32_pass": 32,
+    "extra32_coverage": 32,
+    "lift_pass": false,
+    "lift_last_mm": 0.0,
+    "lift_first_fail": "LP_2"
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "N0524": [
+    {
+      "extra_per_side_kg": 0.0,
+      "total_added_kg": 0.0,
+      "mass_left_for_body_15kg": 4.183095918882852,
+      "pointwise_recovered_frames": 85,
+      "remaining_failed_frames": 74,
+      "first_recovered": {
+        "t_s": 0.075,
+        "height_mm": 799.6765339190757,
+        "stroke_mm": 661.1549666396021
+      },
+      "max_required_stroke_mm": 661.1549666396021,
+      "max_one_caster_ground_load_N": 95.00289305257444,
+      "after_eight_seconds_max_stroke_mm": 489.7269832787516
+    },
+    {
+      "extra_per_side_kg": 0.15,
+      "total_added_kg": 0.3,
+      "mass_left_for_body_15kg": 3.8830959188828524,
+      "pointwise_recovered_frames": 85,
+      "remaining_failed_frames": 74,
+      "first_recovered": {
+        "t_s": 0.075,
+        "height_mm": 799.6765339190757,
+        "stroke_mm": 661.1549666396021
+      },
+      "max_required_stroke_mm": 661.1549666396021,
+      "max_one_caster_ground_load_N": 94.39223026709419,
+      "after_eight_seconds_max_stroke_mm": 489.7269832787516
+    },
+    {
+      "extra_per_side_kg": 0.3,
+      "total_added_kg": 0.6,
+      "mass_left_for_body_15kg": 3.583095918882852,
+      "pointwise_recovered_frames": 85,
+      "remaining_failed_frames": 74,
+      "first_recovered": {
+        "t_s": 0.075,
+        "height_mm": 799.6765339190757,
+        "stroke_mm": 661.1549666396021
+      },
+      "max_required_stroke_mm": 661.1549666396021,
+      "max_one_caster_ground_load_N": 93.79365668793241,
+      "after_eight_seconds_max_stroke_mm": 489.7269832787516
+    },
+    {
+      "extra_per_side_kg": 0.5,
+      "total_added_kg": 1.0,
+      "mass_left_for_body_15kg": 3.1830959188828523,
+      "pointwise_recovered_frames": 85,
+      "remaining_failed_frames": 74,
+      "first_recovered": {
+        "t_s": 0.075,
+        "height_mm": 799.6765339190757,
+        "stroke_mm": 661.1549666396021
+      },
+      "max_required_stroke_mm": 661.1549666396021,
+      "max_one_caster_ground_load_N": 93.01968973905636,
+      "after_eight_seconds_max_stroke_mm": 489.7269832787516
+    }
+  ],
+  "N0372": [
+    {
+      "extra_per_side_kg": 0.0,
+      "total_added_kg": 0.0,
+      "mass_left_for_body_15kg": 4.522710240637917,
+      "pointwise_recovered_frames": 147,
+      "remaining_failed_frames": 12,
+      "first_recovered": {
+        "t_s": 0.75,
+        "height_mm": 786.8670116856678,
+        "stroke_mm": 475.6138542139181
+      },
+      "max_required_stroke_mm": 475.6138542139181,
+      "max_one_caster_ground_load_N": 68.03019427045245,
+      "after_eight_seconds_max_stroke_mm": 54.4393227331324
+    },
+    {
+      "extra_per_side_kg": 0.15,
+      "total_added_kg": 0.3,
+      "mass_left_for_body_15kg": 4.222710240637917,
+      "pointwise_recovered_frames": 147,
+      "remaining_failed_frames": 12,
+      "first_recovered": {
+        "t_s": 0.75,
+        "height_mm": 786.8670116856678,
+        "stroke_mm": 475.6138542139181
+      },
+      "max_required_stroke_mm": 475.6138542139181,
+      "max_one_caster_ground_load_N": 70.34990974642298,
+      "after_eight_seconds_max_stroke_mm": 54.4393227331324
+    },
+    {
+      "extra_per_side_kg": 0.3,
+      "total_added_kg": 0.6,
+      "mass_left_for_body_15kg": 3.9227102406379166,
+      "pointwise_recovered_frames": 147,
+      "remaining_failed_frames": 12,
+      "first_recovered": {
+        "t_s": 0.75,
+        "height_mm": 786.8670116856678,
+        "stroke_mm": 475.6138542139181
+      },
+      "max_required_stroke_mm": 475.6138542139181,
+      "max_one_caster_ground_load_N": 72.66962522239352,
+      "after_eight_seconds_max_stroke_mm": 54.4393227331324
+    },
+    {
+      "extra_per_side_kg": 0.5,
+      "total_added_kg": 1.0,
+      "mass_left_for_body_15kg": 3.5227102406379167,
+      "pointwise_recovered_frames": 145,
+      "remaining_failed_frames": 14,
+      "first_recovered": {
+        "t_s": 0.75,
+        "height_mm": 786.8670116856678,
+        "stroke_mm": 475.6138542139181
+      },
+      "max_required_stroke_mm": 475.6138542139181,
+      "max_one_caster_ground_load_N": 73.86434542802097,
+      "after_eight_seconds_max_stroke_mm": 54.4393227331324
+    }
+  ],
+  "B3": [
+    {
+      "extra_per_side_kg": 0.0,
+      "total_added_kg": 0.0,
+      "mass_left_for_body_15kg": 4.45457971532884,
+      "pointwise_recovered_frames": 156,
+      "remaining_failed_frames": 3,
+      "first_recovered": {
+        "t_s": 0.22499999999999998,
+        "height_mm": 798.466788345587,
+        "stroke_mm": 742.8369082758187
+      },
+      "max_required_stroke_mm": 742.8369082758187,
+      "max_one_caster_ground_load_N": 82.42373078521592,
+      "after_eight_seconds_max_stroke_mm": 264.79725278574506
+    },
+    {
+      "extra_per_side_kg": 0.15,
+      "total_added_kg": 0.3,
+      "mass_left_for_body_15kg": 4.15457971532884,
+      "pointwise_recovered_frames": 154,
+      "remaining_failed_frames": 5,
+      "first_recovered": {
+        "t_s": 0.22499999999999998,
+        "height_mm": 798.466788345587,
+        "stroke_mm": 742.8369082758187
+      },
+      "max_required_stroke_mm": 742.8369082758187,
+      "max_one_caster_ground_load_N": 82.44551043389879,
+      "after_eight_seconds_max_stroke_mm": 264.79725278574506
+    },
+    {
+      "extra_per_side_kg": 0.3,
+      "total_added_kg": 0.6,
+      "mass_left_for_body_15kg": 3.8545797153288395,
+      "pointwise_recovered_frames": 151,
+      "remaining_failed_frames": 8,
+      "first_recovered": {
+        "t_s": 0.22499999999999998,
+        "height_mm": 798.466788345587,
+        "stroke_mm": 742.8369082758187
+      },
+      "max_required_stroke_mm": 742.8369082758187,
+      "max_one_caster_ground_load_N": 81.905872418011,
+      "after_eight_seconds_max_stroke_mm": 264.79725278574506
+    },
+    {
+      "extra_per_side_kg": 0.5,
+      "total_added_kg": 1.0,
+      "mass_left_for_body_15kg": 3.4545797153288396,
+      "pointwise_recovered_frames": 148,
+      "remaining_failed_frames": 11,
+      "first_recovered": {
+        "t_s": 0.22499999999999998,
+        "height_mm": 798.466788345587,
+        "stroke_mm": 742.8369082758187
+      },
+      "max_required_stroke_mm": 742.8369082758187,
+      "max_one_caster_ground_load_N": 81.80302142355995,
+      "after_eight_seconds_max_stroke_mm": 264.79725278574506
+    }
+  ],
+  "N0049": [
+    {
+      "extra_per_side_kg": 0.0,
+      "total_added_kg": 0.0,
+      "mass_left_for_body_15kg": 4.42005349875511,
+      "pointwise_recovered_frames": 159,
+      "remaining_failed_frames": 0,
+      "first_recovered": {
+        "t_s": 0.075,
+        "height_mm": 799.9957509780246,
+        "stroke_mm": 760.6306361372941
+      },
+      "max_required_stroke_mm": 760.6306361372941,
+      "max_one_caster_ground_load_N": 73.13210417687922,
+      "after_eight_seconds_max_stroke_mm": 201.3626051336321
+    },
+    {
+      "extra_per_side_kg": 0.15,
+      "total_added_kg": 0.3,
+      "mass_left_for_body_15kg": 4.1200534987551105,
+      "pointwise_recovered_frames": 157,
+      "remaining_failed_frames": 2,
+      "first_recovered": {
+        "t_s": 0.075,
+        "height_mm": 799.9957509780246,
+        "stroke_mm": 760.6306361372941
+      },
+      "max_required_stroke_mm": 760.6306361372941,
+      "max_one_caster_ground_load_N": 73.33841818267248,
+      "after_eight_seconds_max_stroke_mm": 201.3626051336321
+    },
+    {
+      "extra_per_side_kg": 0.3,
+      "total_added_kg": 0.6,
+      "mass_left_for_body_15kg": 3.8200534987551102,
+      "pointwise_recovered_frames": 154,
+      "remaining_failed_frames": 5,
+      "first_recovered": {
+        "t_s": 0.075,
+        "height_mm": 799.9957509780246,
+        "stroke_mm": 760.6306361372941
+      },
+      "max_required_stroke_mm": 760.6306361372941,
+      "max_one_caster_ground_load_N": 72.93389902625191,
+      "after_eight_seconds_max_stroke_mm": 201.3626051336321
+    },
+    {
+      "extra_per_side_kg": 0.5,
+      "total_added_kg": 1.0,
+      "mass_left_for_body_15kg": 3.4200534987551103,
+      "pointwise_recovered_frames": 151,
+      "remaining_failed_frames": 8,
+      "first_recovered": {
+        "t_s": 0.075,
+        "height_mm": 799.9957509780246,
+        "stroke_mm": 760.6306361372941
+      },
+      "max_required_stroke_mm": 760.6306361372941,
+      "max_one_caster_ground_load_N": 73.10355466080769,
+      "after_eight_seconds_max_stroke_mm": 201.3626051336321
+    }
+  ],
+  "B2": [
+    {
+      "extra_per_side_kg": 0.0,
+      "total_added_kg": 0.0,
+      "mass_left_for_body_15kg": 4.047737387120613,
+      "pointwise_recovered_frames": 60,
+      "remaining_failed_frames": 99,
+      "first_recovered": {
+        "t_s": 0.3,
+        "height_mm": 798.8652948298749,
+        "stroke_mm": 500.09223245111457
+      },
+      "max_required_stroke_mm": 500.09223245111457,
+      "max_one_caster_ground_load_N": 68.41160933402003,
+      "after_eight_seconds_max_stroke_mm": 32.82895214406339
+    },
+    {
+      "extra_per_side_kg": 0.15,
+      "total_added_kg": 0.3,
+      "mass_left_for_body_15kg": 3.7477373871206128,
+      "pointwise_recovered_frames": 59,
+      "remaining_failed_frames": 100,
+      "first_recovered": {
+        "t_s": 0.3,
+        "height_mm": 798.8652948298749,
+        "stroke_mm": 500.09223245111457
+      },
+      "max_required_stroke_mm": 500.09223245111457,
+      "max_one_caster_ground_load_N": 69.42509786514397,
+      "after_eight_seconds_max_stroke_mm": 32.82895214406339
+    },
+    {
+      "extra_per_side_kg": 0.3,
+      "total_added_kg": 0.6,
+      "mass_left_for_body_15kg": 3.4477373871206125,
+      "pointwise_recovered_frames": 58,
+      "remaining_failed_frames": 101,
+      "first_recovered": {
+        "t_s": 0.3,
+        "height_mm": 798.8652948298749,
+        "stroke_mm": 500.09223245111457
+      },
+      "max_required_stroke_mm": 500.09223245111457,
+      "max_one_caster_ground_load_N": 70.46497446717945,
+      "after_eight_seconds_max_stroke_mm": 32.82895214406339
+    },
+    {
+      "extra_per_side_kg": 0.5,
+      "total_added_kg": 1.0,
+      "mass_left_for_body_15kg": 3.0477373871206126,
+      "pointwise_recovered_frames": 56,
+      "remaining_failed_frames": 103,
+      "first_recovered": {
+        "t_s": 0.3,
+        "height_mm": 798.8652948298749,
+        "stroke_mm": 500.09223245111457
+      },
+      "max_required_stroke_mm": 500.09223245111457,
+      "max_one_caster_ground_load_N": 71.50096747190483,
+      "after_eight_seconds_max_stroke_mm": 32.82895214406339
+    }
+  ],
+  "B5": [
+    {
+      "extra_per_side_kg": 0.0,
+      "total_added_kg": 0.0,
+      "mass_left_for_body_15kg": 4.052013745903523,
+      "pointwise_recovered_frames": 155,
+      "remaining_failed_frames": 4,
+      "first_recovered": {
+        "t_s": 0.15,
+        "height_mm": 797.6480224322605,
+        "stroke_mm": 486.5423375854735
+      },
+      "max_required_stroke_mm": 486.5423375854735,
+      "max_one_caster_ground_load_N": 72.51830049607268,
+      "after_eight_seconds_max_stroke_mm": 70.67601351531067
+    },
+    {
+      "extra_per_side_kg": 0.15,
+      "total_added_kg": 0.3,
+      "mass_left_for_body_15kg": 3.7520137459035228,
+      "pointwise_recovered_frames": 154,
+      "remaining_failed_frames": 5,
+      "first_recovered": {
+        "t_s": 0.15,
+        "height_mm": 797.6480224322605,
+        "stroke_mm": 486.5423375854735
+      },
+      "max_required_stroke_mm": 486.5423375854735,
+      "max_one_caster_ground_load_N": 73.90070655274512,
+      "after_eight_seconds_max_stroke_mm": 70.67601351531067
+    },
+    {
+      "extra_per_side_kg": 0.3,
+      "total_added_kg": 0.6,
+      "mass_left_for_body_15kg": 3.4520137459035225,
+      "pointwise_recovered_frames": 153,
+      "remaining_failed_frames": 6,
+      "first_recovered": {
+        "t_s": 0.15,
+        "height_mm": 797.6480224322605,
+        "stroke_mm": 486.5423375854735
+      },
+      "max_required_stroke_mm": 486.5423375854735,
+      "max_one_caster_ground_load_N": 75.34099217424833,
+      "after_eight_seconds_max_stroke_mm": 70.67601351531067
+    },
+    {
+      "extra_per_side_kg": 0.5,
+      "total_added_kg": 1.0,
+      "mass_left_for_body_15kg": 3.0520137459035226,
+      "pointwise_recovered_frames": 151,
+      "remaining_failed_frames": 8,
+      "first_recovered": {
+        "t_s": 0.15,
+        "height_mm": 797.6480224322605,
+        "stroke_mm": 486.5423375854735
+      },
+      "max_required_stroke_mm": 486.5423375854735,
+      "max_one_caster_ground_load_N": 76.40769327449945,
+      "after_eight_seconds_max_stroke_mm": 70.67601351531067
+    }
+  ]
+}

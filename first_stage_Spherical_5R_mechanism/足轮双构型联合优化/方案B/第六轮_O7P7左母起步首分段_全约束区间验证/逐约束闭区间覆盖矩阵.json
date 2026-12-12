@@ -1,0 +1,1860 @@
+[
+  {
+    "package": "A",
+    "constraint": "Fx",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -8.659762803568522e-21,
+      1.928691517036557e-20
+    ],
+    "threshold": [
+      -1e-05,
+      1e-05
+    ],
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      2
+    ]
+  },
+  {
+    "package": "A",
+    "constraint": "Fy",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -6.22110538674779e-20,
+      2.9095633782078434e-20
+    ],
+    "threshold": [
+      -1e-05,
+      1e-05
+    ],
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      2
+    ]
+  },
+  {
+    "package": "A",
+    "constraint": "Fz",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -1.597279303398977e-19,
+      1.6417515323878167e-19
+    ],
+    "threshold": [
+      -1e-05,
+      1e-05
+    ],
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      2
+    ]
+  },
+  {
+    "package": "A",
+    "constraint": "Mx_world",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -3.3441709233847122e-21,
+      1.8593712715598824e-21
+    ],
+    "threshold": [
+      -1e-06,
+      1e-06
+    ],
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      2
+    ]
+  },
+  {
+    "package": "A",
+    "constraint": "My_world",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -5.982273791084509e-21,
+      6.611515204903146e-21
+    ],
+    "threshold": [
+      -1e-06,
+      1e-06
+    ],
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      2
+    ]
+  },
+  {
+    "package": "A",
+    "constraint": "Mz_world",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -6.317720059234685e-21,
+      6.0478904994494904e-21
+    ],
+    "threshold": [
+      -1e-06,
+      1e-06
+    ],
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      2
+    ]
+  },
+  {
+    "package": "A",
+    "constraint": "Roll_L",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -3.149562430654653e-20,
+      1.0699217689097579e-20
+    ],
+    "threshold": [
+      -1e-07,
+      1e-07
+    ],
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      2
+    ]
+  },
+  {
+    "package": "A",
+    "constraint": "Roll_R_mirror",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -9.127621395645211e-20,
+      5.958941852726103e-20
+    ],
+    "threshold": [
+      -1e-07,
+      1e-07
+    ],
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      2
+    ]
+  },
+  {
+    "package": "D",
+    "constraint": "Mx_CoM",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -4.06553316037196e-20,
+      1.938317799521888e-20
+    ],
+    "threshold": [
+      -1e-06,
+      1e-06
+    ],
+    "limiting_location": [
+      0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      31
+    ]
+  },
+  {
+    "package": "D",
+    "constraint": "My_CoM",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -2.2471057753896062e-20,
+      1.6614697371265083e-20
+    ],
+    "threshold": [
+      -1e-06,
+      1e-06
+    ],
+    "limiting_location": [
+      0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      31
+    ]
+  },
+  {
+    "package": "D",
+    "constraint": "Mz_CoM",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -8.21393084922536e-21,
+      6.934436906789525e-21
+    ],
+    "threshold": [
+      -1e-06,
+      1e-06
+    ],
+    "limiting_location": [
+      0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      31
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "实材格法向非负",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      0.05633139317536731,
+      0.0566947292405853
+    ],
+    "threshold": "余量≥0",
+    "limiting_location": {
+      "grid": 733,
+      "side": "R",
+      "local_grid": 13,
+      "interval": [
+        0.05633139317536731,
+        0.0566947292405853
+      ]
+    },
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "实材格80 kPa限压",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      0.029274242947472603,
+      0.029463471423365254
+    ],
+    "threshold": "余量≥0",
+    "limiting_location": {
+      "grid": 697,
+      "side": "L",
+      "local_grid": 697,
+      "interval": [
+        0.029274242947472603,
+        0.029463471423365254
+      ]
+    },
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "μ=0.45内接摩擦面",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      0.023419536779876553,
+      0.02357059696259609
+    ],
+    "threshold": "余量≥0",
+    "limiting_location": {
+      "grid": 733,
+      "side": "R",
+      "local_grid": 13,
+      "interval": [
+        0.023419536779876553,
+        0.02357059696259609
+      ],
+      "facet": 2
+    },
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "L CoP +X",
+    "unit": "N·mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      4020.875659572882,
+      4059.5664759893893
+    ],
+    "threshold": "5 mm留边加权余量≥0",
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "L CoP -X",
+    "unit": "N·mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      8486.870786596855,
+      8545.661774127231
+    ],
+    "threshold": "5 mm留边加权余量≥0",
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "L CoP +Y",
+    "unit": "N·mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      2409.1123775186197,
+      2419.8663040339966
+    ],
+    "threshold": "5 mm留边加权余量≥0",
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "L CoP -Y",
+    "unit": "N·mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      4201.883695966002,
+      4264.241873456511
+    ],
+    "threshold": "5 mm留边加权余量≥0",
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "R CoP +X",
+    "unit": "N·mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      4020.873423982722,
+      4059.5622850874333
+    ],
+    "threshold": "5 mm留边加权余量≥0",
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "R CoP -X",
+    "unit": "N·mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      8350.715897817077,
+      8486.873696826406
+    ],
+    "threshold": "5 mm留边加权余量≥0",
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "R CoP +Y",
+    "unit": "N·mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      4186.824564557439,
+      4201.886035143947
+    ],
+    "threshold": "5 mm留边加权余量≥0",
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "R CoP -Y",
+    "unit": "N·mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      2383.3192715940254,
+      2419.8658777294563
+    ],
+    "threshold": "5 mm留边加权余量≥0",
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "48个无材料格三向力",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": "严格零",
+    "threshold": "恒等为零",
+    "limiting_location": "端点有理式及K对应行",
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "L实际正载",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      73.57499999999997,
+      74.14838056639036
+    ],
+    "threshold": ">0",
+    "limiting_location": "逐格法向和",
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "R实际正载",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      73.00161943360963,
+      73.575
+    ],
+    "threshold": ">0",
+    "limiting_location": "逐格法向和",
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "B",
+    "constraint": "物理右足逐格法向总和的导数",
+    "unit": "N/单位t",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -1.1477985357671279,
+      -1.1456274841860399
+    ],
+    "threshold": "<0",
+    "limiting_location": [
+      0.0,
+      0.5
+    ],
+    "certificate_box_ids": [
+      3
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "严格闭环根、Yaw锁定与水平足印",
+    "unit": "-",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": "沿前序唯一根参数化",
+    "threshold": "固定装配分支",
+    "limiting_location": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7左母起步首分段_闭环装配分支与传力区间证书\\关口一闭环证书及公共端点.json",
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L 踝Pitch",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -2.166553843789461,
+      -2.1473845055356926
+    ],
+    "threshold": [
+      -16,
+      16
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L CPE端Yaw反力",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      0.22608645502221014,
+      0.25413759982654893
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L E接口FX",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -0.08723001151504571,
+      0.06080341216327115
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L E接口FY",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      9.89082566890928,
+      10.260355212294645
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L E接口FZ",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      63.33728399999999,
+      63.91065106449439
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L E接口MX",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      1.3970951049475777,
+      1.427554036398319
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L E接口MY",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      2.1756294710759803,
+      2.194456463419426
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L E接口MZ",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      0.2397972749556907,
+      0.2627255016146183
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L M1腿轴",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      0.13084090914465693,
+      4.763317885311768
+    ],
+    "threshold": [
+      -11.16,
+      11.16
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L M1主动角",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      27.60740105512656,
+      27.863157303001856
+    ],
+    "threshold": [
+      -49,
+      49
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L M2腿轴",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      6.191866091883314,
+      8.048986228431794
+    ],
+    "threshold": [
+      -11.16,
+      11.16
+    ],
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L M2主动角",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      27.537985874682548,
+      27.752419586603338
+    ],
+    "threshold": [
+      -49,
+      49
+    ],
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L M3腿轴",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -8.897110555687867,
+      -5.78001863232442
+    ],
+    "threshold": [
+      -11.16,
+      11.16
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L M3主动角",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -29.15535032434472,
+      -28.679343991171166
+    ],
+    "threshold": [
+      -49,
+      49
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L M4腿轴",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -2.911311683737833,
+      -1.550859864649274
+    ],
+    "threshold": [
+      -11.16,
+      11.16
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L M4主动角",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -29.195969306694995,
+      -28.682046633704157
+    ],
+    "threshold": [
+      -49,
+      49
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L G1 theta",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      89.89535429428636,
+      90.02351126258827
+    ],
+    "threshold": [
+      80,
+      100
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L 主轮离地",
+    "unit": "mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      137.15576144608798,
+      137.69048206932598
+    ],
+    "threshold": ">0",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L G2 theta",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      89.92227004893608,
+      90.06018041001361
+    ],
+    "threshold": [
+      80,
+      100
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "L 辅轮离地",
+    "unit": "mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      461.8870565593738,
+      462.32207793570626
+    ],
+    "threshold": ">0",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R 踝Pitch",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -2.1996676792040475,
+      -2.1395396893776613
+    ],
+    "threshold": [
+      -16,
+      16
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R CPE端Yaw反力",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -0.2498854063274861,
+      -0.23034814107574805
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R E接口FX",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -0.06080341216327115,
+      0.08723001151504571
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R E接口FY",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -10.260355212294645,
+      -9.89082566890928
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R E接口FZ",
+    "unit": "N",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      62.763916935505605,
+      63.337284000000004
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R E接口MX",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -1.4145607786362402,
+      -1.3872219756079276
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R E接口MY",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      2.1678308258516483,
+      2.228274245225077
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R E接口MZ",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -0.2555528546464442,
+      -0.24036320132728803
+    ],
+    "threshold": "记录范围，实体承载另审",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R M1腿轴",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      4.73017123901022,
+      9.373127420776033
+    ],
+    "threshold": [
+      -11.16,
+      11.16
+    ],
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R M1主动角",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      27.609527888945518,
+      27.895115284026673
+    ],
+    "threshold": [
+      -49,
+      49
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R M2腿轴",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      1.457273749802883,
+      3.3041772138577485
+    ],
+    "threshold": [
+      -11.16,
+      11.16
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R M2主动角",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      27.56990680187092,
+      27.754547677976635
+    ],
+    "threshold": [
+      -49,
+      49
+    ],
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R M3腿轴",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -3.738029473506948,
+      -0.6212733654349789
+    ],
+    "threshold": [
+      -11.16,
+      11.16
+    ],
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R M3主动角",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -29.154398785176422,
+      -28.67926658391397
+    ],
+    "threshold": [
+      -49,
+      49
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R M4腿轴",
+    "unit": "N·m",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -7.961946408835932,
+      -6.550609819700266
+    ],
+    "threshold": [
+      -11.16,
+      11.16
+    ],
+    "limiting_location": [
+      0.0,
+      0.0625
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R M4主动角",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      -29.195009058095167,
+      -28.681969113298077
+    ],
+    "threshold": [
+      -49,
+      49
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R G1 theta",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      89.89535504759644,
+      90.02351114052327
+    ],
+    "threshold": [
+      80,
+      100
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R 主轮离地",
+    "unit": "mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      137.14313397609877,
+      137.6896472694339
+    ],
+    "threshold": ">0",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R G2 theta",
+    "unit": "°",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      89.92227219445384,
+      90.06018047341495
+    ],
+    "threshold": [
+      80,
+      100
+    ],
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "package": "C",
+    "constraint": "R 辅轮离地",
+    "unit": "mm",
+    "strict_verified": true,
+    "closed_cover": [
+      0,
+      0.5
+    ],
+    "certified_bound": [
+      461.8457494504299,
+      462.31931915312146
+    ],
+    "threshold": ">0",
+    "limiting_location": [
+      0.4375,
+      0.5
+    ],
+    "certificate_box_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  }
+]

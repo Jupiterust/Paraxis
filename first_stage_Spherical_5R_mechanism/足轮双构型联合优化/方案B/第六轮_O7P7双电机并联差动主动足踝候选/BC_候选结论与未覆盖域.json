@@ -1,0 +1,386 @@
+[
+  {
+    "seed": "G08",
+    "full_rows": 260,
+    "full_closed": 260,
+    "full_proxy_hits": 0,
+    "foot_grid_and_wheel": {
+      "L": {
+        "grid_feasible": 81,
+        "grid_proxy_hits": 0,
+        "straight_path_feasible": 17,
+        "first_straight_blocker": null
+      },
+      "R": {
+        "grid_feasible": 81,
+        "grid_proxy_hits": 0,
+        "straight_path_feasible": 17,
+        "first_straight_blocker": null
+      }
+    },
+    "interval_full_cover": true,
+    "interval_fraction_certified": 1.0,
+    "interval_certified_count": 1,
+    "interval_undecided": [],
+    "min_interval_A_lower_mrad": 0.003940469514844401,
+    "min_interval_B_lower_mrad": 0.008130523095456567,
+    "station_proxy": {
+      "max_motor_force_radial_N": 835.3562809353991,
+      "max_motor_force_axial_N": 54.80461965986008,
+      "max_motor_overturn_Nm": 1.3153108718366475,
+      "max_roll_reaction_N": 1185.606876618716,
+      "max_pitch_reaction_N": 1188.4230705964774,
+      "max_CPE_Yaw_constraint_Nm": 3.3330048863215516,
+      "max_original_E_force_residual_N": 8.907504131187892e-14,
+      "max_original_E_moment_residual_Nm": 2.1942007000675638e-14,
+      "max_EI_min_Nm2_per_SF_K2": 2.185304494126309
+    },
+    "extremes": {
+      "M1_hold_peak": {
+        "label": "C-L-balanced-2/L/064/strict_reflect",
+        "group": "R",
+        "side": "R",
+        "q": [
+          -0.019811541391559384,
+          0.18299681866933823
+        ],
+        "eid": "B-explicit-388",
+        "tau": [
+          11.59096391792846,
+          10.699619933904067
+        ],
+        "rod": [
+          837.1521142745106,
+          479.705205227703
+        ],
+        "Q": [
+          15.841211412709187,
+          3.0988909349666676
+        ],
+        "J": [
+          [
+            0.9965278506441576,
+            1.6512098847577814
+          ],
+          [
+            0.40099490254664094,
+            -1.4991395357288029
+          ]
+        ]
+      },
+      "M2_hold_peak": {
+        "label": "C-L-balanced-2/L/064",
+        "group": "L",
+        "side": "L",
+        "q": [
+          -0.019811541391559384,
+          0.18299681866933812
+        ],
+        "eid": "B-explicit-385",
+        "tau": [
+          11.59096391792841,
+          10.699619933904094
+        ],
+        "rod": [
+          837.152114274508,
+          479.7052052277042
+        ],
+        "Q": [
+          15.841211412709177,
+          3.098890934966669
+        ],
+        "J": [
+          [
+            0.9965278506441595,
+            1.6512098847577887
+          ],
+          [
+            0.4009949025466412,
+            -1.499139535728799
+          ]
+        ]
+      },
+      "rod_peak": {
+        "label": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "q": [
+          -0.019811541391559384,
+          0.18299681866933823
+        ],
+        "eid": "B-explicit-388",
+        "rod": [
+          837.1521142745106,
+          479.705205227703
+        ],
+        "tau": [
+          11.59096391792846,
+          10.699619933904067
+        ]
+      },
+      "max_active_velocity_gain": {
+        "label": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "L",
+        "eid": "B-explicit-387",
+        "singular": [
+          2.3215154384846426,
+          0.9340347066169093
+        ]
+      }
+    },
+    "peak_speed_sample": {
+      "seed": "G08",
+      "group": "R",
+      "physical_side": "L",
+      "from_key": "C-L-balanced-2/L/063/strict_reflect",
+      "to_key": "C-L-balanced-2/L/064/strict_reflect",
+      "from_id": "B-explicit-643",
+      "to_id": "B-explicit-387",
+      "ds": 0.015625,
+      "theta_unwrapped_start_rad": [
+        -0.27126484532905737,
+        0.27751085759609495
+      ],
+      "theta_unwrapped_end_rad": [
+        -0.2747919594635553,
+        0.2832253659553494
+      ],
+      "theta_rad_per_path_s": [
+        -0.22573530460786628,
+        0.36572853499228586
+      ],
+      "ankle_p_qR_rad_per_path_s": [
+        0.07951666602740204,
+        -0.1707455978560688
+      ],
+      "tangent_left_rad_per_path_s": [
+        -0.22544319315458833,
+        0.36444639025666026
+      ],
+      "start_tau_crank_Nm": [
+        0.032688682059606296,
+        0.0158839572042279
+      ],
+      "end_tau_crank_Nm": [
+        -0.028692482359635767,
+        -0.025670470629920027
+      ],
+      "at_start_power_W_per_dsdt": [
+        -0.007378989601954921,
+        0.005809216398182434
+      ],
+      "motor_rpm_per_N_per_dsdt": [
+        -2.1556133735217973,
+        3.4924502504267707
+      ],
+      "forward_motor_tau_Nm_times_N_for_eta08": [
+        0.04086085257450787,
+        0.01985494650528487
+      ],
+      "reverse_motor_tau_Nm_times_N_for_eta07": [
+        0.022882077441724404,
+        0.011118770042959528
+      ],
+      "time_basis": "s为路径参数，需实测ds/dt；效率为灵敏度假设"
+    },
+    "C_cases": 16,
+    "C_pass": 16,
+    "all_main_regular": true,
+    "worst_hold_Nm": 11.59096391792846,
+    "min_node_singular_A": 0.015755661361138717,
+    "max_node_singular_J": 2.3215154384846426,
+    "radius_proxy_mm": 15.59670815431117,
+    "max_joint_swivel_deg": 17.557254976306893
+  },
+  {
+    "seed": "G13",
+    "full_rows": 260,
+    "full_closed": 260,
+    "full_proxy_hits": 0,
+    "foot_grid_and_wheel": {
+      "L": {
+        "grid_feasible": 81,
+        "grid_proxy_hits": 0,
+        "straight_path_feasible": 17,
+        "first_straight_blocker": null
+      },
+      "R": {
+        "grid_feasible": 81,
+        "grid_proxy_hits": 0,
+        "straight_path_feasible": 17,
+        "first_straight_blocker": null
+      }
+    },
+    "interval_full_cover": true,
+    "interval_fraction_certified": 1.0,
+    "interval_certified_count": 1,
+    "interval_undecided": [],
+    "min_interval_A_lower_mrad": 0.001985384702843183,
+    "min_interval_B_lower_mrad": 0.027368895254291717,
+    "station_proxy": {
+      "max_motor_force_radial_N": 1305.5298228745878,
+      "max_motor_force_axial_N": 110.64881182496927,
+      "max_motor_overturn_Nm": 3.5407619783990194,
+      "max_roll_reaction_N": 2068.7709330264724,
+      "max_pitch_reaction_N": 2071.7920563003872,
+      "max_CPE_Yaw_constraint_Nm": 1.489554911116968,
+      "max_original_E_force_residual_N": 1.2857743966465013e-13,
+      "max_original_E_moment_residual_Nm": 3.654920339386935e-14,
+      "max_EI_min_Nm2_per_SF_K2": 2.089215364404518
+    },
+    "extremes": {
+      "M1_hold_peak": {
+        "label": "C-L-balanced-2/L/064/strict_reflect",
+        "group": "R",
+        "side": "R",
+        "q": [
+          -0.019811541391559384,
+          0.18299681866933823
+        ],
+        "eid": "B-explicit-844",
+        "tau": [
+          41.66461651032712,
+          27.472340831037048
+        ],
+        "rod": [
+          1305.5486479150368,
+          906.5498005501277
+        ],
+        "Q": [
+          15.841211412709187,
+          3.0988909349666676
+        ],
+        "J": [
+          [
+            0.2555989402739219,
+            0.9652897034210269
+          ],
+          [
+            0.1889820608182314,
+            -1.3511602308566948
+          ]
+        ]
+      },
+      "M2_hold_peak": {
+        "label": "C-L-balanced-2/L/064",
+        "group": "L",
+        "side": "L",
+        "q": [
+          -0.019811541391559384,
+          0.18299681866933812
+        ],
+        "eid": "B-explicit-841",
+        "tau": [
+          41.66461651032702,
+          27.47234083103711
+        ],
+        "rod": [
+          1305.5486479150336,
+          906.5498005501294
+        ],
+        "Q": [
+          15.841211412709177,
+          3.098890934966669
+        ],
+        "J": [
+          [
+            0.255598940273922,
+            0.9652897034210292
+          ],
+          [
+            0.1889820608182315,
+            -1.3511602308566917
+          ]
+        ]
+      },
+      "rod_peak": {
+        "label": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "R",
+        "q": [
+          -0.019811541391559384,
+          0.18299681866933823
+        ],
+        "eid": "B-explicit-844",
+        "rod": [
+          1305.5486479150368,
+          906.5498005501277
+        ],
+        "tau": [
+          41.66461651032712,
+          27.472340831037048
+        ]
+      },
+      "max_active_velocity_gain": {
+        "label": "C-L-balanced-2/L/064/strict_reflect",
+        "side": "L",
+        "eid": "B-explicit-843",
+        "singular": [
+          1.6628951787752682,
+          0.3082291727114499
+        ]
+      }
+    },
+    "peak_speed_sample": {
+      "seed": "G13",
+      "group": "L",
+      "physical_side": "R",
+      "from_key": "C-L-balanced-2/L/000",
+      "to_key": "C-L-balanced-2/L/001",
+      "from_id": "B-explicit-846",
+      "to_id": "B-explicit-850",
+      "ds": 0.015625,
+      "theta_unwrapped_start_rad": [
+        8.881784197001252e-16,
+        8.881784197001252e-16
+      ],
+      "theta_unwrapped_end_rad": [
+        -0.003626149778097165,
+        0.003283238093088947
+      ],
+      "theta_rad_per_path_s": [
+        -0.23207358579827542,
+        0.21012723795763577
+      ],
+      "ankle_p_qR_rad_per_path_s": [
+        -0.05011166846978199,
+        -0.19471014986459353
+      ],
+      "tangent_left_rad_per_path_s": [
+        -0.23178026599812193,
+        0.21047128364330034
+      ],
+      "start_tau_crank_Nm": [
+        5.723250530802424,
+        4.3604635416717965
+      ],
+      "end_tau_crank_Nm": [
+        4.7480616829988005,
+        3.4303681565419386
+      ],
+      "at_start_power_W_per_dsdt": [
+        -1.3282152731052017,
+        0.9162521602264648
+      ],
+      "motor_rpm_per_N_per_dsdt": [
+        -2.216139500451397,
+        2.0065673159522803
+      ],
+      "forward_motor_tau_Nm_times_N_for_eta08": [
+        7.1540631635030305,
+        5.450579427089745
+      ],
+      "reverse_motor_tau_Nm_times_N_for_eta07": [
+        4.0062753715616966,
+        3.0523244791702573
+      ],
+      "time_basis": "s为路径参数，需实测ds/dt；效率为灵敏度假设"
+    },
+    "C_cases": 16,
+    "C_pass": 16,
+    "all_main_regular": true,
+    "worst_hold_Nm": 41.66461651032712,
+    "min_node_singular_A": 0.009554847862794124,
+    "max_node_singular_J": 1.6628951787752682,
+    "radius_proxy_mm": 20.56293994437678,
+    "max_joint_swivel_deg": 12.139785044679256
+  }
+]

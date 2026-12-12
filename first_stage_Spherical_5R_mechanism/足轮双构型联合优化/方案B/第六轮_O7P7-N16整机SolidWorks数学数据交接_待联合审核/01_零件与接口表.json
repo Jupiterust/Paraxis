@@ -1,0 +1,938 @@
+{
+  "schema": "v1.0 待审",
+  "mass_source": {
+    "path": "../第六轮_O7P7-N16十二轴整机与双侧卸载/E0_分布式质量与宿主.csv",
+    "sha256": "BCBA558CEEC2137AFCA46D8A3A371AE2E8F0432F129B35B8E0FBD7031413D6E3"
+  },
+  "ideal_mass_only": [
+    {
+      "id": "L_OC",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.19827362110387622,
+      "E0_cg_world_m": [
+        -0.1283613364327703,
+        -0.12499999999999999,
+        0.6590393046670102
+      ]
+    },
+    {
+      "id": "L_OD",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.078,
+      "E0_cg_world_m": [
+        0.04420966956053165,
+        -0.125,
+        0.7394153062453181
+      ]
+    },
+    {
+      "id": "L_CPE",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.21354310675994126,
+      "E0_cg_world_m": [
+        -0.12836133643277028,
+        -0.12499999999999996,
+        0.2840393046670102
+      ]
+    },
+    {
+      "id": "L_DP",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.2008820179962878,
+      "E0_cg_world_m": [
+        -0.035931316987982874,
+        -0.12499999999999997,
+        0.5105351682566189
+      ]
+    },
+    {
+      "id": "L_主轮",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 1.0,
+      "E0_cg_world_m": [
+        -0.09376110861413384,
+        -0.12499999999999996,
+        0.2209532268414255
+      ]
+    },
+    {
+      "id": "L_辅助轮",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.23,
+      "E0_cg_world_m": [
+        -0.30885166414945736,
+        -0.12499999999999997,
+        0.5263181622375886
+      ]
+    },
+    {
+      "id": "R_OC",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.19827362110387622,
+      "E0_cg_world_m": [
+        -0.1283613364327703,
+        0.125,
+        0.6590393046670102
+      ]
+    },
+    {
+      "id": "R_OD",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.078,
+      "E0_cg_world_m": [
+        0.04420966956053165,
+        0.125,
+        0.7394153062453181
+      ]
+    },
+    {
+      "id": "R_CPE",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.21354310675994126,
+      "E0_cg_world_m": [
+        -0.12836133643277028,
+        0.12500000000000006,
+        0.2840393046670102
+      ]
+    },
+    {
+      "id": "R_DP",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.2008820179962878,
+      "E0_cg_world_m": [
+        -0.035931316987982874,
+        0.125,
+        0.5105351682566189
+      ]
+    },
+    {
+      "id": "R_主轮",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 1.0,
+      "E0_cg_world_m": [
+        -0.09376110861413384,
+        0.12500000000000006,
+        0.2209532268414255
+      ]
+    },
+    {
+      "id": "R_辅助轮",
+      "host_in_mass_ledger": "rod equivalent, wheel center or archived actual sole-local CG",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.23,
+      "E0_cg_world_m": [
+        -0.30885166414945736,
+        0.12500000000000003,
+        0.5263181622375886
+      ]
+    },
+    {
+      "id": "L.M1",
+      "host_in_mass_ledger": "CAD center",
+      "class_": "已设计臀部驱动，原生历史外形待与JP定版核对",
+      "ideal_mass_kg": 0.78,
+      "E0_cg_world_m": [
+        -2.2722509672216186e-18,
+        -0.08900004673687567,
+        0.8
+      ]
+    },
+    {
+      "id": "L.M2",
+      "host_in_mass_ledger": "CAD center",
+      "class_": "已设计臀部驱动，原生历史外形待与JP定版核对",
+      "ideal_mass_kg": 0.78,
+      "E0_cg_world_m": [
+        -2.165200713685215e-18,
+        -0.16099995326312433,
+        0.8
+      ]
+    },
+    {
+      "id": "L.M3",
+      "host_in_mass_ledger": "CAD center",
+      "class_": "已设计臀部驱动，原生历史外形待与JP定版核对",
+      "ideal_mass_kg": 0.78,
+      "E0_cg_world_m": [
+        -2.1385957776954678e-18,
+        -0.030000046736875504,
+        0.8
+      ]
+    },
+    {
+      "id": "L.M4",
+      "host_in_mass_ledger": "CAD center",
+      "class_": "已设计臀部驱动，原生历史外形待与JP定版核对",
+      "ideal_mass_kg": 0.78,
+      "E0_cg_world_m": [
+        2.836096102623064e-17,
+        -0.2199999532631245,
+        0.8
+      ]
+    },
+    {
+      "id": "R.M1",
+      "host_in_mass_ledger": "CAD center",
+      "class_": "已设计臀部驱动，原生历史外形待与JP定版核对",
+      "ideal_mass_kg": 0.78,
+      "E0_cg_world_m": [
+        -2.2722509672216186e-18,
+        0.08900004673687567,
+        0.8
+      ]
+    },
+    {
+      "id": "R.M2",
+      "host_in_mass_ledger": "CAD center",
+      "class_": "已设计臀部驱动，原生历史外形待与JP定版核对",
+      "ideal_mass_kg": 0.78,
+      "E0_cg_world_m": [
+        -2.165200713685215e-18,
+        0.16099995326312433,
+        0.8
+      ]
+    },
+    {
+      "id": "R.M3",
+      "host_in_mass_ledger": "CAD center",
+      "class_": "已设计臀部驱动，原生历史外形待与JP定版核对",
+      "ideal_mass_kg": 0.78,
+      "E0_cg_world_m": [
+        -2.1385957776954678e-18,
+        0.030000046736875504,
+        0.8
+      ]
+    },
+    {
+      "id": "R.M4",
+      "host_in_mass_ledger": "CAD center",
+      "class_": "已设计臀部驱动，原生历史外形待与JP定版核对",
+      "ideal_mass_kg": 0.78,
+      "E0_cg_world_m": [
+        2.836096102623064e-17,
+        0.2199999532631245,
+        0.8
+      ]
+    },
+    {
+      "id": "battery",
+      "host_in_mass_ledger": "chassis budget; fixed body coordinates",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.65,
+      "E0_cg_world_m": [
+        0.0,
+        0.0,
+        0.875
+      ]
+    },
+    {
+      "id": "remaining_chassis",
+      "host_in_mass_ledger": "chassis budget; fixed body coordinates",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 2.1814025082797897,
+      "E0_cg_world_m": [
+        0.0,
+        0.0,
+        0.875
+      ]
+    },
+    {
+      "id": "L_CPE_seat_and_axis_bearings",
+      "host_in_mass_ledger": "CPE",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.085,
+      "E0_cg_world_m": [
+        0.007014281905866982,
+        -0.12499999999999994,
+        0.053847057231836845
+      ]
+    },
+    {
+      "id": "L_Roll_Pitch_carrier_bearings",
+      "host_in_mass_ledger": "I",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.051000000000000004,
+      "E0_cg_world_m": [
+        3.598724986051887e-21,
+        -0.125,
+        0.055
+      ]
+    },
+    {
+      "id": "L_sole_side_seat",
+      "host_in_mass_ledger": "S",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.034,
+      "E0_cg_world_m": [
+        1.8702389795087334e-21,
+        -0.125,
+        0.057
+      ]
+    },
+    {
+      "id": "L_Yaw_key_and_stops",
+      "host_in_mass_ledger": "CPE",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.022500000000000003,
+      "E0_cg_world_m": [
+        0.0017535704764667871,
+        -0.12499999999999994,
+        0.05096176430795925
+      ]
+    },
+    {
+      "id": "L_encoders_wires_fasteners",
+      "host_in_mass_ledger": "I",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.027500000000000004,
+      "E0_cg_world_m": [
+        -1.8515052867402662e-21,
+        -0.125,
+        0.058
+      ]
+    },
+    {
+      "id": "L_add A sole",
+      "host_in_mass_ledger": "S",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.17359999999999998,
+      "E0_cg_world_m": [
+        -0.022050691244239626,
+        -0.125,
+        0.024999999999999998
+      ]
+    },
+    {
+      "id": "L_驱动1",
+      "host_in_mass_ledger": "CPE",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.21,
+      "E0_cg_world_m": [
+        -0.16764350532181296,
+        -0.07299999999999998,
+        0.3057536180830692
+      ]
+    },
+    {
+      "id": "L_曲柄1",
+      "host_in_mass_ledger": "曲柄",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.02,
+      "E0_cg_world_m": [
+        -0.1561233154862572,
+        -0.06499999999999999,
+        0.30239426901624716
+      ]
+    },
+    {
+      "id": "L_长杆1",
+      "host_in_mass_ledger": "长杆",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.04,
+      "E0_cg_world_m": [
+        -0.07230156282535076,
+        -0.07999999999999999,
+        0.15951745997471256
+      ]
+    },
+    {
+      "id": "L_驱动2",
+      "host_in_mass_ledger": "CPE",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.21,
+      "E0_cg_world_m": [
+        -0.16764350532181296,
+        -0.177,
+        0.3057536180830692
+      ]
+    },
+    {
+      "id": "L_曲柄2",
+      "host_in_mass_ledger": "曲柄",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.02,
+      "E0_cg_world_m": [
+        -0.1561233154862572,
+        -0.185,
+        0.30239426901624716
+      ]
+    },
+    {
+      "id": "L_长杆2",
+      "host_in_mass_ledger": "长杆",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.04,
+      "E0_cg_world_m": [
+        -0.07230156282535076,
+        -0.16999999999999998,
+        0.15951745997471256
+      ]
+    },
+    {
+      "id": "L_支承桥",
+      "host_in_mass_ledger": "CPE",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.08,
+      "E0_cg_world_m": [
+        -0.1571220824630126,
+        -0.12499999999999999,
+        0.3115242039308244
+      ]
+    },
+    {
+      "id": "L_夹具",
+      "host_in_mass_ledger": "CPE",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.03,
+      "E0_cg_world_m": [
+        -0.1466006596042122,
+        -0.12499999999999999,
+        0.31729478977857967
+      ]
+    },
+    {
+      "id": "R_CPE_seat_and_axis_bearings",
+      "host_in_mass_ledger": "CPE",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.085,
+      "E0_cg_world_m": [
+        0.007014281905866982,
+        0.12500000000000006,
+        0.053847057231836845
+      ]
+    },
+    {
+      "id": "R_Roll_Pitch_carrier_bearings",
+      "host_in_mass_ledger": "I",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.051000000000000004,
+      "E0_cg_world_m": [
+        3.598724986051887e-21,
+        0.125,
+        0.055
+      ]
+    },
+    {
+      "id": "R_sole_side_seat",
+      "host_in_mass_ledger": "S",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.034,
+      "E0_cg_world_m": [
+        1.8702389795087334e-21,
+        0.125,
+        0.057
+      ]
+    },
+    {
+      "id": "R_Yaw_key_and_stops",
+      "host_in_mass_ledger": "CPE",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.022500000000000003,
+      "E0_cg_world_m": [
+        0.0017535704764667871,
+        0.12500000000000006,
+        0.05096176430795925
+      ]
+    },
+    {
+      "id": "R_encoders_wires_fasteners",
+      "host_in_mass_ledger": "I",
+      "class_": "等效质量体",
+      "ideal_mass_kg": 0.027500000000000004,
+      "E0_cg_world_m": [
+        -1.8515052867402662e-21,
+        0.125,
+        0.058
+      ]
+    },
+    {
+      "id": "R_add A sole",
+      "host_in_mass_ledger": "S",
+      "class_": "冻结几何，可复用历史形体待对齐",
+      "ideal_mass_kg": 0.17359999999999998,
+      "E0_cg_world_m": [
+        -0.022050691244239626,
+        0.125,
+        0.024999999999999998
+      ]
+    },
+    {
+      "id": "R_驱动1",
+      "host_in_mass_ledger": "CPE",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.21,
+      "E0_cg_world_m": [
+        -0.16764350532181296,
+        0.07299999999999998,
+        0.3057536180830692
+      ]
+    },
+    {
+      "id": "R_曲柄1",
+      "host_in_mass_ledger": "曲柄",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.02,
+      "E0_cg_world_m": [
+        -0.1561233154862572,
+        0.06499999999999999,
+        0.30239426901624716
+      ]
+    },
+    {
+      "id": "R_长杆1",
+      "host_in_mass_ledger": "长杆",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.04,
+      "E0_cg_world_m": [
+        -0.07230156282535076,
+        0.07999999999999999,
+        0.15951745997471256
+      ]
+    },
+    {
+      "id": "R_驱动2",
+      "host_in_mass_ledger": "CPE",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.21,
+      "E0_cg_world_m": [
+        -0.16764350532181296,
+        0.177,
+        0.3057536180830692
+      ]
+    },
+    {
+      "id": "R_曲柄2",
+      "host_in_mass_ledger": "曲柄",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.02,
+      "E0_cg_world_m": [
+        -0.1561233154862572,
+        0.185,
+        0.30239426901624716
+      ]
+    },
+    {
+      "id": "R_长杆2",
+      "host_in_mass_ledger": "长杆",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.04,
+      "E0_cg_world_m": [
+        -0.07230156282535076,
+        0.16999999999999998,
+        0.15951745997471256
+      ]
+    },
+    {
+      "id": "R_支承桥",
+      "host_in_mass_ledger": "CPE",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.08,
+      "E0_cg_world_m": [
+        -0.1571220824630126,
+        0.12499999999999999,
+        0.3115242039308244
+      ]
+    },
+    {
+      "id": "R_夹具",
+      "host_in_mass_ledger": "CPE",
+      "class_": "N16冻结功能接口，详细外形待证",
+      "ideal_mass_kg": 0.03,
+      "E0_cg_world_m": [
+        -0.1466006596042122,
+        0.12499999999999999,
+        0.31729478977857967
+      ]
+    }
+  ],
+  "independent_lengths_mm": {
+    "OC": 381.29542519976195,
+    "OD": 150.0,
+    "DP": 418.5042041589329,
+    "CP": 200.54955038444356,
+    "PE": 333.3082165154095
+  },
+  "lengths_source": {
+    "path": "../第六轮_O7P7-AA2工程裕量与实体交接/SolidWorks_AA2实体边界/AA2_实体边界机读.json",
+    "sha256": "F49A7A7421B443F6537C1B0A7461DD7AE60EF00C6ADBB38CA1E6DB71C4D3135B"
+  },
+  "drive_seed_source": {
+    "path": "../第六轮_CPE指定安装区高置同轴双驱动联合优化/B_冻结种子杆长与分支.csv",
+    "sha256": "E49A4B95D1C611A18C31CE356AA875D92D3B82C2F7A2FAC8AA836293EB5D3A76"
+  },
+  "N16_fixed": [
+    {
+      "seed": "N16",
+      "side": "L",
+      "station": "低",
+      "z_F_mm": 229.0,
+      "width_mm": 120,
+      "normal_offset_mm": 24,
+      "longitudinal_overhang_mm": 0.0,
+      "crank_R_mm": 24.0,
+      "initial_gamma_deg": 135,
+      "fixed_F_comp_m": [
+        -0.14483628546964725,
+        1.531785276606859e-17,
+        0.26825493182888555
+      ],
+      "output_center_m": [
+        -0.16595471859786798,
+        1.531785276606859e-17,
+        0.256852660905562
+      ],
+      "plate_eyes_comp_m": [
+        [
+          -0.00019766847933167376,
+          0.03,
+          -0.0299993487791365
+        ],
+        [
+          -0.00019766847933167376,
+          -0.03,
+          -0.0299993487791365
+        ]
+      ],
+      "crank_axes_math": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "physical_drive_axis": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "theta_to_physical_sign": [
+        1.0,
+        -1.0
+      ],
+      "drive_station_midpoints_m": [
+        [
+          -0.16595471859786798,
+          0.06000000000000001,
+          0.256852660905562
+        ],
+        [
+          -0.16595471859786798,
+          -0.059999999999999984,
+          0.256852660905562
+        ]
+      ],
+      "near_far_support_mm": [
+        12.0,
+        30.0
+      ],
+      "output_crank_eye_E0_m": [
+        [
+          -0.14295910823406022,
+          0.06000000000000001,
+          0.24998229672337077
+        ],
+        [
+          -0.14295910823406022,
+          -0.059999999999999984,
+          0.24998229672337077
+        ]
+      ],
+      "L_eye_mm": [
+        315.7064308802319,
+        315.7064308802319
+      ],
+      "E0_branch": [
+        1.0,
+        1.0
+      ],
+      "nominal_stator_seats_comp_m": [
+        [
+          -0.16595471859786798,
+          0.04400000000000001,
+          0.256852660905562
+        ],
+        [
+          -0.16595471859786798,
+          -0.043999999999999984,
+          0.256852660905562
+        ]
+      ]
+    },
+    {
+      "seed": "N16",
+      "side": "R",
+      "station": "低",
+      "z_F_mm": 229.0,
+      "width_mm": 120,
+      "normal_offset_mm": 24,
+      "longitudinal_overhang_mm": 0.0,
+      "crank_R_mm": 24.0,
+      "initial_gamma_deg": 135,
+      "fixed_F_comp_m": [
+        -0.14483628546964725,
+        -1.531785276606859e-17,
+        0.26825493182888555
+      ],
+      "output_center_m": [
+        -0.16595471859786798,
+        -1.531785276606859e-17,
+        0.256852660905562
+      ],
+      "plate_eyes_comp_m": [
+        [
+          -0.00019766847933167376,
+          -0.03,
+          -0.0299993487791365
+        ],
+        [
+          -0.00019766847933167376,
+          0.03,
+          -0.0299993487791365
+        ]
+      ],
+      "crank_axes_math": [
+        [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0
+        ]
+      ],
+      "physical_drive_axis": [
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "theta_to_physical_sign": [
+        -1.0,
+        1.0
+      ],
+      "drive_station_midpoints_m": [
+        [
+          -0.16595471859786798,
+          -0.06000000000000001,
+          0.256852660905562
+        ],
+        [
+          -0.16595471859786798,
+          0.059999999999999984,
+          0.256852660905562
+        ]
+      ],
+      "near_far_support_mm": [
+        12.0,
+        30.0
+      ],
+      "output_crank_eye_E0_m": [
+        [
+          -0.14295910823406022,
+          -0.06000000000000001,
+          0.24998229672337077
+        ],
+        [
+          -0.14295910823406022,
+          0.059999999999999984,
+          0.24998229672337077
+        ]
+      ],
+      "L_eye_mm": [
+        315.7064308802319,
+        315.7064308802319
+      ],
+      "E0_branch": [
+        1.0,
+        1.0
+      ],
+      "nominal_stator_seats_comp_m": [
+        [
+          -0.16595471859786798,
+          -0.04400000000000001,
+          0.256852660905562
+        ],
+        [
+          -0.16595471859786798,
+          0.043999999999999984,
+          0.256852660905562
+        ]
+      ]
+    }
+  ],
+  "installation_source": {
+    "path": "../第六轮_CPE指定安装区高置同轴双驱动联合优化/A_安装模型.json",
+    "sha256": "D2B085A7E9FE7A5C6B9725473505528B75ACA991626A1F2260DA6CE514F5E229"
+  },
+  "clamp_material": "AA2_CPE-1 分叉前 Ø12 外圆，全部受力安装脚局部z在218.2至234.0 mm；双平行杆不是安装基面",
+  "low_station": [
+    {
+      "side": "L",
+      "station": "低",
+      "z_F_mm": 229.0,
+      "s_E_to_C_mm": 304.8577668998531,
+      "contact_foot_mm": [
+        224.0,
+        228.0,
+        230.0,
+        234.0
+      ],
+      "full_z_range_mm": [
+        224.0,
+        234.0
+      ],
+      "edge_tolerance_allowance_mm": 0.0,
+      "nominal_fork_gap_mm": 2.264040232247254,
+      "F_world_mm": [
+        -146.60065960421215,
+        -124.99999999999996,
+        317.2947897785796
+      ],
+      "axis_center_same_z_error_mm": 2.842170943040401e-14,
+      "xi": 0.32424548225715866,
+      "sW_mm": 194.9773095928018
+    },
+    {
+      "side": "R",
+      "station": "低",
+      "z_F_mm": 229.0,
+      "s_E_to_C_mm": 304.8577668998531,
+      "contact_foot_mm": [
+        224.0,
+        228.0,
+        230.0,
+        234.0
+      ],
+      "full_z_range_mm": [
+        224.0,
+        234.0
+      ],
+      "edge_tolerance_allowance_mm": 0.0,
+      "nominal_fork_gap_mm": 2.264040232247254,
+      "F_world_mm": [
+        -146.60065960421215,
+        125.00000000000003,
+        317.2947897785796
+      ],
+      "axis_center_same_z_error_mm": 2.842170943040401e-14,
+      "xi": 0.32424548225715866,
+      "sW_mm": 194.9773095928018
+    }
+  ],
+  "proxy_only": {
+    "foot_total_width_mm": 10.0,
+    "foot_split_z_from_F_mm": [
+      [
+        -5.0,
+        -1.0
+      ],
+      [
+        1.0,
+        5.0
+      ]
+    ],
+    "clamp_pads_wrapping_deg": [
+      -60.0,
+      60.0
+    ],
+    "clamp_backing_saddle_radius_mm": [
+      6.0,
+      8.0
+    ],
+    "host_full_contact_seat_proxy": "两片包角各120°名义分区；+n侧主脚，锁紧件及反侧背垫待图",
+    "radial_bridge_proxy_radius_mm": 2.0,
+    "shaft_radius_mm": 4.0,
+    "shaft_seat_near_far_external_mm": [
+      12.0,
+      30.0
+    ],
+    "trial_housing_radius_mm": 10.0,
+    "trial_housing_inward_mm": 16.0,
+    "seat_proxy_radius_mm": 8.0,
+    "foot_tool_radius_mm": 8.0,
+    "nominal_tool_insertion_mm": 12.0,
+    "trial_uniform_rod_radius_mm": 4.0,
+    "trial_neck_r_mm": 6.25,
+    "trial_eye_r_mm": 11.9,
+    "trial_step_radius_mm": 9.0,
+    "trial_plate_crank_pin_half_width_mm": 14.0,
+    "trial_pin_radius_mm": 4.0,
+    "longitudinal_overhang_mm": 0.0,
+    "folds": "原几何，无整机求姿",
+    "geometry_bounds": "距离函数沿中心线用1-Lipschitz包界，入体见证分中心线与具名尺寸代理；A板为冻结数学轮廓"
+  },
+  "mechanical_interfaces": [
+    [
+      "body",
+      "G1/G2",
+      "每侧两组球面5R，四个臀部驱动"
+    ],
+    [
+      "O",
+      "OC / OD",
+      "球心出发至C、D"
+    ],
+    [
+      "C / D",
+      "CPE / DP",
+      "CPE与DP在P闭合；E为踝端参考"
+    ],
+    [
+      "CPE",
+      "F及支座",
+      "两台定子背靠背，输出端分别向外，共轴平行于实际主轮轴线"
+    ],
+    [
+      "O1/O2",
+      "曲柄1/2",
+      "每足两个独立主动输出"
+    ],
+    [
+      "曲柄眼",
+      "定长杆—足板眼",
+      "每杆两端球铰，杆1/2分侧跨过主轮"
+    ],
+    [
+      "CPE",
+      "Pitch—I—Roll—S",
+      "保留14 mm有向轴间偏置，Yaw机械锁定，两驱动共同产生Pitch/Roll"
+    ],
+    [
+      "CPE轮架",
+      "WM、WA",
+      "主轮与刚性分带辅助轮，中心/轴线/半径见表02"
+    ]
+  ],
+  "old_serial_drive": "旧Pitch/Roll驱动壳体、减速器和线缆仅作历史参考，不与N16重复计件"
+}

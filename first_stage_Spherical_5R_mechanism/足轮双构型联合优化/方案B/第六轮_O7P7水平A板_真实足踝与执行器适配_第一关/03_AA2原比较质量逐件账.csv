@@ -1,0 +1,12 @@
+﻿part,kg,host,offset_mm,sphere_proxy_mm,membership,mass_evidence,cg_evidence,packaging_evidence
+Roll_motor_stator_rotor,0.17,carrier,"[0.0, 0.0, 8.0]",30.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+Roll_reduction_housing,0.0385,carrier,"[0.0, 0.0, 1.0]",24.0,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+Roll_driven_flange,0.0165,sole,"[0.0, 0.0, -2.0]",16.5,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+Pitch_motor_stator_rotor,0.31,CPE,"[0.0, 0.0, 8.0]",39.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+Pitch_reduction_housing,0.0805,CPE,"[0.0, 0.0, 1.0]",31.200000000000003,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+Pitch_driven_flange,0.0345,carrier,"[0.0, 0.0, -2.0]",21.450000000000003,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+CPE_seat_and_axis_bearings,0.085,CPE,"[0.0, 0.0, 8.0]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+Roll_Pitch_carrier_bearings,0.051000000000000004,carrier,"[0.0, 0.0, 5.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+sole_side_seat,0.034,sole,"[0.0, 0.0, 7.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+Yaw_key_and_stops,0.022500000000000003,CPE,"[0.0, 0.0, 2.0]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+encoders_wires_fasteners,0.027500000000000004,carrier,"[0.0, 0.0, 8.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption

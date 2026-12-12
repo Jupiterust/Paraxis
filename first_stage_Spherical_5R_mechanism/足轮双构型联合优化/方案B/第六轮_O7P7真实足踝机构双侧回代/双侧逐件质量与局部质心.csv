@@ -1,0 +1,121 @@
+﻿candidate,side,part,attachment_rigid_frame,per_part_kg,CG_in_local_mm,CG_at_E0_world_mm,envelope_sphere_radius_mm,assembly,mass_proof,CG_proof,package_proof
+P1,L,Roll_spring_or_cam,carrier,0.022400000000000003,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",22.0,CPE/sole local Roll transmission link,concept estimate,concept mounting center,proxy sphere assumption
+P1,R,Roll_spring_or_cam,carrier,0.022400000000000003,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",22.0,CPE/sole local Roll transmission link,concept estimate,concept mounting center,proxy sphere assumption
+P1,L,Roll_follower_or_anchor,sole,0.022400000000000003,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",17.0,Roll local attachment,concept estimate,concept mounting center,proxy sphere assumption
+P1,R,Roll_follower_or_anchor,sole,0.022400000000000003,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",17.0,Roll local attachment,concept estimate,concept mounting center,proxy sphere assumption
+P1,L,Pitch_torsion_spring,CPE,0.022879999999999998,"[0.0, 0.0, 10.0]","[8.767852382333713, -124.99999999999994, 54.80882153979605]",22.0,Pitch local end on CPE,concept estimate,concept mounting center,proxy sphere assumption
+P1,R,Pitch_torsion_spring,CPE,0.022879999999999998,"[0.0, 0.0, 10.0]","[8.767852382333713, 125.00000000000006, 54.80882153979605]",22.0,Pitch local end on CPE,concept estimate,concept mounting center,proxy sphere assumption
+P1,L,Pitch_spring_anchor,carrier,0.012319999999999998,"[0.0, 0.0, 5.0]","[0.0, -125.0, 55.0]",18.0,Pitch local end on carrier,concept estimate,concept mounting center,proxy sphere assumption
+P1,R,Pitch_spring_anchor,carrier,0.012319999999999998,"[0.0, 0.0, 5.0]","[0.0, 125.0, 55.0]",18.0,Pitch local end on carrier,concept estimate,concept mounting center,proxy sphere assumption
+P1,L,CPE_seat_and_axis_bearings,CPE,0.045,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+P1,R,CPE_seat_and_axis_bearings,CPE,0.045,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+P1,L,Roll_Pitch_carrier_bearings,carrier,0.027,"[0.0, 0.0, 5.0]","[0.0, -125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+P1,R,Roll_Pitch_carrier_bearings,carrier,0.027,"[0.0, 0.0, 5.0]","[0.0, 125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+P1,L,sole_side_seat,sole,0.018,"[0.0, 0.0, 7.0]","[0.0, -125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+P1,R,sole_side_seat,sole,0.018,"[0.0, 0.0, 7.0]","[0.0, 125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+P1,L,Yaw_key_and_stops,CPE,0.0135,"[0.0, 0.0, 2.0]","[1.753570476466787, -124.99999999999994, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+P1,R,Yaw_key_and_stops,CPE,0.0135,"[0.0, 0.0, 2.0]","[1.753570476466787, 125.00000000000006, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+P1,L,encoders_wires_fasteners,carrier,0.0165,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+P1,R,encoders_wires_fasteners,carrier,0.0165,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+P2,L,Roll_spring_or_cam,carrier,0.030800000000000004,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",22.0,CPE/sole local Roll transmission link,concept estimate,concept mounting center,proxy sphere assumption
+P2,R,Roll_spring_or_cam,carrier,0.030800000000000004,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",22.0,CPE/sole local Roll transmission link,concept estimate,concept mounting center,proxy sphere assumption
+P2,L,Roll_follower_or_anchor,sole,0.030800000000000004,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",17.0,Roll local attachment,concept estimate,concept mounting center,proxy sphere assumption
+P2,R,Roll_follower_or_anchor,sole,0.030800000000000004,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",17.0,Roll local attachment,concept estimate,concept mounting center,proxy sphere assumption
+P2,L,Pitch_torsion_spring,CPE,0.031459999999999995,"[0.0, 0.0, 10.0]","[8.767852382333713, -124.99999999999994, 54.80882153979605]",22.0,Pitch local end on CPE,concept estimate,concept mounting center,proxy sphere assumption
+P2,R,Pitch_torsion_spring,CPE,0.031459999999999995,"[0.0, 0.0, 10.0]","[8.767852382333713, 125.00000000000006, 54.80882153979605]",22.0,Pitch local end on CPE,concept estimate,concept mounting center,proxy sphere assumption
+P2,L,Pitch_spring_anchor,carrier,0.016939999999999997,"[0.0, 0.0, 5.0]","[0.0, -125.0, 55.0]",18.0,Pitch local end on carrier,concept estimate,concept mounting center,proxy sphere assumption
+P2,R,Pitch_spring_anchor,carrier,0.016939999999999997,"[0.0, 0.0, 5.0]","[0.0, 125.0, 55.0]",18.0,Pitch local end on carrier,concept estimate,concept mounting center,proxy sphere assumption
+P2,L,CPE_seat_and_axis_bearings,CPE,0.055,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+P2,R,CPE_seat_and_axis_bearings,CPE,0.055,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+P2,L,Roll_Pitch_carrier_bearings,carrier,0.033,"[0.0, 0.0, 5.0]","[0.0, -125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+P2,R,Roll_Pitch_carrier_bearings,carrier,0.033,"[0.0, 0.0, 5.0]","[0.0, 125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+P2,L,sole_side_seat,sole,0.022000000000000002,"[0.0, 0.0, 7.0]","[0.0, -125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+P2,R,sole_side_seat,sole,0.022000000000000002,"[0.0, 0.0, 7.0]","[0.0, 125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+P2,L,Yaw_key_and_stops,CPE,0.018000000000000002,"[0.0, 0.0, 2.0]","[1.753570476466787, -124.99999999999994, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+P2,R,Yaw_key_and_stops,CPE,0.018000000000000002,"[0.0, 0.0, 2.0]","[1.753570476466787, 125.00000000000006, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+P2,L,encoders_wires_fasteners,carrier,0.022000000000000002,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+P2,R,encoders_wires_fasteners,carrier,0.022000000000000002,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,Pitch_motor_stator_rotor,CPE,0.24,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",34.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,Pitch_motor_stator_rotor,CPE,0.24,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",34.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,Pitch_reduction_housing,CPE,0.077,"[0.0, 0.0, 1.0]","[0.8767852382334212, -124.99999999999994, 50.48088215397965]",27.200000000000003,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,Pitch_reduction_housing,CPE,0.077,"[0.0, 0.0, 1.0]","[0.8767852382334212, 125.00000000000006, 50.48088215397965]",27.200000000000003,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,Pitch_driven_flange,carrier,0.033,"[0.0, 0.0, -2.0]","[0.0, -125.0, 48.0]",18.700000000000003,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,Pitch_driven_flange,carrier,0.033,"[0.0, 0.0, -2.0]","[0.0, 125.0, 48.0]",18.700000000000003,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,Roll_spring_or_cam,carrier,0.02,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",22.0,CPE/sole local Roll transmission link,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,Roll_spring_or_cam,carrier,0.02,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",22.0,CPE/sole local Roll transmission link,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,Roll_follower_or_anchor,sole,0.02,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",17.0,Roll local attachment,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,Roll_follower_or_anchor,sole,0.02,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",17.0,Roll local attachment,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,CPE_seat_and_axis_bearings,CPE,0.06,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,CPE_seat_and_axis_bearings,CPE,0.06,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,Roll_Pitch_carrier_bearings,carrier,0.036,"[0.0, 0.0, 5.0]","[0.0, -125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,Roll_Pitch_carrier_bearings,carrier,0.036,"[0.0, 0.0, 5.0]","[0.0, 125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,sole_side_seat,sole,0.024,"[0.0, 0.0, 7.0]","[0.0, -125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,sole_side_seat,sole,0.024,"[0.0, 0.0, 7.0]","[0.0, 125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,Yaw_key_and_stops,CPE,0.018000000000000002,"[0.0, 0.0, 2.0]","[1.753570476466787, -124.99999999999994, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,Yaw_key_and_stops,CPE,0.018000000000000002,"[0.0, 0.0, 2.0]","[1.753570476466787, 125.00000000000006, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+AP1,L,encoders_wires_fasteners,carrier,0.022000000000000002,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+AP1,R,encoders_wires_fasteners,carrier,0.022000000000000002,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,Pitch_motor_stator_rotor,CPE,0.31,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",39.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,Pitch_motor_stator_rotor,CPE,0.31,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",39.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,Pitch_reduction_housing,CPE,0.098,"[0.0, 0.0, 1.0]","[0.8767852382334212, -124.99999999999994, 50.48088215397965]",31.200000000000003,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,Pitch_reduction_housing,CPE,0.098,"[0.0, 0.0, 1.0]","[0.8767852382334212, 125.00000000000006, 50.48088215397965]",31.200000000000003,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,Pitch_driven_flange,carrier,0.042,"[0.0, 0.0, -2.0]","[0.0, -125.0, 48.0]",21.450000000000003,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,Pitch_driven_flange,carrier,0.042,"[0.0, 0.0, -2.0]","[0.0, 125.0, 48.0]",21.450000000000003,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,Roll_spring_or_cam,carrier,0.025,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",22.0,CPE/sole local Roll transmission link,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,Roll_spring_or_cam,carrier,0.025,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",22.0,CPE/sole local Roll transmission link,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,Roll_follower_or_anchor,sole,0.025,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",17.0,Roll local attachment,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,Roll_follower_or_anchor,sole,0.025,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",17.0,Roll local attachment,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,CPE_seat_and_axis_bearings,CPE,0.065,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,CPE_seat_and_axis_bearings,CPE,0.065,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,Roll_Pitch_carrier_bearings,carrier,0.039,"[0.0, 0.0, 5.0]","[0.0, -125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,Roll_Pitch_carrier_bearings,carrier,0.039,"[0.0, 0.0, 5.0]","[0.0, 125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,sole_side_seat,sole,0.026000000000000002,"[0.0, 0.0, 7.0]","[0.0, -125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,sole_side_seat,sole,0.026000000000000002,"[0.0, 0.0, 7.0]","[0.0, 125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,Yaw_key_and_stops,CPE,0.018000000000000002,"[0.0, 0.0, 2.0]","[1.753570476466787, -124.99999999999994, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,Yaw_key_and_stops,CPE,0.018000000000000002,"[0.0, 0.0, 2.0]","[1.753570476466787, 125.00000000000006, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,L,encoders_wires_fasteners,carrier,0.022000000000000002,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+AP2-CAM,R,encoders_wires_fasteners,carrier,0.022000000000000002,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,Roll_motor_stator_rotor,carrier,0.14,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",25.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,Roll_motor_stator_rotor,carrier,0.14,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",25.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,Roll_reduction_housing,carrier,0.036399999999999995,"[0.0, 0.0, 1.0]","[0.0, -125.0, 51.00000000000001]",20.0,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,Roll_reduction_housing,carrier,0.036399999999999995,"[0.0, 0.0, 1.0]","[0.0, 125.0, 51.00000000000001]",20.0,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,Roll_driven_flange,sole,0.0156,"[0.0, 0.0, -2.0]","[0.0, -125.0, 48.0]",13.750000000000002,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,Roll_driven_flange,sole,0.0156,"[0.0, 0.0, -2.0]","[0.0, 125.0, 48.0]",13.750000000000002,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,Pitch_motor_stator_rotor,CPE,0.24,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",34.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,Pitch_motor_stator_rotor,CPE,0.24,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",34.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,Pitch_reduction_housing,CPE,0.061599999999999995,"[0.0, 0.0, 1.0]","[0.8767852382334212, -124.99999999999994, 50.48088215397965]",27.200000000000003,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,Pitch_reduction_housing,CPE,0.061599999999999995,"[0.0, 0.0, 1.0]","[0.8767852382334212, 125.00000000000006, 50.48088215397965]",27.200000000000003,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,Pitch_driven_flange,carrier,0.026399999999999996,"[0.0, 0.0, -2.0]","[0.0, -125.0, 48.0]",18.700000000000003,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,Pitch_driven_flange,carrier,0.026399999999999996,"[0.0, 0.0, -2.0]","[0.0, 125.0, 48.0]",18.700000000000003,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,CPE_seat_and_axis_bearings,CPE,0.075,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,CPE_seat_and_axis_bearings,CPE,0.075,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,Roll_Pitch_carrier_bearings,carrier,0.045,"[0.0, 0.0, 5.0]","[0.0, -125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,Roll_Pitch_carrier_bearings,carrier,0.045,"[0.0, 0.0, 5.0]","[0.0, 125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,sole_side_seat,sole,0.03,"[0.0, 0.0, 7.0]","[0.0, -125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,sole_side_seat,sole,0.03,"[0.0, 0.0, 7.0]","[0.0, 125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,Yaw_key_and_stops,CPE,0.022500000000000003,"[0.0, 0.0, 2.0]","[1.753570476466787, -124.99999999999994, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,Yaw_key_and_stops,CPE,0.022500000000000003,"[0.0, 0.0, 2.0]","[1.753570476466787, 125.00000000000006, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+AA1,L,encoders_wires_fasteners,carrier,0.027500000000000004,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+AA1,R,encoders_wires_fasteners,carrier,0.027500000000000004,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,Roll_motor_stator_rotor,carrier,0.17,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",30.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,Roll_motor_stator_rotor,carrier,0.17,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",30.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,Roll_reduction_housing,carrier,0.0385,"[0.0, 0.0, 1.0]","[0.0, -125.0, 51.00000000000001]",24.0,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,Roll_reduction_housing,carrier,0.0385,"[0.0, 0.0, 1.0]","[0.0, 125.0, 51.00000000000001]",24.0,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,Roll_driven_flange,sole,0.0165,"[0.0, 0.0, -2.0]","[0.0, -125.0, 48.0]",16.5,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,Roll_driven_flange,sole,0.0165,"[0.0, 0.0, -2.0]","[0.0, 125.0, 48.0]",16.5,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,Pitch_motor_stator_rotor,CPE,0.31,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",39.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,Pitch_motor_stator_rotor,CPE,0.31,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",39.0,drive housing/reaction bracket,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,Pitch_reduction_housing,CPE,0.0805,"[0.0, 0.0, 1.0]","[0.8767852382334212, -124.99999999999994, 50.48088215397965]",31.200000000000003,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,Pitch_reduction_housing,CPE,0.0805,"[0.0, 0.0, 1.0]","[0.8767852382334212, 125.00000000000006, 50.48088215397965]",31.200000000000003,reducer stator,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,Pitch_driven_flange,carrier,0.0345,"[0.0, 0.0, -2.0]","[0.0, -125.0, 48.0]",21.450000000000003,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,Pitch_driven_flange,carrier,0.0345,"[0.0, 0.0, -2.0]","[0.0, 125.0, 48.0]",21.450000000000003,reducer output flange,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,CPE_seat_and_axis_bearings,CPE,0.085,"[0.0, 0.0, 8.0]","[7.014281905866981, -124.99999999999994, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,CPE_seat_and_axis_bearings,CPE,0.085,"[0.0, 0.0, 8.0]","[7.014281905866981, 125.00000000000006, 53.84705723183684]",26.0,axis bearing seats,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,Roll_Pitch_carrier_bearings,carrier,0.051000000000000004,"[0.0, 0.0, 5.0]","[0.0, -125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,Roll_Pitch_carrier_bearings,carrier,0.051000000000000004,"[0.0, 0.0, 5.0]","[0.0, 125.0, 55.0]",23.0,intermediate cradle,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,sole_side_seat,sole,0.034,"[0.0, 0.0, 7.0]","[0.0, -125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,sole_side_seat,sole,0.034,"[0.0, 0.0, 7.0]","[0.0, 125.0, 57.0]",25.0,foot/axis carrier,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,Yaw_key_and_stops,CPE,0.022500000000000003,"[0.0, 0.0, 2.0]","[1.753570476466787, -124.99999999999994, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,Yaw_key_and_stops,CPE,0.022500000000000003,"[0.0, 0.0, 2.0]","[1.753570476466787, 125.00000000000006, 50.96176430795925]",16.0,locked intrinsic Yaw and mechanical stops,concept estimate,concept mounting center,proxy sphere assumption
+AA2,L,encoders_wires_fasteners,carrier,0.027500000000000004,"[0.0, 0.0, 8.0]","[0.0, -125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption
+AA2,R,encoders_wires_fasteners,carrier,0.027500000000000004,"[0.0, 0.0, 8.0]","[0.0, 125.0, 58.0]",15.0,instrumentation/fastener allowance,concept estimate,concept mounting center,proxy sphere assumption

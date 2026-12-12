@@ -1,0 +1,21 @@
+{
+  "pass_": true,
+  "empty_only": true,
+  "physical_calls": 0,
+  "reservation_replay": true,
+  "deliberate_failure": true,
+  "retry_counted": true,
+  "zero_cap_blocked": true,
+  "parent_test": {
+    "pid": 26860,
+    "exit_code": 1,
+    "timeout": true,
+    "action": {
+      "code": 0,
+      "output": "SUCCESS: The process with PID 3756 (child process of PID 50012) has been terminated.\r\nSUCCESS: The process with PID 17932 (child process of PID 26860) has been terminated.\r\nSUCCESS: The process with PID 50012 (child process of PID 26860) has been terminated.\r\nSUCCESS: The process with PID 26860 (child process of PID 47476) has been terminated.\r\n"
+    },
+    "elapsed_s": 2.7914834
+  },
+  "descendant_pid": 50012,
+  "descendant_dead": true
+}

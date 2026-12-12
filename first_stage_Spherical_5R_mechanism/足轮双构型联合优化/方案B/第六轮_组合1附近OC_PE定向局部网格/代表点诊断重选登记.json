@@ -1,0 +1,67 @@
+{
+  "id": "O4P4",
+  "order": [
+    [
+      "R",
+      "ground",
+      "joint21"
+    ],
+    [
+      "L",
+      "ground",
+      "joint21"
+    ],
+    [
+      "R",
+      "ground",
+      "pressure80"
+    ],
+    [
+      "L",
+      "ground",
+      "pressure80"
+    ],
+    [
+      "R",
+      "ground",
+      "active49"
+    ],
+    [
+      "L",
+      "ground",
+      "active49"
+    ],
+    [
+      "R",
+      "air",
+      "joint21"
+    ],
+    [
+      "L",
+      "air",
+      "joint21"
+    ],
+    [
+      "R",
+      "air",
+      "pressure80"
+    ],
+    [
+      "L",
+      "air",
+      "pressure80"
+    ],
+    [
+      "R",
+      "air",
+      "active49"
+    ],
+    [
+      "L",
+      "air",
+      "active49"
+    ]
+  ],
+  "max_iterations": 38,
+  "mid": "additional combined Pitch caps of 16/12/8 on joint21 same pose in descending order, subject to package"
+}

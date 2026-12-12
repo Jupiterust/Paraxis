@@ -1,0 +1,21 @@
+{
+  "python": "3.12.6",
+  "numpy": "2.2.6",
+  "source_digest_checks": {
+    "total": 336,
+    "matching_live": 334,
+    "pinned_to_verified_archive": [
+      "C3_N0372_step0794_fold.SLDASM",
+      "C3_N0372_step0795_fold.SLDASM"
+    ]
+  },
+  "lower_angle_windows_exist": {
+    "35": false,
+    "38": false,
+    "40": true
+  },
+  "best_fixed_path": "D1_方案06",
+  "best_angle_deg": 39.88753960585534,
+  "no_CAD_changes": true,
+  "artifact_inputs_are_archived_and_new_phase_D_results": true
+}

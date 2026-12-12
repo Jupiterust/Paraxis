@@ -1,0 +1,158 @@
+{
+  "A": {
+    "root": 0,
+    "explicit": 0,
+    "box": 0
+  },
+  "actual": {
+    "root": {
+      "B": 15,
+      "C": 16,
+      "D": 8
+    },
+    "explicit": {
+      "B": 241,
+      "C": 888,
+      "D": 52
+    },
+    "box": {
+      "B": 0,
+      "C": 16,
+      "D": 10
+    }
+  },
+  "totals": {
+    "root": 39,
+    "explicit": 1181,
+    "box": 26
+  },
+  "caps": {
+    "root": {
+      "B": 16,
+      "C": 16,
+      "D": 8
+    },
+    "explicit": {
+      "B": 256,
+      "C": 944,
+      "D": 64
+    },
+    "box": {
+      "C": 32,
+      "D": 16
+    }
+  },
+  "partition_actual": [
+    {
+      "kind": "explicit",
+      "pack": "C",
+      "bucket": "N13",
+      "n": 444
+    },
+    {
+      "kind": "root",
+      "pack": "C",
+      "bucket": "N13",
+      "n": 8
+    },
+    {
+      "kind": "box",
+      "pack": "C",
+      "bucket": "N13",
+      "n": 15
+    },
+    {
+      "kind": "explicit",
+      "pack": "C",
+      "bucket": "N16",
+      "n": 444
+    },
+    {
+      "kind": "root",
+      "pack": "C",
+      "bucket": "N16",
+      "n": 8
+    },
+    {
+      "kind": "box",
+      "pack": "C",
+      "bucket": "N16",
+      "n": 1
+    },
+    {
+      "kind": "explicit",
+      "pack": "D",
+      "bucket": "history_G08",
+      "n": 16
+    },
+    {
+      "kind": "explicit",
+      "pack": "D",
+      "bucket": "history_B05",
+      "n": 16
+    },
+    {
+      "kind": "explicit",
+      "pack": "D",
+      "bucket": "new_total",
+      "n": 20
+    },
+    {
+      "kind": "root",
+      "pack": "D",
+      "bucket": "N13",
+      "n": 4
+    },
+    {
+      "kind": "box",
+      "pack": "D",
+      "bucket": "N13",
+      "n": 8
+    },
+    {
+      "kind": "root",
+      "pack": "D",
+      "bucket": "N16",
+      "n": 4
+    },
+    {
+      "kind": "box",
+      "pack": "D",
+      "bucket": "N16",
+      "n": 2
+    }
+  ],
+  "failed_error_entries": [
+    {
+      "call": "B-explicit-0001",
+      "pack": "B",
+      "kind": "explicit",
+      "seed": "N01",
+      "frame": "C-L-balanced-2/L/000",
+      "side": "L",
+      "direction": "L",
+      "node": 0,
+      "version": "归档起步节点_v1.0",
+      "force_key": "000_L_A_replay",
+      "source_call": "B-explicit-389",
+      "old_eval": "G2-explicit_B-0069",
+      "dataset": "priority",
+      "role": "原工况",
+      "bucket": null,
+      "timestamp_utc": "2026-12-03T18:21:15.134075+00:00",
+      "max_iterations": null,
+      "status": "failed",
+      "error": "TypeError(\"unhashable type: 'list'\")"
+    }
+  ],
+  "global_before": 11979,
+  "global_after": 12018,
+  "global_cap": 24000,
+  "certificate": 1,
+  "promotion": 0,
+  "reoptimize_pose": 0,
+  "contact_solve": 0,
+  "mass_recompute": 0,
+  "CAD_modified": 0,
+  "hold": "提交三方审核"
+}

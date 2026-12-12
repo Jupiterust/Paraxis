@@ -1,0 +1,54 @@
+{
+  "python": "3.12.6",
+  "numpy": "2.2.6",
+  "scipy": "1.16.3",
+  "matplotlib": "3.10.7",
+  "Pillow": "12.0.0",
+  "lateral_sobol_seed": 3812,
+  "lateral_samples": 8194,
+  "preparation_sobol_seed": 821,
+  "preparation_samples": 2048,
+  "N0372": [
+    0.4038388292267919,
+    0.15,
+    0.5361897152528518,
+    0.429526671629102
+  ],
+  "nominal_track_mm": 400,
+  "nominal_mass_kg": 15,
+  "variables": {
+    "units": "x/y m, roll/pitch/yaw and two leg-plane twists rad",
+    "bounds": [
+      [
+        -0.32,
+        0.32
+      ],
+      [
+        -0.38,
+        0.38
+      ],
+      [
+        -0.57,
+        0.57
+      ],
+      [
+        -0.28,
+        0.28
+      ],
+      [
+        -0.18,
+        0.18
+      ],
+      [
+        -0.75,
+        0.75
+      ],
+      [
+        -0.75,
+        0.75
+      ]
+    ]
+  },
+  "stop_reference_continuous_Nm": 11.16,
+  "short_reference_Nm": 30.47
+}

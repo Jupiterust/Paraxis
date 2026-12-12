@@ -1,0 +1,53 @@
+{
+  "actual": {
+    "root": {
+      "A": 6,
+      "B": 0,
+      "C": 16
+    },
+    "explicit": {
+      "A": 12,
+      "B": 1296,
+      "C": 128
+    },
+    "interval": {
+      "A": 0,
+      "B": 2,
+      "C": 2
+    }
+  },
+  "budgets": {
+    "root": {
+      "A": 8,
+      "B": 48,
+      "C": 16
+    },
+    "explicit": {
+      "A": 32,
+      "B": 2000,
+      "C": 160
+    },
+    "interval": {
+      "A": 0,
+      "B": 96,
+      "C": 32
+    }
+  },
+  "baseline": 11939,
+  "cumulative": 11961,
+  "global_cap": 24000,
+  "original_full_quasistatic_certificates": 1,
+  "full_robot_promotions": 0,
+  "recommendation": "G08",
+  "passed_A": "G00",
+  "admitted_B": [
+    "G08",
+    "G13"
+  ],
+  "new_contact_allocation": 0,
+  "new_robot_poses": 0,
+  "CAD_designs": 0,
+  "real_mass_backsubstitutions": 0,
+  "input_pins_match": true,
+  "reused_records": 0
+}

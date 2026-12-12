@@ -1,0 +1,1595 @@
+{
+  "model": "O7P7-AA2-JM-v1.0",
+  "CAD": "AA2-Frozen-Research-SW2026-v1",
+  "total_math_foot_poses": 171,
+  "pose_leg_rows": 348,
+  "document_count": 32,
+  "coverage": {
+    "kernel": [
+      {
+        "scope": "selected_exchange",
+        "evidence": "positive_native_boolean",
+        "count": 342
+      },
+      {
+        "scope": "wheel_endpoint",
+        "evidence": "positive_native_boolean",
+        "count": 38
+      },
+      {
+        "scope": "wheel_endpoint",
+        "evidence": "zero_positive_boolean",
+        "count": 8
+      },
+      {
+        "scope": "fixed_leg_pitch_sample",
+        "evidence": "positive_native_boolean",
+        "count": 212
+      },
+      {
+        "scope": "fixed_leg_pitch_sample",
+        "evidence": "zero_positive_boolean",
+        "count": 12
+      },
+      {
+        "scope": "selected_exchange",
+        "evidence": "positive_SAT_bound",
+        "count": 6498
+      },
+      {
+        "scope": "wheel_endpoint",
+        "evidence": "positive_SAT_bound",
+        "count": 278
+      },
+      {
+        "scope": "fixed_leg_pitch_sample",
+        "evidence": "positive_SAT_bound",
+        "count": 2776
+      }
+    ],
+    "total_native_boolean": 612,
+    "total_SAT": 9552,
+    "carrier_all": 342,
+    "carrier_max": {
+      "frame_id": "C-L-balanced-2/L/038",
+      "path_id": "C-L-balanced-2",
+      "side": "R",
+      "concept": "reduced",
+      "scope": "selected_exchange",
+      "grade_mm": "",
+      "pitch_from_level_deg": "",
+      "prev_next": "[\"C-L-balanced-2/L/037\",\"C-L-balanced-2/L/039\"]",
+      "angles_deg": "[6.379982562182543,-1.3958556440658587,1.1131941385122309e-14]",
+      "part_a": "carrier",
+      "part_b": "CPE",
+      "distance_lower_bound_mm": "0.0",
+      "volume_mm3": "840.1609078157152",
+      "evidence": "positive_native_boolean",
+      "centroid_xyz_mm": "[-1.309389136421927,126.41104644363516,51.37969357877124]"
+    },
+    "carrier_min": {
+      "frame_id": "C-R-balanced-2/R/000",
+      "path_id": "C-R-balanced-2",
+      "side": "R",
+      "concept": "reduced",
+      "scope": "selected_exchange",
+      "grade_mm": "",
+      "pitch_from_level_deg": "",
+      "prev_next": "[\"C-R-balanced-2/R/000\",\"C-R-balanced-2/R/001\"]",
+      "angles_deg": "[-1.1401069316598362e-16,-0.3775217186199658,1.4926591406245913e-16]",
+      "part_a": "carrier",
+      "part_b": "CPE",
+      "distance_lower_bound_mm": "0.0",
+      "volume_mm3": "811.7595890303056",
+      "evidence": "positive_native_boolean",
+      "centroid_xyz_mm": "[-1.2456652595091875,125.00000229148026,51.29271147851884]"
+    },
+    "E0": [
+      {
+        "concept": "light",
+        "plate_pitch_case": {
+          "gap_mm": 10.000000000000002,
+          "volume_mm3": 0.0,
+          "native": "AA2_Frozen_C_L_balanced_2_L_000_L_light"
+        },
+        "carrier_cpe": {
+          "gap_mm": 5.551115123125783e-14,
+          "volume_mm3": 811.7595890303066,
+          "native": "AA2_Frozen_C_L_balanced_2_L_000_L_light"
+        },
+        "roll_case_cpe": {
+          "gap_mm": 2.991799603735474,
+          "volume_mm3": 0.0,
+          "native": "AA2_Frozen_C_L_balanced_2_L_000_L_light"
+        }
+      },
+      {
+        "concept": "direct",
+        "plate_pitch_case": {
+          "gap_mm": 3.469446951953614e-15,
+          "volume_mm3": 2166.1263431799284,
+          "native": "AA2_Frozen_C_L_balanced_2_L_000_L_direct"
+        },
+        "carrier_cpe": {
+          "gap_mm": 5.551115123125783e-14,
+          "volume_mm3": 811.7595890303066,
+          "native": "AA2_Frozen_C_L_balanced_2_L_000_L_direct"
+        },
+        "roll_case_cpe": {
+          "gap_mm": 1.5491531417966757,
+          "volume_mm3": 0.0,
+          "native": "AA2_Frozen_C_L_balanced_2_L_000_L_direct"
+        }
+      },
+      {
+        "concept": "reduced",
+        "plate_pitch_case": {
+          "gap_mm": 12.257650672131275,
+          "volume_mm3": 0.0,
+          "native": "AA2_Frozen_C_L_balanced_2_L_000_L_reduced"
+        },
+        "carrier_cpe": {
+          "gap_mm": 5.551115123125783e-14,
+          "volume_mm3": 811.7595890303068,
+          "native": "AA2_Frozen_C_L_balanced_2_L_000_L_reduced"
+        },
+        "roll_case_cpe": {
+          "gap_mm": 12.24053414004874,
+          "volume_mm3": 0.0,
+          "native": "AA2_Frozen_C_L_balanced_2_L_000_L_reduced"
+        }
+      }
+    ],
+    "native_doc_counts": {
+      "wheel": 7,
+      "foot": 25
+    },
+    "unique_native_frame_ids": 15,
+    "native_concepts": {
+      "reduced": 30,
+      "direct": 1,
+      "light": 1
+    },
+    "native_forbidden": {
+      "wheel": 8,
+      "foot": 26
+    }
+  },
+  "stow": [
+    {
+      "math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_version": "AA2-Frozen-Research-SW2026-v1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "side": "L",
+      "grade_mm": 0,
+      "relative_pitch_deg": 0.0,
+      "math_sole_face_Z_mm": 21.779030974820586,
+      "rigid_plate_min_Z_mm": 21.779030974820586,
+      "target_shortfall_mm": null,
+      "math_face_minus_solid_min_mm": 0.0,
+      "math_plate_wheel_proxy_mm": -13.664226882745641,
+      "native_plate_wheel_gap_mm": 0.0,
+      "native_plate_wheel_overlap_mm3": 3501.285727988423,
+      "evidence": "transformed eight-corner solid and original native fixed pose; not a sweep"
+    },
+    {
+      "math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_version": "AA2-Frozen-Research-SW2026-v1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "side": "R",
+      "grade_mm": 0,
+      "relative_pitch_deg": 0.0,
+      "math_sole_face_Z_mm": 21.779030974820586,
+      "rigid_plate_min_Z_mm": 21.779030974820586,
+      "target_shortfall_mm": null,
+      "math_face_minus_solid_min_mm": 0.0,
+      "math_plate_wheel_proxy_mm": -13.664226882745641,
+      "native_plate_wheel_gap_mm": 0.0,
+      "native_plate_wheel_overlap_mm3": 3501.2857279884224,
+      "evidence": "transformed eight-corner solid and original native fixed pose; not a sweep"
+    },
+    {
+      "math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_version": "AA2-Frozen-Research-SW2026-v1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/20",
+      "side": "L",
+      "grade_mm": 20,
+      "relative_pitch_deg": 144.1859863170174,
+      "math_sole_face_Z_mm": 24.551662401635888,
+      "rigid_plate_min_Z_mm": 18.064296618341707,
+      "target_shortfall_mm": 1.9357033816582927,
+      "math_face_minus_solid_min_mm": 6.48736578329418,
+      "math_plate_wheel_proxy_mm": 115.40582978051737,
+      "native_plate_wheel_gap_mm": 115.40582978051735,
+      "native_plate_wheel_overlap_mm3": 0.0,
+      "evidence": "transformed eight-corner solid and original native fixed pose; not a sweep"
+    },
+    {
+      "math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_version": "AA2-Frozen-Research-SW2026-v1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/20",
+      "side": "R",
+      "grade_mm": 20,
+      "relative_pitch_deg": 144.1859863170174,
+      "math_sole_face_Z_mm": 24.551662401635888,
+      "rigid_plate_min_Z_mm": 18.064296618341707,
+      "target_shortfall_mm": 1.9357033816582927,
+      "math_face_minus_solid_min_mm": 6.48736578329418,
+      "math_plate_wheel_proxy_mm": 115.40582978051737,
+      "native_plate_wheel_gap_mm": 115.40582978051735,
+      "native_plate_wheel_overlap_mm3": 0.0,
+      "evidence": "transformed eight-corner solid and original native fixed pose; not a sweep"
+    },
+    {
+      "math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_version": "AA2-Frozen-Research-SW2026-v1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/39",
+      "side": "L",
+      "grade_mm": 39,
+      "relative_pitch_deg": 150.1859863170174,
+      "math_sole_face_Z_mm": 40.583296454847954,
+      "rigid_plate_min_Z_mm": 33.6421454541777,
+      "target_shortfall_mm": 5.357854545822299,
+      "math_face_minus_solid_min_mm": 6.941151000670253,
+      "math_plate_wheel_proxy_mm": 110.06930551158764,
+      "native_plate_wheel_gap_mm": 110.06930551158776,
+      "native_plate_wheel_overlap_mm3": 0.0,
+      "evidence": "transformed eight-corner solid and original native fixed pose; not a sweep"
+    },
+    {
+      "math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_version": "AA2-Frozen-Research-SW2026-v1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/39",
+      "side": "R",
+      "grade_mm": 39,
+      "relative_pitch_deg": 150.1859863170174,
+      "math_sole_face_Z_mm": 40.583296454847954,
+      "rigid_plate_min_Z_mm": 33.6421454541777,
+      "target_shortfall_mm": 5.357854545822299,
+      "math_face_minus_solid_min_mm": 6.941151000670253,
+      "math_plate_wheel_proxy_mm": 110.06930551158764,
+      "native_plate_wheel_gap_mm": 110.06930551158776,
+      "native_plate_wheel_overlap_mm3": 0.0,
+      "evidence": "transformed eight-corner solid and original native fixed pose; not a sweep"
+    }
+  ],
+  "sweep": {
+    "L": {
+      "worst": {
+        "side": "L",
+        "path_id": "O7P7-AA2-JM-v1.0/wheel",
+        "frame_id": "O7P7-AA2-JM-v1.0/wheel/sweep/71.140730",
+        "rel_pitch_deg": 71.14073,
+        "plate_Z_mm": -86.3305161118592,
+        "wheel_Z_mm": 3.110263957430699e-13,
+        "aux_Z_mm": 1.255942524491406e-13
+      },
+      "penetrating": 65,
+      "first_negative": {
+        "side": "L",
+        "path_id": "O7P7-AA2-JM-v1.0/wheel",
+        "frame_id": "O7P7-AA2-JM-v1.0/wheel/sweep/9.880657",
+        "rel_pitch_deg": 9.880657,
+        "plate_Z_mm": -3.218812446839763,
+        "wheel_Z_mm": 3.110263957430699e-13,
+        "aux_Z_mm": 1.255942524491406e-13
+      },
+      "last_negative": {
+        "side": "L",
+        "path_id": "O7P7-AA2-JM-v1.0/wheel",
+        "frame_id": "O7P7-AA2-JM-v1.0/wheel/sweep/136.353067",
+        "rel_pitch_deg": 136.353067,
+        "plate_Z_mm": -1.361363706219123,
+        "wheel_Z_mm": 3.110263957430699e-13,
+        "aux_Z_mm": 1.255942524491406e-13
+      }
+    },
+    "R": {
+      "worst": {
+        "side": "R",
+        "path_id": "O7P7-AA2-JM-v1.0/wheel",
+        "frame_id": "O7P7-AA2-JM-v1.0/wheel/sweep/71.140730",
+        "rel_pitch_deg": 71.14073,
+        "plate_Z_mm": -86.3305161118592,
+        "wheel_Z_mm": 3.110263957430699e-13,
+        "aux_Z_mm": 1.255942524491406e-13
+      },
+      "penetrating": 65,
+      "first_negative": {
+        "side": "R",
+        "path_id": "O7P7-AA2-JM-v1.0/wheel",
+        "frame_id": "O7P7-AA2-JM-v1.0/wheel/sweep/9.880657",
+        "rel_pitch_deg": 9.880657,
+        "plate_Z_mm": -3.218812446839763,
+        "wheel_Z_mm": 3.110263957430699e-13,
+        "aux_Z_mm": 1.255942524491406e-13
+      },
+      "last_negative": {
+        "side": "R",
+        "path_id": "O7P7-AA2-JM-v1.0/wheel",
+        "frame_id": "O7P7-AA2-JM-v1.0/wheel/sweep/136.353067",
+        "rel_pitch_deg": 136.353067,
+        "plate_Z_mm": -1.361363706219123,
+        "wheel_Z_mm": 3.110263957430699e-13,
+        "aux_Z_mm": 1.255942524491406e-13
+      }
+    }
+  },
+  "load_pairs": 1026,
+  "load_peaks": {
+    "Roll": {
+      "distal_radial_N": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/069-mid",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Roll",
+        "point_E_world_m": [
+          -3.0531133177191805e-16,
+          -0.12245767022441809,
+          0.050232772272088
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.125,
+          0.064
+        ],
+        "unit_axis_world": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "force_upstream_station_N": [
+          -134.57413663018787,
+          24.851305810552898,
+          0.0
+        ],
+        "force_downstream_station_N": [
+          134.57413663018787,
+          -24.851305810552898,
+          -0.0
+        ],
+        "couple_upstream_station_Nm": [
+          2.902794721620905,
+          15.71913751553922,
+          3.1078980183473037
+        ],
+        "couple_downstream_station_Nm": [
+          -2.902794721620905,
+          -15.71913751553922,
+          -3.1078980183473037
+        ],
+        "distal_radial_N": 144.88879500000036,
+        "distal_axial_signed_N": 0.0,
+        "E_equivalent_overturning_Nm": 15.98491480829043,
+        "math_required_axis_Nm": -3.122262182115567,
+        "bearing_equiv_A_N": 401.4438085060508,
+        "bearing_equiv_B_N": 264.59430850605054,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 1.7763568394002505e-15,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 5.684341886080802e-14,
+          "bearing_B_radial_N": 5.684341886080802e-14
+        }
+      },
+      "distal_axial_signed_N": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/062",
+        "support_side": "L",
+        "physical_side": "R",
+        "axis": "Roll",
+        "point_E_world_m": [
+          -2.220446049250313e-16,
+          0.12746833386366527,
+          0.05021931322692941
+        ],
+        "pivot_world_m": [
+          0.0,
+          0.125,
+          0.064
+        ],
+        "unit_axis_world": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "force_upstream_station_N": [
+          7.80887620836247,
+          -0.3183701904730263,
+          -0.12013970435171993
+        ],
+        "force_downstream_station_N": [
+          -7.80887620836247,
+          0.3183701904730263,
+          0.12013970435171993
+        ],
+        "couple_upstream_station_Nm": [
+          0.0773713925780831,
+          0.10488080288341284,
+          0.026200465308931373
+        ],
+        "couple_downstream_station_Nm": [
+          -0.0773713925780831,
+          -0.10488080288341284,
+          -0.026200465308931373
+        ],
+        "distal_radial_N": 1.1039961048465388,
+        "distal_axial_signed_N": -0.12013970435171993,
+        "E_equivalent_overturning_Nm": 0.1303315587374798,
+        "math_required_axis_Nm": -0.04016076852248718,
+        "bearing_equiv_A_N": 2.250955824634984,
+        "bearing_equiv_B_N": 6.34178340561457,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 4.440892098500626e-16,
+          "bearing_B_radial_N": 8.881784197001252e-16
+        }
+      },
+      "E_equivalent_overturning_Nm": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/064",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Roll",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12245233236310227,
+          0.050233759060226535
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.125,
+          0.064
+        ],
+        "unit_axis_world": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "force_upstream_station_N": [
+          -134.56449057765764,
+          24.903484210557504,
+          0.0
+        ],
+        "force_downstream_station_N": [
+          134.56449057765764,
+          -24.903484210557504,
+          -0.0
+        ],
+        "couple_upstream_station_Nm": [
+          2.934919320054095,
+          15.85866137647425,
+          3.1038165131837445
+        ],
+        "couple_downstream_station_Nm": [
+          -2.934919320054095,
+          -15.85866137647425,
+          -3.1038165131837445
+        ],
+        "distal_radial_N": 144.888795,
+        "distal_axial_signed_N": 0.0,
+        "E_equivalent_overturning_Nm": 16.127953747109487,
+        "math_required_axis_Nm": -3.118188369772858,
+        "bearing_equiv_A_N": 404.4237863981144,
+        "bearing_equiv_B_N": 267.57428639811434,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 5.684341886080802e-14,
+          "bearing_B_radial_N": 5.684341886080802e-14
+        }
+      },
+      "math_required_axis_Nm": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/071",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Roll",
+        "point_E_world_m": [
+          2.636779683484747e-16,
+          -0.122459840360089,
+          0.050232371700116185
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.125,
+          0.064
+        ],
+        "unit_axis_world": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "force_upstream_station_N": [
+          -134.5780522862552,
+          24.830092490523608,
+          0.0
+        ],
+        "force_downstream_station_N": [
+          134.5780522862552,
+          -24.830092490523608,
+          -0.0
+        ],
+        "couple_upstream_station_Nm": [
+          2.8910880992135497,
+          15.669575356137809,
+          3.11323582338718
+        ],
+        "couple_downstream_station_Nm": [
+          -2.8910880992135497,
+          -15.669575356137809,
+          -3.11323582338718
+        ],
+        "distal_radial_N": 144.888795,
+        "distal_axial_signed_N": 0.0,
+        "E_equivalent_overturning_Nm": 15.93405103039072,
+        "math_required_axis_Nm": -3.127594513270714,
+        "bearing_equiv_A_N": 400.38414646647334,
+        "bearing_equiv_B_N": 263.5346464664733,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 0.0,
+          "bearing_B_radial_N": 0.0
+        }
+      },
+      "bearing_equiv_A_N": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/064",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Roll",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12245233236310227,
+          0.050233759060226535
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.125,
+          0.064
+        ],
+        "unit_axis_world": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "force_upstream_station_N": [
+          -134.56449057765764,
+          24.903484210557504,
+          0.0
+        ],
+        "force_downstream_station_N": [
+          134.56449057765764,
+          -24.903484210557504,
+          -0.0
+        ],
+        "couple_upstream_station_Nm": [
+          2.934919320054095,
+          15.85866137647425,
+          3.1038165131837445
+        ],
+        "couple_downstream_station_Nm": [
+          -2.934919320054095,
+          -15.85866137647425,
+          -3.1038165131837445
+        ],
+        "distal_radial_N": 144.888795,
+        "distal_axial_signed_N": 0.0,
+        "E_equivalent_overturning_Nm": 16.127953747109487,
+        "math_required_axis_Nm": -3.118188369772858,
+        "bearing_equiv_A_N": 404.4237863981144,
+        "bearing_equiv_B_N": 267.57428639811434,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 5.684341886080802e-14,
+          "bearing_B_radial_N": 5.684341886080802e-14
+        }
+      },
+      "bearing_equiv_B_N": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/064",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Roll",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12245233236310227,
+          0.050233759060226535
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.125,
+          0.064
+        ],
+        "unit_axis_world": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "force_upstream_station_N": [
+          -134.56449057765764,
+          24.903484210557504,
+          0.0
+        ],
+        "force_downstream_station_N": [
+          134.56449057765764,
+          -24.903484210557504,
+          -0.0
+        ],
+        "couple_upstream_station_Nm": [
+          2.934919320054095,
+          15.85866137647425,
+          3.1038165131837445
+        ],
+        "couple_downstream_station_Nm": [
+          -2.934919320054095,
+          -15.85866137647425,
+          -3.1038165131837445
+        ],
+        "distal_radial_N": 144.888795,
+        "distal_axial_signed_N": 0.0,
+        "E_equivalent_overturning_Nm": 16.127953747109487,
+        "math_required_axis_Nm": -3.118188369772858,
+        "bearing_equiv_A_N": 404.4237863981144,
+        "bearing_equiv_B_N": 267.57428639811434,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 5.684341886080802e-14,
+          "bearing_B_radial_N": 5.684341886080802e-14
+        }
+      }
+    },
+    "Pitch": {
+      "distal_radial_N": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/072",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Pitch",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12246024068473133,
+          0.05023229784530081
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.12246022814126038,
+          0.05023230015922942
+        ],
+        "unit_axis_world": [
+          0.0,
+          0.983407131483613,
+          0.1814122756242584
+        ],
+        "force_upstream_station_N": [
+          -117.54263086274611,
+          -65.53759536171698,
+          24.82617921304196
+        ],
+        "force_downstream_station_N": [
+          117.54263086274611,
+          65.53759536171698,
+          -24.82617921304196
+        ],
+        "couple_upstream_station_Nm": [
+          3.8692095653217047,
+          -1.0075603283847419,
+          15.65943704937036
+        ],
+        "couple_downstream_station_Nm": [
+          -3.8692095653217047,
+          1.0075603283847419,
+          -15.65943704937036
+        ],
+        "distal_radial_N": 139.38309177197416,
+        "distal_axial_signed_N": 25.7124471161312,
+        "E_equivalent_overturning_Nm": 3.9982446743179367,
+        "math_required_axis_Nm": -15.631753442653547,
+        "bearing_equiv_A_N": 51.166669057309264,
+        "bearing_equiv_B_N": 119.34546484503251,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 4.440892098500626e-16,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 7.105427357601002e-15,
+          "bearing_B_radial_N": 1.4210854715202004e-14
+        }
+      },
+      "distal_axial_signed_N": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/065",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Pitch",
+        "point_E_world_m": [
+          -1.249000902703301e-16,
+          -0.1224521220782353,
+          0.05023379797853522
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.12245210939725483,
+          0.05023380032556396
+        ],
+        "unit_axis_world": [
+          0.0,
+          0.9832999767454313,
+          0.1819921859103692
+        ],
+        "force_upstream_station_N": [
+          -117.15232389680972,
+          -66.20296632917157,
+          24.90553964574108
+        ],
+        "force_downstream_station_N": [
+          117.15232389680972,
+          66.20296632917157,
+          -24.90553964574108
+        ],
+        "couple_upstream_station_Nm": [
+          3.907249824436901,
+          -0.9505577447655549,
+          15.852443280627805
+        ],
+        "couple_downstream_station_Nm": [
+          -3.907249824436901,
+          0.9505577447655549,
+          -15.852443280627805
+        ],
+        "distal_radial_N": 139.36790420801657,
+        "distal_axial_signed_N": 25.79464063094388,
+        "E_equivalent_overturning_Nm": 4.021213898401324,
+        "math_required_axis_Nm": -15.824851598895691,
+        "bearing_equiv_A_N": 51.89339847976399,
+        "bearing_equiv_B_N": 119.40021607355858,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 1.4210854715202004e-14,
+          "bearing_B_radial_N": 1.4210854715202004e-14
+        }
+      },
+      "E_equivalent_overturning_Nm": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/064",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Pitch",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12245233236310227,
+          0.050233759060226535
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.12245231967272219,
+          0.050233761408794285
+        ],
+        "unit_axis_world": [
+          0.0,
+          0.9833027565146941,
+          0.1819771662341294
+        ],
+        "force_upstream_station_N": [
+          -117.1182437107264,
+          -66.26401070369499,
+          24.90348421055749
+        ],
+        "force_downstream_station_N": [
+          117.1182437107264,
+          66.26401070369499,
+          -24.90348421055749
+        ],
+        "couple_upstream_station_Nm": [
+          3.9111437064116856,
+          -0.9527095920572288,
+          15.85866137647425
+        ],
+        "couple_downstream_station_Nm": [
+          -3.9111437064116856,
+          0.9527095920572288,
+          -15.85866137647425
+        ],
+        "distal_radial_N": 139.36829819827938,
+        "distal_axial_signed_N": 25.79251181893438,
+        "E_equivalent_overturning_Nm": 4.025506261205115,
+        "math_required_axis_Nm": -15.83107772129779,
+        "bearing_equiv_A_N": 51.867068546404255,
+        "bearing_equiv_B_N": 119.48246631312887,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 1.1102230246251565e-16,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 3.552713678800501e-15,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 0.0,
+          "bearing_B_radial_N": 2.842170943040401e-14
+        }
+      },
+      "math_required_axis_Nm": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/064",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Pitch",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12245233236310227,
+          0.050233759060226535
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.12245231967272219,
+          0.050233761408794285
+        ],
+        "unit_axis_world": [
+          0.0,
+          0.9833027565146941,
+          0.1819771662341294
+        ],
+        "force_upstream_station_N": [
+          -117.1182437107264,
+          -66.26401070369499,
+          24.90348421055749
+        ],
+        "force_downstream_station_N": [
+          117.1182437107264,
+          66.26401070369499,
+          -24.90348421055749
+        ],
+        "couple_upstream_station_Nm": [
+          3.9111437064116856,
+          -0.9527095920572288,
+          15.85866137647425
+        ],
+        "couple_downstream_station_Nm": [
+          -3.9111437064116856,
+          0.9527095920572288,
+          -15.85866137647425
+        ],
+        "distal_radial_N": 139.36829819827938,
+        "distal_axial_signed_N": 25.79251181893438,
+        "E_equivalent_overturning_Nm": 4.025506261205115,
+        "math_required_axis_Nm": -15.83107772129779,
+        "bearing_equiv_A_N": 51.867068546404255,
+        "bearing_equiv_B_N": 119.48246631312887,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 1.1102230246251565e-16,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 3.552713678800501e-15,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 0.0,
+          "bearing_B_radial_N": 2.842170943040401e-14
+        }
+      },
+      "bearing_equiv_A_N": {
+        "path_id": "C-R-balanced-2",
+        "frame_id": "C-R-balanced-2/R/064",
+        "support_side": "R",
+        "physical_side": "R",
+        "axis": "Pitch",
+        "point_E_world_m": [
+          2.3592239273284576e-16,
+          0.12245232221396013,
+          0.05023376093849419
+        ],
+        "pivot_world_m": [
+          0.0,
+          0.12245230952421081,
+          0.05023376328695554
+        ],
+        "unit_axis_world": [
+          0.0,
+          0.9833026223603184,
+          -0.18197789112779983
+        ],
+        "force_upstream_station_N": [
+          -117.12053878415774,
+          -66.25991683065597,
+          -24.903583411893838
+        ],
+        "force_downstream_station_N": [
+          117.12053878415774,
+          66.25991683065597,
+          24.903583411893838
+        ],
+        "couple_upstream_station_Nm": [
+          -3.91085793968223,
+          0.9526185713645312,
+          15.858013489950967
+        ],
+        "couple_downstream_station_Nm": [
+          3.91085793968223,
+          -0.9526185713645312,
+          -15.858013489950967
+        ],
+        "distal_radial_N": 139.368279183925,
+        "distal_axial_signed_N": -25.792614561651767,
+        "E_equivalent_overturning_Nm": 4.0252070713050445,
+        "math_required_axis_Nm": -15.830429294239472,
+        "bearing_equiv_A_N": 119.47716106752748,
+        "bearing_equiv_B_N": 51.86792794634912,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 2.220446049250313e-16,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 3.552713678800501e-15,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 1.4210854715202004e-14,
+          "bearing_B_radial_N": 7.105427357601002e-15
+        }
+      },
+      "bearing_equiv_B_N": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/064",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Pitch",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12245233236310227,
+          0.050233759060226535
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.12245231967272219,
+          0.050233761408794285
+        ],
+        "unit_axis_world": [
+          0.0,
+          0.9833027565146941,
+          0.1819771662341294
+        ],
+        "force_upstream_station_N": [
+          -117.1182437107264,
+          -66.26401070369499,
+          24.90348421055749
+        ],
+        "force_downstream_station_N": [
+          117.1182437107264,
+          66.26401070369499,
+          -24.90348421055749
+        ],
+        "couple_upstream_station_Nm": [
+          3.9111437064116856,
+          -0.9527095920572288,
+          15.85866137647425
+        ],
+        "couple_downstream_station_Nm": [
+          -3.9111437064116856,
+          0.9527095920572288,
+          -15.85866137647425
+        ],
+        "distal_radial_N": 139.36829819827938,
+        "distal_axial_signed_N": 25.79251181893438,
+        "E_equivalent_overturning_Nm": 4.025506261205115,
+        "math_required_axis_Nm": -15.83107772129779,
+        "bearing_equiv_A_N": 51.867068546404255,
+        "bearing_equiv_B_N": 119.48246631312887,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 1.1102230246251565e-16,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 3.552713678800501e-15,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0,
+          "bearing_A_radial_N": 0.0,
+          "bearing_B_radial_N": 2.842170943040401e-14
+        }
+      }
+    },
+    "Yaw": {
+      "distal_radial_N": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/064",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Yaw",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12245233236310227,
+          0.050233759060226535
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.12245231967272219,
+          0.050233761408794285
+        ],
+        "unit_axis_world": [
+          -0.019810245421330332,
+          -0.18194145464062475,
+          0.9831097910506233
+        ],
+        "force_upstream_station_N": [
+          2.6657555833397595,
+          24.90348421055749,
+          134.53808335038227
+        ],
+        "force_downstream_station_N": [
+          -2.6657555833397595,
+          -24.90348421055749,
+          -134.53808335038227
+        ],
+        "couple_upstream_station_Nm": [
+          2.696485582126367,
+          15.858661376474252,
+          -2.9889239141179593
+        ],
+        "couple_downstream_station_Nm": [
+          -2.696485582126367,
+          -15.858661376474252,
+          2.9889239141179593
+        ],
+        "distal_radial_N": 25.939860181434728,
+        "distal_axial_signed_N": 139.34094826138514,
+        "E_equivalent_overturning_Nm": 16.08627287933074,
+        "math_required_axis_Nm": 2.98376286572591,
+        "bearing_equiv_A_N": null,
+        "bearing_equiv_B_N": null,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 3.552713678800501e-15,
+          "output_signed_Nm": 0.0
+        }
+      },
+      "distal_axial_signed_N": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/073",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Yaw",
+        "point_E_world_m": [
+          1.3877787807814457e-16,
+          -0.12246000485314401,
+          0.0502323413517789
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.1224599923162783,
+          0.05023234366471059
+        ],
+        "unit_axis_world": [
+          -0.013220774938349925,
+          -0.18141326367564653,
+          0.9833180761445302
+        ],
+        "force_upstream_station_N": [
+          1.7792300633791018,
+          24.82848439381944,
+          134.56658706134075
+        ],
+        "force_downstream_station_N": [
+          -1.7792300633791018,
+          -24.82848439381944,
+          -134.56658706134075
+        ],
+        "couple_upstream_station_Nm": [
+          2.721173612772172,
+          15.66180535773555,
+          -2.9256927176404393
+        ],
+        "couple_downstream_station_Nm": [
+          -2.721173612772172,
+          -15.66180535773555,
+          2.9256927176404393
+        ],
+        "distal_radial_N": 25.78077642789631,
+        "distal_axial_signed_N": 139.37046952417572,
+        "E_equivalent_overturning_Nm": 15.89644403300441,
+        "math_required_axis_Nm": 2.9205472127767145,
+        "bearing_equiv_A_N": null,
+        "bearing_equiv_B_N": null,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 0.0,
+          "output_signed_Nm": 0.0
+        }
+      },
+      "E_equivalent_overturning_Nm": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/064",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Yaw",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12245233236310227,
+          0.050233759060226535
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.12245231967272219,
+          0.050233761408794285
+        ],
+        "unit_axis_world": [
+          -0.019810245421330332,
+          -0.18194145464062475,
+          0.9831097910506233
+        ],
+        "force_upstream_station_N": [
+          2.6657555833397595,
+          24.90348421055749,
+          134.53808335038227
+        ],
+        "force_downstream_station_N": [
+          -2.6657555833397595,
+          -24.90348421055749,
+          -134.53808335038227
+        ],
+        "couple_upstream_station_Nm": [
+          2.696485582126367,
+          15.858661376474252,
+          -2.9889239141179593
+        ],
+        "couple_downstream_station_Nm": [
+          -2.696485582126367,
+          -15.858661376474252,
+          2.9889239141179593
+        ],
+        "distal_radial_N": 25.939860181434728,
+        "distal_axial_signed_N": 139.34094826138514,
+        "E_equivalent_overturning_Nm": 16.08627287933074,
+        "math_required_axis_Nm": 2.98376286572591,
+        "bearing_equiv_A_N": null,
+        "bearing_equiv_B_N": null,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 3.552713678800501e-15,
+          "output_signed_Nm": 0.0
+        }
+      },
+      "math_required_axis_Nm": {
+        "path_id": "C-L-balanced-2",
+        "frame_id": "C-L-balanced-2/L/064",
+        "support_side": "L",
+        "physical_side": "L",
+        "axis": "Yaw",
+        "point_E_world_m": [
+          -9.71445146547012e-17,
+          -0.12245233236310227,
+          0.050233759060226535
+        ],
+        "pivot_world_m": [
+          0.0,
+          -0.12245231967272219,
+          0.050233761408794285
+        ],
+        "unit_axis_world": [
+          -0.019810245421330332,
+          -0.18194145464062475,
+          0.9831097910506233
+        ],
+        "force_upstream_station_N": [
+          2.6657555833397595,
+          24.90348421055749,
+          134.53808335038227
+        ],
+        "force_downstream_station_N": [
+          -2.6657555833397595,
+          -24.90348421055749,
+          -134.53808335038227
+        ],
+        "couple_upstream_station_Nm": [
+          2.696485582126367,
+          15.858661376474252,
+          -2.9889239141179593
+        ],
+        "couple_downstream_station_Nm": [
+          -2.696485582126367,
+          -15.858661376474252,
+          2.9889239141179593
+        ],
+        "distal_radial_N": 25.939860181434728,
+        "distal_axial_signed_N": 139.34094826138514,
+        "E_equivalent_overturning_Nm": 16.08627287933074,
+        "math_required_axis_Nm": 2.98376286572591,
+        "bearing_equiv_A_N": null,
+        "bearing_equiv_B_N": null,
+        "actual_bearing_reaction": "待结构承力定义及测量",
+        "errors": {
+          "E_m": 0.0,
+          "pivot_m": 0.0,
+          "axis_direction": 0.0,
+          "CPE_F_N": 0.0,
+          "CPE_M_E_Nm": 0.0,
+          "station_F_N": 0.0,
+          "station_M_Nm": 0.0,
+          "negative_F_N": 0.0,
+          "negative_M_Nm": 0.0,
+          "distal_radial_N": 0.0,
+          "distal_axial_N": 0.0,
+          "overturning_Nm": 3.552713678800501e-15,
+          "output_signed_Nm": 0.0
+        }
+      }
+    }
+  },
+  "Roll_open_interfaces": [
+    {
+      "path_id": "C-L-balanced-2",
+      "frame_id": "C-L-balanced-2/L/000",
+      "side": "L",
+      "concept": "reduced",
+      "prev_frame": "C-L-balanced-2/L/000",
+      "next_frame": "C-L-balanced-2/L/001",
+      "wheel_grade_mm": "",
+      "CAD_assembly_version": "AA2_Installation_C_L_balanced_2_L_000",
+      "roll_deg": "-1.1401069316598362e-16",
+      "pitch_deg": "-0.3775217186199658",
+      "yaw_deg": "1.4926591406245913e-16",
+      "part_A": "Roll_bearing_positive",
+      "part_B": "carrier",
+      "min_gap_mm": "1.4142135623730914",
+      "intersection_mm3": "0",
+      "boolean_code": "0",
+      "closest_point_A_xyz_mm": "[20,-125,55]",
+      "closest_point_B_xyz_mm": "[19,-125,54.00000000000001]",
+      "intersection_witness": "[]",
+      "roll_distal_radial_N": "71.31379499755718",
+      "roll_distal_axial_N": "0.0",
+      "roll_transported_overturn_Nm": "2.1722080764558043",
+      "pitch_distal_radial_N": "68.15987999755718",
+      "pitch_distal_axial_N": "-1.3562875364768213e-16",
+      "pitch_transported_overturn_Nm": "6.107984550990377e-10",
+      "interface_type": "independent_or_running_fit",
+      "pose_result": "separated_or_contact",
+      "coverage": "native exact discrete pose; intervening intervals in kernel table",
+      "wheel_neighbor_stride_deg": "",
+      "reason": "",
+      "image": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_Installation_C_L_balanced_2_L_000.png"
+    },
+    {
+      "path_id": "C-L-balanced-2",
+      "frame_id": "C-L-balanced-2/L/000",
+      "side": "L",
+      "concept": "reduced",
+      "prev_frame": "C-L-balanced-2/L/000",
+      "next_frame": "C-L-balanced-2/L/001",
+      "wheel_grade_mm": "",
+      "CAD_assembly_version": "AA2_Installation_C_L_balanced_2_L_000",
+      "roll_deg": "-1.1401069316598362e-16",
+      "pitch_deg": "-0.3775217186199658",
+      "yaw_deg": "1.4926591406245913e-16",
+      "part_A": "Roll_bearing_negative",
+      "part_B": "carrier",
+      "min_gap_mm": "1.0000000000000009",
+      "intersection_mm3": "0",
+      "boolean_code": "0",
+      "closest_point_A_xyz_mm": "[-20,-125,55]",
+      "closest_point_B_xyz_mm": "[-19,-125,55]",
+      "intersection_witness": "[]",
+      "roll_distal_radial_N": "71.31379499755718",
+      "roll_distal_axial_N": "0.0",
+      "roll_transported_overturn_Nm": "2.1722080764558043",
+      "pitch_distal_radial_N": "68.15987999755718",
+      "pitch_distal_axial_N": "-1.3562875364768213e-16",
+      "pitch_transported_overturn_Nm": "6.107984550990377e-10",
+      "interface_type": "independent_or_running_fit",
+      "pose_result": "separated_or_contact",
+      "coverage": "native exact discrete pose; intervening intervals in kernel table",
+      "wheel_neighbor_stride_deg": "",
+      "reason": "",
+      "image": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_Installation_C_L_balanced_2_L_000.png"
+    }
+  ],
+  "force_max_errors": {
+    "CPE_F_N": 0.0,
+    "negative_F_N": 0.0,
+    "bearing_A_radial_N": 1.7053025658242404e-13,
+    "negative_M_Nm": 0.0,
+    "station_M_Nm": 0.0,
+    "overturning_Nm": 5.329070518200751e-15,
+    "pivot_m": 0.0,
+    "distal_axial_N": 5.684341886080802e-14,
+    "bearing_B_radial_N": 1.1368683772161603e-13,
+    "station_F_N": 0.0,
+    "CPE_M_E_Nm": 0.0,
+    "E_m": 0.0,
+    "output_signed_Nm": 0.0,
+    "axis_direction": 2.220446049250313e-16,
+    "distal_radial_N": 7.105427357601002e-15
+  },
+  "full_part_rows": 384,
+  "provided_native_axis_files": 11,
+  "unique_saved_native_frame_and_leg": 28,
+  "broadphase_total": 206670,
+  "broadphase_detail": [
+    {
+      "coverage": "selected_export",
+      "concept": "light",
+      "evidence": "guaranteed_separation_lower_bound",
+      "count": 38700
+    },
+    {
+      "coverage": "selected_export",
+      "concept": "light",
+      "evidence": "bounding_boxes_overlap_unresolved",
+      "count": 5760
+    },
+    {
+      "coverage": "selected_export",
+      "concept": "direct",
+      "evidence": "guaranteed_separation_lower_bound",
+      "count": 38382
+    },
+    {
+      "coverage": "selected_export",
+      "concept": "direct",
+      "evidence": "bounding_boxes_overlap_unresolved",
+      "count": 6078
+    },
+    {
+      "coverage": "selected_export",
+      "concept": "reduced",
+      "evidence": "guaranteed_separation_lower_bound",
+      "count": 47196
+    },
+    {
+      "coverage": "selected_export",
+      "concept": "reduced",
+      "evidence": "bounding_boxes_overlap_unresolved",
+      "count": 5814
+    },
+    {
+      "coverage": "wheel_endpoint",
+      "concept": "light",
+      "evidence": "guaranteed_separation_lower_bound",
+      "count": 672
+    },
+    {
+      "coverage": "wheel_endpoint",
+      "concept": "light",
+      "evidence": "bounding_boxes_overlap_unresolved",
+      "count": 108
+    },
+    {
+      "coverage": "wheel_endpoint",
+      "concept": "direct",
+      "evidence": "guaranteed_separation_lower_bound",
+      "count": 670
+    },
+    {
+      "coverage": "wheel_endpoint",
+      "concept": "direct",
+      "evidence": "bounding_boxes_overlap_unresolved",
+      "count": 110
+    },
+    {
+      "coverage": "wheel_endpoint",
+      "concept": "reduced",
+      "evidence": "guaranteed_separation_lower_bound",
+      "count": 818
+    },
+    {
+      "coverage": "wheel_endpoint",
+      "concept": "reduced",
+      "evidence": "bounding_boxes_overlap_unresolved",
+      "count": 112
+    },
+    {
+      "coverage": "fixed_leg_arbitrary_pitch_sample",
+      "concept": "light",
+      "evidence": "guaranteed_separation_lower_bound",
+      "count": 16894
+    },
+    {
+      "coverage": "fixed_leg_arbitrary_pitch_sample",
+      "concept": "light",
+      "evidence": "bounding_boxes_overlap_unresolved",
+      "count": 2606
+    },
+    {
+      "coverage": "fixed_leg_arbitrary_pitch_sample",
+      "concept": "direct",
+      "evidence": "guaranteed_separation_lower_bound",
+      "count": 16826
+    },
+    {
+      "coverage": "fixed_leg_arbitrary_pitch_sample",
+      "concept": "direct",
+      "evidence": "bounding_boxes_overlap_unresolved",
+      "count": 2674
+    },
+    {
+      "coverage": "fixed_leg_arbitrary_pitch_sample",
+      "concept": "reduced",
+      "evidence": "guaranteed_separation_lower_bound",
+      "count": 20562
+    },
+    {
+      "coverage": "fixed_leg_arbitrary_pitch_sample",
+      "concept": "reduced",
+      "evidence": "bounding_boxes_overlap_unresolved",
+      "count": 2688
+    }
+  ],
+  "math_source_hashes_ok": true,
+  "independent_source_pins": 22,
+  "original_manifest_checks": 44,
+  "source_sha256": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\实体_路径变换同帧扳手和轮式定姿.json": "649904da03a07d69927e78d752daf6633adaf676f7f9908aaf7ed6ba4f194a32",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_实体边界机读.json": "f49a7a7421b443f6537c1b0a7461dd7ae60ef00c6adbb38ca1e6db71c4d3135b",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_成对姿态接地与支承.json": "db4d7bcdb620e250a8e93c5d59e3670643c5d7db91e361bc26e33216cd0ec7e9",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_工况核查表.csv": "ec093fa36c66841ad5eae49f3459b1c81be7d1dbb6b8a09f7909845cdca7146d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_SolidWorks内核采样布尔.csv": "ebb2da6e2136545b467f33909af5044fad9bdb90edec68b431f0c852bb906851",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_同帧支承扳手与当量反力.csv": "bf0b571c7b61e02c379eddeb91ff3b12a0c54682eb7c588d9ee7809453a7d3d2",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_原模型与实体逐件差异.csv": "72fc0757e44a751f860d97abc9f3e07397d0962068c0932dd69a741c0720c351",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_SolidWorks原生与复核资料.zip": "4272447907a6a1d43d99692b7677bca0303def2a0c7cc9a8b208a4eed35aeffd",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\AA2_成对姿态包络筛查.csv": "e4a251934948148d1ead3590ad08b8797ff4e69644889f3f42098ca5cd791b4a",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\结项文件_SHA256.json": "1b67f00a975ede8270b3b935060655e1d082399925b829d002013a8065d60760"
+  }
+}

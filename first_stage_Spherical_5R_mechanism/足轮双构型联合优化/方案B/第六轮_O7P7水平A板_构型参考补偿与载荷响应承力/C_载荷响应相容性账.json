@@ -1,0 +1,707 @@
+{
+  "qualified": false,
+  "stop": "相容性使增量压缩为零，正间隙单边挡止力归零",
+  "rows": [
+    {
+      "frame_id": "C-L-balanced-2/L/000",
+      "physical_leg": "L",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 73.57499999999948,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": 71.37657899999948,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        0.0018608972239827562,
+        -2.143947933173581
+      ],
+      "uncovered_RP_Nm": [
+        0.0018608972239827562,
+        -2.143947933173581
+      ],
+      "yaw_reaction_on_CPE_Nm": 1.2261357481910505e-05,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 23.0,
+      "hypothetical_normal_stop_force_N": 93.21512752928612,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": false,
+      "body_foot_clearance_mm": 0.0,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 1.4714999999999896
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.2942999999999979
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.07357499999999947
+        }
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/000",
+      "physical_leg": "R",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 73.57499999999928,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": 71.37657899999928,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        -0.0018608972240054325,
+        -2.14394931317374
+      ],
+      "uncovered_RP_Nm": [
+        -0.0018608972240054325,
+        -2.14394931317374
+      ],
+      "yaw_reaction_on_CPE_Nm": -1.2261357482052318e-05,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 23.0,
+      "hypothetical_normal_stop_force_N": 93.21518752929305,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": false,
+      "body_foot_clearance_mm": 0.0,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 1.4714999999999856
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.2942999999999971
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.07357499999999928
+        }
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "physical_leg": "L",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 147.14999999999992,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": 144.95157899999992,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        -3.0988909349666676,
+        -15.84121141270917
+      ],
+      "uncovered_RP_Nm": [
+        -3.0988909349666676,
+        -15.84121141270917
+      ],
+      "yaw_reaction_on_CPE_Nm": -2.985252456754095,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 22.615963399837963,
+      "hypothetical_normal_stop_force_N": 700.4438030184762,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": false,
+      "body_foot_clearance_mm": 0.0,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 2.9429999999999983
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.5885999999999997
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.14714999999999992
+        }
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "physical_leg": "R",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 0.0,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": -2.198421,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        -0.0,
+        0.03692851094450643
+      ],
+      "uncovered_RP_Nm": [
+        -0.0,
+        0.03692851094450643
+      ],
+      "yaw_reaction_on_CPE_Nm": 0.006728690120244109,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 22.61771334891806,
+      "hypothetical_normal_stop_force_N": 1.6327252173913036,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": true,
+      "body_foot_clearance_mm": 0.0,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        }
+      ]
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "physical_leg": "L",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 0.0,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": -2.198421,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        -0.0,
+        0.03692850440011166
+      ],
+      "uncovered_RP_Nm": [
+        -0.0,
+        0.03692850440011166
+      ],
+      "yaw_reaction_on_CPE_Nm": -0.00672903140592385,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 22.617709340653413,
+      "hypothetical_normal_stop_force_N": 1.6327252173913036,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": true,
+      "body_foot_clearance_mm": 0.0,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        }
+      ]
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "physical_leg": "R",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 147.15000000000063,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": 144.95157900000063,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        3.0985699097343082,
+        -15.840562574927098
+      ],
+      "uncovered_RP_Nm": [
+        3.0985699097343082,
+        -15.840562574927098
+      ],
+      "yaw_reaction_on_CPE_Nm": 2.9850448281307473,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 22.615960314287324,
+      "hypothetical_normal_stop_force_N": 700.4152092060419,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": false,
+      "body_foot_clearance_mm": 0.0,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 2.9430000000000125
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.5886000000000026
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.14715000000000064
+        }
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/080",
+      "physical_leg": "L",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 147.14999999999998,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": 144.95157899999998,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        -3.0320343888446404,
+        -15.705947947556348
+      ],
+      "uncovered_RP_Nm": [
+        -3.0320343888446404,
+        -15.705947947556348
+      ],
+      "yaw_reaction_on_CPE_Nm": -2.9360991240317165,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 22.615940063708244,
+      "hypothetical_normal_stop_force_N": 694.4636350871681,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": false,
+      "body_foot_clearance_mm": 0.0,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 2.9429999999999996
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.5885999999999999
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.14714999999999998
+        }
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/080",
+      "physical_leg": "R",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 0.0,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": -2.198421,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        -0.0,
+        0.03692072591278969
+      ],
+      "uncovered_RP_Nm": [
+        -0.0,
+        0.03692072591278969
+      ],
+      "yaw_reaction_on_CPE_Nm": 0.006748063816966807,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 22.61294522772178,
+      "hypothetical_normal_stop_force_N": 1.6327252173913038,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": true,
+      "body_foot_clearance_mm": 4.999999999999997,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        }
+      ]
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/080",
+      "physical_leg": "L",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 0.0,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": -2.198421,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        -0.0,
+        0.03692072607413784
+      ],
+      "uncovered_RP_Nm": [
+        -0.0,
+        0.03692072607413784
+      ],
+      "yaw_reaction_on_CPE_Nm": -0.006748062575591944,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 22.61294532654316,
+      "hypothetical_normal_stop_force_N": 1.6327252173913036,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": true,
+      "body_foot_clearance_mm": 4.999999999999997,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        }
+      ]
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/080",
+      "physical_leg": "R",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 147.15000000000012,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": 144.95157900000012,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        3.032036757681625,
+        -15.705946944030934
+      ],
+      "uncovered_RP_Nm": [
+        3.032036757681625,
+        -15.705946944030934
+      ],
+      "yaw_reaction_on_CPE_Nm": 2.9360986108374942,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 22.615940171365004,
+      "hypothetical_normal_stop_force_N": 694.4635874088885,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": false,
+      "body_foot_clearance_mm": 0.0,
+      "wheels_reaction_N_if_any": null,
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 2.9430000000000023
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.5886000000000005
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": 0.14715000000000011
+        }
+      ]
+    },
+    {
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "physical_leg": "L",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 0.0,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": -2.198421,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        -0.0,
+        0.03755268000000001
+      ],
+      "uncovered_RP_Nm": [
+        -0.0,
+        0.03755268000000001
+      ],
+      "yaw_reaction_on_CPE_Nm": 2.57684924638485e-18,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 23.00000000000002,
+      "hypothetical_normal_stop_force_N": 1.6327252173913034,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": true,
+      "body_foot_clearance_mm": 21.779030974820575,
+      "wheels_reaction_N_if_any": [
+        [
+          [
+            0.0,
+            1.2376591083766371e-08,
+            52.86819530450328
+          ],
+          [
+            0.0,
+            0.0,
+            20.706804695496714
+          ]
+        ],
+        [
+          [
+            0.0,
+            -1.2376591083766371e-08,
+            52.86819530450331
+          ],
+          [
+            0.0,
+            0.0,
+            20.70680469549669
+          ]
+        ]
+      ],
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        }
+      ]
+    },
+    {
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "physical_leg": "R",
+      "seat_basis": "positive and negative F1 seat footprints, shared normal guide",
+      "ground_Fz_N": 0.0,
+      "foot_side_gravity_N": 2.198421,
+      "signed_force_into_series_guided_pad_N": -2.198421,
+      "compression_domain_fixed_mm": [
+        0.0,
+        0.0
+      ],
+      "gap_initial": "strictly positive (symbolic h>0)",
+      "unilateral_gap_remainder": "h (>0), congruence unchanged",
+      "locked_Pitch_contact_force_N": 0.0,
+      "return_mechanism": "compression spring releases stop at h>0; tension restraint carries distal weight",
+      "required_RP_Nm": [
+        -0.0,
+        0.03755268000000001
+      ],
+      "uncovered_RP_Nm": [
+        -0.0,
+        0.03755268000000001
+      ],
+      "yaw_reaction_on_CPE_Nm": 2.57684924638485e-18,
+      "hypothetical_vertical_hold_effective_Pitch_arm_mm": 23.00000000000002,
+      "hypothetical_normal_stop_force_N": 1.6327252173913034,
+      "normal_axis_horizontal_error": 0.0,
+      "zero_contact_confirmed": true,
+      "body_foot_clearance_mm": 21.779030974820575,
+      "wheels_reaction_N_if_any": [
+        [
+          [
+            0.0,
+            1.2376591083766371e-08,
+            52.86819530450328
+          ],
+          [
+            0.0,
+            0.0,
+            20.706804695496714
+          ]
+        ],
+        [
+          [
+            0.0,
+            -1.2376591083766371e-08,
+            52.86819530450331
+          ],
+          [
+            0.0,
+            0.0,
+            20.70680469549669
+          ]
+        ]
+      ],
+      "rule_status": "blocked: positive mechanical gap cannot close in frozen interface",
+      "stroke_sensitivity": [
+        {
+          "needed_stroke_mm": 0.05,
+          "relative_E_to_sole_change_mm": 0.05,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.05,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 0.25,
+          "relative_E_to_sole_change_mm": 0.25,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 0.25,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        },
+        {
+          "needed_stroke_mm": 1.0,
+          "relative_E_to_sole_change_mm": 1.0,
+          "nominal_ground_plane_change_mm_if_ankle_reference_fixed": 1.0,
+          "stiffness_kN_per_mm_if_full_load_delta_at_that_stroke": null
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "two_feet_are_on_ground": true,
+      "normal_share_gap_N": 147.14999999999992,
+      "load_side": "L",
+      "zero_side": "R",
+      "geometric_input_each_mm": 0.0,
+      "permitted_state": "both open at δ=0 with h>0",
+      "loaded_pitch_missing_Nm": -15.84121141270917,
+      "unloaded_pitch_missing_Nm": 0.03692851094450643,
+      "deltaV_source": "external contact does no extra work under zero virtual trigger displacement; stored spring cannot be engaged by force label"
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "two_feet_are_on_ground": true,
+      "normal_share_gap_N": 147.15000000000063,
+      "load_side": "R",
+      "zero_side": "L",
+      "geometric_input_each_mm": 0.0,
+      "permitted_state": "both open at δ=0 with h>0",
+      "loaded_pitch_missing_Nm": -15.840562574927098,
+      "unloaded_pitch_missing_Nm": 0.03692850440011166,
+      "deltaV_source": "external contact does no extra work under zero virtual trigger displacement; stored spring cannot be engaged by force label"
+    }
+  ],
+  "mass_layer": "局部质量不会把零行程变为闭合；有效候选及硬件容量尚无依据"
+}

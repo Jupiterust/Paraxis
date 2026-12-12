@@ -1,0 +1,163 @@
+{
+  "strict_split": [
+    {
+      "status": "complete_sampled",
+      "peak_Nm": 10.711081130961773,
+      "peak_angle_deg": 40.19306141885746,
+      "minimum_cop_mm": 4.999999999999973,
+      "max_friction_use": 1.0000000000000002,
+      "max_abs_foot_pitch_hold_Nm": 10.294410386853368,
+      "minimum_fold_deg": {
+        "ODP": 34.15504912583308,
+        "OCP": 47.746083312492544,
+        "CPD": 70.31941312187782,
+        "EPD": 55.23808017402183
+      },
+      "max_sample_force_change_N": 2.500000000000221,
+      "steps": 394,
+      "last_foot_clearance_mm": [
+        44.241315223357375,
+        44.241315223357375
+      ],
+      "sample_minimum_support_mm": 25.92633865024496,
+      "last_reactions_N": [
+        0.0,
+        53.31758508224031,
+        20.25741491775971,
+        0.0,
+        53.317585082240186,
+        20.2574149177598
+      ],
+      "split_tread_continuous_math": true,
+      "split_peak_Nm": 10.476801792570072,
+      "split_last_reactions_N": [
+        0.0,
+        53.31758508224024,
+        20.257414917759746,
+        0.0,
+        53.31758508224024,
+        20.25741491775976
+      ],
+      "passive_C2_recheck_on_same_locus": null,
+      "split_max_adjacent_group_component_change_N": 2.5000000000000258,
+      "split_force_balance_max_N": 3.5782488083668795e-13,
+      "split_peak_friction_utilization": 1.0,
+      "source": "严格接触_分带辅轮_394样点.csv",
+      "mu": 0.45,
+      "cop_min_distance_to_edge_mm": 5.0,
+      "stage_samples": 41
+    },
+    {
+      "status": "complete_sampled",
+      "peak_Nm": 10.711081130961775,
+      "peak_angle_deg": 40.19306141885746,
+      "minimum_cop_mm": 4.999999999999973,
+      "max_friction_use": 1.0,
+      "max_abs_foot_pitch_hold_Nm": 10.294410386853343,
+      "minimum_fold_deg": {
+        "ODP": 34.15366358584548,
+        "OCP": 47.74507692281688,
+        "CPD": 70.31941312187782,
+        "EPD": 55.237323901986315
+      },
+      "max_sample_force_change_N": 2.5000000000000764,
+      "steps": 554,
+      "last_foot_clearance_mm": [
+        44.241315223357375,
+        44.241315223357375
+      ],
+      "sample_minimum_support_mm": 25.92633865024496,
+      "last_reactions_N": [
+        0.0,
+        53.31758508224029,
+        20.257414917759718,
+        0.0,
+        53.317585082240186,
+        20.257414917759785
+      ],
+      "split_tread_continuous_math": true,
+      "split_peak_Nm": 10.476801792570075,
+      "split_last_reactions_N": [
+        0.0,
+        53.31758508224026,
+        20.257414917759743,
+        0.0,
+        53.317585082240235,
+        20.257414917759764
+      ],
+      "passive_C2_recheck_on_same_locus": null,
+      "split_max_adjacent_group_component_change_N": 2.5000000000002824,
+      "split_force_balance_max_N": 3.979039320256561e-13,
+      "split_peak_friction_utilization": 1.0,
+      "source": "严格接触_分带辅轮_554样点.csv",
+      "mu": 0.45,
+      "cop_min_distance_to_edge_mm": 5.0,
+      "stage_samples": 81
+    }
+  ],
+  "original_c2_failure_frames": [
+    213,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    336
+  ],
+  "maximum_joint_pitch_residual_Nm": 2.355714545619195,
+  "release_with_support_pitch_constraint_removed": [
+    213,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    336
+  ],
+  "release_without_torque_cap": [
+    233,
+    234,
+    235,
+    236,
+    237
+  ],
+  "release_without_reference_moment": [],
+  "release_without_stow_moment": [],
+  "diagnostic_scope": "one-at-a-time fixed-geometry LP constraint removal, never a pass for passive mechanics"
+}

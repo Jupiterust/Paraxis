@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\C-Z法向化简单次替代LP\entry.py", line 195, in <module>
+    preflight()
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\C-Z法向化简单次替代LP\entry.py", line 133, in preflight
+    bound, *_ = bind()
+                ^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\C-Z法向化简单次替代LP\entry.py", line 105, in bind
+    assert (reduced.Aeq.shape, reduced.Aub.shape) == ((3, 697), (28, 697))
+            ^^^^^^^^^^^
+AttributeError: 'NormalCZ' object has no attribute 'Aeq'. Did you mean: 'eq'?

@@ -1,0 +1,23 @@
+{
+  "raw_return": {
+    "status": 0,
+    "success": true,
+    "x": [
+      0.125,
+      0.875
+    ],
+    "crossover_iterations": 0
+  },
+  "strict_gate": {
+    "front_end_crossover_counter": 0,
+    "raw_native_counters": {
+      "ipm_nit": 14,
+      "simplex_nit": 0,
+      "crossover_nit": null
+    },
+    "passed": false,
+    "failures": [
+      "native.crossover_nit:missing_or_invalid"
+    ]
+  }
+}

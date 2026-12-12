@@ -1,0 +1,1749 @@
+[
+  {
+    "seed": "N12",
+    "reference": "N02",
+    "triggered": true,
+    "parents": [
+      {
+        "parent": "N05",
+        "improvements": [
+          {
+            "metric": "width",
+            "improvement": 24,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 162,
+              "err": 1e-08,
+              "call": null,
+              "frame": "原 E0 冻结布局",
+              "seed": "N05"
+            },
+            "N02": {
+              "value": 186,
+              "err": 1e-08,
+              "call": null,
+              "frame": "原 E0 冻结布局",
+              "seed": "N02"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "CPE",
+            "improvement": 4.251328138931286,
+            "combined_uncertainty": 0.3111766893471206,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 4.737295561199528,
+              "err": 0.1553676837014119,
+              "call": "B-explicit-0077",
+              "frame": "C-L-balanced-2/L/063",
+              "side": "R",
+              "direction": "L",
+              "node": 63,
+              "version": "归档起步节点_v1.0",
+              "force_key": "063_L_IPM",
+              "source_call": "B-explicit-642",
+              "old_eval": "G2-explicit_B-0074",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "curve",
+            "improvement": 9.615141504259828,
+            "combined_uncertainty": 0.0234375,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 20.355213417161746,
+              "err": 0.011718750000000005,
+              "call": "B-explicit-0071",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "N02": {
+              "value": 29.970354921421574,
+              "err": 0.011718749999999993,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "overall",
+            "improvement": 4.251328138931286,
+            "combined_uncertainty": 0.3111766893471206,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 4.737295561199528,
+              "err": 0.1553676837014119,
+              "call": "B-explicit-0077",
+              "frame": "C-L-balanced-2/L/063",
+              "side": "R",
+              "direction": "L",
+              "node": 63,
+              "version": "归档起步节点_v1.0",
+              "force_key": "063_L_IPM",
+              "source_call": "B-explicit-642",
+              "old_eval": "G2-explicit_B-0074",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "pressure064",
+            "improvement": 8.67070182719533,
+            "combined_uncertainty": 2e-07,
+            "threshold": 7.417204292270276,
+            "pass_threshold": true,
+            "parent": {
+              "value": 750.3911310542229,
+              "err": 1e-07,
+              "call": "B-explicit-0073",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 741.7204292270276,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "support064",
+            "improvement": 49.31061060806701,
+            "combined_uncertainty": 2e-07,
+            "threshold": 11.27468895892737,
+            "pass_threshold": true,
+            "parent": {
+              "value": 1176.779506500804,
+              "err": 1e-07,
+              "call": "B-explicit-0073",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 1127.468895892737,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "remaining_stops": [],
+        "improvement_satisfied": true,
+        "trade": true
+      },
+      {
+        "parent": "N07",
+        "improvements": [
+          {
+            "metric": "CPE",
+            "improvement": 4.057939893005063,
+            "combined_uncertainty": 0.31137181558048366,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 13.046563593135877,
+              "err": 0.15556280993477495,
+              "call": "B-explicit-0099",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "R",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-390",
+              "old_eval": "G2-explicit_B-0070",
+              "dataset": "priority",
+              "pair": "CPE_other.1",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "Bmin",
+            "improvement": 1.1820330805284698,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 9.95345919418684,
+              "err": 1e-08,
+              "call": "B-explicit-0104",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "L",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-387",
+              "old_eval": "G2-explicit_B-0067",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 11.13549227471531,
+              "err": 1e-08,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "remaining_stops": [],
+        "improvement_satisfied": true,
+        "trade": true
+      }
+    ],
+    "rule": "逾0.25毫米／毫米每弧度或1%，且超过合并误差；各父项按共同键；至少一项有明确代价或阻断"
+  },
+  {
+    "seed": "N13",
+    "reference": "N02",
+    "triggered": true,
+    "parents": [
+      {
+        "parent": "N05",
+        "improvements": [
+          {
+            "metric": "width",
+            "improvement": 24,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 162,
+              "err": 1e-08,
+              "call": null,
+              "frame": "原 E0 冻结布局",
+              "seed": "N05"
+            },
+            "N02": {
+              "value": 186,
+              "err": 1e-08,
+              "call": null,
+              "frame": "原 E0 冻结布局",
+              "seed": "N02"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "CPE",
+            "improvement": 4.251328138931286,
+            "combined_uncertainty": 0.3111766893471206,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 4.737295561199528,
+              "err": 0.1553676837014119,
+              "call": "B-explicit-0077",
+              "frame": "C-L-balanced-2/L/063",
+              "side": "R",
+              "direction": "L",
+              "node": 63,
+              "version": "归档起步节点_v1.0",
+              "force_key": "063_L_IPM",
+              "source_call": "B-explicit-642",
+              "old_eval": "G2-explicit_B-0074",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "curve",
+            "improvement": 9.615141504259828,
+            "combined_uncertainty": 0.0234375,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 20.355213417161746,
+              "err": 0.011718750000000005,
+              "call": "B-explicit-0071",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "N02": {
+              "value": 29.970354921421574,
+              "err": 0.011718749999999993,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "overall",
+            "improvement": 4.251328138931286,
+            "combined_uncertainty": 0.3111766893471206,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 4.737295561199528,
+              "err": 0.1553676837014119,
+              "call": "B-explicit-0077",
+              "frame": "C-L-balanced-2/L/063",
+              "side": "R",
+              "direction": "L",
+              "node": 63,
+              "version": "归档起步节点_v1.0",
+              "force_key": "063_L_IPM",
+              "source_call": "B-explicit-642",
+              "old_eval": "G2-explicit_B-0074",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "pressure064",
+            "improvement": 8.67070182719533,
+            "combined_uncertainty": 2e-07,
+            "threshold": 7.417204292270276,
+            "pass_threshold": true,
+            "parent": {
+              "value": 750.3911310542229,
+              "err": 1e-07,
+              "call": "B-explicit-0073",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 741.7204292270276,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "support064",
+            "improvement": 49.31061060806701,
+            "combined_uncertainty": 2e-07,
+            "threshold": 11.27468895892737,
+            "pass_threshold": true,
+            "parent": {
+              "value": 1176.779506500804,
+              "err": 1e-07,
+              "call": "B-explicit-0073",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 1127.468895892737,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "remaining_stops": [],
+        "improvement_satisfied": true,
+        "trade": true
+      },
+      {
+        "parent": "N08",
+        "improvements": [
+          {
+            "metric": "curve",
+            "improvement": 2.905681542388912,
+            "combined_uncertainty": 0.020507812499999997,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 32.876036463810486,
+              "err": 0.008789062500000003,
+              "call": "B-explicit-0124",
+              "frame": "C-L-balanced-2/L/063",
+              "side": "L",
+              "direction": "L",
+              "node": 63,
+              "version": "归档起步节点_v1.0",
+              "force_key": "063_L_IPM",
+              "source_call": "B-explicit-641",
+              "old_eval": "G2-explicit_B-0073",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "N02": {
+              "value": 29.970354921421574,
+              "err": 0.011718749999999993,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "Bmin",
+            "improvement": 6.379265499368295,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 4.756226775347014,
+              "err": 1e-08,
+              "call": "B-explicit-0119",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 11.13549227471531,
+              "err": 1e-08,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "remaining_stops": [],
+        "improvement_satisfied": true,
+        "trade": true
+      }
+    ],
+    "rule": "逾0.25毫米／毫米每弧度或1%，且超过合并误差；各父项按共同键；至少一项有明确代价或阻断"
+  },
+  {
+    "seed": "N14",
+    "reference": "N02",
+    "triggered": true,
+    "parents": [
+      {
+        "parent": "N07",
+        "improvements": [
+          {
+            "metric": "overall",
+            "improvement": 2.4901131214919694,
+            "combined_uncertainty": 0.31137181558048366,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 11.478736821622784,
+              "err": 0.15556280993477495,
+              "call": "B-explicit-0104",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "L",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-387",
+              "old_eval": "G2-explicit_B-0067",
+              "dataset": "priority",
+              "pair": "I盒1",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "Bmin",
+            "improvement": 1.1820330805284698,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 9.95345919418684,
+              "err": 1e-08,
+              "call": "B-explicit-0104",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "L",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-387",
+              "old_eval": "G2-explicit_B-0067",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 11.13549227471531,
+              "err": 1e-08,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "remaining_stops": [],
+        "improvement_satisfied": true,
+        "trade": true
+      },
+      {
+        "parent": "N10",
+        "improvements": [
+          {
+            "metric": "Bmin",
+            "improvement": 11.442957227723282,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 22.57844950243859,
+              "err": 1e-08,
+              "call": "B-explicit-0150",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "L",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-385",
+              "old_eval": "G2-explicit_B-0065",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 11.13549227471531,
+              "err": 1e-08,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority"
+            },
+            "complete_pairs": 14
+          },
+          {
+            "metric": "同键合法闭环恢复",
+            "witness": [],
+            "pass_threshold": false
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "CPE",
+            "improvement": 3.631751447172972,
+            "combined_uncertainty": 0.3200888548267481,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 5.356872252957842,
+              "err": 0.16427984918103944,
+              "call": "B-explicit-0151",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.1",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 14
+          },
+          {
+            "metric": "overall",
+            "improvement": 3.631751447172972,
+            "combined_uncertainty": 0.3200888548267481,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 5.356872252957842,
+              "err": 0.16427984918103944,
+              "call": "B-explicit-0151",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.1",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 14
+          },
+          {
+            "metric": "pressure064",
+            "improvement": 38.48357399363181,
+            "combined_uncertainty": 2e-07,
+            "threshold": 7.417204292270276,
+            "pass_threshold": true,
+            "parent": {
+              "value": 780.2040032206594,
+              "err": 1e-07,
+              "call": "B-explicit-0153",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 741.7204292270276,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 14
+          },
+          {
+            "metric": "support064",
+            "improvement": 158.27777240803357,
+            "combined_uncertainty": 2e-07,
+            "threshold": 11.27468895892737,
+            "pass_threshold": true,
+            "parent": {
+              "value": 1285.7466683007706,
+              "err": 1e-07,
+              "call": "B-explicit-0153",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 1127.468895892737,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 14
+          },
+          {
+            "metric": "drive064",
+            "improvement": 9.141057771006574,
+            "combined_uncertainty": 2e-07,
+            "threshold": 0.09320261181544401,
+            "pass_threshold": true,
+            "parent": {
+              "value": 18.461318952550975,
+              "err": 1e-07,
+              "call": "B-explicit-0153",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 9.320261181544401,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 14
+          }
+        ],
+        "remaining_stops": [
+          {
+            "call": "B-explicit-0154",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+            "side": "L",
+            "direction": "",
+            "node": null,
+            "version": "450 mm A板孤立配载",
+            "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+            "source_call": "B-explicit-215",
+            "old_eval": "G2-explicit_B-0079",
+            "dataset": "priority"
+          },
+          {
+            "call": "B-explicit-0155",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "O7P7-AA2-JM-v1.0/wheel/0",
+            "side": "R",
+            "direction": "",
+            "node": null,
+            "version": "450 mm A板孤立配载",
+            "force_key": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\轮式孤立端点载荷矩阵.csv",
+            "source_call": "B-explicit-216",
+            "old_eval": "G2-explicit_B-0080",
+            "dataset": "priority"
+          }
+        ],
+        "improvement_satisfied": true,
+        "trade": true
+      }
+    ],
+    "rule": "逾0.25毫米／毫米每弧度或1%，且超过合并误差；各父项按共同键；至少一项有明确代价或阻断"
+  },
+  {
+    "seed": "N15",
+    "reference": "N02",
+    "triggered": false,
+    "parents": [
+      {
+        "parent": "N09",
+        "improvements": [
+          {
+            "metric": "pressure064",
+            "improvement": -30.404251847667297,
+            "combined_uncertainty": 2e-07,
+            "threshold": 7.417204292270276,
+            "pass_threshold": false,
+            "parent": {
+              "value": 772.1246810746949,
+              "err": 1e-07,
+              "call": "B-explicit-0137",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 741.7204292270276,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "CPE",
+            "improvement": 1.4978004388440072,
+            "combined_uncertainty": 0.30906926290813086,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 7.490823261286807,
+              "err": 0.15326025726242215,
+              "call": "B-explicit-0135",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.1",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "curve",
+            "improvement": 2.024944423526396,
+            "combined_uncertainty": 0.02734375,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 27.94541049789518,
+              "err": 0.015625000000000007,
+              "call": "B-explicit-0135",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.1",
+              "piece": "曲柄中心线"
+            },
+            "N02": {
+              "value": 29.970354921421574,
+              "err": 0.011718749999999993,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "overall",
+            "improvement": 1.4978004388440072,
+            "combined_uncertainty": 0.30906926290813086,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 7.490823261286807,
+              "err": 0.15326025726242215,
+              "call": "B-explicit-0135",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.1",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "pressure064",
+            "improvement": 30.404251847667297,
+            "combined_uncertainty": 2e-07,
+            "threshold": 7.417204292270276,
+            "pass_threshold": true,
+            "parent": {
+              "value": 772.1246810746949,
+              "err": 1e-07,
+              "call": "B-explicit-0137",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 741.7204292270276,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "support064",
+            "improvement": 21.00054205099127,
+            "combined_uncertainty": 2e-07,
+            "threshold": 11.27468895892737,
+            "pass_threshold": true,
+            "parent": {
+              "value": 1148.4694379437283,
+              "err": 1e-07,
+              "call": "B-explicit-0137",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 1127.468895892737,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "drive064",
+            "improvement": 4.9772811931786745,
+            "combined_uncertainty": 2e-07,
+            "threshold": 0.09320261181544401,
+            "pass_threshold": true,
+            "parent": {
+              "value": 14.297542374723076,
+              "err": 1e-07,
+              "call": "B-explicit-0137",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 9.320261181544401,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "remaining_stops": [],
+        "improvement_satisfied": false,
+        "trade": true
+      },
+      {
+        "parent": "N11",
+        "improvements": [
+          {
+            "metric": "Bmin",
+            "improvement": -11.073975579214348,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": false,
+            "parent": {
+              "value": 6.82149172753105,
+              "err": 1e-08,
+              "call": "B-explicit-0162",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "L",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-389",
+              "old_eval": "G2-explicit_B-0069",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 17.8954673067454,
+              "err": 1e-08,
+              "call": "B-explicit-0018",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "L",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-389",
+              "old_eval": "G2-explicit_B-0069",
+              "dataset": "priority"
+            },
+            "complete_pairs": 6
+          },
+          {
+            "metric": "curve",
+            "improvement": -3.006997276609262,
+            "combined_uncertainty": 0.023437500000000007,
+            "threshold": 0.25,
+            "pass_threshold": false,
+            "parent": {
+              "value": 29.737266286039244,
+              "err": 0.011718750000000005,
+              "call": "B-explicit-0163",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "R",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-390",
+              "old_eval": "G2-explicit_B-0070",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "N02": {
+              "value": 32.744263562648506,
+              "err": 0.011718750000000003,
+              "call": "B-explicit-0019",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "R",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-390",
+              "old_eval": "G2-explicit_B-0070",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "complete_pairs": 6
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "curve",
+            "improvement": 3.006997276609262,
+            "combined_uncertainty": 0.023437500000000007,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 29.737266286039244,
+              "err": 0.011718750000000005,
+              "call": "B-explicit-0163",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "R",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-390",
+              "old_eval": "G2-explicit_B-0070",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "N02": {
+              "value": 32.744263562648506,
+              "err": 0.011718750000000003,
+              "call": "B-explicit-0019",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "R",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-390",
+              "old_eval": "G2-explicit_B-0070",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "complete_pairs": 6
+          },
+          {
+            "metric": "Bmin",
+            "improvement": 11.073975579214348,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 6.82149172753105,
+              "err": 1e-08,
+              "call": "B-explicit-0162",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "L",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-389",
+              "old_eval": "G2-explicit_B-0069",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 17.8954673067454,
+              "err": 1e-08,
+              "call": "B-explicit-0018",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "L",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-389",
+              "old_eval": "G2-explicit_B-0069",
+              "dataset": "priority"
+            },
+            "complete_pairs": 6
+          }
+        ],
+        "remaining_stops": [
+          {
+            "call": "B-explicit-0166",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "C-L-balanced-2/L/064",
+            "side": "L",
+            "direction": "L",
+            "node": 64,
+            "version": "归档起步节点_v1.0",
+            "force_key": "064_L_A_replay",
+            "source_call": "B-explicit-385",
+            "old_eval": "G2-explicit_B-0065",
+            "dataset": "priority"
+          },
+          {
+            "call": "B-explicit-0167",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "C-L-balanced-2/L/064",
+            "side": "R",
+            "direction": "L",
+            "node": 64,
+            "version": "归档起步节点_v1.0",
+            "force_key": "064_L_A_replay",
+            "source_call": "B-explicit-386",
+            "old_eval": "G2-explicit_B-0066",
+            "dataset": "priority"
+          },
+          {
+            "call": "B-explicit-0168",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "C-L-balanced-2/L/064/strict_reflect",
+            "side": "L",
+            "direction": "R",
+            "node": 64,
+            "version": "归档起步节点_v1.0",
+            "force_key": "064_R_A_replay",
+            "source_call": "B-explicit-387",
+            "old_eval": "G2-explicit_B-0067",
+            "dataset": "priority"
+          },
+          {
+            "call": "B-explicit-0169",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "C-L-balanced-2/L/064/strict_reflect",
+            "side": "R",
+            "direction": "R",
+            "node": 64,
+            "version": "归档起步节点_v1.0",
+            "force_key": "064_R_A_replay",
+            "source_call": "B-explicit-388",
+            "old_eval": "G2-explicit_B-0068",
+            "dataset": "priority"
+          },
+          {
+            "call": "B-explicit-0172",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "C-L-balanced-2/L/063",
+            "side": "L",
+            "direction": "L",
+            "node": 63,
+            "version": "归档起步节点_v1.0",
+            "force_key": "063_L_IPM",
+            "source_call": "B-explicit-641",
+            "old_eval": "G2-explicit_B-0073",
+            "dataset": "priority"
+          },
+          {
+            "call": "B-explicit-0173",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "C-L-balanced-2/L/063",
+            "side": "R",
+            "direction": "L",
+            "node": 63,
+            "version": "归档起步节点_v1.0",
+            "force_key": "063_L_IPM",
+            "source_call": "B-explicit-642",
+            "old_eval": "G2-explicit_B-0074",
+            "dataset": "priority"
+          },
+          {
+            "call": "B-explicit-0174",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "C-L-balanced-2/L/063/strict_reflect",
+            "side": "L",
+            "direction": "R",
+            "node": 63,
+            "version": "归档起步节点_v1.0",
+            "force_key": "063_R_IPM",
+            "source_call": "B-explicit-643",
+            "old_eval": "G2-explicit_B-0075",
+            "dataset": "priority"
+          },
+          {
+            "call": "B-explicit-0175",
+            "reason": "曲柄圆与杆球面无实交或分支退化",
+            "frame": "C-L-balanced-2/L/063/strict_reflect",
+            "side": "R",
+            "direction": "R",
+            "node": 63,
+            "version": "归档起步节点_v1.0",
+            "force_key": "063_R_IPM",
+            "source_call": "B-explicit-644",
+            "old_eval": "G2-explicit_B-0076",
+            "dataset": "priority"
+          }
+        ],
+        "improvement_satisfied": false,
+        "trade": true
+      }
+    ],
+    "rule": "逾0.25毫米／毫米每弧度或1%，且超过合并误差；各父项按共同键；至少一项有明确代价或阻断"
+  },
+  {
+    "seed": "N16",
+    "reference": "N02",
+    "triggered": true,
+    "parents": [
+      {
+        "parent": "N01",
+        "improvements": [
+          {
+            "metric": "eye",
+            "improvement": 2.881601747657214,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 316.2152418147541,
+              "err": 1e-08,
+              "call": null,
+              "frame": "原 E0 冻结布局",
+              "seed": "N01"
+            },
+            "N02": {
+              "value": 319.0968435624113,
+              "err": 1e-08,
+              "call": null,
+              "frame": "原 E0 冻结布局",
+              "seed": "N02"
+            },
+            "complete_pairs": 16
+          },
+          {
+            "metric": "support064",
+            "improvement": 0.4106271815810487,
+            "combined_uncertainty": 2e-07,
+            "threshold": 11.27468895892737,
+            "pass_threshold": false,
+            "parent": {
+              "value": 1127.058268711156,
+              "err": 1e-07,
+              "call": "B-explicit-0009",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 1127.468895892737,
+              "err": 1e-07,
+              "call": "B-explicit-0025",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "R",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-388",
+              "old_eval": "G2-explicit_B-0068",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "curve",
+            "improvement": 1.2437613884482346,
+            "combined_uncertainty": 0.023437499999999993,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 28.72659353297334,
+              "err": 0.01171875,
+              "call": "B-explicit-0007",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "N02": {
+              "value": 29.970354921421574,
+              "err": 0.011718749999999993,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.0",
+              "piece": "曲柄中心线"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "remaining_stops": [],
+        "improvement_satisfied": true,
+        "trade": true
+      },
+      {
+        "parent": "N07",
+        "improvements": [
+          {
+            "metric": "CPE",
+            "improvement": 4.057939893005063,
+            "combined_uncertainty": 0.31137181558048366,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 13.046563593135877,
+              "err": 0.15556280993477495,
+              "call": "B-explicit-0099",
+              "frame": "C-L-balanced-2/L/000",
+              "side": "R",
+              "direction": "L",
+              "node": 0,
+              "version": "归档起步节点_v1.0",
+              "force_key": "000_L_A_replay",
+              "source_call": "B-explicit-390",
+              "old_eval": "G2-explicit_B-0070",
+              "dataset": "priority",
+              "pair": "CPE_other.1",
+              "piece": "杆轴中心线"
+            },
+            "N02": {
+              "value": 8.988623700130814,
+              "err": 0.15580900564570868,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority",
+              "pair": "CPE_other.2",
+              "piece": "杆轴中心线"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "tradeoffs": [
+          {
+            "metric": "Bmin",
+            "improvement": 1.1820330805284698,
+            "combined_uncertainty": 2e-08,
+            "threshold": 0.25,
+            "pass_threshold": true,
+            "parent": {
+              "value": 9.95345919418684,
+              "err": 1e-08,
+              "call": "B-explicit-0104",
+              "frame": "C-L-balanced-2/L/064/strict_reflect",
+              "side": "L",
+              "direction": "R",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_R_A_replay",
+              "source_call": "B-explicit-387",
+              "old_eval": "G2-explicit_B-0067",
+              "dataset": "priority"
+            },
+            "N02": {
+              "value": 11.13549227471531,
+              "err": 1e-08,
+              "call": "B-explicit-0023",
+              "frame": "C-L-balanced-2/L/064",
+              "side": "R",
+              "direction": "L",
+              "node": 64,
+              "version": "归档起步节点_v1.0",
+              "force_key": "064_L_A_replay",
+              "source_call": "B-explicit-386",
+              "old_eval": "G2-explicit_B-0066",
+              "dataset": "priority"
+            },
+            "complete_pairs": 16
+          }
+        ],
+        "remaining_stops": [],
+        "improvement_satisfied": true,
+        "trade": true
+      }
+    ],
+    "rule": "逾0.25毫米／毫米每弧度或1%，且超过合并误差；各父项按共同键；至少一项有明确代价或阻断"
+  }
+]

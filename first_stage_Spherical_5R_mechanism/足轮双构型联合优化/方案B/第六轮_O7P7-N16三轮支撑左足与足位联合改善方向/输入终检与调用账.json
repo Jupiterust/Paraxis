@@ -1,0 +1,485 @@
+{
+  "task_SHA256": "E756BB1E33EF6424F0B8D773FC8DB4B919303E4AAB05B159082FE89FCB1E5D53",
+  "task_bytes": 13538,
+  "manifest_SHA256": "ECC16EE9B97E7C7166BC238A262A42D822A678EDFCDF417A4B60996D1619823D",
+  "source_files": 45,
+  "prior": 12365,
+  "prior_project_calls": 8,
+  "prior_closed_unused": 152,
+  "excluded_explicit_diagnostics": 30,
+  "A_calls": 0,
+  "B_calls": 0,
+  "C_calls": 0,
+  "new_poses": 0,
+  "new_explicit_geometry_trials": 0,
+  "numerical_difference_probes": 0,
+  "root_calls": 0,
+  "load_calls": 0,
+  "interval_boxes": 0,
+  "optimizations": 0,
+  "mass_replay": 0,
+  "cumulative": 12365,
+  "certificate": 1,
+  "promotions": 0,
+  "checked_source_records": 65,
+  "source_unchanged": true,
+  "same_point_analytic_states": 8,
+  "diagnostic_profiles_constructed": 0,
+  "actual_inputs": [
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向_正式执行任务书_v1.0_待三方签批.md",
+      "expected": "E756BB1E33EF6424F0B8D773FC8DB4B919303E4AAB05B159082FE89FCB1E5D53",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向_v1.0_三方签批记录.md",
+      "bytes": 13538,
+      "sha256": "E756BB1E33EF6424F0B8D773FC8DB4B919303E4AAB05B159082FE89FCB1E5D53"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向_v1.0_三方签批记录.md",
+      "expected": null,
+      "origin": "本次登记",
+      "bytes": 1857,
+      "sha256": "E202C354DD5CB9E1B455669D8F8611015BFF9D3732318A3223697C70E537BECF"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16轮式侧足轮共触专项_v1.0_三方正式结项归档记录.md",
+      "expected": null,
+      "origin": "本次登记",
+      "bytes": 2288,
+      "sha256": "AE71F7F2B0E6FA39A45B095495D461F230BDEA56E88FC321ED79E6E0FAB752C7"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "expected": "ECC16EE9B97E7C7166BC238A262A42D822A678EDFCDF417A4B60996D1619823D",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16轮式侧足轮共触专项_v1.0_三方正式结项归档记录.md",
+      "bytes": 6385,
+      "sha256": "ECC16EE9B97E7C7166BC238A262A42D822A678EDFCDF417A4B60996D1619823D"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\A0_指纹与前置账.json",
+      "expected": "7067F30806DBDA968C6A7A26D4344B4CDF8606F012DE03F32CB5DECD2A80480E",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 82528,
+      "sha256": "7067F30806DBDA968C6A7A26D4344B4CDF8606F012DE03F32CB5DECD2A80480E"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\A_两锚点原姿态载荷相位.json",
+      "expected": "E4A3A250E6637F08BBC292D8254BCAAD1AC235DA358499D1371882AF77F938C4",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 88720,
+      "sha256": "E4A3A250E6637F08BBC292D8254BCAAD1AC235DA358499D1371882AF77F938C4"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\A_速度矩阵与卸轮条件.json",
+      "expected": "4AC4865DC3E87804DF33C2635630B694B311B99CFD4DFC4488C91E64BEB70E93",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 1230241,
+      "sha256": "4AC4865DC3E87804DF33C2635630B694B311B99CFD4DFC4488C91E64BEB70E93"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\B3_三轮初筛与卸载锚点.json",
+      "expected": "5E7EE8D702F05AC35647730381BCDE132E28AD6A43C21DF1AEAA4AAC56FC11C9",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 598892,
+      "sha256": "5E7EE8D702F05AC35647730381BCDE132E28AD6A43C21DF1AEAA4AAC56FC11C9"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\B3_初次负索引诊断_锚0.json",
+      "expected": "86FF01DFD1E48B187E53CC4BA14EFA79D76D205CC06AB9B906119BD3A5F13CD6",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641820,
+      "sha256": "86FF01DFD1E48B187E53CC4BA14EFA79D76D205CC06AB9B906119BD3A5F13CD6"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\B3_初次负索引诊断_锚1.json",
+      "expected": "FE95B571AC4B3311C25951713743DD3820D74915812F25D2279103ED7A425208",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641813,
+      "sha256": "FE95B571AC4B3311C25951713743DD3820D74915812F25D2279103ED7A425208"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\B4_四轮分支与共触边界.json",
+      "expected": "96F1229CD9318A42C8949CB794B365C441CEA22A42840D3FA3ACE70FEA9E2C87",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 257804,
+      "sha256": "96F1229CD9318A42C8949CB794B365C441CEA22A42840D3FA3ACE70FEA9E2C87"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\BCD_三轮降足有限接续与复核.json",
+      "expected": "53830D708C46B618F75FE32B22196AFF062A265CC09A0F8676002DC1027E8790",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 353572,
+      "sha256": "53830D708C46B618F75FE32B22196AFF062A265CC09A0F8676002DC1027E8790"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_a.py",
+      "expected": "A839E6C2E55FC0D71102FCD5917D773CA06B4270996AD6F75AE9F96C0B6B233A",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 7026,
+      "sha256": "A839E6C2E55FC0D71102FCD5917D773CA06B4270996AD6F75AE9F96C0B6B233A"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_d.py",
+      "expected": "9606F7674CFE4B84A56339B3165D1200D4A3F15AA7735646FA2581CE03983E9C",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 3195,
+      "sha256": "9606F7674CFE4B84A56339B3165D1200D4A3F15AA7735646FA2581CE03983E9C"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_follow.py",
+      "expected": "3DCCA3BBC5FC7595FCEF536B223C93FCB07B84421B2E1CB8AAD6F3B5D0A5292C",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 3963,
+      "sha256": "3DCCA3BBC5FC7595FCEF536B223C93FCB07B84421B2E1CB8AAD6F3B5D0A5292C"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_geom.py",
+      "expected": "38813EDFBEDB8B62A0C66C5649974D07DB81AF7FD3372AAF1040E8F4DD1360ED",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 3932,
+      "sha256": "38813EDFBEDB8B62A0C66C5649974D07DB81AF7FD3372AAF1040E8F4DD1360ED"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_load.py",
+      "expected": "44AF4E850F028E655E40669FFD32A7D57094A66CFE514F6BBF5E986D7688859E",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 6453,
+      "sha256": "44AF4E850F028E655E40669FFD32A7D57094A66CFE514F6BBF5E986D7688859E"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_model.py",
+      "expected": "BEA8356FB5C96FB1C64593AB3C62896514535AA839232D0F1949A2676E49D550",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 8473,
+      "sha256": "BEA8356FB5C96FB1C64593AB3C62896514535AA839232D0F1949A2676E49D550"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_probe.py",
+      "expected": "D5421C8183D9B0A4E0D568147B70A168B2484D3123738318807400338FED68CF",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 1115,
+      "sha256": "D5421C8183D9B0A4E0D568147B70A168B2484D3123738318807400338FED68CF"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_report.py",
+      "expected": "F4C571A65124805FB50A459132841C3F2CB9492FDB64D1115853C2B8F2E75757",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 13492,
+      "sha256": "F4C571A65124805FB50A459132841C3F2CB9492FDB64D1115853C2B8F2E75757"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_run.py",
+      "expected": "000AAC513F96F7D07FBB74F669468CBF73CBCFEE6CFAD534FBBC60654F9F3829",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 8540,
+      "sha256": "000AAC513F96F7D07FBB74F669468CBF73CBCFEE6CFAD534FBBC60654F9F3829"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_space.py",
+      "expected": "2521381A334E560708AC3ADDC4CBE214FAA313549DCF6D627E31CE3C729B51C1",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 4569,
+      "sha256": "2521381A334E560708AC3ADDC4CBE214FAA313549DCF6D627E31CE3C729B51C1"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\D_首次轮相位符号诊断_原始.json",
+      "expected": "0DD93121DCC722F68820B22C6C93DC26334120F710D4E9EA67BC11283322F4F2",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 349884,
+      "sha256": "0DD93121DCC722F68820B22C6C93DC26334120F710D4E9EA67BC11283322F4F2"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\Paraxis_轮式侧共触专项_三方审核报告.md",
+      "expected": "1AA7A98697D50703024EB1B737BDD4DBEDAE3C0C196B8E66C2EE8358C2A569BB",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 7135,
+      "sha256": "1AA7A98697D50703024EB1B737BDD4DBEDAE3C0C196B8E66C2EE8358C2A569BB"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\三轮相位与无滑位移.csv",
+      "expected": "72CA891DF449110C7EA377BAE4D82B15D06C6AEBB63E53CCC1152DA8E34013D8",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 6941,
+      "sha256": "72CA891DF449110C7EA377BAE4D82B15D06C6AEBB63E53CCC1152DA8E34013D8"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "expected": "A478DC21AB9524F1EF1E2A33C7D9C740C47FF107EF055E025EE8820534A8FECC",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 84051,
+      "sha256": "A478DC21AB9524F1EF1E2A33C7D9C740C47FF107EF055E025EE8820534A8FECC"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\001.npz",
+      "expected": "3A415E6F71B3804413F0AE6AC535A8F8FA4C23C894172F468B87BD385B0602B7",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "3A415E6F71B3804413F0AE6AC535A8F8FA4C23C894172F468B87BD385B0602B7"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\002.npz",
+      "expected": "39A1E0E2AC0DFE91DC8B86DAACCCA73FC50A9AE8206DB95502F9A31AE1B5AA15",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "39A1E0E2AC0DFE91DC8B86DAACCCA73FC50A9AE8206DB95502F9A31AE1B5AA15"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\003.npz",
+      "expected": "3347213761D25F9AB253FCD0660C854F7B40003B114E4E4CFAC000431CF90FD0",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "3347213761D25F9AB253FCD0660C854F7B40003B114E4E4CFAC000431CF90FD0"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\004.npz",
+      "expected": "DA0549267E826B01E56C555B2A4E220ABA5DC561679A1A718B4B1C9F50A9ACEF",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "DA0549267E826B01E56C555B2A4E220ABA5DC561679A1A718B4B1C9F50A9ACEF"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\005.npz",
+      "expected": "689266F59993EF10BE9A76780D4EFAEF7C34753B8A6890CBB2E67E1F0F4D1F71",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "689266F59993EF10BE9A76780D4EFAEF7C34753B8A6890CBB2E67E1F0F4D1F71"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\006.npz",
+      "expected": "844B105F9FD8B725296A6F79348A7609AD6BFEF960452E01011EC31C0343D369",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 232,
+      "sha256": "844B105F9FD8B725296A6F79348A7609AD6BFEF960452E01011EC31C0343D369"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\007.npz",
+      "expected": "844B105F9FD8B725296A6F79348A7609AD6BFEF960452E01011EC31C0343D369",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 232,
+      "sha256": "844B105F9FD8B725296A6F79348A7609AD6BFEF960452E01011EC31C0343D369"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\008.npz",
+      "expected": "3A415E6F71B3804413F0AE6AC535A8F8FA4C23C894172F468B87BD385B0602B7",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "3A415E6F71B3804413F0AE6AC535A8F8FA4C23C894172F468B87BD385B0602B7"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_释放后探针1.json",
+      "expected": "421AE418C44014D448E535A0C7BF2F6D828F65BA6AE00A30ADFCA06D7AFE0826",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641627,
+      "sha256": "421AE418C44014D448E535A0C7BF2F6D828F65BA6AE00A30ADFCA06D7AFE0826"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_释放后探针2.json",
+      "expected": "6A1C93696C1A70314D08DF9570B0A143A55188424538F163F13CFB2EC0478DC8",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641649,
+      "sha256": "6A1C93696C1A70314D08DF9570B0A143A55188424538F163F13CFB2EC0478DC8"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_释放后探针3.json",
+      "expected": "13271F52AA91F20A34C52654541C19DC0D9B3EF05DC236F381704D35A61EBD4D",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641650,
+      "sha256": "13271F52AA91F20A34C52654541C19DC0D9B3EF05DC236F381704D35A61EBD4D"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_释放后探针4.json",
+      "expected": "51860585B44DF6DA312D0B7E1382A7AE2F7F8567CEEEF63AA2BA8014F3539BE8",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641624,
+      "sha256": "51860585B44DF6DA312D0B7E1382A7AE2F7F8567CEEEF63AA2BA8014F3539BE8"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_锚0_WA-L零载.json",
+      "expected": "4126C437D3D3D9CCC24CBD07F6FD229D8A42D6A709ADF379838DEF4CB779CF8C",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641753,
+      "sha256": "4126C437D3D3D9CCC24CBD07F6FD229D8A42D6A709ADF379838DEF4CB779CF8C"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_锚1_WA-L零载.json",
+      "expected": "24E5159CB1E1EA888F981357F16CE7750AC7D2DF43EDFCAE6FADB87AE455CCEA",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641746,
+      "sha256": "24E5159CB1E1EA888F981357F16CE7750AC7D2DF43EDFCAE6FADB87AE455CCEA"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\D3_WA-L始端零载独立复配.json",
+      "expected": "43CC1AF5C2E552F31E9D4C5CB37F3A1493D37168422BD1B010A4743F1D5361C5",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641767,
+      "sha256": "43CC1AF5C2E552F31E9D4C5CB37F3A1493D37168422BD1B010A4743F1D5361C5"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\D3_三轮最小已查足隙独立复配.json",
+      "expected": "37E904C21606356378102DE38B4AAA3A28376160FEDD34827C31A6146BC0CF02",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641644,
+      "sha256": "37E904C21606356378102DE38B4AAA3A28376160FEDD34827C31A6146BC0CF02"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧四接口与十二轴.csv",
+      "expected": "E1E1A92F424A3C4C8883953629A289DCB407E8946F3C9EAC598F0B74733EE5A7",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 38717,
+      "sha256": "E1E1A92F424A3C4C8883953629A289DCB407E8946F3C9EAC598F0B74733EE5A7"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\复现.md",
+      "expected": "84AE72B3074ED23252C5D531B523922CC1ADA68FD202BB4C27817EE650ED8D89",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 1148,
+      "sha256": "84AE72B3074ED23252C5D531B523922CC1ADA68FD202BB4C27817EE650ED8D89"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\联合审核机读.json",
+      "expected": "756A78EF6C8ACB4F22CFCBFE07E2627CD035D5F7B2D50BACB4AA124A445E1B2F",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 975,
+      "sha256": "756A78EF6C8ACB4F22CFCBFE07E2627CD035D5F7B2D50BACB4AA124A445E1B2F"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\调用.jsonl",
+      "expected": "1208E5D051BE6484E55333AFC26F9AFCAE926A10B37F614090892E92420CFED4",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 2953,
+      "sha256": "1208E5D051BE6484E55333AFC26F9AFCAE926A10B37F614090892E92420CFED4"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\调试试点登记.md",
+      "expected": "D810E21F70A57A1EF58067A5E67213C4C6CC978D8F8F916307C073E2D16AE7F8",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 1635,
+      "sha256": "D810E21F70A57A1EF58067A5E67213C4C6CC978D8F8F916307C073E2D16AE7F8"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\返回.jsonl",
+      "expected": "08F17788C3145977532DF2CA883B6283BC31EC83178D9723B110D4D5ABA80958",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 4065,
+      "sha256": "08F17788C3145977532DF2CA883B6283BC31EC83178D9723B110D4D5ABA80958"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\逐节点足轮间隙与状态.csv",
+      "expected": "9E0D3DD52C89E400935E4F5AAC576A79E1AC12D10AEBF69336091BDEAC105FDD",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 8972,
+      "sha256": "9E0D3DD52C89E400935E4F5AAC576A79E1AC12D10AEBF69336091BDEAC105FDD"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\交付_SHA256.json",
+      "expected": "BD63CB1CC4413B45D878AA07A0359CED2AE2D90637E48697759F534135D8D9E6",
+      "origin": "阶段III正式归档指纹，由上轮前置核验继承",
+      "bytes": 12028,
+      "sha256": "BD63CB1CC4413B45D878AA07A0359CED2AE2D90637E48697759F534135D8D9E6"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向研究提案_v1.0_待三方联合审核.md",
+      "expected": "8B70476ED81CC4CCAB6A19499F8BCC55D1AF537C00B3908B0C85DC029D44D5D9",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向_正式执行任务书_v1.0_待三方签批.md",
+      "bytes": 8961,
+      "sha256": "8B70476ED81CC4CCAB6A19499F8BCC55D1AF537C00B3908B0C85DC029D44D5D9"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16轮式侧足轮共触构型搜索与零载—正载交接_正式执行任务书_v1.0_待三方签批.md",
+      "expected": "FF32D97CED4B5538F5AF2331AC2808BFCAD3BEAB45D15B5F827C9D889F42AB18",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 15373,
+      "sha256": "FF32D97CED4B5538F5AF2331AC2808BFCAD3BEAB45D15B5F827C9D889F42AB18"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\A_450端点原键重建.json",
+      "expected": "4D0FC97FD98A2859835DC311525224B1113B270D97EA796709CD6938E1924853",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\交付_SHA256.json",
+      "bytes": 109611,
+      "sha256": "4D0FC97FD98A2859835DC311525224B1113B270D97EA796709CD6938E1924853"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\同帧见证\\C_L_接续_80.json",
+      "expected": "7EA3640EDC588EF6BABD7C2DB29E0412FB16432224C18A3771D96B0EBF70F0D6",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 614117,
+      "sha256": "7EA3640EDC588EF6BABD7C2DB29E0412FB16432224C18A3771D96B0EBF70F0D6"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\A0_签批附录34项指纹.json",
+      "expected": "D7FC8A96BFFC29ABDD95345BE3BD370BD7210EB38D3849140416FAEA055230A0",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 15498,
+      "sha256": "D7FC8A96BFFC29ABDD95345BE3BD370BD7210EB38D3849140416FAEA055230A0"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_材料边界与镜像扫掠投影.geojson",
+      "expected": "DB6143AB409B65CA39BA1ABD604FEDD8AC83A048FE9A04933C9A0F8F3AFB1D17",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 113314,
+      "sha256": "DB6143AB409B65CA39BA1ABD604FEDD8AC83A048FE9A04933C9A0F8F3AFB1D17"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_CPE指定安装区高置同轴双驱动联合优化\\B_冻结种子杆长与分支.csv",
+      "expected": "E49A4B95D1C611A18C31CE356AA875D92D3B82C2F7A2FAC8AA836293EB5D3A76",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 27622,
+      "sha256": "E49A4B95D1C611A18C31CE356AA875D92D3B82C2F7A2FAC8AA836293EB5D3A76"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3.py",
+      "expected": "D73F20B16A51322070127EA6FC3123FC5F947EDE654D87D3D94479EEA3AD4218",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\交付_SHA256.json",
+      "bytes": 8169,
+      "sha256": "D73F20B16A51322070127EA6FC3123FC5F947EDE654D87D3D94479EEA3AD4218"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3_route.py",
+      "expected": "9CD5A70959AFB626A49EBF5064197C15D17D0556C159E73C6223C46D29D6165A",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\交付_SHA256.json",
+      "bytes": 10286,
+      "sha256": "9CD5A70959AFB626A49EBF5064197C15D17D0556C159E73C6223C46D29D6165A"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\n16_model.py",
+      "expected": "D819777177AD8E166960B81F560162D467E5704B0DE793A760075CD1AE617D92",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 19962,
+      "sha256": "D819777177AD8E166960B81F560162D467E5704B0DE793A760075CD1AE617D92"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\differential.py",
+      "expected": "1731CE65910F6CF557F715512A7F2DBBB958B03A2EC9BCC9A83611E67B3A7442",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 8837,
+      "sha256": "1731CE65910F6CF557F715512A7F2DBBB958B03A2EC9BCC9A83611E67B3A7442"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_contact_model.py",
+      "expected": "C995CA5D905AEDDF46FB9D870D51DA0BE1343CDE22631552F55B07AC9BF249BE",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 12184,
+      "sha256": "C995CA5D905AEDDF46FB9D870D51DA0BE1343CDE22631552F55B07AC9BF249BE"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_stage_b_ankle.py",
+      "expected": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 16116,
+      "sha256": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\screen_four_angles.py",
+      "expected": "DF53000E209EA7D1112E028F0B1E97763DC71B5DB7BDC929F2767C3D1B55E209",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 12332,
+      "sha256": "DF53000E209EA7D1112E028F0B1E97763DC71B5DB7BDC929F2767C3D1B55E209"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\search_footwheel.py",
+      "expected": "9A14CD68EDDE2707F179AF5D619262D8583C7D25884B06C63836DD3C7BCE522F",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 10011,
+      "sha256": "9A14CD68EDDE2707F179AF5D619262D8583C7D25884B06C63836DD3C7BCE522F"
+    }
+  ]
+}

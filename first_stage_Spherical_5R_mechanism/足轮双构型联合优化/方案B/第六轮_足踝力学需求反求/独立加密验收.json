@@ -1,0 +1,52 @@
+[
+  {
+    "case": "C021_250_250",
+    "topology": "common_C2",
+    "source": "extra_free_17_nodes",
+    "pass_33": true,
+    "increment_ok": true,
+    "largest_component_force_change_N": 8.484603918385563,
+    "first_failure": null,
+    "final_left_N": 22.284817880976046
+  },
+  {
+    "case": "C021_250_250",
+    "topology": "offset14_C2",
+    "source": "extra_free_17_nodes",
+    "pass_33": true,
+    "increment_ok": true,
+    "largest_component_force_change_N": 7.458131643242943,
+    "first_failure": null,
+    "final_left_N": 20.901667882277522
+  },
+  {
+    "case": "C022_300_300",
+    "topology": "offset14_C2",
+    "source": "extra_free_17_nodes",
+    "pass_33": true,
+    "increment_ok": true,
+    "largest_component_force_change_N": 6.034890152046884,
+    "first_failure": null,
+    "final_left_N": 20.52454767937556
+  },
+  {
+    "case": "H4008_400_400",
+    "topology": "common_C2",
+    "source": "extra_free_17_nodes",
+    "pass_33": true,
+    "increment_ok": true,
+    "largest_component_force_change_N": 6.939304104536457,
+    "first_failure": null,
+    "final_left_N": 16.30217291650472
+  },
+  {
+    "case": "N0372_400_400",
+    "topology": "offset14_C2",
+    "source": "extra_free_17_nodes",
+    "pass_33": true,
+    "increment_ok": true,
+    "largest_component_force_change_N": 6.602430892481818,
+    "first_failure": null,
+    "final_left_N": 24.82972082577483
+  }
+]

@@ -1,0 +1,12 @@
+{"call": 1, "package": "verify", "label": "B2_OC/dense_prefix_end/physical", "method": "HiGHS-IPM", "status": 0}
+{"call": 2, "package": "verify", "label": "B2_OC/dense_prefix_end/without_left_roll_pitch", "method": "HiGHS-IPM", "status": 0}
+{"call": 3, "package": "verify", "label": "B2_OC/dense_prefix_end/without_right_roll_pitch", "method": "HiGHS-IPM", "status": 0}
+{"call": 4, "package": "verify", "label": "B2_OC/dense_prefix_end/ideal_ankle_reaction", "method": "HiGHS-IPM", "status": 0}
+{"call": 5, "package": "verify", "label": "C2_OC/dense_prefix_end/physical", "method": "HiGHS-IPM", "status": 0}
+{"call": 6, "package": "verify", "label": "C2_OC/dense_prefix_end/without_left_roll_pitch", "method": "HiGHS-IPM", "status": 0}
+{"call": 7, "package": "verify", "label": "C2_OC/dense_prefix_end/without_right_roll_pitch", "method": "HiGHS-IPM", "status": 0}
+{"call": 8, "package": "verify", "label": "C2_OC/dense_prefix_end/ideal_ankle_reaction", "method": "HiGHS-IPM", "status": 0}
+{"call": 9, "package": "verify", "label": "C2_OC/first_17_node_failure/physical", "method": "HiGHS-IPM", "status": 2}
+{"call": 10, "package": "verify", "label": "C2_OC/first_17_node_failure/without_left_roll_pitch", "method": "HiGHS-IPM", "status": 2}
+{"call": 11, "package": "verify", "label": "C2_OC/first_17_node_failure/without_right_roll_pitch", "method": "HiGHS-IPM", "status": 0}
+{"call": 12, "package": "verify", "label": "C2_OC/first_17_node_failure/ideal_ankle_reaction", "method": "HiGHS-IPM", "status": 0}

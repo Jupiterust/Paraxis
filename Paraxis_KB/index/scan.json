@@ -1,0 +1,30 @@
+{
+  "scan_id": "scan:20261212T201356+0800:491e79dc",
+  "scan_time": "2026-12-12T20:13:56+08:00",
+  "root": "E:\\Paraxis",
+  "files": 7735,
+  "inventory_sha256": "B1888840EC754752FAF52DD8DB2FDCEA8BE534E24E10F5BFD37EE722F523074A",
+  "scope": "recursive metadata excluding *.writing and listed directory names",
+  "file_delta": 1,
+  "byte_delta": 36382,
+  "bytes": 1838805263,
+  "excluded_directory_names": [
+    ".git",
+    "Paraxis_KB",
+    "__pycache__"
+  ],
+  "hash_policy": "project-wide metadata, direct SHA-256 for selected evidence only",
+  "previous_scan_id": "scan:20261212T201258+0800:a779ea92",
+  "diff": {
+    "added_metadata_paths": 1,
+    "removed_metadata_paths": 0,
+    "metadata_changed_paths": 0,
+    "moved_paths": "unknown_without_content_hashes",
+    "content_changed_paths": "unknown_without_content_hashes",
+    "added_examples": [
+      "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/F1同姿双后端完整格力载荷交接验收/A包_执行前验收.zip"
+    ],
+    "removed_examples": [],
+    "metadata_changed_examples": []
+  }
+}

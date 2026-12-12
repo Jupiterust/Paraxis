@@ -1,0 +1,1950 @@
+{
+  "inventory": {
+    "geometry_raw_cylinder_parent_parts": 25,
+    "joint_axis_csv_rows": 20,
+    "max_axis_residual_mm": 3.734398104028927e-05,
+    "coarse_count": 837,
+    "dense_count": 82,
+    "witness_pose_count": 32,
+    "witness_pair_calls": 285,
+    "positive_witness_pairs": {
+      "J2_pin/L2": 23,
+      "J4_shim/L3": 23
+    },
+    "historical_G1_samples": 41,
+    "window": {
+      "G1": {
+        "scan_status": {
+          "角度超限": 8,
+          "通过": 412
+        },
+        "smallest_mesh_gap_mm": 0.19496473084707347,
+        "phi_interval_by_theta": {
+          "85.0": [
+            -103.97588436060448,
+            -35.16955700006997
+          ],
+          "90.0": [
+            -109.99999995232201,
+            -29.999999952322014
+          ],
+          "95.0": [
+            -103.97588436060448,
+            -35.16955700006997
+          ]
+        },
+        "native_flag_rows": 12
+      },
+      "G2": {
+        "scan_status": {
+          "角度超限": 8,
+          "通过": 409
+        },
+        "smallest_mesh_gap_mm": 0.1999878273211347,
+        "phi_interval_by_theta": {
+          "85.0": [
+            31.724748019887215,
+            99.12490154363604
+          ],
+          "90.0": [
+            25.0,
+            105.0
+          ],
+          "95.0": [
+            31.724748019887215,
+            99.12490154363604
+          ]
+        },
+        "native_flag_rows": 9
+      }
+    },
+    "local_ankle_test_rows": 23,
+    "archived_source_hash_entries": 32,
+    "archived_source_hash_matches": 32,
+    "p0_01_hash_match": true
+  },
+  "pose": [
+    {
+      "pose": "800_parallel",
+      "P0_angle_order": "theta,phi",
+      "P1_named_theta_phi_deg_actual_order": "phi,theta",
+      "verified_P0_pose_angle_max_error_deg": 0.0,
+      "P1_copied_angle_max_error_deg": 0.0,
+      "wrong_theta_count_outside_85_95": 4,
+      "wrong_order_max_rotation_input_delta_deg": 136.4601347536753,
+      "wrong_order_position_error_mm": 393.4173222978151,
+      "drive_metadata_delta_deg": 0.0,
+      "output_rebuilt_active_delta_deg": 5.3290705182007514e-14,
+      "G1_CAD_ref_deg": [
+        [
+          70.67965027112689,
+          35.17307560318966
+        ],
+        [
+          70.67965027112689,
+          35.17307560318966
+        ]
+      ],
+      "G2_relative_ref_deg": [
+        [
+          -28.385652196465074,
+          -28.385652196465127
+        ],
+        [
+          -28.385652196465074,
+          -28.385652196465127
+        ]
+      ],
+      "theta_degrees_extrema": [
+        90.0,
+        90.0
+      ],
+      "kinematic_angle_from_world_delta_deg": 2.1316282072803006e-14,
+      "skeleton_input_point_max_delta_mm": 0.0,
+      "rotation_determinant": 1.0,
+      "CAD_local_OC_OD_rays": [
+        [
+          [
+            -7.037884268043641e-17,
+            -0.985032554724513,
+            -0.1723684023622062
+          ],
+          [
+            0.0,
+            0.052336551868635124,
+            -0.9986295035389761
+          ]
+        ],
+        [
+          [
+            -7.037884268043641e-17,
+            -0.985032554724513,
+            -0.1723684023622062
+          ],
+          [
+            0.0,
+            0.052336551868635124,
+            -0.9986295035389761
+          ]
+        ]
+      ],
+      "W_line_residual_mm": [
+        1.1662705297711707e-14,
+        1.1662705297711707e-14
+      ],
+      "W_contact_plane_error_mm": 7.859657670201457e-15,
+      "W_ground_radius_error_mm": 2.842170943040401e-14,
+      "math_mainwheel_clearance_mm": [
+        147.17079616555586,
+        147.17079616555586
+      ],
+      "native_mainwheel_clearance_mm": [
+        147.17079616555588,
+        147.17079616555588
+      ],
+      "finite_width_main_from_math_normal_mm": [
+        147.17079616555586,
+        147.17079616555586
+      ],
+      "cad_finite_width_main_delta_mm": [
+        2.842170943040401e-14,
+        2.842170943040401e-14
+      ],
+      "native_auxwheel_clearance_mm": [
+        480.96464261864077,
+        480.96464261864077
+      ],
+      "finite_width_aux_from_math_normal_mm": [
+        480.9646426186407,
+        480.9646426186407
+      ],
+      "math_auxwheel_point_clearance_mm": [
+        480.96464261864077,
+        480.96464261864077
+      ],
+      "native_sole_clearance_mm": [
+        3.7643499428696714e-13,
+        3.7643499428696714e-13
+      ],
+      "O_and_CPE_plane_max_error_mm": 1.1392700674896664e-14,
+      "left_right_nearest_pair_report": {
+        "distance_mm": 170.000093473751,
+        "pair": [
+          "L.M3",
+          "R.M4"
+        ]
+      },
+      "absolute_upper_drive_assumption": 28.385652196465127
+    },
+    {
+      "pose": "lateral_transfer_half",
+      "P0_angle_order": "theta,phi",
+      "P1_named_theta_phi_deg_actual_order": "phi,theta",
+      "verified_P0_pose_angle_max_error_deg": 0.0,
+      "P1_copied_angle_max_error_deg": 0.0,
+      "wrong_theta_count_outside_85_95": 4,
+      "wrong_order_max_rotation_input_delta_deg": 140.73506321191303,
+      "wrong_order_position_error_mm": 432.0057007634722,
+      "drive_metadata_delta_deg": 0.0,
+      "output_rebuilt_active_delta_deg": 2.1316282072803006e-14,
+      "G1_CAD_ref_deg": [
+        [
+          76.83582727508815,
+          40.442574002972165
+        ],
+        [
+          65.97865881636451,
+          36.51130707348185
+        ]
+      ],
+      "G2_relative_ref_deg": [
+        [
+          -33.33767516759852,
+          -29.313892781335806
+        ],
+        [
+          -25.08616455341658,
+          -27.285994869620055
+        ]
+      ],
+      "theta_degrees_extrema": [
+        89.11842572657382,
+        92.71796514192532
+      ],
+      "kinematic_angle_from_world_delta_deg": 1.4210854715202004e-14,
+      "skeleton_input_point_max_delta_mm": 0.0,
+      "rotation_determinant": 1.0000000000000009,
+      "CAD_local_OC_OD_rays": [
+        [
+          [
+            -0.006985785199589215,
+            -0.9629460507350841,
+            -0.26960360193968186
+          ],
+          [
+            0.028119650691178777,
+            0.0017998955139371853,
+            -0.9996029439838325
+          ]
+        ],
+        [
+          [
+            0.04741965118540053,
+            -0.9882393061881639,
+            -0.14537692521920925
+          ],
+          [
+            -0.015385766583064094,
+            0.09083972891362956,
+            -0.9957466654915546
+          ]
+        ]
+      ],
+      "W_line_residual_mm": [
+        3.1776437161565096e-14,
+        5.859285502108464e-14
+      ],
+      "W_contact_plane_error_mm": 1.9539925233402755e-14,
+      "W_ground_radius_error_mm": 2.842170943040401e-14,
+      "math_mainwheel_clearance_mm": [
+        152.57095101017237,
+        146.38315599158025
+      ],
+      "native_mainwheel_clearance_mm": [
+        150.4268518842458,
+        144.2267585472368
+      ],
+      "finite_width_main_from_math_normal_mm": [
+        150.4268518842458,
+        144.22675854723684
+      ],
+      "cad_finite_width_main_delta_mm": [
+        0.0,
+        -2.842170943040401e-14
+      ],
+      "native_auxwheel_clearance_mm": [
+        493.74931995016635,
+        475.228609597649
+      ],
+      "finite_width_aux_from_math_normal_mm": [
+        493.7493199501663,
+        475.228609597649
+      ],
+      "math_auxwheel_point_clearance_mm": [
+        494.70160301530245,
+        476.18207910875725
+      ],
+      "native_sole_clearance_mm": [
+        3.7643499428696714e-13,
+        3.7643499428696714e-13
+      ],
+      "O_and_CPE_plane_max_error_mm": 8.526512829121202e-14,
+      "left_right_nearest_pair_report": {
+        "distance_mm": 170.00009347375118,
+        "pair": [
+          "L.M3",
+          "R.M4"
+        ]
+      },
+      "absolute_upper_drive_assumption": 33.33767516759852
+    },
+    {
+      "pose": "ideal_single_24Nm",
+      "P0_angle_order": "theta,phi",
+      "P1_named_theta_phi_deg_actual_order": "phi,theta",
+      "verified_P0_pose_angle_max_error_deg": 0.0,
+      "P1_copied_angle_max_error_deg": 0.0,
+      "wrong_theta_count_outside_85_95": 4,
+      "wrong_order_max_rotation_input_delta_deg": 142.19458311960582,
+      "wrong_order_position_error_mm": 482.724655352849,
+      "drive_metadata_delta_deg": 0.0,
+      "output_rebuilt_active_delta_deg": 5.3290705182007514e-14,
+      "G1_CAD_ref_deg": [
+        [
+          86.54668367117347,
+          48.5633211319374
+        ],
+        [
+          63.92108706545119,
+          39.608179630993604
+        ]
+      ],
+      "G2_relative_ref_deg": [
+        [
+          -39.99954867723678,
+          -33.413115132374365
+        ],
+        [
+          -23.83092251454487,
+          -27.562143306147945
+        ]
+      ],
+      "theta_degrees_extrema": [
+        88.50559225694674,
+        94.9999976364618
+      ],
+      "kinematic_angle_from_world_delta_deg": 2.842170943040401e-14,
+      "skeleton_input_point_max_delta_mm": 0.0,
+      "rotation_determinant": 1.0,
+      "CAD_local_OC_OD_rays": [
+        [
+          [
+            -0.019503704328863964,
+            -0.9092438026090601,
+            -0.4158068216545623
+          ],
+          [
+            0.04593851549296016,
+            -0.09061837229011097,
+            -0.994825594462564
+          ]
+        ],
+        [
+          [
+            0.08715570165310889,
+            -0.9834046433097755,
+            -0.15912005274674693
+          ],
+          [
+            -0.026079378333216285,
+            0.09974350644009261,
+            -0.9946713522308704
+          ]
+        ]
+      ],
+      "W_line_residual_mm": [
+        1.4210854715202004e-14,
+        1.2789769243681803e-13
+      ],
+      "W_contact_plane_error_mm": 7.105427357601002e-15,
+      "W_ground_radius_error_mm": 0.0,
+      "math_mainwheel_clearance_mm": [
+        157.04045444673815,
+        146.99611891290354
+      ],
+      "native_mainwheel_clearance_mm": [
+        152.95498505940031,
+        142.78969248998925
+      ],
+      "finite_width_main_from_math_normal_mm": [
+        152.95498505940031,
+        142.78969248998922
+      ],
+      "cad_finite_width_main_delta_mm": [
+        0.0,
+        2.842170943040401e-14
+      ],
+      "native_auxwheel_clearance_mm": [
+        501.7929383767811,
+        470.5941321621126
+      ],
+      "finite_width_aux_from_math_normal_mm": [
+        501.7929383767811,
+        470.5941321621126
+      ],
+      "math_auxwheel_point_clearance_mm": [
+        502.30080116313644,
+        471.0307335029744
+      ],
+      "native_sole_clearance_mm": [
+        3.7643499428696714e-13,
+        3.7643499428696714e-13
+      ],
+      "O_and_CPE_plane_max_error_mm": 5.684341886080802e-14,
+      "left_right_nearest_pair_report": {
+        "distance_mm": 170.0000934737511,
+        "pair": [
+          "L.M3",
+          "R.M4"
+        ]
+      },
+      "absolute_upper_drive_assumption": 39.99954867723678
+    },
+    {
+      "pose": "ideal_single_22Nm",
+      "P0_angle_order": "theta,phi",
+      "P1_named_theta_phi_deg_actual_order": "phi,theta",
+      "verified_P0_pose_angle_max_error_deg": 0.0,
+      "P1_copied_angle_max_error_deg": 0.0,
+      "wrong_theta_count_outside_85_95": 4,
+      "wrong_order_max_rotation_input_delta_deg": 142.69910573664833,
+      "wrong_order_position_error_mm": 494.41717832489445,
+      "drive_metadata_delta_deg": 0.0,
+      "output_rebuilt_active_delta_deg": 4.973799150320701e-14,
+      "G1_CAD_ref_deg": [
+        [
+          87.10534406326182,
+          51.5958352738247
+        ],
+        [
+          63.41671178624597,
+          39.10274509117407
+        ]
+      ],
+      "G2_relative_ref_deg": [
+        [
+          -39.99449895434312,
+          -27.59348488453546
+        ],
+        [
+          -30.01266413763259,
+          -25.472867426187793
+        ]
+      ],
+      "theta_degrees_extrema": [
+        89.99867540786268,
+        94.9995345182307
+      ],
+      "kinematic_angle_from_world_delta_deg": 1.4210854715202004e-14,
+      "skeleton_input_point_max_delta_mm": 0.0,
+      "rotation_determinant": 1.0,
+      "CAD_local_OC_OD_rays": [
+        [
+          [
+            -2.31184940402665e-05,
+            -0.896101153120336,
+            -0.44384988773451245
+          ],
+          [
+            0.08581094842849481,
+            -0.034715218238879124,
+            -0.9957064500908033
+          ]
+        ],
+        [
+          [
+            0.08714764947029359,
+            -0.9847695566387141,
+            -0.15044669324844984
+          ],
+          [
+            0.031715667821734905,
+            0.06446495849119772,
+            -0.9974158538650515
+          ]
+        ]
+      ],
+      "W_line_residual_mm": [
+        2.842170943040401e-14,
+        8.526512829121202e-14
+      ],
+      "W_contact_plane_error_mm": 4.263256414560601e-14,
+      "W_ground_radius_error_mm": 1.4210854715202004e-14,
+      "math_mainwheel_clearance_mm": [
+        132.51313044524062,
+        126.09618630619136
+      ],
+      "native_mainwheel_clearance_mm": [
+        128.92763379328426,
+        121.86731912468761
+      ],
+      "finite_width_main_from_math_normal_mm": [
+        128.92763379328426,
+        121.8673191246876
+      ],
+      "cad_finite_width_main_delta_mm": [
+        0.0,
+        1.4210854715202004e-14
+      ],
+      "native_auxwheel_clearance_mm": [
+        430.40020831102095,
+        409.3944783272311
+      ],
+      "finite_width_aux_from_math_normal_mm": [
+        430.4002083110209,
+        409.3944783272311
+      ],
+      "math_auxwheel_point_clearance_mm": [
+        431.1469033753349,
+        409.81727278448244
+      ],
+      "native_sole_clearance_mm": [
+        3.7643499428696714e-13,
+        3.7643499428696714e-13
+      ],
+      "O_and_CPE_plane_max_error_mm": 3.552713678800501e-14,
+      "left_right_nearest_pair_report": {
+        "distance_mm": 170.00009347375112,
+        "pair": [
+          "L.M3",
+          "R.M4"
+        ]
+      },
+      "absolute_upper_drive_assumption": 39.99449895434312
+    },
+    {
+      "pose": "800_staggered",
+      "P0_angle_order": "theta,phi",
+      "P1_named_theta_phi_deg_actual_order": "phi,theta",
+      "verified_P0_pose_angle_max_error_deg": 0.0,
+      "P1_copied_angle_max_error_deg": 0.0,
+      "wrong_theta_count_outside_85_95": 4,
+      "wrong_order_max_rotation_input_delta_deg": 143.75310039682972,
+      "wrong_order_position_error_mm": 489.40002759556467,
+      "drive_metadata_delta_deg": 0.0,
+      "output_rebuilt_active_delta_deg": 3.197442310920451e-14,
+      "G1_CAD_ref_deg": [
+        [
+          86.11242487972845,
+          50.605850211791214
+        ],
+        [
+          63.38668462797247,
+          27.880109960035234
+        ]
+      ],
+      "G2_relative_ref_deg": [
+        [
+          -15.826303920523898,
+          -15.826303920523898
+        ],
+        [
+          -39.44824983055334,
+          -39.44824983055334
+        ]
+      ],
+      "theta_degrees_extrema": [
+        90.0,
+        90.0
+      ],
+      "kinematic_angle_from_world_delta_deg": 7.105427357601002e-15,
+      "skeleton_input_point_max_delta_mm": 0.0,
+      "rotation_determinant": 1.0,
+      "CAD_local_OC_OD_rays": [
+        [
+          [
+            -7.03788426804364e-17,
+            -0.9036470375363291,
+            -0.42827798396814226
+          ],
+          [
+            0.0,
+            0.2682369575351863,
+            -0.9633529647082978
+          ]
+        ],
+        [
+          [
+            -7.03788426804364e-17,
+            -0.9989446088235123,
+            -0.04593112781589543
+          ],
+          [
+            0.0,
+            -0.14025432948158514,
+            -0.9901155099591518
+          ]
+        ]
+      ],
+      "W_line_residual_mm": [
+        3.072152766070705e-14,
+        1.1662705297711707e-14
+      ],
+      "W_contact_plane_error_mm": 7.62312752575066e-15,
+      "W_ground_radius_error_mm": 1.1368683772161603e-13,
+      "math_mainwheel_clearance_mm": [
+        119.32067460072062,
+        163.3432640622999
+      ],
+      "native_mainwheel_clearance_mm": [
+        119.32067460072074,
+        163.34326406229997
+      ],
+      "finite_width_main_from_math_normal_mm": [
+        119.32067460072062,
+        163.3432640622999
+      ],
+      "cad_finite_width_main_delta_mm": [
+        1.1368683772161603e-13,
+        5.684341886080802e-14
+      ],
+      "native_auxwheel_clearance_mm": [
+        400.5192953632289,
+        530.2415349931788
+      ],
+      "finite_width_aux_from_math_normal_mm": [
+        400.5192953632289,
+        530.2415349931789
+      ],
+      "math_auxwheel_point_clearance_mm": [
+        400.5192953632289,
+        530.2415349931789
+      ],
+      "native_sole_clearance_mm": [
+        0.0,
+        1.1368683772161603e-13
+      ],
+      "O_and_CPE_plane_max_error_mm": 1.1304811322531685e-14,
+      "left_right_nearest_pair_report": {
+        "distance_mm": 170.000093473751,
+        "pair": [
+          "L.M3",
+          "R.M4"
+        ]
+      },
+      "absolute_upper_drive_assumption": 39.44824983055334
+    },
+    {
+      "pose": "394_touch",
+      "P0_angle_order": "theta,phi",
+      "P1_named_theta_phi_deg_actual_order": "phi,theta",
+      "verified_P0_pose_angle_max_error_deg": 0.0,
+      "P1_copied_angle_max_error_deg": 0.0,
+      "wrong_theta_count_outside_85_95": 4,
+      "wrong_order_max_rotation_input_delta_deg": 197.1580327470931,
+      "wrong_order_position_error_mm": 326.45629274033774,
+      "drive_metadata_delta_deg": 0.0,
+      "output_rebuilt_active_delta_deg": 2.842170943040401e-14,
+      "G1_CAD_ref_deg": [
+        [
+          62.002555466098535,
+          26.495980798161302
+        ],
+        [
+          9.981752277709077,
+          -25.52482239022816
+        ]
+      ],
+      "G2_relative_ref_deg": [
+        [
+          34.34763108594328,
+          34.34763108594328
+        ],
+        [
+          -9.70475541014227,
+          -9.70475541014227
+        ]
+      ],
+      "theta_degrees_extrema": [
+        90.0,
+        90.0
+      ],
+      "kinematic_angle_from_world_delta_deg": 1.4210854715202004e-14,
+      "skeleton_input_point_max_delta_mm": 0.0,
+      "rotation_determinant": 1.0,
+      "CAD_local_OC_OD_rays": [
+        [
+          [
+            -7.037884268043641e-17,
+            -0.9997626142733199,
+            -0.02178795771469386
+          ],
+          [
+            0.0,
+            0.9116424178447041,
+            -0.410984308686186
+          ]
+        ],
+        [
+          [
+            -7.037884268043641e-17,
+            -0.6324032534915132,
+            0.7746393515522879
+          ],
+          [
+            0.0,
+            0.36943750519103236,
+            -0.9292555782766256
+          ]
+        ]
+      ],
+      "W_line_residual_mm": [
+        4.3135289722720165e-14,
+        5.775000705668323e-14
+      ],
+      "W_contact_plane_error_mm": 6.394655825008588e-15,
+      "W_ground_radius_error_mm": 0.0,
+      "math_mainwheel_clearance_mm": [
+        0.0,
+        143.6105805799764
+      ],
+      "native_mainwheel_clearance_mm": [
+        0.0,
+        143.6105805799764
+      ],
+      "finite_width_main_from_math_normal_mm": [
+        -3.596672944073855e-15,
+        143.6105805799764
+      ],
+      "cad_finite_width_main_delta_mm": [
+        3.596672944073855e-15,
+        0.0
+      ],
+      "native_auxwheel_clearance_mm": [
+        73.3990261762959,
+        470.472651685019
+      ],
+      "finite_width_aux_from_math_normal_mm": [
+        73.39902617629588,
+        470.47265168501895
+      ],
+      "math_auxwheel_point_clearance_mm": [
+        73.39902617629588,
+        470.47265168501895
+      ],
+      "native_sole_clearance_mm": [
+        0.0,
+        -1.70530256582424e-13
+      ],
+      "O_and_CPE_plane_max_error_mm": 9.184850993605155e-15,
+      "left_right_nearest_pair_report": {
+        "distance_mm": 170.000093473751,
+        "pair": [
+          "L.M3",
+          "R.M4"
+        ]
+      },
+      "absolute_upper_drive_assumption": 37.15803274709312
+    },
+    {
+      "pose": "450_four_wheels",
+      "P0_angle_order": "theta,phi",
+      "P1_named_theta_phi_deg_actual_order": "phi,theta",
+      "verified_P0_pose_angle_max_error_deg": 0.0,
+      "P1_copied_angle_max_error_deg": 0.0,
+      "wrong_theta_count_outside_85_95": 2,
+      "wrong_order_max_rotation_input_delta_deg": 138.84913983752207,
+      "wrong_order_position_error_mm": 375.8183182303704,
+      "drive_metadata_delta_deg": 0.0,
+      "output_rebuilt_active_delta_deg": 2.4868995751603507e-14,
+      "G1_CAD_ref_deg": [
+        [
+          68.29064518728012,
+          32.78407051934289
+        ],
+        [
+          68.29064518728012,
+          32.78407051934289
+        ]
+      ],
+      "G2_relative_ref_deg": [
+        [
+          20.750558896391528,
+          20.750558896391528
+        ],
+        [
+          20.750558896391528,
+          20.750558896391528
+        ]
+      ],
+      "theta_degrees_extrema": [
+        90.0,
+        90.0
+      ],
+      "kinematic_angle_from_world_delta_deg": 7.105427357601002e-15,
+      "skeleton_input_point_max_delta_mm": 0.0,
+      "rotation_determinant": 0.9999999999999996,
+      "CAD_local_OC_OD_rays": [
+        [
+          [
+            -7.037884268043642e-17,
+            -0.9913614026011357,
+            -0.13115856599059533
+          ],
+          [
+            0.0,
+            0.7894725232704677,
+            -0.6137859032276327
+          ]
+        ],
+        [
+          [
+            -7.037884268043642e-17,
+            -0.9913614026011357,
+            -0.13115856599059533
+          ],
+          [
+            0.0,
+            0.7894725232704677,
+            -0.6137859032276327
+          ]
+        ]
+      ],
+      "W_line_residual_mm": [
+        3.809005476329585e-14,
+        3.809005476329585e-14
+      ],
+      "W_contact_plane_error_mm": 1.2140553197111433e-14,
+      "W_ground_radius_error_mm": 5.684341886080802e-14,
+      "math_mainwheel_clearance_mm": [
+        2.2737367544323206e-13,
+        2.2737367544323206e-13
+      ],
+      "native_mainwheel_clearance_mm": [
+        1.6653345369377348e-13,
+        1.6653345369377348e-13
+      ],
+      "finite_width_main_from_math_normal_mm": [
+        2.2561116188899032e-13,
+        2.2561116188899032e-13
+      ],
+      "cad_finite_width_main_delta_mm": [
+        -5.907770819521684e-14,
+        -5.907770819521684e-14
+      ],
+      "native_auxwheel_clearance_mm": [
+        6.106226635438361e-13,
+        6.106226635438361e-13
+      ],
+      "finite_width_aux_from_math_normal_mm": [
+        6.238927753905553e-13,
+        6.238927753905553e-13
+      ],
+      "math_auxwheel_point_clearance_mm": [
+        6.252776074688882e-13,
+        6.252776074688882e-13
+      ],
+      "native_sole_clearance_mm": [
+        38.999999999999986,
+        38.999999999999986
+      ],
+      "O_and_CPE_plane_max_error_mm": 1.6298521474373533e-14,
+      "left_right_nearest_pair_report": {
+        "distance_mm": 170.00009347375095,
+        "pair": [
+          "L.M3",
+          "R.M4"
+        ]
+      },
+      "absolute_upper_drive_assumption": 21.15086016247793
+    }
+  ],
+  "mass": {
+    "component_count": 38,
+    "csv_rows": 39,
+    "sum_parts_mass_kg": 1.7475794391319792,
+    "CAD_weighted_COM_mm": [
+      -0.005071256087664773,
+      -20.61915857620796,
+      -26.691277046087354
+    ],
+    "CAD_inertia_com_kgm2": [
+      [
+        0.026793099694280082,
+        -2.6933682602342155e-08,
+        -1.418910089972152e-07
+      ],
+      [
+        -2.6933682602342155e-08,
+        0.02471938570982617,
+        -0.011266438400216329
+      ],
+      [
+        -1.418910089972152e-07,
+        -0.011266438400216329,
+        0.01842652608757636
+      ]
+    ],
+    "math_body_COM_mm": [
+      -2.395003419677975,
+      0.005071256087664773,
+      -33.64279907144367
+    ],
+    "math_body_inertia_com_kgm2": [
+      [
+        0.033179091598150114,
+        -5.612089547884636e-08,
+        -0.0014595440754508358
+      ],
+      [
+        -5.612089547884636e-08,
+        0.026793099694280082,
+        1.3307489163408671e-07
+      ],
+      [
+        -0.0014595440754508362,
+        1.3307489163408671e-07,
+        0.009966820199252423
+      ]
+    ],
+    "native_COM_rebuild_error_mm": 2.842170943040401e-14,
+    "native_inertia_rebuild_error_kgm2": 5.967448757360216e-16,
+    "csv_matrix_max_error_kgm2": 0.0,
+    "raw_sign_rebuild_max_error_kgm2": 0.0,
+    "assigned_materials": {
+      "None": 38
+    },
+    "cad_four_motor_mass_kg": 1.4119574022293973,
+    "raw_readback_component_count": 38,
+    "raw_doc_preexisting": true,
+    "native_skeleton": [
+      {
+        "pose": "800_parallel",
+        "mass": 6.62667399904867,
+        "mass_sum_of_role_rows": 6.626673999048674,
+        "local_parts": 91,
+        "smallest_inertia_eigenvalue_kgm2": 0.33102855551217025
+      },
+      {
+        "pose": "lateral_transfer_half",
+        "mass": 6.626674001698184,
+        "mass_sum_of_role_rows": 0,
+        "local_parts": 0,
+        "smallest_inertia_eigenvalue_kgm2": 0.3199287326800678
+      },
+      {
+        "pose": "ideal_single_24Nm",
+        "mass": 6.626674001698215,
+        "mass_sum_of_role_rows": 0,
+        "local_parts": 0,
+        "smallest_inertia_eigenvalue_kgm2": 0.30297523966501066
+      },
+      {
+        "pose": "ideal_single_22Nm",
+        "mass": 6.626674001700107,
+        "mass_sum_of_role_rows": 0,
+        "local_parts": 0,
+        "smallest_inertia_eigenvalue_kgm2": 0.30424299889147316
+      },
+      {
+        "pose": "800_staggered",
+        "mass": 6.6266740017003,
+        "mass_sum_of_role_rows": 0,
+        "local_parts": 0,
+        "smallest_inertia_eigenvalue_kgm2": 0.36476306679665393
+      },
+      {
+        "pose": "394_touch",
+        "mass": 6.6266740016982135,
+        "mass_sum_of_role_rows": 0,
+        "local_parts": 0,
+        "smallest_inertia_eigenvalue_kgm2": 0.2395606090029938
+      },
+      {
+        "pose": "450_four_wheels",
+        "mass": 6.626673999050859,
+        "mass_sum_of_role_rows": 0,
+        "local_parts": 0,
+        "smallest_inertia_eigenvalue_kgm2": 0.3301255349951212
+      }
+    ]
+  },
+  "ankle": {
+    "24Nm": {
+      "L": {
+        "max_roll_offset_mm": 1.9942278379957554,
+        "per_axis_max_abs_offset_mm": [
+          0.0,
+          1.9891634138621572,
+          0.14203373820847354
+        ],
+        "endpoint_offset_mm": [
+          0.0,
+          -1.9830090186199196,
+          0.1411517350079894
+        ],
+        "endpoint_Yaw_deg": -9.298357677385178,
+        "opposite_axis_order_Yaw_max_abs_deg": 17.043647927818153,
+        "yaw_frames_above_0p05": 159,
+        "difference_vs_SW_report_mm": 0.0,
+        "matches_verified_endpoint": false
+      },
+      "R": {
+        "max_roll_offset_mm": 6.881832041544838,
+        "per_axis_max_abs_offset_mm": [
+          0.0,
+          6.670736727106291,
+          1.6914147231440424
+        ],
+        "endpoint_offset_mm": [
+          0.0,
+          -6.670736727106291,
+          1.6914147231440424
+        ],
+        "endpoint_Yaw_deg": 12.296268625388318,
+        "opposite_axis_order_Yaw_max_abs_deg": 13.244876520353863,
+        "yaw_frames_above_0p05": 160,
+        "difference_vs_SW_report_mm": 0.0,
+        "matches_verified_endpoint": false
+      }
+    },
+    "22Nm": {
+      "L": {
+        "max_roll_offset_mm": 2.0922244609847023,
+        "per_axis_max_abs_offset_mm": [
+          0.0,
+          2.0863753986044444,
+          0.15633582839795324
+        ],
+        "endpoint_offset_mm": [
+          0.0,
+          2.0863753986044444,
+          0.15633582839795324
+        ],
+        "endpoint_Yaw_deg": -28.013172713723662,
+        "opposite_axis_order_Yaw_max_abs_deg": 20.842914494179944,
+        "yaw_frames_above_0p05": 160,
+        "difference_vs_SW_report_mm": 0.0,
+        "matches_verified_endpoint": false
+      },
+      "R": {
+        "max_roll_offset_mm": 1.6651730924716517,
+        "per_axis_max_abs_offset_mm": [
+          0.0,
+          1.662225845013929,
+          0.09902862242470079
+        ],
+        "endpoint_offset_mm": [
+          0.0,
+          -1.662225845013929,
+          0.09902862242470079
+        ],
+        "endpoint_Yaw_deg": -13.267997105368488,
+        "opposite_axis_order_Yaw_max_abs_deg": 18.857279546928588,
+        "yaw_frames_above_0p05": 160,
+        "difference_vs_SW_report_mm": 0.0,
+        "matches_verified_endpoint": false
+      }
+    },
+    "C": {
+      "rank": [
+        {
+          "theta_deg": -25,
+          "rank": 3,
+          "planar_DoF": 1
+        },
+        {
+          "theta_deg": 0,
+          "rank": 3,
+          "planar_DoF": 1
+        },
+        {
+          "theta_deg": 25,
+          "rank": 3,
+          "planar_DoF": 1
+        },
+        {
+          "theta_deg": 90,
+          "rank": 2,
+          "planar_DoF": 2
+        }
+      ],
+      "mobility_after_ties": null,
+      "release": null
+    },
+    "math_baseline_order": "standing roll angle per side; roll axis foot world X; pitch axis carried by roll frame"
+  },
+  "interference": {
+    "by_pose": {
+      "800_parallel": {
+        "connection_volume_required_for_proxy": 10,
+        "interference": 4,
+        "known_B_axial": 4
+      },
+      "lateral_transfer_half": {
+        "connection_volume_required_for_proxy": 10,
+        "interference": 4,
+        "known_B_axial": 4
+      },
+      "ideal_single_24Nm": {
+        "connection_volume_required_for_proxy": 10,
+        "interference": 5,
+        "known_B_axial": 4
+      },
+      "ideal_single_22Nm": {
+        "connection_volume_required_for_proxy": 10,
+        "interference": 5,
+        "known_B_axial": 4
+      },
+      "800_staggered": {
+        "connection_volume_required_for_proxy": 10,
+        "interference": 4,
+        "known_B_axial": 4
+      },
+      "394_touch": {
+        "connection_volume_required_for_proxy": 10,
+        "interference": 8,
+        "known_B_axial": 4
+      },
+      "450_four_wheels": {
+        "connection_volume_required_for_proxy": 10,
+        "interference": 4,
+        "known_B_axial": 4
+      }
+    },
+    "pairs": [
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "L.CPE / L.P_envelope",
+        "poses": 7,
+        "min_mm3": 1419.7538066620646,
+        "max_mm3": 1419.8561370484524,
+        "details": [
+          [
+            "800_parallel",
+            1419.8169173135866
+          ],
+          [
+            "lateral_transfer_half",
+            1419.8561370484524
+          ],
+          [
+            "ideal_single_24Nm",
+            1419.8454287540703
+          ],
+          [
+            "ideal_single_22Nm",
+            1419.828491615315
+          ],
+          [
+            "800_staggered",
+            1419.819508135409
+          ],
+          [
+            "394_touch",
+            1419.7921916060336
+          ],
+          [
+            "450_four_wheels",
+            1419.7538066620646
+          ]
+        ]
+      },
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "L.CPE / L.main_hub",
+        "poses": 7,
+        "min_mm3": 11647.920962253504,
+        "max_mm3": 11647.935616175051,
+        "details": [
+          [
+            "800_parallel",
+            11647.935616175027
+          ],
+          [
+            "lateral_transfer_half",
+            11647.935591263564
+          ],
+          [
+            "ideal_single_24Nm",
+            11647.935216366292
+          ],
+          [
+            "ideal_single_22Nm",
+            11647.922206223571
+          ],
+          [
+            "800_staggered",
+            11647.935616175051
+          ],
+          [
+            "394_touch",
+            11647.920995539413
+          ],
+          [
+            "450_four_wheels",
+            11647.920962253504
+          ]
+        ]
+      },
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "L.CPE / L.main_wheel",
+        "poses": 7,
+        "min_mm3": 29666.587918195815,
+        "max_mm3": 29666.608297259376,
+        "details": [
+          [
+            "800_parallel",
+            29666.608297259307
+          ],
+          [
+            "lateral_transfer_half",
+            29666.60764304804
+          ],
+          [
+            "ideal_single_24Nm",
+            29666.608242570062
+          ],
+          [
+            "ideal_single_22Nm",
+            29666.596111681483
+          ],
+          [
+            "800_staggered",
+            29666.608297259376
+          ],
+          [
+            "394_touch",
+            29666.587934361174
+          ],
+          [
+            "450_four_wheels",
+            29666.587918195815
+          ]
+        ]
+      },
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "L.E_envelope / L.ankle_offset",
+        "poses": 7,
+        "min_mm3": 425.57732692971075,
+        "max_mm3": 444.99473582727944,
+        "details": [
+          [
+            "800_parallel",
+            425.57732692971075
+          ],
+          [
+            "lateral_transfer_half",
+            430.68031200684914
+          ],
+          [
+            "ideal_single_24Nm",
+            444.99473582727944
+          ],
+          [
+            "ideal_single_22Nm",
+            440.3190928736984
+          ],
+          [
+            "800_staggered",
+            425.5773269297129
+          ],
+          [
+            "394_touch",
+            425.57732692971416
+          ],
+          [
+            "450_four_wheels",
+            425.6188537090154
+          ]
+        ]
+      },
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "L.main_hub / L.main_wheel",
+        "poses": 7,
+        "min_mm3": 127020.87416994247,
+        "max_mm3": 127020.87416994259,
+        "details": [
+          [
+            "800_parallel",
+            127020.8741699425
+          ],
+          [
+            "lateral_transfer_half",
+            127020.87416994247
+          ],
+          [
+            "ideal_single_24Nm",
+            127020.87416994259
+          ],
+          [
+            "ideal_single_22Nm",
+            127020.87416994253
+          ],
+          [
+            "800_staggered",
+            127020.8741699425
+          ],
+          [
+            "394_touch",
+            127020.8741699425
+          ],
+          [
+            "450_four_wheels",
+            127020.8741699425
+          ]
+        ]
+      },
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "R.CPE / R.P_envelope",
+        "poses": 7,
+        "min_mm3": 1419.753806662062,
+        "max_mm3": 1419.8604282890801,
+        "details": [
+          [
+            "800_parallel",
+            1419.8169173135893
+          ],
+          [
+            "lateral_transfer_half",
+            1419.8103199512193
+          ],
+          [
+            "ideal_single_24Nm",
+            1419.8294433986541
+          ],
+          [
+            "ideal_single_22Nm",
+            1419.8299700895957
+          ],
+          [
+            "800_staggered",
+            1419.8604282890801
+          ],
+          [
+            "394_touch",
+            1419.8295634191725
+          ],
+          [
+            "450_four_wheels",
+            1419.753806662062
+          ]
+        ]
+      },
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "R.CPE / R.main_hub",
+        "poses": 7,
+        "min_mm3": 11647.920962253502,
+        "max_mm3": 11647.935616175058,
+        "details": [
+          [
+            "800_parallel",
+            11647.935616175007
+          ],
+          [
+            "lateral_transfer_half",
+            11647.935582337912
+          ],
+          [
+            "ideal_single_24Nm",
+            11647.934661907224
+          ],
+          [
+            "ideal_single_22Nm",
+            11647.931088460586
+          ],
+          [
+            "800_staggered",
+            11647.935616175058
+          ],
+          [
+            "394_touch",
+            11647.935616174995
+          ],
+          [
+            "450_four_wheels",
+            11647.920962253502
+          ]
+        ]
+      },
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "R.CPE / R.main_wheel",
+        "poses": 7,
+        "min_mm3": 29666.587918195717,
+        "max_mm3": 29666.608297259474,
+        "details": [
+          [
+            "800_parallel",
+            29666.60829725933
+          ],
+          [
+            "lateral_transfer_half",
+            29666.60680237835
+          ],
+          [
+            "ideal_single_24Nm",
+            29666.60646636982
+          ],
+          [
+            "ideal_single_22Nm",
+            29666.605309784132
+          ],
+          [
+            "800_staggered",
+            29666.60829725936
+          ],
+          [
+            "394_touch",
+            29666.608297259474
+          ],
+          [
+            "450_four_wheels",
+            29666.587918195717
+          ]
+        ]
+      },
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "R.E_envelope / R.ankle_offset",
+        "poses": 7,
+        "min_mm3": 425.5773269297107,
+        "max_mm3": 446.47832053121704,
+        "details": [
+          [
+            "800_parallel",
+            425.5773269297128
+          ],
+          [
+            "lateral_transfer_half",
+            430.7416731680445
+          ],
+          [
+            "ideal_single_24Nm",
+            446.2569467428118
+          ],
+          [
+            "ideal_single_22Nm",
+            446.47832053121704
+          ],
+          [
+            "800_staggered",
+            425.5773269297107
+          ],
+          [
+            "394_touch",
+            425.57732692971115
+          ],
+          [
+            "450_four_wheels",
+            425.61885370901484
+          ]
+        ]
+      },
+      {
+        "classification": "connection_volume_required_for_proxy",
+        "pair": "R.main_hub / R.main_wheel",
+        "poses": 7,
+        "min_mm3": 127020.8741699425,
+        "max_mm3": 127020.8741699425,
+        "details": [
+          [
+            "800_parallel",
+            127020.8741699425
+          ],
+          [
+            "lateral_transfer_half",
+            127020.8741699425
+          ],
+          [
+            "ideal_single_24Nm",
+            127020.8741699425
+          ],
+          [
+            "ideal_single_22Nm",
+            127020.8741699425
+          ],
+          [
+            "800_staggered",
+            127020.8741699425
+          ],
+          [
+            "394_touch",
+            127020.8741699425
+          ],
+          [
+            "450_four_wheels",
+            127020.8741699425
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "L.CPE / L.DP",
+        "poses": 3,
+        "min_mm3": 5.789342335386947,
+        "max_mm3": 11.897500171749844,
+        "details": [
+          [
+            "ideal_single_24Nm",
+            11.897500171749844
+          ],
+          [
+            "ideal_single_22Nm",
+            7.491276133174953
+          ],
+          [
+            "394_touch",
+            5.789342335386947
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "L.CPE / L.input1",
+        "poses": 1,
+        "min_mm3": 46.26305228837918,
+        "max_mm3": 46.26305228837918,
+        "details": [
+          [
+            "394_touch",
+            46.26305228837918
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "L.C_envelope / L.aux_wheel",
+        "poses": 7,
+        "min_mm3": 1907.7379106385251,
+        "max_mm3": 1907.737910638557,
+        "details": [
+          [
+            "800_parallel",
+            1907.7379106385495
+          ],
+          [
+            "lateral_transfer_half",
+            1907.7379106385265
+          ],
+          [
+            "ideal_single_24Nm",
+            1907.7379106385256
+          ],
+          [
+            "ideal_single_22Nm",
+            1907.737910638557
+          ],
+          [
+            "800_staggered",
+            1907.7379106385379
+          ],
+          [
+            "394_touch",
+            1907.7379106385251
+          ],
+          [
+            "450_four_wheels",
+            1907.7379106385383
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "L.DP / L.input2",
+        "poses": 2,
+        "min_mm3": 21.880129090362594,
+        "max_mm3": 301.5602336678227,
+        "details": [
+          [
+            "394_touch",
+            301.5602336678227
+          ],
+          [
+            "450_four_wheels",
+            21.880129090362594
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "L.aux_wheel / L.input1",
+        "poses": 5,
+        "min_mm3": 159.20483579972026,
+        "max_mm3": 1185.2282484587472,
+        "details": [
+          [
+            "800_parallel",
+            159.20483579972026
+          ],
+          [
+            "lateral_transfer_half",
+            374.1515521497135
+          ],
+          [
+            "ideal_single_24Nm",
+            1185.2282484587472
+          ],
+          [
+            "ideal_single_22Nm",
+            1061.3027726623195
+          ],
+          [
+            "800_staggered",
+            216.61916466920067
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "R.CPE / R.DP",
+        "poses": 1,
+        "min_mm3": 16.53219557613968,
+        "max_mm3": 16.53219557613968,
+        "details": [
+          [
+            "394_touch",
+            16.53219557613968
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "R.CPE / R.input1",
+        "poses": 1,
+        "min_mm3": 95.7294252938153,
+        "max_mm3": 95.7294252938153,
+        "details": [
+          [
+            "394_touch",
+            95.7294252938153
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "R.C_envelope / R.aux_wheel",
+        "poses": 7,
+        "min_mm3": 1907.737910638524,
+        "max_mm3": 1907.7379106385506,
+        "details": [
+          [
+            "800_parallel",
+            1907.7379106385495
+          ],
+          [
+            "lateral_transfer_half",
+            1907.737910638524
+          ],
+          [
+            "ideal_single_24Nm",
+            1907.7379106385506
+          ],
+          [
+            "ideal_single_22Nm",
+            1907.7379106385329
+          ],
+          [
+            "800_staggered",
+            1907.7379106385451
+          ],
+          [
+            "394_touch",
+            1907.7379106385329
+          ],
+          [
+            "450_four_wheels",
+            1907.7379106385476
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "R.DP / R.input2",
+        "poses": 2,
+        "min_mm3": 21.880129090362406,
+        "max_mm3": 590.9120201399454,
+        "details": [
+          [
+            "394_touch",
+            590.9120201399454
+          ],
+          [
+            "450_four_wheels",
+            21.880129090362406
+          ]
+        ]
+      },
+      {
+        "classification": "interference",
+        "pair": "R.aux_wheel / R.input1",
+        "poses": 5,
+        "min_mm3": 100.40100512064232,
+        "max_mm3": 237.20440597312924,
+        "details": [
+          [
+            "800_parallel",
+            159.2048357997204
+          ],
+          [
+            "lateral_transfer_half",
+            100.40100512064232
+          ],
+          [
+            "ideal_single_24Nm",
+            103.176986036783
+          ],
+          [
+            "ideal_single_22Nm",
+            129.20562943844618
+          ],
+          [
+            "800_staggered",
+            237.20440597312924
+          ]
+        ]
+      },
+      {
+        "classification": "known_B_axial",
+        "pair": "L.J2_pin / L.L2",
+        "poses": 7,
+        "min_mm3": 0.0008963680119553852,
+        "max_mm3": 0.0008963680561072249,
+        "details": [
+          [
+            "800_parallel",
+            0.0008963680369928984
+          ],
+          [
+            "lateral_transfer_half",
+            0.0008963680335486848
+          ],
+          [
+            "ideal_single_24Nm",
+            0.0008963680393537746
+          ],
+          [
+            "ideal_single_22Nm",
+            0.0008963680119553852
+          ],
+          [
+            "800_staggered",
+            0.0008963680561072249
+          ],
+          [
+            "394_touch",
+            0.0008963680447292057
+          ],
+          [
+            "450_four_wheels",
+            0.0008963680363064288
+          ]
+        ]
+      },
+      {
+        "classification": "known_B_axial",
+        "pair": "L.J4_shim / L.L3",
+        "poses": 7,
+        "min_mm3": 0.00046765918418103776,
+        "max_mm3": 0.00046765918807554574,
+        "details": [
+          [
+            "800_parallel",
+            0.00046765918672971127
+          ],
+          [
+            "lateral_transfer_half",
+            0.00046765918807554574
+          ],
+          [
+            "ideal_single_24Nm",
+            0.00046765918525701496
+          ],
+          [
+            "ideal_single_22Nm",
+            0.0004676591861549009
+          ],
+          [
+            "800_staggered",
+            0.00046765918682369745
+          ],
+          [
+            "394_touch",
+            0.00046765918418103776
+          ],
+          [
+            "450_four_wheels",
+            0.00046765918631591494
+          ]
+        ]
+      },
+      {
+        "classification": "known_B_axial",
+        "pair": "R.J2_pin / R.L2",
+        "poses": 7,
+        "min_mm3": 0.0008963680177605684,
+        "max_mm3": 0.0008963680543087888,
+        "details": [
+          [
+            "800_parallel",
+            0.000896368037698212
+          ],
+          [
+            "lateral_transfer_half",
+            0.0008963680177605684
+          ],
+          [
+            "ideal_single_24Nm",
+            0.0008963680496014903
+          ],
+          [
+            "ideal_single_22Nm",
+            0.0008963680231428816
+          ],
+          [
+            "800_staggered",
+            0.0008963680543087888
+          ],
+          [
+            "394_touch",
+            0.0008963680273458301
+          ],
+          [
+            "450_four_wheels",
+            0.0008963680399687744
+          ]
+        ]
+      },
+      {
+        "classification": "known_B_axial",
+        "pair": "R.J4_shim / R.L3",
+        "poses": 7,
+        "min_mm3": 0.00046765918042266985,
+        "max_mm3": 0.00046765918750268036,
+        "details": [
+          [
+            "800_parallel",
+            0.00046765918750268036
+          ],
+          [
+            "lateral_transfer_half",
+            0.0004676591849285897
+          ],
+          [
+            "ideal_single_24Nm",
+            0.00046765918315981787
+          ],
+          [
+            "ideal_single_22Nm",
+            0.0004676591840944245
+          ],
+          [
+            "800_staggered",
+            0.0004676591829325078
+          ],
+          [
+            "394_touch",
+            0.00046765918042266985
+          ],
+          [
+            "450_four_wheels",
+            0.0004676591859035125
+          ]
+        ]
+      }
+    ],
+    "offline": {
+      "397mm_首触与镜像参考联合_CoP5_mu45.csv": {
+        "samples": 1090,
+        "collision_frames": 1090,
+        "pairs": {
+          "L.OC/L.aux": 52,
+          "L.C_axis/L.aux": 1090,
+          "R.OC/R.aux": 52,
+          "R.C_axis/R.aux": 1090,
+          "L.OD/L.DP": 1002,
+          "R.OD/R.DP": 997,
+          "L.OC/L.CPE": 950,
+          "R.OC/R.CPE": 956,
+          "L.CPE/L.DP": 306,
+          "R.CPE/R.DP": 636
+        },
+        "interleg_collision_frames": 0
+      },
+      "394mm_C1_cubic_联合逐帧.csv": {
+        "samples": 1090,
+        "collision_frames": 1090,
+        "pairs": {
+          "L.OC/L.aux": 52,
+          "L.C_axis/L.aux": 1090,
+          "R.OC/R.aux": 52,
+          "R.C_axis/R.aux": 1090,
+          "L.OD/L.DP": 1002,
+          "R.OD/R.DP": 997,
+          "L.OC/L.CPE": 950,
+          "R.OC/R.CPE": 956,
+          "L.CPE/L.DP": 306,
+          "R.CPE/R.DP": 636
+        },
+        "interleg_collision_frames": 0,
+        "core_max_abs_error_unsigned_mixed_deg_mm_vs_first": 7.105427357601002e-15,
+        "sole_pitch_diff_frames_vs_first": 0,
+        "sole_pitch_max_diff_deg_vs_first": 2.291500322826323e-13,
+        "collision_pair_list_diff_frames_vs_first": 0
+      },
+      "394mm_C2_quintic_width_1.25_联合逐帧.csv": {
+        "samples": 1090,
+        "collision_frames": 1090,
+        "pairs": {
+          "L.OC/L.aux": 52,
+          "L.C_axis/L.aux": 1090,
+          "R.OC/R.aux": 52,
+          "R.C_axis/R.aux": 1090,
+          "L.OD/L.DP": 1002,
+          "R.OD/R.DP": 997,
+          "L.OC/L.CPE": 950,
+          "R.OC/R.CPE": 956,
+          "L.CPE/L.DP": 306,
+          "R.CPE/R.DP": 636
+        },
+        "interleg_collision_frames": 0,
+        "core_max_abs_error_unsigned_mixed_deg_mm_vs_first": 7.105427357601002e-15,
+        "sole_pitch_diff_frames_vs_first": 680,
+        "sole_pitch_max_diff_deg_vs_first": 4.4967776291021,
+        "collision_pair_list_diff_frames_vs_first": 0
+      }
+    },
+    "stop_boundary": [
+      {
+        "sign": -1,
+        "last_no_volume_deg": -6.7099609375,
+        "first_volume_deg": -6.710205078125,
+        "intersection_threshold_mm3": 1e-07,
+        "meaning": "candidate local gimbal and stop blocks only"
+      },
+      {
+        "sign": 1,
+        "last_no_volume_deg": 6.7099609375,
+        "first_volume_deg": 6.710205078125,
+        "intersection_threshold_mm3": 1e-07,
+        "meaning": "candidate local gimbal and stop blocks only"
+      }
+    ]
+  },
+  "CoP_22Nm": {
+    "ideal_rectangle_mm": [
+      180,
+      100
+    ],
+    "projected_controlled_CoP_XY_mm": [
+      -86.98105375397641,
+      207.3120091644977
+    ],
+    "E_relative_XY_mm": [
+      -86.98105375397621,
+      7.312009164497709
+    ],
+    "edge_margins_XY_mm": [
+      3.0189462460237877,
+      42.68799083550229
+    ],
+    "minimum_geometric_margin_mm": 3.0189462460237877,
+    "meets_5mm_edge_margin": false,
+    "pressure_distribution_confirmed": false
+  }
+}

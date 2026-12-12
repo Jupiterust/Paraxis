@@ -1,0 +1,186 @@
+{
+  "cases": {
+    "normal": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": true,
+      "failures": []
+    },
+    "limit_500": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": 500,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": true,
+      "failures": []
+    },
+    "limit_501": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": 501,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "native.ipm_nit:out_of_window"
+      ]
+    },
+    "native_crossover_nonzero": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 0,
+        "crossover_nit": 1
+      },
+      "passed": false,
+      "failures": [
+        "native.crossover_nit:nonzero"
+      ]
+    },
+    "native_simplex_nonzero": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 1,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "native.simplex_nit:nonzero"
+      ]
+    },
+    "frontend_crossover_nonzero": {
+      "front_end_crossover_counter": 1,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "front_end.crossover_nit:nonzero"
+      ]
+    },
+    "missing_frontend_legacy_card_zero": {
+      "front_end_crossover_counter": null,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "front_end.crossover_nit:missing_or_invalid"
+      ]
+    },
+    "frontend_null": {
+      "front_end_crossover_counter": null,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "front_end.crossover_nit:missing_or_invalid"
+      ]
+    },
+    "invalid_bool": {
+      "front_end_crossover_counter": null,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "front_end.crossover_nit:missing_or_invalid"
+      ]
+    },
+    "nonoptimal": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "original_return:nonoptimal_or_no_vector"
+      ]
+    },
+    "no_vector": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "original_return:nonoptimal_or_no_vector"
+      ]
+    },
+    "missing_ipm_nit": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": null,
+        "simplex_nit": 0,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "native.ipm_nit:missing_or_invalid"
+      ]
+    },
+    "missing_crossover_nit": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": 0,
+        "crossover_nit": null
+      },
+      "passed": false,
+      "failures": [
+        "native.crossover_nit:missing_or_invalid"
+      ]
+    },
+    "missing_simplex_nit": {
+      "front_end_crossover_counter": 0,
+      "raw_native_counters": {
+        "ipm_nit": 14,
+        "simplex_nit": null,
+        "crossover_nit": 0
+      },
+      "passed": false,
+      "failures": [
+        "native.simplex_nit:missing_or_invalid"
+      ]
+    }
+  },
+  "num_gate_cases": 14,
+  "enum_roundtrip": {
+    "minimize": {
+      "enum_type": "ObjSense",
+      "name": "kMinimize",
+      "value": 1
+    },
+    "maximize": {
+      "enum_type": "ObjSense",
+      "name": "kMaximize",
+      "value": -1
+    }
+  },
+  "unsupported_metadata_preserved_essential_return": true,
+  "independent_raw_sha256": "345EAA49508F5E59390D61FDD373E224E8D550A8FE1A717A611E38DE26C0F53A",
+  "optimizer_calls": 0,
+  "actual_input_vectors_read": 0,
+  "patch_deployed_to_original_entry": false
+}

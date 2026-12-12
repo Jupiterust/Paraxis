@@ -1,0 +1,274 @@
+{
+  "points_per_case": 81,
+  "cases": [
+    {
+      "path": "24.02_Nm",
+      "frames": 81,
+      "assembled": 81,
+      "short_static_pass": 81,
+      "short_load_continuity_pass": true,
+      "terminal": {
+        "path": "24.02_Nm",
+        "topology": "ideal_level",
+        "reference": "ideal",
+        "step": 80,
+        "status": "force_pass",
+        "body_pose": [
+          0.0658489290700952,
+          0.2346011773023934,
+          -0.27598522248717683,
+          -0.060658880924019686,
+          -0.0032832607063365076,
+          0.05036947752031401,
+          -0.10101595413710919
+        ],
+        "C2_reference_peak_Nm": 0.0,
+        "ankle_angles_deg": [
+          [
+            -16.456393372840836,
+            10.480712424325421,
+            -2.925243289115467
+          ],
+          [
+            -17.65396147079932,
+            0.7621846334766744,
+            5.7667736579254445
+          ]
+        ],
+        "passive_demands_Nm": [],
+        "solver_status": 0,
+        "peak_Nm": 24.04032253330427,
+        "left_sole_N": 0.0,
+        "right_sole_N": 147.14999999999998,
+        "M1_Nm": -3.034677989646415,
+        "M2_Nm": -1.0013850936782203,
+        "M3_Nm": 0.07102952861961699,
+        "M4_Nm": 1.2419692403478741,
+        "M5_Nm": 23.745651818642212,
+        "M6_Nm": 12.282827770578457,
+        "M7_Nm": -9.466816514489125,
+        "M8_Nm": -24.04032253330427,
+        "coupled_peak_Nm": 24.04032253330427
+      }
+    },
+    {
+      "path": "22.1_Nm",
+      "frames": 81,
+      "assembled": 81,
+      "short_static_pass": 78,
+      "short_load_continuity_pass": false,
+      "terminal": {
+        "path": "22.1_Nm",
+        "topology": "ideal_level",
+        "reference": "ideal",
+        "step": 80,
+        "status": "force_fail",
+        "body_pose": [
+          -0.06559667992277385,
+          0.23814808972714532,
+          -0.22656368851639727,
+          0.144319726836291,
+          -0.14384055757627143,
+          0.26352999972034846,
+          0.1323865974399798
+        ],
+        "C2_reference_peak_Nm": 0.0,
+        "ankle_angles_deg": [
+          [
+            -15.853363402417738,
+            -1.7878286538057258,
+            -14.996280597775863
+          ],
+          [
+            -18.533458709632715,
+            -5.9308041257804405,
+            -7.619454883804589
+          ]
+        ],
+        "passive_demands_Nm": [],
+        "solver_status": 2
+      }
+    },
+    {
+      "path": "stageB_N0372_5mm",
+      "frames": 81,
+      "assembled": 81,
+      "short_static_pass": 81,
+      "short_load_continuity_pass": true,
+      "terminal": {
+        "path": "stageB_N0372_5mm",
+        "topology": "ideal_level",
+        "reference": "ideal",
+        "step": 80,
+        "status": "force_pass",
+        "body_pose": [
+          -0.06325853580052529,
+          0.24254649285514315,
+          -0.23214533979041507,
+          0.1717419287147353,
+          -0.17999999999763142,
+          0.2956244996980669,
+          0.17098344092554238
+        ],
+        "C2_reference_peak_Nm": 0.0,
+        "ankle_angles_deg": [
+          [
+            -15.972822548515156,
+            -1.8423036015962664,
+            -16.808339863424745
+          ],
+          [
+            -18.88102605364425,
+            -5.125588663684598,
+            -9.832497131227631
+          ]
+        ],
+        "passive_demands_Nm": [],
+        "solver_status": 0,
+        "peak_Nm": 22.146203502894718,
+        "left_sole_N": 0.0,
+        "right_sole_N": 147.15,
+        "M1_Nm": -2.0277797986479844,
+        "M2_Nm": -0.34373721938927426,
+        "M3_Nm": 0.6219982745610901,
+        "M4_Nm": 1.8792901918351907,
+        "M5_Nm": 22.11738572629524,
+        "M6_Nm": 7.8264285303679735,
+        "M7_Nm": -7.358701599716775,
+        "M8_Nm": -22.146203502894718,
+        "coupled_peak_Nm": 22.14620350289472
+      }
+    },
+    {
+      "path": "coincident_pitch_roll_free_C2",
+      "frames": 81,
+      "assembled": 81,
+      "short_static_pass": 41,
+      "short_load_continuity_pass": false,
+      "terminal": {
+        "path": "coincident_pitch_roll_free_C2",
+        "topology": "coincident_pitch_roll_free",
+        "reference": "C2",
+        "step": 80,
+        "status": "force_pass",
+        "body_pose": [
+          0.018534018346989905,
+          0.23403347796822274,
+          -0.26572792935784295,
+          -0.06134265049125363,
+          0.02211811923969023,
+          0.0008664162481965079,
+          -0.0008712272421784455
+        ],
+        "C2_reference_peak_Nm": 1.0063427723322362,
+        "ankle_angles_deg": [
+          [
+            -16.72373165990724,
+            7.085612591895139,
+            -0.04999992508036317
+          ],
+          [
+            -18.01404783376946,
+            -3.392568862418019,
+            0.049999608253557606
+          ]
+        ],
+        "passive_demands_Nm": [
+          [
+            0.0,
+            -0.06227782377051779
+          ],
+          [
+            0.0,
+            2.008742962904481
+          ]
+        ],
+        "solver_status": 0,
+        "peak_Nm": 25.326056660093958,
+        "left_sole_N": 0.0,
+        "right_sole_N": 147.15,
+        "M1_Nm": -2.896737097176514,
+        "M2_Nm": -0.9687958878594587,
+        "M3_Nm": 0.17061827947756594,
+        "M4_Nm": 1.307921641170208,
+        "M5_Nm": 25.201491460852605,
+        "M6_Nm": 9.410529753125347,
+        "M7_Nm": -5.156501186643872,
+        "M8_Nm": -25.326056660093958
+      }
+    },
+    {
+      "path": "offset14_pitch_roll_free_CE",
+      "frames": 81,
+      "assembled": 2,
+      "short_static_pass": 0,
+      "short_load_continuity_pass": false,
+      "terminal": {
+        "path": "offset14_pitch_roll_free_CE",
+        "topology": "offset14_pitch_roll_free",
+        "reference": "CE",
+        "step": 80,
+        "status": "angle_or_leg_geometry",
+        "body_pose": [
+          0.026198990312430923,
+          0.26077796602441217,
+          -0.3362977646344164,
+          -0.033547404034408736,
+          0.09920558643778557,
+          -0.06982551377464026,
+          0.0013118898861386255
+        ]
+      }
+    },
+    {
+      "path": "coincident_pitch_roll_elastic_CE",
+      "frames": 81,
+      "assembled": 1,
+      "short_static_pass": 0,
+      "short_load_continuity_pass": false,
+      "terminal": {
+        "path": "coincident_pitch_roll_elastic_CE",
+        "topology": "coincident_pitch_roll_elastic",
+        "reference": "CE",
+        "step": 80,
+        "status": "angle_or_leg_geometry",
+        "body_pose": [
+          -0.04633886573377868,
+          0.24069057957440312,
+          -0.35238791709487427,
+          0.24745284144222418,
+          -0.15110214106044534,
+          0.2811652080757057,
+          0.13401646322899938
+        ]
+      }
+    },
+    {
+      "path": "offset14_pitch_roll_elastic_C2",
+      "frames": 81,
+      "assembled": 1,
+      "short_static_pass": 0,
+      "short_load_continuity_pass": false,
+      "terminal": {
+        "path": "offset14_pitch_roll_elastic_C2",
+        "topology": "offset14_pitch_roll_elastic",
+        "reference": "C2",
+        "step": 80,
+        "status": "angle_or_leg_geometry",
+        "body_pose": [
+          -0.025945300133191844,
+          0.23482226929371366,
+          -0.33377329445939286,
+          0.19205711965080738,
+          -0.15866610157504302,
+          0.2508464827826548,
+          0.10956042513199893
+        ]
+      }
+    }
+  ],
+  "torque_reference_Nm": 11.16,
+  "short_exploratory_cap_Nm": 30.47,
+  "force_continuity_sample_N": 2.5,
+  "no_actual_timing": true
+}

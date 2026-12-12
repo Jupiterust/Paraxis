@@ -1,0 +1,64 @@
+{
+  "preflight": "2026-12-02T11:54:28.794838+08:00",
+  "phase3_manifest_verified": 52,
+  "inputs": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7水平A板足踝构型参考补偿与载荷响应承力_正式执行任务书_v1.0_待三方签批.md": "9e71414e0efbb9d531b119eff27d459ba378338a553dbea5788372585f6db897",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7水平A板足踝构型参考补偿与载荷响应承力_v1.0_三方签批记录.md": "5e27b84d7ebc35349ffd3187bdbbd81a33c4b66684c562f3eff0c931d5ef09ba",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第三阶段足踝力矩需求与被动可行性\\阶段交付_SHA256.json": "7eb0ddc88a348ef53e45306bc65232514b02c645bb5fd556dcbe3f7a8b2bd952",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第三阶段足踝力矩需求与被动可行性\\第三阶段三方联合结项归档记录.md": "2574de8770a4dfde55d4db41be975359c63149fa9cb0dae50f60b6684f836e02",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_F1足踝支承装配_独立复核\\F1G_三方审核机读.json": "347bf6826c403d5d254596beef8008625bf595a5a867895fd0a0a40b563ac2f5",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\SolidWorks_AA2实体边界\\Parts\\AA2_OC.SLDPRT": "57c9818b8ea26bea3f84c664d7433ad52860102dfef6e762f1dbd11ecf7cbad9",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\实体_路径变换同帧扳手和轮式定姿.json": "649904da03a07d69927e78d752daf6633adaf676f7f9908aaf7ed6ba4f194a32",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_轮廓与连续材料.json": "67afcfe4d8a47628233a923a3ad1d534bbf9166f2355f59c1b5ff9ca2a0c8821",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\hp_load.py": "ad725a1cd75f282237cc4d590002716870bc1c09706c67ad1f312d7b38359237",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第三阶段足踝力矩需求与被动可行性\\hp3.py": "45890848aec882f5d000e0fc90bac5b9fdf4bf39add2f4b09f73bb1e29f639a1",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_contact_model.py": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_stage_b_geometry.py": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_构型参考补偿与载荷响应承力\\o7_supp.py": "04b936e27cec508a47dbf98ba6849233d6f4fd4d2d4e7de6d7a6378cd813a4bc"
+  },
+  "tasks": {
+    "A": 40,
+    "B": 100,
+    "C": 100,
+    "D": 240,
+    "E": 120
+  },
+  "initial": 11644,
+  "hard_budget": 600,
+  "stage_A_frames": [
+    "C-L-balanced-2/L/000",
+    "C-L-balanced-2/L/064",
+    "C-R-balanced-2/R/064",
+    "C-L-balanced-2/L/080",
+    "C-R-balanced-2/R/080",
+    "O7P7-AA2-JM-v1.0/wheel/0"
+  ],
+  "screen_frames": [
+    "C-L-balanced-2/L/000",
+    "C-L-balanced-2/L/064",
+    "C-R-balanced-2/R/064"
+  ],
+  "numerical_seed": "deterministic LP; no random starts",
+  "B": {
+    "OC_reference_fraction": 0.75,
+    "left_sole_pad_anchor_local_m": [
+      0.023,
+      0.006,
+      -0.042
+    ],
+    "mirror_polar_y": true,
+    "travel_domain": "unbounded in deliberately relaxed analytic/LP screen; actual min-max lengths reported, no manufactured capacity assumed",
+    "parameters": "one guided bidirectional spring shared, preload signed, stiffness nonnegative, no arbitrary numerical bound; relaxed signed force per foot only for exclusion comparison",
+    "neutral_length": "left/ right mean E0 length",
+    "diagnostic_rule": "exact joint LP and relaxed min max four-axis gap with unchanged contact and up to 11.16 Nm; minimum force per frame at 064 analytically",
+    "mass": "no adequate design/mass witness; two-layer assessment via necessary required pivot torques and target mass allowances; optional engineering estimate clearly separate"
+  },
+  "C": {
+    "site": "two footprint seats with a single shared 1D axial guided carriage along local sole normal; positive F1 seat x=23 mm used for trigger envelope; evaluate at height-fixed reserve",
+    "parameters": "finite positive k, strictly positive initial take-up (at h=0 no contact on holding stop), no pre-latched states, preloads identical; explicit lock free while gap positive",
+    "stroke_probes": "0.05, 0.25, 1 mm, sensitivity only, not frozen tolerances or recommended geometry",
+    "diagnostic_rule": "series load via sole/pad; solve contact, trigger and stroke compatibility algebraically, test any hypothetical closed Pitch face separately and state limits"
+  },
+  "E": "central differences at 1e-5 and 3e-6 rad plus end virtual-work audit; independent dual simplex / analytic forced-wrench certificates",
+  "retry": "LP time limit 18s, one alternate method only on a status outside optimal or infeasible"
+}

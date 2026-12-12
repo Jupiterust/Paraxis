@@ -1,0 +1,29 @@
+{
+  "calls": {
+    "A": 1,
+    "B": 18,
+    "C": 98,
+    "D": 6
+  },
+  "used": 123,
+  "cumulative": 11307,
+  "prior": 11184,
+  "budget": 24000,
+  "result_status": {
+    "0": 123
+  },
+  "promoted": 0,
+  "feet_distinct_frames": 35,
+  "valid_geometry": 35,
+  "feasible_pairs": 105,
+  "foot_pairs": 105,
+  "failures": [],
+  "independent": 4.973799150320701e-14,
+  "independent_records": 6,
+  "version_trace": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\hp_load.py": {
+      "A_section_sha256": "526adf8e3ecb6697692189648ae2875bfb5145082c568e58e7c75193a3ff5c86",
+      "complete_replay_sha256": "ad725a1cd75f282237cc4d590002716870bc1c09706c67ad1f312d7b38359237"
+    }
+  }
+}

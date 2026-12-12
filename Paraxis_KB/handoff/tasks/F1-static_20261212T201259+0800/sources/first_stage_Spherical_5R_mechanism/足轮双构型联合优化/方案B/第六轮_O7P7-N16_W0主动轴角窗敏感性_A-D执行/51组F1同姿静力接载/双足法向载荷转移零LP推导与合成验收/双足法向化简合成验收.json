@@ -1,0 +1,186 @@
+{
+  "synthetic_only": true,
+  "cases": {
+    "normal_signed_redistribution": {
+      "accepted": true,
+      "left_net_delta_N": -0.7530000000000148,
+      "left_increasing_cells": 324,
+      "left_decreasing_cells": 372,
+      "right_lower_N": 0.7529999999999947
+    },
+    "left_pointwise_unload_only": {
+      "accepted": false,
+      "reason": "original six-dimensional pre-correction balance exceeds tolerance"
+    },
+    "right_pressure_overrun": {
+      "accepted": false,
+      "reason": "original pressure or variable bounds exceed tolerance"
+    },
+    "right_CoP_overrun": {
+      "accepted": false,
+      "reason": "original inequalities exceed tolerance"
+    },
+    "axis_capacity_overrun": {
+      "accepted": false,
+      "reason": "original inequalities exceed tolerance"
+    },
+    "friction_overrun_in_original_rows": {
+      "accepted": false,
+      "reason": "original inequalities exceed tolerance"
+    },
+    "propagation_exceeds_original_work_bound_tolerance": {
+      "accepted": false,
+      "guarded_overrun_N": 2.7477502415731247e-07,
+      "tolerance": 1e-07,
+      "original_contact_check_passed": true
+    }
+  },
+  "reviewed_kernel_fingerprints": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\交付指纹.json": {
+      "bytes": 4986,
+      "sha256": "181A95ECA1A9871AAD1FC297C9C094001F775C1F2FD398D057FFF1102318F980"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\C-Z法向化简合成验收.json": {
+      "bytes": 2206,
+      "sha256": "71661B1B35FBD1DA46A3E51B8AFBDAD98766A0442C835864FD6EE34BF0CF6A9B"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\C-Z法向化简补正.diff": {
+      "bytes": 13773,
+      "sha256": "DAE1CAB735645D3B4FF02B2D8CEF5A53709C05DFD9B7D02A065F7E0203413B51"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\C-Z法向化简补正计量账.json": {
+      "bytes": 1875,
+      "sha256": "96285787FD75BB2593A11D6F808F34C06563637D9D8A86F6DDBB6E7DA1EF6B92"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\deliver.py": {
+      "bytes": 9720,
+      "sha256": "BDAA6682F634E66E2B4E43BB83E08A0A11CA2160AAC53A9F0FBBB8BDE73535ED"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\mechanics.py": {
+      "bytes": 13277,
+      "sha256": "0B371A27E1AC907AD8A380BD370B48DFB8FDC42E304F9CF06D0EBF58C310762F"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\meter_lp.py": {
+      "bytes": 2975,
+      "sha256": "BB3A995D8DAED3AE6D96E9B696FBC0BE1247B0329D277949AFDB5CE406D85BCD"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\normal_cz.py": {
+      "bytes": 10156,
+      "sha256": "090ACD9AF9CDF773137BB0BFF458508E91E052A1061674C67C5D619AB12E867C"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\reduction_entry.py": {
+      "bytes": 8137,
+      "sha256": "04F4912ABEED4E82864DF444C2164846D52A93046ADDC57766F9525DC099B2DA"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\static_lp_candidate.py": {
+      "bytes": 10219,
+      "sha256": "BA36A69BB0B6E3DC0078E75321DDD45407207518394CE93B200FC8D365FD005E"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\supervise_reduction.py": {
+      "bytes": 2443,
+      "sha256": "92365726816BD8E03FFD75B5C270431E0336AE323EF0843110BE75A1BE1DAC22"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\synthetic_checks.py": {
+      "bytes": 6557,
+      "sha256": "190B0FCBE3D1B3CAB0D151F24E2CD6938D12DBBD55B5FE5C22CBF966BDD550C5"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\原C-Z矩阵化简与系数核验.json": {
+      "bytes": 134884,
+      "sha256": "F6F4A997E5483917C5B921AECDD4F47B901FCF364B25422F5F351180B3A92D3C"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\合成_balance_输入.json": {
+      "bytes": 74398,
+      "sha256": "9BBFBAB0A0D94FF20917747D275A1008249AFEFF86676AF9803BDFEAC0BBB50A"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\合成_balance_验收.json": {
+      "bytes": 1002,
+      "sha256": "7AA280DFFB1940F3D945F7E8810DB06611D18016B981C89B7D8A121FBEC71F64"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\合成_error_输入.json": {
+      "bytes": 74401,
+      "sha256": "46B3CC6831F96AC7E30BB54B558E1E3360C73FA980B25C3AF13EEB60810FD9CB"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\合成_error_验收.json": {
+      "bytes": 310860,
+      "sha256": "8C16D875071A5ACBEF949EA9995BF5300E9D63B1EDC9B129E0BF9B70E01F4702"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\合成_normal_输入.json": {
+      "bytes": 74397,
+      "sha256": "8CF11AEEF28A391CA89869C95AD11593F7433B64F6B901D05ED513C498FFC062"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\合成_normal_验收.json": {
+      "bytes": 310756,
+      "sha256": "CD13BCF9FA5E72305E6552B25C7F24FC0CADF24FEA0CADD8E32B0DF4A732C9F3"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\合成_pressure_输入.json": {
+      "bytes": 74404,
+      "sha256": "BCCEB087D202A3D1EFA8677454051EF05746BF0B5B44A2B8CBEF56F2463DADD6"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\合成_pressure_验收.json": {
+      "bytes": 990,
+      "sha256": "CAE10ED1CED05B71F035D915221EC5E5200DFAA7787CEEC1A6E60B9A8CA39906"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\法向化简空数据验收.json": {
+      "bytes": 1249,
+      "sha256": "C51B39C8A41DC9BEA9E8B98734C4A68A1F08BE7BAE2A158AF27CE53535A54D96"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\联合审核报告.md": {
+      "bytes": 4370,
+      "sha256": "6D61727F2875A99D40035633528150DD32F64E3310A03F4EC9751FD3294AAD57"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\normal_cz.py": {
+      "bytes": 9822,
+      "sha256": "466D05E3DB8FD9C8BD83693224112363C8D6BF09AA2F0008D188AA9F8F16F339"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\synthetic_checks.py": {
+      "bytes": 6552,
+      "sha256": "8FF5C322DFEAC4B69D2139E4FD61189EABB1722D0E92D4ACDE8D0F375A0C9683"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\原C-Z矩阵化简与系数核验.json": {
+      "bytes": 134885,
+      "sha256": "CFEF485D230DD6628D361AFC9959BCEFAEB8249E6E0BDED6DB764FFD4A63EE78"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\合成_balance_输入.json": {
+      "bytes": 74398,
+      "sha256": "9BBFBAB0A0D94FF20917747D275A1008249AFEFF86676AF9803BDFEAC0BBB50A"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\合成_balance_验收.json": {
+      "bytes": 1002,
+      "sha256": "9C8E071C46F24DB539806FE2BB2E64FFAFD25C376C5D86F1FF478FDE8DB269E2"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\合成_error_输入.json": {
+      "bytes": 74401,
+      "sha256": "46B3CC6831F96AC7E30BB54B558E1E3360C73FA980B25C3AF13EEB60810FD9CB"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\合成_error_验收.json": {
+      "bytes": 310860,
+      "sha256": "82306ECC121F6B64F7FDFAF15B81B158D59762CE9A62619628FA5F4394E363BF"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\合成_normal_输入.json": {
+      "bytes": 74397,
+      "sha256": "8CF11AEEF28A391CA89869C95AD11593F7433B64F6B901D05ED513C498FFC062"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\合成_normal_验收.json": {
+      "bytes": 310756,
+      "sha256": "16C69DDDC318006E8E1BAA4D3BC64966B227C41EB4BB8B371BDEBCD026CBF042"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\合成_pressure_输入.json": {
+      "bytes": 74404,
+      "sha256": "BCCEB087D202A3D1EFA8677454051EF05746BF0B5B44A2B8CBEF56F2463DADD6"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\合成_pressure_验收.json": {
+      "bytes": 990,
+      "sha256": "C41D447648E49F862839A81FF4008F7BBC036935582B06EC406A20775A3E43E8"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\首次合成验收记录\\法向化简空数据验收.json": {
+      "bytes": 1249,
+      "sha256": "532DE0A1716F3C86C6CED4195EBDA012C3BCE0E47438E24968802723763F80B5"
+    }
+  },
+  "synthetic_reduced_columns": 1393,
+  "original_vector_columns": 4321,
+  "original_inequalities": 11553,
+  "project_LP": 0,
+  "synthetic_LP": 0,
+  "new_F1_candidates": 0
+}

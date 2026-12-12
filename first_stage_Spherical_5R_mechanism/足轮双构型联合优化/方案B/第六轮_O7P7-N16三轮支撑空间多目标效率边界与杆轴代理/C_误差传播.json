@@ -1,0 +1,43 @@
+{
+  "left_relative_pitch_rate_iv": [
+    [
+      0.005162881044993905,
+      0.0051628828103604954
+    ],
+    [
+      -6.047682959189708e-15,
+      6.047685748067963e-15
+    ],
+    [
+      -1.841347066064988e-09,
+      1.8413470317951563e-09
+    ]
+  ],
+  "per_side": [
+    {
+      "side": "L",
+      "archived_CE_endpoint_coord_deviation_max_m": [
+        7.032804533180226e-09,
+        8.087443159610075e-09
+      ],
+      "pitch_value_guard_rad": 6.039154506040674e-08,
+      "N16_implicit_gain_upper": 1.2750307806023167,
+      "eye_or_crank_position_error_m": 6.019577253020338e-09,
+      "rod_endpoint_velocity_error_m_per_pitch_rad": 1.2287994708835259e-08
+    },
+    {
+      "side": "R",
+      "archived_CE_endpoint_coord_deviation_max_m": [
+        8.442929216867512e-09,
+        9.473230755396855e-09
+      ],
+      "pitch_value_guard_rad": 7.086591652346557e-08,
+      "N16_implicit_gain_upper": 1.318561853563587,
+      "eye_or_crank_position_error_m": 6.5432958261732794e-09,
+      "rod_endpoint_velocity_error_m_per_pitch_rad": 1.453033309042448e-08
+    }
+  ],
+  "source_mapping_guard_m": 2e-08,
+  "pad_in_half_samples_mm": 2e-05,
+  "meaning": "固定位姿的上游标量误差经CE方向、隐式曲柄传动、眼心与圆柱最近投影传播；调用严格区间盒0次。右CPE相对于水平板的俯仰锁定来自K012等式。"
+}

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\解析雅可比与底层计量补正_待三方审核\B包受监督恢复\rest_readback.py", line 139, in <module>
+    main()
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\解析雅可比与底层计量补正_待三方审核\B包受监督恢复\rest_readback.py", line 90, in main
+    ar=ArrayOnly(io.BytesIO(read(OLD/tag,manifest[tag]["sha256"]))).load()["st"]
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\解析雅可比与底层计量补正_待三方审核\B包受监督恢复\rest_readback.py", line 33, in find_class
+    raise ValueError(f"unexpected archived pickle type {key}")
+ValueError: unexpected archived pickle type ('paraxis_contact_model', 'Design')

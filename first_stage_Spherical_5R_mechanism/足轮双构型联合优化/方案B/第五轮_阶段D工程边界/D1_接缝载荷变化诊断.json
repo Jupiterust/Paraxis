@@ -1,0 +1,449 @@
+[
+  {
+    "parameters_mm": [
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "requested_window": 39.5,
+    "pitch_fraction": 1.0,
+    "seam_lock": true,
+    "angle_peak_deg": 39.815577042070046,
+    "pitch_min_deg": -2.0859271802902586,
+    "pitch_max_deg": 19.04220125637949,
+    "geometry_failures": [],
+    "projected_proxy_min_mm": 7.13985401764454,
+    "first_touch_height_mm": 394.0,
+    "greatest_adjacent_center_jump_mm": 11.474867088731814,
+    "min_fold_deg": [
+      26.589744037936384,
+      42.58265193759736,
+      69.91582953640325,
+      51.62567331248459
+    ],
+    "at关键帧": [
+      {
+        "step": 0,
+        "height_mm": 800.0,
+        "pitch_deg": 0.0,
+        "body_x_mm": 0.0,
+        "max_angle_deg": 39.44824983055334
+      },
+      {
+        "step": 158,
+        "height_mm": 399.0757222222222,
+        "pitch_deg": -0.282807720531232,
+        "body_x_mm": -42.38757839858487,
+        "max_angle_deg": 36.57484931043899
+      },
+      {
+        "step": 159,
+        "height_mm": 394.0,
+        "pitch_deg": 0.0,
+        "body_x_mm": -48.30602270378459,
+        "max_angle_deg": 37.15803274709312
+      },
+      {
+        "step": 160,
+        "height_mm": 394.04200000000003,
+        "pitch_deg": 0.0,
+        "body_x_mm": -48.33528966453443,
+        "max_angle_deg": 37.14733428051886
+      },
+      {
+        "step": 348,
+        "height_mm": 451.99999999999994,
+        "pitch_deg": -1.9999999998999982,
+        "body_x_mm": -97.42853840142712,
+        "max_angle_deg": 31.155187041593763
+      },
+      {
+        "step": 349,
+        "height_mm": 451.99999999999994,
+        "pitch_deg": -1.9999999998999982,
+        "body_x_mm": -97.42853840142706,
+        "max_angle_deg": 31.155187041593763
+      },
+      {
+        "step": 631,
+        "height_mm": 414.2494897215338,
+        "pitch_deg": 6.000000000000001,
+        "body_x_mm": -371.7996123043952,
+        "max_angle_deg": 37.30135025931986
+      },
+      {
+        "step": 632,
+        "height_mm": 414.25,
+        "pitch_deg": 6.000000000000001,
+        "body_x_mm": -371.8000170636152,
+        "max_angle_deg": 37.30129401145166
+      },
+      {
+        "step": 793,
+        "height_mm": 438.25,
+        "pitch_deg": 1.0529486449205332,
+        "body_x_mm": -392.4363277237335,
+        "max_angle_deg": 39.815577042070046
+      },
+      {
+        "step": 794,
+        "height_mm": 438.25000000000006,
+        "pitch_deg": 1.0529486449205332,
+        "body_x_mm": -392.4363277237335,
+        "max_angle_deg": 39.815577042070046
+      },
+      {
+        "step": 795,
+        "height_mm": 438.2914797018162,
+        "pitch_deg": 1.1162287737100072,
+        "body_x_mm": -392.4358769723782,
+        "max_angle_deg": 39.74839523037886
+      },
+      {
+        "step": 1089,
+        "height_mm": 450.00000000000006,
+        "pitch_deg": 19.04220125637949,
+        "body_x_mm": -392.2039142006548,
+        "max_angle_deg": 21.150860162477933
+      }
+    ],
+    "status": "force",
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "pointwise_failed": [],
+    "sufficient_sample_increment_N": 2.54296875,
+    "insufficient_sample_increment_N": 2.5,
+    "sample_jump_diagnostic": [
+      {
+        "adjacent_limit_N": 8.0,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 5.25,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 3.875,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 3.1875,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 2.84375,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 2.671875,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 2.5859375,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 2.54296875,
+        "feasible": true
+      }
+    ]
+  },
+  {
+    "parameters_mm": [
+      0.0,
+      0.0,
+      0.0,
+      2.5
+    ],
+    "requested_window": 39.5,
+    "pitch_fraction": 1.0,
+    "seam_lock": true,
+    "angle_peak_deg": 39.44824983055334,
+    "pitch_min_deg": -2.0859271802902586,
+    "pitch_max_deg": 19.04220125637949,
+    "geometry_failures": [],
+    "projected_proxy_min_mm": 7.13985401764454,
+    "first_touch_height_mm": 394.0,
+    "greatest_adjacent_center_jump_mm": 11.474867088731814,
+    "min_fold_deg": [
+      26.589744037936384,
+      42.58265193759736,
+      69.91582953640325,
+      51.62567331248459
+    ],
+    "at关键帧": [
+      {
+        "step": 0,
+        "height_mm": 800.0,
+        "pitch_deg": 0.0,
+        "body_x_mm": 0.0,
+        "max_angle_deg": 39.44824983055334
+      },
+      {
+        "step": 158,
+        "height_mm": 399.0757222222222,
+        "pitch_deg": -0.282807720531232,
+        "body_x_mm": -42.38757839858487,
+        "max_angle_deg": 36.57484931043899
+      },
+      {
+        "step": 159,
+        "height_mm": 394.0,
+        "pitch_deg": 0.0,
+        "body_x_mm": -48.30602270378459,
+        "max_angle_deg": 37.15803274709312
+      },
+      {
+        "step": 160,
+        "height_mm": 394.04200000000003,
+        "pitch_deg": 0.0,
+        "body_x_mm": -48.33528966453443,
+        "max_angle_deg": 37.14733428051886
+      },
+      {
+        "step": 348,
+        "height_mm": 451.99999999999994,
+        "pitch_deg": -1.9999999998999982,
+        "body_x_mm": -97.42853840142712,
+        "max_angle_deg": 31.155187041593763
+      },
+      {
+        "step": 349,
+        "height_mm": 451.99999999999994,
+        "pitch_deg": -1.9999999998999982,
+        "body_x_mm": -97.42853840142706,
+        "max_angle_deg": 31.155187041593763
+      },
+      {
+        "step": 631,
+        "height_mm": 416.4948972153376,
+        "pitch_deg": 6.000000000000001,
+        "body_x_mm": -373.5952371760166,
+        "max_angle_deg": 37.056025666771745
+      },
+      {
+        "step": 632,
+        "height_mm": 416.50000000000006,
+        "pitch_deg": 6.000000000000001,
+        "body_x_mm": -373.5993145061939,
+        "max_angle_deg": 37.05547305257218
+      },
+      {
+        "step": 793,
+        "height_mm": 440.50000000000006,
+        "pitch_deg": 1.4905419894357685,
+        "body_x_mm": -394.5459106241999,
+        "max_angle_deg": 39.16752234076232
+      },
+      {
+        "step": 794,
+        "height_mm": 440.5000000000001,
+        "pitch_deg": 1.4905419894357685,
+        "body_x_mm": -394.5459106241999,
+        "max_angle_deg": 39.16752234076233
+      },
+      {
+        "step": 795,
+        "height_mm": 440.5397970181607,
+        "pitch_deg": 1.552173801414701,
+        "body_x_mm": -394.5413694060819,
+        "max_angle_deg": 39.10218910797411
+      },
+      {
+        "step": 1089,
+        "height_mm": 450.00000000000006,
+        "pitch_deg": 19.04220125637949,
+        "body_x_mm": -392.2039142006548,
+        "max_angle_deg": 21.150860162477933
+      }
+    ],
+    "status": "force",
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "pointwise_failed": [],
+    "sufficient_sample_increment_N": 2.97265625,
+    "insufficient_sample_increment_N": 2.9296875,
+    "sample_jump_diagnostic": [
+      {
+        "adjacent_limit_N": 8.0,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 5.25,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 3.875,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 3.1875,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 2.84375,
+        "feasible": false
+      },
+      {
+        "adjacent_limit_N": 3.015625,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 2.9296875,
+        "feasible": false
+      },
+      {
+        "adjacent_limit_N": 2.97265625,
+        "feasible": true
+      }
+    ]
+  },
+  {
+    "parameters_mm": [
+      0.0,
+      0.0,
+      0.0,
+      8.0
+    ],
+    "requested_window": 39.5,
+    "pitch_fraction": 1.0,
+    "seam_lock": true,
+    "angle_peak_deg": 39.44824983055334,
+    "pitch_min_deg": -2.0859271802902586,
+    "pitch_max_deg": 19.04220125637949,
+    "geometry_failures": [],
+    "projected_proxy_min_mm": 7.13985401764454,
+    "first_touch_height_mm": 394.0,
+    "greatest_adjacent_center_jump_mm": 11.474867088731814,
+    "min_fold_deg": [
+      26.589744037936384,
+      42.58265193759736,
+      69.91582953640325,
+      51.62567331248459
+    ],
+    "at关键帧": [
+      {
+        "step": 0,
+        "height_mm": 800.0,
+        "pitch_deg": 0.0,
+        "body_x_mm": 0.0,
+        "max_angle_deg": 39.44824983055334
+      },
+      {
+        "step": 158,
+        "height_mm": 399.0757222222222,
+        "pitch_deg": -0.282807720531232,
+        "body_x_mm": -42.38757839858487,
+        "max_angle_deg": 36.57484931043899
+      },
+      {
+        "step": 159,
+        "height_mm": 394.0,
+        "pitch_deg": 0.0,
+        "body_x_mm": -48.30602270378459,
+        "max_angle_deg": 37.15803274709312
+      },
+      {
+        "step": 160,
+        "height_mm": 394.04200000000003,
+        "pitch_deg": 0.0,
+        "body_x_mm": -48.33528966453443,
+        "max_angle_deg": 37.14733428051886
+      },
+      {
+        "step": 348,
+        "height_mm": 451.99999999999994,
+        "pitch_deg": -1.9999999998999982,
+        "body_x_mm": -97.42853840142712,
+        "max_angle_deg": 31.155187041593763
+      },
+      {
+        "step": 349,
+        "height_mm": 451.99999999999994,
+        "pitch_deg": -1.9999999998999982,
+        "body_x_mm": -97.42853840142706,
+        "max_angle_deg": 31.155187041593763
+      },
+      {
+        "step": 631,
+        "height_mm": 421.9836710890801,
+        "pitch_deg": 6.000000000000001,
+        "body_x_mm": -378.0970146273128,
+        "max_angle_deg": 36.47371497801795
+      },
+      {
+        "step": 632,
+        "height_mm": 422.00000000000006,
+        "pitch_deg": 6.000000000000001,
+        "body_x_mm": -378.1102993912838,
+        "max_angle_deg": 36.472017285166345
+      },
+      {
+        "step": 793,
+        "height_mm": 446.00000000000006,
+        "pitch_deg": 2.57380270823714,
+        "body_x_mm": -399.84157025404716,
+        "max_angle_deg": 37.5791186549998
+      },
+      {
+        "step": 794,
+        "height_mm": 446.0000000000001,
+        "pitch_deg": 2.57380270823714,
+        "body_x_mm": -399.84157025404716,
+        "max_angle_deg": 37.57911865499979
+      },
+      {
+        "step": 795,
+        "height_mm": 446.0356837914473,
+        "pitch_deg": 2.6324450608835623,
+        "body_x_mm": -399.8267688449572,
+        "max_angle_deg": 37.51723839456915
+      },
+      {
+        "step": 1089,
+        "height_mm": 450.00000000000006,
+        "pitch_deg": 19.04220125637949,
+        "body_x_mm": -392.2039142006548,
+        "max_angle_deg": 21.150860162477933
+      }
+    ],
+    "status": "force",
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "pointwise_failed": [],
+    "sufficient_sample_increment_N": 3.9609375,
+    "insufficient_sample_increment_N": 3.91796875,
+    "sample_jump_diagnostic": [
+      {
+        "adjacent_limit_N": 8.0,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 5.25,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 3.875,
+        "feasible": false
+      },
+      {
+        "adjacent_limit_N": 4.5625,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 4.21875,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 4.046875,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 3.9609375,
+        "feasible": true
+      },
+      {
+        "adjacent_limit_N": 3.91796875,
+        "feasible": false
+      }
+    ]
+  }
+]

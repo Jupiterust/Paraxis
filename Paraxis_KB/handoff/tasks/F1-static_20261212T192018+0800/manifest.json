@@ -1,0 +1,300 @@
+{
+  "package_version": "1.1",
+  "task": "F1-static",
+  "created": "2026-12-12T19:20:18+08:00",
+  "source_root": "E:\\Paraxis",
+  "package_root": "E:\\Paraxis\\Paraxis_KB\\handoff\\tasks\\F1-static_20261212T192018+0800",
+  "included_count": 41,
+  "missing_count": 0,
+  "missing_dependencies": [],
+  "files": [
+    {
+      "source_relative_path": "Paraxis_KB/START_HERE.md",
+      "package_relative_path": "sources/Paraxis_KB/START_HERE.md",
+      "bytes": 2649,
+      "source_sha256": "33910BCDA7D67C75CE6C6E667FCB4A790B934BF2B4ED9A7070976EFCCFCCAB62",
+      "package_sha256": "33910BCDA7D67C75CE6C6E667FCB4A790B934BF2B4ED9A7070976EFCCFCCAB62"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/BASELINE.md",
+      "package_relative_path": "sources/Paraxis_KB/BASELINE.md",
+      "bytes": 2351,
+      "source_sha256": "7BBA6B35467963EA698B08701763EC854D2398E8E91DA03DF3A70B8F2F0C4A89",
+      "package_sha256": "7BBA6B35467963EA698B08701763EC854D2398E8E91DA03DF3A70B8F2F0C4A89"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/CURRENT_STATE.md",
+      "package_relative_path": "sources/Paraxis_KB/CURRENT_STATE.md",
+      "bytes": 3870,
+      "source_sha256": "70E5F27D517197CF5EB313D750EC9C7981330868D8B7F3990E7C1A0D755B7B03",
+      "package_sha256": "70E5F27D517197CF5EB313D750EC9C7981330868D8B7F3990E7C1A0D755B7B03"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/WORKFLOW.md",
+      "package_relative_path": "sources/Paraxis_KB/WORKFLOW.md",
+      "bytes": 3600,
+      "source_sha256": "DCCF3BFB4EDCE272B2BF239C2847C3A9CB6605FF1EAED9BF286CD42F5A34977A",
+      "package_sha256": "DCCF3BFB4EDCE272B2BF239C2847C3A9CB6605FF1EAED9BF286CD42F5A34977A"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/index/SCHEMA.md",
+      "package_relative_path": "sources/Paraxis_KB/index/SCHEMA.md",
+      "bytes": 1359,
+      "source_sha256": "C79B772B318190AB547F37E7D8902FBD30A37C96EA0962DB588C49BF3D412655",
+      "package_sha256": "C79B772B318190AB547F37E7D8902FBD30A37C96EA0962DB588C49BF3D412655"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/index/evidence.jsonl",
+      "package_relative_path": "sources/Paraxis_KB/index/evidence.jsonl",
+      "bytes": 7836,
+      "source_sha256": "16E2C7675B0B1E5B5FFEA062CF9ED945B36440965CDBE9E28FF86D275BBC4751",
+      "package_sha256": "16E2C7675B0B1E5B5FFEA062CF9ED945B36440965CDBE9E28FF86D275BBC4751"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/index/authorizations.jsonl",
+      "package_relative_path": "sources/Paraxis_KB/index/authorizations.jsonl",
+      "bytes": 1874,
+      "source_sha256": "BC482D698376E99CCC381BA8206ED76F179FCA7F9D2EC16E4C017F15A6EAD162",
+      "package_sha256": "BC482D698376E99CCC381BA8206ED76F179FCA7F9D2EC16E4C017F15A6EAD162"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/index/events.jsonl",
+      "package_relative_path": "sources/Paraxis_KB/index/events.jsonl",
+      "bytes": 4076,
+      "source_sha256": "C51ED62BCFACC22F1454015AF420FC2C80177B987E0F091E795CB620A7AAA1E6",
+      "package_sha256": "C51ED62BCFACC22F1454015AF420FC2C80177B987E0F091E795CB620A7AAA1E6"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/tools/kb.py",
+      "package_relative_path": "sources/Paraxis_KB/tools/kb.py",
+      "bytes": 24552,
+      "source_sha256": "A1DDEA0F2A317611A43EE96745F7B3FB55B34FA9EC2B0F0EDFC3CA3249FFC2F2",
+      "package_sha256": "A1DDEA0F2A317611A43EE96745F7B3FB55B34FA9EC2B0F0EDFC3CA3249FFC2F2"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/tests/behavior_tests.json",
+      "package_relative_path": "sources/Paraxis_KB/tests/behavior_tests.json",
+      "bytes": 1796,
+      "source_sha256": "27387A345660E5419616C6326AA135BEBF6CE44A73F085ED1968A383816A6A1F",
+      "package_sha256": "27387A345660E5419616C6326AA135BEBF6CE44A73F085ED1968A383816A6A1F"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/tests/cold_start_self_check.json",
+      "package_relative_path": "sources/Paraxis_KB/tests/cold_start_self_check.json",
+      "bytes": 618,
+      "source_sha256": "E1E983BC87DB7CB2B8641E6D36992CF5FDFFEFC38FE2ED675133103B9C137420",
+      "package_sha256": "E1E983BC87DB7CB2B8641E6D36992CF5FDFFEFC38FE2ED675133103B9C137420"
+    },
+    {
+      "source_relative_path": "Paraxis_KB/tests/synthetic_checks.json",
+      "package_relative_path": "sources/Paraxis_KB/tests/synthetic_checks.json",
+      "bytes": 1796,
+      "source_sha256": "27387A345660E5419616C6326AA135BEBF6CE44A73F085ED1968A383816A6A1F",
+      "package_sha256": "27387A345660E5419616C6326AA135BEBF6CE44A73F085ED1968A383816A6A1F"
+    },
+    {
+      "source_relative_path": "Paraxis_可持续知识管理与Agent接续机制_分析Agent1执行提示词_v1.0.md",
+      "package_relative_path": "sources/Paraxis_可持续知识管理与Agent接续机制_分析Agent1执行提示词_v1.0.md",
+      "bytes": 25999,
+      "source_sha256": "43DDA91BDB3ED15B2E8F8EB8AF7EEA55D3118D7F965F9CF866AFCAD236C6BB07",
+      "package_sha256": "43DDA91BDB3ED15B2E8F8EB8AF7EEA55D3118D7F965F9CF866AFCAD236C6BB07"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+      "bytes": 32610,
+      "source_sha256": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+      "package_sha256": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组_F1双足定姿准静态接载_四槽JP原始执行授权登记.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组_F1双足定姿准静态接载_四槽JP原始执行授权登记.md",
+      "bytes": 2218,
+      "source_sha256": "AF2103B8D3B3354C1F095E2F3DC016183BD6EC48FAE6DCCAA744FD7C8AB518E3",
+      "package_sha256": "AF2103B8D3B3354C1F095E2F3DC016183BD6EC48FAE6DCCAA744FD7C8AB518E3"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/D包独立几何/D-F1原预留槽/联合审核报告.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/D包独立几何/D-F1原预留槽/联合审核报告.md",
+      "bytes": 2606,
+      "source_sha256": "E6F80B46993EA7E034A2ACDEF04CE67B41B3A5081C5F13E4CC5D1184C6F08124",
+      "package_sha256": "E6F80B46993EA7E034A2ACDEF04CE67B41B3A5081C5F13E4CC5D1184C6F08124"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z固定三列同键算术补正/联合审核报告.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z固定三列同键算术补正/联合审核报告.md",
+      "bytes": 2928,
+      "source_sha256": "D22A8EDCDA58BC0465A0131932573B6A07336DB85164AA26FF36AFDF76DBD024",
+      "package_sha256": "D22A8EDCDA58BC0465A0131932573B6A07336DB85164AA26FF36AFDF76DBD024"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z固定三列同键算术补正/C-Z固定三列_完整格力与承力验收.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z固定三列同键算术补正/C-Z固定三列_完整格力与承力验收.json",
+      "bytes": 149988,
+      "source_sha256": "22E084EEF27C519DFCC680176E47AEBD82EF765CC02DC1F1BDB4F7EBE7C95E58",
+      "package_sha256": "22E084EEF27C519DFCC680176E47AEBD82EF765CC02DC1F1BDB4F7EBE7C95E58"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z固定三列同键算术补正/C-Z固定三列_补正向量与误差分项.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z固定三列同键算术补正/C-Z固定三列_补正向量与误差分项.json",
+      "bytes": 82729,
+      "source_sha256": "056B74BACFB9FFD4B284C54D7104A72ED79078E646BE514213907C004C17AF03",
+      "package_sha256": "056B74BACFB9FFD4B284C54D7104A72ED79078E646BE514213907C004C17AF03"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z_LP矩阵与格序.npz",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z_LP矩阵与格序.npz",
+      "bytes": 242967,
+      "source_sha256": "E2A722EB7F6584DAC5E85E5AFB9C5FFAAD46F32FF16AB92F57B5199F4032E2E7",
+      "package_sha256": "E2A722EB7F6584DAC5E85E5AFB9C5FFAAD46F32FF16AB92F57B5199F4032E2E7"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z同键零LP静力回验/联合审核报告.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z同键零LP静力回验/联合审核报告.md",
+      "bytes": 2897,
+      "source_sha256": "49F6CCFE01B305C248890BFC34AA96DED21E11A8B2C105AC5D553CCEFB3B1F13",
+      "package_sha256": "49F6CCFE01B305C248890BFC34AA96DED21E11A8B2C105AC5D553CCEFB3B1F13"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z同键零LP静力回验/D-Z静力回验_完整约束及承力验收.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z同键零LP静力回验/D-Z静力回验_完整约束及承力验收.json",
+      "bytes": 185301,
+      "source_sha256": "9D2026227334657B4BC3A63A5F9E1633A88621F34DB288EFDDB1C4C585C65695",
+      "package_sha256": "9D2026227334657B4BC3A63A5F9E1633A88621F34DB288EFDDB1C4C585C65695"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z同键零LP静力回验/D-Z静力回验_补正向量与误差.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z同键零LP静力回验/D-Z静力回验_补正向量与误差.json",
+      "bytes": 117092,
+      "source_sha256": "3E85EC0F91276B91F53DB8BCF9BD3EE967889AD656B73674B865FE5B2A5D08E2",
+      "package_sha256": "3E85EC0F91276B91F53DB8BCF9BD3EE967889AD656B73674B865FE5B2A5D08E2"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z原预留槽独立零载/D-Z_LP矩阵与格序.npz",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z原预留槽独立零载/D-Z_LP矩阵与格序.npz",
+      "bytes": 236967,
+      "source_sha256": "EBA93C5C50DF7D451B6E81FB48296B16E74E83CB469830120289832183358828",
+      "package_sha256": "EBA93C5C50DF7D451B6E81FB48296B16E74E83CB469830120289832183358828"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P固定比例0p4单次定姿回验/联合审核报告.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P固定比例0p4单次定姿回验/联合审核报告.md",
+      "bytes": 2985,
+      "source_sha256": "CD1D785099A9397FDDEF3266A2A2D29F5648D4010939F475772A67AD83C15F21",
+      "package_sha256": "CD1D785099A9397FDDEF3266A2A2D29F5648D4010939F475772A67AD83C15F21"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P固定比例0p4单次定姿回验/C-P定姿回验_完整约束及接口.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P固定比例0p4单次定姿回验/C-P定姿回验_完整约束及接口.json",
+      "bytes": 23628,
+      "source_sha256": "831A04BFB82A3BDC5A7A2C89DD970E7626F102ED24FB7C825215286A9477763B",
+      "package_sha256": "831A04BFB82A3BDC5A7A2C89DD970E7626F102ED24FB7C825215286A9477763B"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P固定比例0p4单次定姿回验/C-P定姿回验_唯一格力与误差.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P固定比例0p4单次定姿回验/C-P定姿回验_唯一格力与误差.json",
+      "bytes": 161856,
+      "source_sha256": "DE582143C48A586F64559C594FAEBC40B28653CBBD9F00A39512D34F4FE04CBF",
+      "package_sha256": "DE582143C48A586F64559C594FAEBC40B28653CBBD9F00A39512D34F4FE04CBF"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P原预留槽正载查询/C-P_原矩阵与格序.npz",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P原预留槽正载查询/C-P_原矩阵与格序.npz",
+      "bytes": 244680,
+      "source_sha256": "6992D66F6C98CAB91630B81E3AC8073C63B1B10A83264BA8F56F883D9CDAE915",
+      "package_sha256": "6992D66F6C98CAB91630B81E3AC8073C63B1B10A83264BA8F56F883D9CDAE915"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/联合审核报告.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/联合审核报告.md",
+      "bytes": 1909,
+      "source_sha256": "492A58B1701663A7D25727053123B0251942AC9A94B0500B9D39B7C905E883B0",
+      "package_sha256": "492A58B1701663A7D25727053123B0251942AC9A94B0500B9D39B7C905E883B0"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_调用账.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_调用账.json",
+      "bytes": 1109,
+      "source_sha256": "C71678F6569DFB0CA10BBB930C962591C2B10BAC642BA0F4D188B93F850A2C0B",
+      "package_sha256": "C71678F6569DFB0CA10BBB930C962591C2B10BAC642BA0F4D188B93F850A2C0B"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_原生控制台.txt",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_原生控制台.txt",
+      "bytes": 4813,
+      "source_sha256": "8389FA26707032622557194DB8CEB8ED2C24A6AEA66120E467940EA27E9141B2",
+      "package_sha256": "8389FA26707032622557194DB8CEB8ED2C24A6AEA66120E467940EA27E9141B2"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_求解原量.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_求解原量.json",
+      "bytes": 1049590,
+      "source_sha256": "A83185A6B24C75FC32AA12850A61F6431EB383EFE1D8B3DD68AF45A926F6A0CF",
+      "package_sha256": "A83185A6B24C75FC32AA12850A61F6431EB383EFE1D8B3DD68AF45A926F6A0CF"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_原矩阵与格序.npz",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_原矩阵与格序.npz",
+      "bytes": 238436,
+      "source_sha256": "81E471B49CA84FE9022801D6A9102DCAD4F7A10BFC839B584EF84510708C6678",
+      "package_sha256": "81E471B49CA84FE9022801D6A9102DCAD4F7A10BFC839B584EF84510708C6678"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/联合审核报告.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/联合审核报告.md",
+      "bytes": 2234,
+      "source_sha256": "41C237B8124A468171C5B663AD0C72B8DF7AE12817CCC1694A50043FE7926A93",
+      "package_sha256": "41C237B8124A468171C5B663AD0C72B8DF7AE12817CCC1694A50043FE7926A93"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/D-P_完整正载验收.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/D-P_完整正载验收.json",
+      "bytes": 337657,
+      "source_sha256": "65B150A4E29B227927E9F909214C0AF4475BE0838A54B004595307E71A16D6B5",
+      "package_sha256": "65B150A4E29B227927E9F909214C0AF4475BE0838A54B004595307E71A16D6B5"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/D-P_补正向量与误差.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/D-P_补正向量与误差.json",
+      "bytes": 154829,
+      "source_sha256": "A311DB6DBE980903B935AFA72FD502D89BF5515A255B870DCD045465667F6AE5",
+      "package_sha256": "A311DB6DBE980903B935AFA72FD502D89BF5515A255B870DCD045465667F6AE5"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/D-P同键回验_调用账.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/D-P同键回验_调用账.json",
+      "bytes": 643,
+      "source_sha256": "6776E919D8DEF909AC69C8586AD7F5903D83257FA9CA2E5B13E513FF412203FE",
+      "package_sha256": "6776E919D8DEF909AC69C8586AD7F5903D83257FA9CA2E5B13E513FF412203FE"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/JP本轮授权摘录.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/JP本轮授权摘录.md",
+      "bytes": 546,
+      "source_sha256": "4A0641950A47ADE15F3AE93CAB44DB4F1DF9C185A4CEAF6D8B7DCD2F3D27A140",
+      "package_sha256": "4A0641950A47ADE15F3AE93CAB44DB4F1DF9C185A4CEAF6D8B7DCD2F3D27A140"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/完整凸组合验收/convex_acceptance.py",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/完整凸组合验收/convex_acceptance.py",
+      "bytes": 9575,
+      "source_sha256": "0B990DDDDB77244A84B150B3500DAB4878619BA5E1E3C512B06CF84022FA90B3",
+      "package_sha256": "0B990DDDDB77244A84B150B3500DAB4878619BA5E1E3C512B06CF84022FA90B3"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/完整凸组合验收/完整同姿零载正载凸组合验收.json",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/完整凸组合验收/完整同姿零载正载凸组合验收.json",
+      "bytes": 5373,
+      "source_sha256": "BF27B0BA76303A0AA7B77026E579D6C5390EF2F41FEC6C7BC0EC389410CDEA62",
+      "package_sha256": "BF27B0BA76303A0AA7B77026E579D6C5390EF2F41FEC6C7BC0EC389410CDEA62"
+    },
+    {
+      "source_relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/完整凸组合验收/联合审核报告.md",
+      "package_relative_path": "sources/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/完整凸组合验收/联合审核报告.md",
+      "bytes": 1618,
+      "source_sha256": "B8F7022B1433E4950499B2F3A83BC33A183639BDF71CE96A4350A172B88768F2",
+      "package_sha256": "B8F7022B1433E4950499B2F3A83BC33A183639BDF71CE96A4350A172B88768F2"
+    }
+  ],
+  "evidence_rule": "package pointers and copies retain source-relative paths; missing dependencies remain explicit"
+}

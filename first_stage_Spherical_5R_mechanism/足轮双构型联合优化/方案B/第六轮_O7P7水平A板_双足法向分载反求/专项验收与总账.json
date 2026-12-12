@@ -1,0 +1,154 @@
+{
+  "prior": 11733,
+  "used": 14,
+  "max_calls": 32,
+  "cumulative": 11747,
+  "project_max": 24000,
+  "counts": {
+    "A": 0,
+    "B": 4,
+    "C": 6,
+    "D": 4
+  },
+  "gate_C_enabled": true,
+  "robot_promoted": 0,
+  "archive_replay_endpoints_per_side": [
+    0,
+    64
+  ],
+  "all_reviewed_source_nodes_per_side": [
+    0,
+    1,
+    16,
+    32,
+    48,
+    63,
+    64
+  ],
+  "observed_wheel_closure_support": "frozen foot-only poses",
+  "omitted_source_nodes_per_side": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "cases": [
+    {
+      "i": 1,
+      "side": "L",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    },
+    {
+      "i": 1,
+      "side": "R",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    },
+    {
+      "i": 63,
+      "side": "L",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    },
+    {
+      "i": 63,
+      "side": "R",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    },
+    {
+      "i": 16,
+      "side": "L",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    },
+    {
+      "i": 16,
+      "side": "R",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    },
+    {
+      "i": 32,
+      "side": "L",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    },
+    {
+      "i": 32,
+      "side": "R",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    },
+    {
+      "i": 48,
+      "side": "L",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    },
+    {
+      "i": 48,
+      "side": "R",
+      "status": "通过",
+      "reason": "原始逐格向量独立重算通过"
+    }
+  ],
+  "proven_continuous_intervals": 0,
+  "no_CAD": true,
+  "stop": "提交三方联合审核"
+}

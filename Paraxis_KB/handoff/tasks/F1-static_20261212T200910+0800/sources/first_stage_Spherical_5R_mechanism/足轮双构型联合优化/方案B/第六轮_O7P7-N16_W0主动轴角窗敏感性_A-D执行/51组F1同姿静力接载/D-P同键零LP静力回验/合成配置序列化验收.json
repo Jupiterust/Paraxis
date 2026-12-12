@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "source": "synthetic typed configuration",
+  "LP": 0,
+  "unsupported_type_rejected": true,
+  "encoded": {
+    "options": {
+      "debug_levels": {
+        "kHighsDebugLevelNone": {
+          "enum_type": "HighsDebugLevel",
+          "name": "kHighsDebugLevelNone",
+          "value": 0
+        },
+        "kHighsDebugLevelCheap": {
+          "enum_type": "HighsDebugLevel",
+          "name": "kHighsDebugLevelCheap",
+          "value": 1
+        },
+        "kHighsDebugLevelCostly": {
+          "enum_type": "HighsDebugLevel",
+          "name": "kHighsDebugLevelCostly",
+          "value": 2
+        },
+        "kHighsDebugLevelExpensive": {
+          "enum_type": "HighsDebugLevel",
+          "name": "kHighsDebugLevelExpensive",
+          "value": 3
+        }
+      },
+      "sense": {
+        "enum_type": "ObjSense",
+        "name": "kMinimize",
+        "value": 1
+      },
+      "run_crossover": "off"
+    }
+  }
+}

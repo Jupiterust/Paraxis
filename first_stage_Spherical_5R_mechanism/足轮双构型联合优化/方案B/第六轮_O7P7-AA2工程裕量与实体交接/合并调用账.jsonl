@@ -1,0 +1,365 @@
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 1, "method": "highs-ipm", "label": "R/E0/independent", "timestamp": "2026-12-01T21:59:38+08:00", "status": 0}
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 2, "method": "highs-ipm", "label": "R/ground/independent", "timestamp": "2026-12-01T21:59:40+08:00", "status": 0}
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 3, "method": "highs-ipm", "label": "R/air2.5/independent", "timestamp": "2026-12-01T21:59:41+08:00", "status": 0}
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 4, "method": "highs-ipm", "label": "R/air5/independent", "timestamp": "2026-12-01T21:59:42+08:00", "status": 0}
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 5, "method": "highs-ipm", "label": "R/active/independent", "timestamp": "2026-12-01T21:59:42+08:00", "status": 0}
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 6, "method": "highs-ipm", "label": "L/E0/independent", "timestamp": "2026-12-01T21:59:43+08:00", "status": 0}
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 7, "method": "highs-ipm", "label": "L/ground/independent", "timestamp": "2026-12-01T21:59:45+08:00", "status": 0}
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 8, "method": "highs-ipm", "label": "L/air2.5/independent", "timestamp": "2026-12-01T21:59:46+08:00", "status": 0}
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 9, "method": "highs-ipm", "label": "L/air5/independent", "timestamp": "2026-12-01T21:59:46+08:00", "status": 0}
+{"file": "调用_A_原路径和容量回归.jsonl", "phase": "A", "call": 10, "method": "highs-ipm", "label": "L/active/independent", "timestamp": "2026-12-01T21:59:47+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 1, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:09+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 2, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:12+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 3, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:13+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 4, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:14+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 5, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:14+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 6, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:15+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 7, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:15+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 8, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:16+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 9, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:30+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 10, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:33+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 11, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:37+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 12, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:40+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 13, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:42+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 14, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:46+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 15, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:50+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 16, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:55+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 17, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:00:58+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 18, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:01:03+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 19, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:01:06+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 20, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:01:07+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 21, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:01:08+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 22, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:01:08+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 23, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:01:09+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 24, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:01:10+08:00", "status": 0}
+{"file": "调用_B_固定姿态双侧配载.jsonl", "phase": "B", "call": 25, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:01:10+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 1, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.0/balanced/baseline", "timestamp": "2026-12-01T22:01:27+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 2, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.0/balanced/nearest", "timestamp": "2026-12-01T22:01:34+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 3, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.0/balanced/mirrored_seed", "timestamp": "2026-12-01T22:01:43+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 4, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:01:50+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 5, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.625/balanced/baseline", "timestamp": "2026-12-01T22:01:51+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 6, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.625/balanced/nearest", "timestamp": "2026-12-01T22:01:58+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 7, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.625/balanced/mirrored_seed", "timestamp": "2026-12-01T22:02:05+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 8, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:02:12+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 9, "method": "SLSQP_closed_single_foot_minimax", "label": "R/2.5/balanced/baseline", "timestamp": "2026-12-01T22:02:13+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 10, "method": "SLSQP_closed_single_foot_minimax", "label": "R/2.5/balanced/nearest", "timestamp": "2026-12-01T22:02:20+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 11, "method": "SLSQP_closed_single_foot_minimax", "label": "R/2.5/balanced/mirrored_seed", "timestamp": "2026-12-01T22:02:28+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 12, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:02:36+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 13, "method": "SLSQP_closed_single_foot_minimax", "label": "R/5.0/balanced/baseline", "timestamp": "2026-12-01T22:02:36+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 14, "method": "SLSQP_closed_single_foot_minimax", "label": "R/5.0/balanced/nearest", "timestamp": "2026-12-01T22:02:43+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 15, "method": "SLSQP_closed_single_foot_minimax", "label": "R/5.0/balanced/mirrored_seed", "timestamp": "2026-12-01T22:02:50+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 16, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:02:57+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 17, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.0/leg/baseline", "timestamp": "2026-12-01T22:02:57+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 18, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.0/leg/nearest", "timestamp": "2026-12-01T22:03:03+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 19, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.0/leg/mirrored_seed", "timestamp": "2026-12-01T22:03:09+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 20, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:03:15+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 21, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.625/leg/baseline", "timestamp": "2026-12-01T22:03:15+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 22, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.625/leg/nearest", "timestamp": "2026-12-01T22:03:21+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 23, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.625/leg/mirrored_seed", "timestamp": "2026-12-01T22:03:28+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 24, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:03:37+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 25, "method": "SLSQP_closed_single_foot_minimax", "label": "R/2.5/leg/baseline", "timestamp": "2026-12-01T22:03:37+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 26, "method": "SLSQP_closed_single_foot_minimax", "label": "R/2.5/leg/nearest", "timestamp": "2026-12-01T22:03:45+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 27, "method": "SLSQP_closed_single_foot_minimax", "label": "R/2.5/leg/mirrored_seed", "timestamp": "2026-12-01T22:03:53+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 28, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:04:02+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 29, "method": "SLSQP_closed_single_foot_minimax", "label": "R/5.0/leg/baseline", "timestamp": "2026-12-01T22:04:02+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 30, "method": "SLSQP_closed_single_foot_minimax", "label": "R/5.0/leg/nearest", "timestamp": "2026-12-01T22:04:11+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 31, "method": "SLSQP_closed_single_foot_minimax", "label": "R/5.0/leg/mirrored_seed", "timestamp": "2026-12-01T22:04:21+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 32, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:04:30+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 33, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.0/interfaces/baseline", "timestamp": "2026-12-01T22:04:31+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 34, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.0/interfaces/nearest", "timestamp": "2026-12-01T22:04:40+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 35, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.0/interfaces/mirrored_seed", "timestamp": "2026-12-01T22:04:49+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 36, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:04:58+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 37, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.625/interfaces/baseline", "timestamp": "2026-12-01T22:04:58+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 38, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.625/interfaces/nearest", "timestamp": "2026-12-01T22:05:07+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 39, "method": "SLSQP_closed_single_foot_minimax", "label": "R/0.625/interfaces/mirrored_seed", "timestamp": "2026-12-01T22:05:15+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 40, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:05:23+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 41, "method": "SLSQP_closed_single_foot_minimax", "label": "R/2.5/interfaces/baseline", "timestamp": "2026-12-01T22:05:24+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 42, "method": "SLSQP_closed_single_foot_minimax", "label": "R/2.5/interfaces/nearest", "timestamp": "2026-12-01T22:05:32+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 43, "method": "SLSQP_closed_single_foot_minimax", "label": "R/2.5/interfaces/mirrored_seed", "timestamp": "2026-12-01T22:05:40+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 44, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:05:46+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 45, "method": "SLSQP_closed_single_foot_minimax", "label": "R/5.0/interfaces/baseline", "timestamp": "2026-12-01T22:05:46+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 46, "method": "SLSQP_closed_single_foot_minimax", "label": "R/5.0/interfaces/nearest", "timestamp": "2026-12-01T22:05:51+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 47, "method": "SLSQP_closed_single_foot_minimax", "label": "R/5.0/interfaces/mirrored_seed", "timestamp": "2026-12-01T22:05:58+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 48, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:04+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 49, "method": "highs-ipm", "label": "C-R-balanced-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:06:08+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 50, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:10+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 51, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:10+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 52, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:11+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 53, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:12+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 54, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:12+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 55, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:13+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 56, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:13+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 57, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:14+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 58, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:14+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 59, "method": "highs-ipm", "label": "C-R-leg-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:06:18+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 60, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:20+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 61, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:21+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 62, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:21+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 63, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:22+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 64, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:22+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 65, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:23+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 66, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:24+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 67, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:25+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 68, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:25+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 69, "method": "highs-ipm", "label": "C-R-interfaces-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:06:29+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 70, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:30+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 71, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:31+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 72, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:32+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 73, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:32+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 74, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:33+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 75, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:34+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 76, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:34+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 77, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:35+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 78, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:35+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 79, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.0/balanced/baseline", "timestamp": "2026-12-01T22:06:37+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 80, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.0/balanced/nearest", "timestamp": "2026-12-01T22:06:43+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 81, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.0/balanced/mirrored_seed", "timestamp": "2026-12-01T22:06:50+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 82, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:06:55+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 83, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.625/balanced/baseline", "timestamp": "2026-12-01T22:06:56+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 84, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.625/balanced/nearest", "timestamp": "2026-12-01T22:07:01+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 85, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.625/balanced/mirrored_seed", "timestamp": "2026-12-01T22:07:07+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 86, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:07:13+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 87, "method": "SLSQP_closed_single_foot_minimax", "label": "L/2.5/balanced/baseline", "timestamp": "2026-12-01T22:07:14+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 88, "method": "SLSQP_closed_single_foot_minimax", "label": "L/2.5/balanced/nearest", "timestamp": "2026-12-01T22:07:19+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 89, "method": "SLSQP_closed_single_foot_minimax", "label": "L/2.5/balanced/mirrored_seed", "timestamp": "2026-12-01T22:07:24+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 90, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:07:29+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 91, "method": "SLSQP_closed_single_foot_minimax", "label": "L/5.0/balanced/baseline", "timestamp": "2026-12-01T22:07:29+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 92, "method": "SLSQP_closed_single_foot_minimax", "label": "L/5.0/balanced/nearest", "timestamp": "2026-12-01T22:07:34+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 93, "method": "SLSQP_closed_single_foot_minimax", "label": "L/5.0/balanced/mirrored_seed", "timestamp": "2026-12-01T22:07:39+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 94, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:07:44+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 95, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.0/leg/baseline", "timestamp": "2026-12-01T22:07:44+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 96, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.0/leg/nearest", "timestamp": "2026-12-01T22:07:49+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 97, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.0/leg/mirrored_seed", "timestamp": "2026-12-01T22:07:54+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 98, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:07:59+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 99, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.625/leg/baseline", "timestamp": "2026-12-01T22:07:59+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 100, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.625/leg/nearest", "timestamp": "2026-12-01T22:08:03+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 101, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.625/leg/mirrored_seed", "timestamp": "2026-12-01T22:08:08+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 102, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:08:13+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 103, "method": "SLSQP_closed_single_foot_minimax", "label": "L/2.5/leg/baseline", "timestamp": "2026-12-01T22:08:13+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 104, "method": "SLSQP_closed_single_foot_minimax", "label": "L/2.5/leg/nearest", "timestamp": "2026-12-01T22:08:18+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 105, "method": "SLSQP_closed_single_foot_minimax", "label": "L/2.5/leg/mirrored_seed", "timestamp": "2026-12-01T22:08:22+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 106, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:08:28+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 107, "method": "SLSQP_closed_single_foot_minimax", "label": "L/5.0/leg/baseline", "timestamp": "2026-12-01T22:08:28+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 108, "method": "SLSQP_closed_single_foot_minimax", "label": "L/5.0/leg/nearest", "timestamp": "2026-12-01T22:08:34+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 109, "method": "SLSQP_closed_single_foot_minimax", "label": "L/5.0/leg/mirrored_seed", "timestamp": "2026-12-01T22:08:40+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 110, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:08:45+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 111, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.0/interfaces/baseline", "timestamp": "2026-12-01T22:08:46+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 112, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.0/interfaces/nearest", "timestamp": "2026-12-01T22:08:50+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 113, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.0/interfaces/mirrored_seed", "timestamp": "2026-12-01T22:08:55+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 114, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:00+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 115, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.625/interfaces/baseline", "timestamp": "2026-12-01T22:09:01+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 116, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.625/interfaces/nearest", "timestamp": "2026-12-01T22:09:06+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 117, "method": "SLSQP_closed_single_foot_minimax", "label": "L/0.625/interfaces/mirrored_seed", "timestamp": "2026-12-01T22:09:11+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 118, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:15+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 119, "method": "SLSQP_closed_single_foot_minimax", "label": "L/2.5/interfaces/baseline", "timestamp": "2026-12-01T22:09:16+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 120, "method": "SLSQP_closed_single_foot_minimax", "label": "L/2.5/interfaces/nearest", "timestamp": "2026-12-01T22:09:20+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 121, "method": "SLSQP_closed_single_foot_minimax", "label": "L/2.5/interfaces/mirrored_seed", "timestamp": "2026-12-01T22:09:26+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 122, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:30+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 123, "method": "SLSQP_closed_single_foot_minimax", "label": "L/5.0/interfaces/baseline", "timestamp": "2026-12-01T22:09:31+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 124, "method": "SLSQP_closed_single_foot_minimax", "label": "L/5.0/interfaces/nearest", "timestamp": "2026-12-01T22:09:35+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 125, "method": "SLSQP_closed_single_foot_minimax", "label": "L/5.0/interfaces/mirrored_seed", "timestamp": "2026-12-01T22:09:40+08:00", "status": 9}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 126, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:45+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 127, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:48+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 128, "method": "highs-ipm", "label": "C-L-balanced-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:09:50+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 129, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:52+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 130, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:53+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 131, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:54+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 132, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:54+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 133, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:55+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 134, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:55+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 135, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:56+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 136, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:56+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 137, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:09:57+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 138, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:00+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 139, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:02+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 140, "method": "highs-ipm", "label": "C-L-leg-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:10:04+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 141, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:06+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 142, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:07+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 143, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:07+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 144, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:08+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 145, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:08+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 146, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:09+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 147, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:09+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 148, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:10+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 149, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:10+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 150, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:13+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 151, "method": "highs-ipm", "label": "C-L-interfaces-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:10:15+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 152, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:18+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 153, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:18+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 154, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:19+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 155, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:19+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 156, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:20+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 157, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:20+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 158, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:21+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 159, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:21+08:00", "status": 0}
+{"file": "调用_C_同侧局部姿态与接续粗查.jsonl", "phase": "C", "call": 160, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:22+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 1, "method": "highs-ipm", "label": "C-R-balanced-2/C33/29/goal pressure reflow", "timestamp": "2026-12-01T22:10:43+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 2, "method": "highs-ipm", "label": "C-R-balanced-2/C65mid/59/goal pressure reflow", "timestamp": "2026-12-01T22:10:45+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 3, "method": "highs-ipm", "label": "C-R-balanced-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:10:46+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 4, "method": "highs-ipm", "label": "C-R-balanced-2/C65mid/61/goal pressure reflow", "timestamp": "2026-12-01T22:10:48+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 5, "method": "highs-ipm", "label": "C-R-balanced-2/C33/31/goal pressure reflow", "timestamp": "2026-12-01T22:10:49+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 6, "method": "highs-ipm", "label": "C-R-balanced-2/C65mid/63/goal pressure reflow", "timestamp": "2026-12-01T22:10:52+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 7, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:54+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 8, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:54+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 9, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:55+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 10, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:55+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 11, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:56+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 12, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:56+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 13, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:57+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 14, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:58+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 15, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:58+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 16, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:58+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 17, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:59+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 18, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:10:59+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 19, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:00+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 20, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:00+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 21, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:01+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 22, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:01+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 23, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:02+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 24, "method": "highs-ipm", "label": "C-R-leg-2/C65mid/57/goal pressure reflow", "timestamp": "2026-12-01T22:11:13+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 25, "method": "highs-ipm", "label": "C-R-leg-2/C33/29/goal pressure reflow", "timestamp": "2026-12-01T22:11:14+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 26, "method": "highs-ipm", "label": "C-R-leg-2/C65mid/59/goal pressure reflow", "timestamp": "2026-12-01T22:11:15+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 27, "method": "highs-ipm", "label": "C-R-leg-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:11:17+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 28, "method": "highs-ipm", "label": "C-R-leg-2/C65mid/61/goal pressure reflow", "timestamp": "2026-12-01T22:11:18+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 29, "method": "highs-ipm", "label": "C-R-leg-2/C33/31/goal pressure reflow", "timestamp": "2026-12-01T22:11:20+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 30, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:22+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 31, "method": "highs-ipm", "label": "C-R-leg-2/C65mid/63/goal pressure reflow", "timestamp": "2026-12-01T22:11:24+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 32, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:26+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 33, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:27+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 34, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:27+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 35, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:28+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 36, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:28+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 37, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:29+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 38, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:29+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 39, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:30+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 40, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:30+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 41, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:30+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 42, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:31+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 43, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:32+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 44, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:32+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 45, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:33+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 46, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:33+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 47, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:33+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 48, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:34+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 49, "method": "highs-ipm", "label": "C-R-interfaces-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:11:45+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 50, "method": "highs-ipm", "label": "C-R-interfaces-2/C65mid/61/goal pressure reflow", "timestamp": "2026-12-01T22:11:47+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 51, "method": "highs-ipm", "label": "C-R-interfaces-2/C33/31/goal pressure reflow", "timestamp": "2026-12-01T22:11:49+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 52, "method": "highs-ipm", "label": "C-R-interfaces-2/C65mid/63/goal pressure reflow", "timestamp": "2026-12-01T22:11:51+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 53, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:53+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 54, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:53+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 55, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:54+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 56, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:54+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 57, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:55+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 58, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:55+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 59, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:56+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 60, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:56+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 61, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:57+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 62, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:58+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 63, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:58+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 64, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:59+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 65, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:59+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 66, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:11:59+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 67, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:00+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 68, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:00+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 69, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:01+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 70, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:12+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 71, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:13+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 72, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:15+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 73, "method": "highs-ipm", "label": "C-L-balanced-2/C65mid/59/goal pressure reflow", "timestamp": "2026-12-01T22:12:17+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 74, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:20+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 75, "method": "highs-ipm", "label": "C-L-balanced-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:12:22+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 76, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:24+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 77, "method": "highs-ipm", "label": "C-L-balanced-2/C65mid/61/goal pressure reflow", "timestamp": "2026-12-01T22:12:27+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 78, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:29+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 79, "method": "highs-ipm", "label": "C-L-balanced-2/C33/31/goal pressure reflow", "timestamp": "2026-12-01T22:12:31+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 80, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:33+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 81, "method": "highs-ipm", "label": "C-L-balanced-2/C65mid/63/goal pressure reflow", "timestamp": "2026-12-01T22:12:36+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 82, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:38+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 83, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:38+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 84, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:39+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 85, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:39+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 86, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:40+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 87, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:41+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 88, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:41+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 89, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:42+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 90, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:42+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 91, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:43+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 92, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:43+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 93, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:44+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 94, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:44+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 95, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:45+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 96, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:45+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 97, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:46+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 98, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:46+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 99, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:56+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 100, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:12:58+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 101, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:00+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 102, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:02+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 103, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:04+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 104, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:06+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 105, "method": "highs-ipm", "label": "C-L-leg-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:13:08+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 106, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:11+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 107, "method": "highs-ipm", "label": "C-L-leg-2/C65mid/61/goal pressure reflow", "timestamp": "2026-12-01T22:13:13+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 108, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:16+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 109, "method": "highs-ipm", "label": "C-L-leg-2/C33/31/goal pressure reflow", "timestamp": "2026-12-01T22:13:19+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 110, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:21+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 111, "method": "highs-ipm", "label": "C-L-leg-2/C65mid/63/goal pressure reflow", "timestamp": "2026-12-01T22:13:23+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 112, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:26+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 113, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:26+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 114, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:27+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 115, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:27+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 116, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:28+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 117, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:28+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 118, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:28+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 119, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:29+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 120, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:29+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 121, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:30+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 122, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:30+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 123, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:31+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 124, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:31+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 125, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:32+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 126, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:32+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 127, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:33+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 128, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:33+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 129, "method": "highs-ipm", "label": "C-L-interfaces-2/C33/29/goal pressure reflow", "timestamp": "2026-12-01T22:13:44+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 130, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:46+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 131, "method": "highs-ipm", "label": "C-L-interfaces-2/C65mid/59/goal pressure reflow", "timestamp": "2026-12-01T22:13:48+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 132, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:50+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 133, "method": "highs-ipm", "label": "C-L-interfaces-2/C33/30/goal pressure reflow", "timestamp": "2026-12-01T22:13:52+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 134, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:54+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 135, "method": "highs-ipm", "label": "C-L-interfaces-2/C65mid/61/goal pressure reflow", "timestamp": "2026-12-01T22:13:56+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 136, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:13:58+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 137, "method": "highs-ipm", "label": "C-L-interfaces-2/C33/31/goal pressure reflow", "timestamp": "2026-12-01T22:14:00+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 138, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:02+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 139, "method": "highs-ipm", "label": "C-L-interfaces-2/C65mid/63/goal pressure reflow", "timestamp": "2026-12-01T22:14:05+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 140, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:07+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 141, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:07+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 142, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:08+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 143, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:08+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 144, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:09+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 145, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:09+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 146, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:10+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 147, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:11+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 148, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:11+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 149, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:12+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 150, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:12+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 151, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:13+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 152, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:13+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 153, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:13+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 154, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:14+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 155, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:14+08:00", "status": 0}
+{"file": "调用_D_双侧65及离地17完整复核.jsonl", "phase": "D", "call": 156, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:15+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 1, "method": "highs-ds", "label": "R/0/E/DS", "timestamp": "2026-12-01T22:14:21+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 2, "method": "highs-ds", "label": "R/64/E/DS", "timestamp": "2026-12-01T22:14:23+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 3, "method": "highs-ds", "label": "R/66/E/DS", "timestamp": "2026-12-01T22:14:23+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 4, "method": "highs-ds", "label": "R/72/E/DS", "timestamp": "2026-12-01T22:14:24+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 5, "method": "highs-ds", "label": "R/80/E/DS", "timestamp": "2026-12-01T22:14:24+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 6, "method": "highs-ds", "label": "R/71/E/DS", "timestamp": "2026-12-01T22:14:24+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 7, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:25+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 8, "method": "highs-ds", "label": "L/0/E/DS", "timestamp": "2026-12-01T22:14:27+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 9, "method": "highs-ds", "label": "L/64/E/DS", "timestamp": "2026-12-01T22:14:29+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 10, "method": "highs-ds", "label": "L/66/E/DS", "timestamp": "2026-12-01T22:14:29+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 11, "method": "highs-ds", "label": "L/72/E/DS", "timestamp": "2026-12-01T22:14:29+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 12, "method": "highs-ds", "label": "L/80/E/DS", "timestamp": "2026-12-01T22:14:30+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 13, "method": "highs-ds", "label": "L/70/E/DS", "timestamp": "2026-12-01T22:14:30+08:00", "status": 0}
+{"file": "调用_E_临界同帧复配虚功及移界.jsonl", "phase": "E", "call": 14, "method": "highs-ipm", "label": "finite pressure redistribution with bounded peak", "timestamp": "2026-12-01T22:14:31+08:00", "status": 0}

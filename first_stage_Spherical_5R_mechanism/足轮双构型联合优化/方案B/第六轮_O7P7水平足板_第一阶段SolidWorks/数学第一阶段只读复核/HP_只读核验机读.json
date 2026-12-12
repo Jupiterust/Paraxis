@@ -1,0 +1,304 @@
+{
+  "date_local": "2026-12-02",
+  "math_solve_calls": 0,
+  "cumulative": 11184,
+  "budget": 24000,
+  "promoted": 0,
+  "reviewed_hash_counts": {
+    "第一阶段冻结输入": 74,
+    "ZIP归档对研究目录": 67,
+    "原生定姿": 16
+  },
+  "coverage_pose_side_counts": {
+    "selected": 324,
+    "archive_midpoint": 18,
+    "archived_path_reference": 324,
+    "wheel_horizontal_isolated": 2
+  },
+  "wheel_projection_checks_grouped": [
+    {
+      "source_scope": "selected",
+      "body": "main_tire",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "selected",
+      "body": "aux_negative_band",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "selected",
+      "body": "aux_positive_band",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "selected",
+      "body": "aux_central_core",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "selected",
+      "body": "hub_aux_check",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "selected",
+      "body": "main_tire",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "selected",
+      "body": "aux_negative_band",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "selected",
+      "body": "aux_positive_band",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "selected",
+      "body": "aux_central_core",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "selected",
+      "body": "hub_aux_check",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "main_tire",
+      "relative_side": "same",
+      "rows": 18
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "aux_negative_band",
+      "relative_side": "same",
+      "rows": 18
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "aux_positive_band",
+      "relative_side": "same",
+      "rows": 18
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "aux_central_core",
+      "relative_side": "same",
+      "rows": 18
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "hub_aux_check",
+      "relative_side": "same",
+      "rows": 18
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "main_tire",
+      "relative_side": "opposite",
+      "rows": 18
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "aux_negative_band",
+      "relative_side": "opposite",
+      "rows": 18
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "aux_positive_band",
+      "relative_side": "opposite",
+      "rows": 18
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "aux_central_core",
+      "relative_side": "opposite",
+      "rows": 18
+    },
+    {
+      "source_scope": "archive_midpoint",
+      "body": "hub_aux_check",
+      "relative_side": "opposite",
+      "rows": 18
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "main_tire",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "aux_negative_band",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "aux_positive_band",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "aux_central_core",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "hub_aux_check",
+      "relative_side": "same",
+      "rows": 324
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "main_tire",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "aux_negative_band",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "aux_positive_band",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "aux_central_core",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "archived_path_reference",
+      "body": "hub_aux_check",
+      "relative_side": "opposite",
+      "rows": 324
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "main_tire",
+      "relative_side": "same",
+      "rows": 2
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "aux_negative_band",
+      "relative_side": "same",
+      "rows": 2
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "aux_positive_band",
+      "relative_side": "same",
+      "rows": 2
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "aux_central_core",
+      "relative_side": "same",
+      "rows": 2
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "hub_aux_check",
+      "relative_side": "same",
+      "rows": 2
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "main_tire",
+      "relative_side": "opposite",
+      "rows": 2
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "aux_negative_band",
+      "relative_side": "opposite",
+      "rows": 2
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "aux_positive_band",
+      "relative_side": "opposite",
+      "rows": 2
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "aux_central_core",
+      "relative_side": "opposite",
+      "rows": 2
+    },
+    {
+      "source_scope": "wheel_horizontal_isolated",
+      "body": "hub_aux_check",
+      "relative_side": "opposite",
+      "rows": 2
+    }
+  ],
+  "wheel_projection_bounds_mm": {
+    "inscribed": [
+      -150.0,
+      -14.000000000000018,
+      -130.69703859278704,
+      14.000000000000018
+    ],
+    "analytic": [
+      -150.0,
+      -14.000000000000028,
+      -130.6966767254914,
+      13.999999999999972
+    ]
+  },
+  "sampled_inscribed_union_mm2": 540.4829194019637,
+  "analytic_union_mm2": 540.4930516862413,
+  "contributing_samples": [
+    {
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "physical_leg": "L",
+      "wheel_side": "L",
+      "wheel": "main_tire",
+      "analytic_area_mm2": 540.4930516862412,
+      "inscribed_area_mm2": 540.4829194019629,
+      "original_plate_volume_analytic_mm3": 3501.2857279884192
+    },
+    {
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "physical_leg": "R",
+      "wheel_side": "R",
+      "wheel": "main_tire",
+      "analytic_area_mm2": 540.4930516862412,
+      "inscribed_area_mm2": 540.4829194019629,
+      "original_plate_volume_analytic_mm3": 3501.2857279884192
+    }
+  ],
+  "disposition": "第一阶段停在三方审核",
+  "phase2_candidates": [
+    "sole_frozen",
+    "HPT_slot32"
+  ],
+  "geometry_only_control": "HPT_slot36R2"
+}

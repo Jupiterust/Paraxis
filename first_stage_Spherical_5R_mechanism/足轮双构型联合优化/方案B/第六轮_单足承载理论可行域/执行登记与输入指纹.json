@@ -1,0 +1,238 @@
+{
+  "recorded_at": "2026-12-01T10:51:01+08:00",
+  "previous_calls": 7253,
+  "limits": {
+    "replay": 160,
+    "endpoint": 700,
+    "path": 620,
+    "mass": 320,
+    "track": 200,
+    "verify": 200
+  },
+  "sources": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_单足承载理论可行域专项_正式任务书_v1.0_待三方审核.md": "43f6ded718eb1b76ffa8dfb5bf972f01114c8b2c48f451e89987c12850f79180",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_单足承载理论可行域专项_v1.0_签批记录.md": "3f6599af6d2357cad05005744ecc6d7a53affb9e21cc8baa6ab5ea6610db45bc",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/验收结论与追溯.json": "625c65232e18537e9cf3aa4d87d7915e0e045d88aaeaad73fa1493c569f967c1",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/合并调用账.jsonl": "aab26898d1b91a87ca06b75631fcf1d25139ff5ce071db262e71d17c07a45c8d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/三十三节点连续配载复验.json": "51901e64f526abfb078252cbfe3f4d788ea8a28e244cca871b3a711b85a91853",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/卸载末帧同姿态约束归因.json": "6dad89f53a56385ff7af567fe6aea853bf1aabb9d8f85f1f9917f06feb948779",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/六概念固定筛选.json": "8b2518aace535e32d679e7e5954d2fc67a61e5d4a07e9d1db12dfc200e8d0608",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2A单足卸载/R62A_路径搜索实时摘要.jsonl": "bdcce5ef4d4a39b8086a12c477abc28e36a6893dcf2a81c86f19b6a31495a6f7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2A单足卸载/R62A_路径逐节点原始.jsonl": "97da8c4f92113199c3448d5644024f3971efa337d58bea3f70d19b2b28f5dbaf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/踝轴与坐标字典.json": "dad8c208b52c608f8c0618f7bc97ed288fc7b92a20fdb4b3ea454d9b18162584",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2A单足卸载/r62a_common.py": "f48ca0b43a6c6e5269b885e0a38a8cd7dc8294274ced047b1a5e6e54acf0aec2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_model.py": "62caafd99e79a91d8e459c78d3f193141620e03f4cf3f99bf28aed3870c21daa",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_detailed.py": "c797ce8f5ae32d8a57c3cda466731d630c30cf91f5a9ea72b66ce9b8b9a1304a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_round4_lateral.py": "ce1de77ff8d7a537b9d2c1c32838ddce87dc5b130284101b10df075d1562cb6e",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/top_model.py": "cd1b8f8b60d1dae581a6a7ad3d42c7af2efac19d97bb8301762bbb4827ad54a9"
+  },
+  "baseline": [
+    "C021_250_250",
+    "C022_300_300"
+  ],
+  "pose_bounds_m_rad": [
+    [
+      -0.28,
+      0.3
+    ],
+    [
+      -0.35,
+      0.35
+    ],
+    [
+      -0.52,
+      0.52
+    ],
+    [
+      -0.26,
+      0.26
+    ],
+    [
+      -0.12,
+      0.12
+    ],
+    [
+      0.64,
+      0.86
+    ]
+  ],
+  "active_deg": 50.0,
+  "theta_half_deg": 10.0,
+  "fixed_ankle_assembly": "14 mm, Roll-first XYZ, locked yaw with inherited 0.05 degree geometric tolerance",
+  "branch": "original CAD-calibrated planar assembly and selected spherical branches; use nearest neutral analytical yaw root",
+  "singular_limits": {
+    "lower_transmission_sine": 0.012,
+    "upper_min_singular_value": 0.001
+  },
+  "starts": [
+    {
+      "key": "S0",
+      "source": "B2末帧",
+      "pose": [
+        -0.00012050678708792289,
+        0.1188897006391974,
+        -0.14770674126454544,
+        0.008127242919502736,
+        -0.048009604909958536,
+        0.7900533064784506
+      ],
+      "left_sole_clearance_m": 0.0
+    },
+    {
+      "key": "S1",
+      "source": "R6-2A末帧",
+      "pose": [
+        0.0013530333432360626,
+        0.10130243322988144,
+        -0.2626122107122275,
+        0.02022593913797844,
+        -0.08553495338718585,
+        0.7844715960330841
+      ],
+      "left_sole_clearance_m": 0.0
+    },
+    {
+      "key": "S2",
+      "source": "C2末帧",
+      "pose": [
+        -0.007057099114094185,
+        0.06852535686677534,
+        -0.14820354487375065,
+        0.0012744716909603307,
+        -0.03814214866327699,
+        0.802786200397009
+      ],
+      "left_sole_clearance_m": 0.0
+    },
+    {
+      "key": "S3",
+      "source": "B2降低并侧移",
+      "pose": [
+        -0.00012050678708792289,
+        0.1468897006391974,
+        -0.07770674126454544,
+        0.008127242919502736,
+        -0.048009604909958536,
+        0.7450533064784506
+      ],
+      "left_sole_clearance_m": 0.0
+    },
+    {
+      "key": "S4",
+      "source": "B2横滚扰动",
+      "pose": [
+        0.01987949321291208,
+        0.12388970063919741,
+        -0.2677067412645454,
+        0.053127242919502736,
+        -0.018009604909958538,
+        0.7300533064784507
+      ],
+      "left_sole_clearance_m": 0.0
+    },
+    {
+      "key": "S5",
+      "source": "R6-2A后移扰动",
+      "pose": [
+        -0.07864696665676393,
+        0.12130243322988145,
+        -0.2226122107122275,
+        -0.04977406086202157,
+        -0.08553495338718585,
+        0.7444715960330841
+      ],
+      "left_sole_clearance_m": 0.0
+    },
+    {
+      "key": "S6",
+      "source": "水平深蹲侧移",
+      "pose": [
+        -0.065,
+        0.125,
+        -0.015,
+        0.06,
+        0.0,
+        0.68
+      ],
+      "left_sole_clearance_m": 0.0
+    },
+    {
+      "key": "S7",
+      "source": "高位横移与欠载足微抬",
+      "pose": [
+        -0.025120506787087923,
+        0.1388897006391974,
+        -0.07770674126454544,
+        -0.03187275708049726,
+        -0.07800960490995854,
+        0.7750533064784506
+      ],
+      "left_sole_clearance_m": 0.005
+    }
+  ],
+  "track_starts": [
+    [
+      -0.015285025902304688,
+      0.12304320987789115,
+      -0.3008523754185779,
+      0.03776232121441211,
+      -0.08784297017546769,
+      0.7695308965653914
+    ],
+    [
+      -0.00012050678708792289,
+      0.1188897006391974,
+      -0.14770674126454544,
+      0.008127242919502736,
+      -0.048009604909958536,
+      0.7900533064784506
+    ],
+    [
+      -0.007057099114094185,
+      0.06852535686677534,
+      -0.14820354487375065,
+      0.0012744716909603307,
+      -0.03814214866327699,
+      0.802786200397009
+    ]
+  ],
+  "endpoint_limit": {
+    "starts": 8,
+    "nonlinear_iterations": 160,
+    "max_solver_calls_per_start": 32
+  },
+  "path_starts": [
+    "linear E0→E1",
+    "cosine E0→E1",
+    "anchored archived seed deformation",
+    "least-squares posture refinement"
+  ],
+  "path_limit": {
+    "primary_nodes": 17,
+    "verification_nodes": 33,
+    "max_calls_each_start": 38,
+    "force_rate_N_s": 220.0,
+    "attribution_horizon_s": 2.0
+  },
+  "finite_pressure_model": {
+    "mu": 0.45,
+    "footplate_mm": [
+      180,
+      100
+    ],
+    "pitch_grid_mm": 5.0,
+    "max_kPa": 100.0,
+    "cop_inset_mm": 5.0
+  },
+  "reasons": [
+    "exact pressure-model witness",
+    "iteration or call cap",
+    "bounded initial region offering no finite witness"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "transfer": [
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "side": "L",
+      "values": [
+        {
+          "physical_leg": "L",
+          "E_world_m": [
+            -9.71445146547012e-17,
+            -0.12245233236310227,
+            0.050233759060226535
+          ],
+          "E_point_error_mm": 0.0,
+          "E_force_error_N": 0.0,
+          "E_moment_error_Nm": 0.0,
+          "shifted_moment_error_Nm": 0.0
+        },
+        {
+          "physical_leg": "R",
+          "E_world_m": [
+            8.326672684688674e-17,
+            0.12754190604839255,
+            0.050232694031106195
+          ],
+          "E_point_error_mm": 0.0,
+          "E_force_error_N": 0.0,
+          "E_moment_error_Nm": 0.0,
+          "shifted_moment_error_Nm": 0.0
+        }
+      ],
+      "branch": "旋转、轴线、扳手和帧索引按同侧继承"
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "side": "R",
+      "values": [
+        {
+          "physical_leg": "L",
+          "E_world_m": [
+            0.0,
+            -0.12754191926313874,
+            0.05023269647099737
+          ],
+          "E_point_error_mm": 0.0,
+          "E_force_error_N": 0.0,
+          "E_moment_error_Nm": 0.0,
+          "shifted_moment_error_Nm": 0.0
+        },
+        {
+          "physical_leg": "R",
+          "E_world_m": [
+            2.3592239273284576e-16,
+            0.12245232221396013,
+            0.05023376093849419
+          ],
+          "E_point_error_mm": 0.0,
+          "E_force_error_N": 0.0,
+          "E_moment_error_Nm": 0.0,
+          "shifted_moment_error_Nm": 0.0
+        }
+      ],
+      "branch": "旋转、轴线、扳手和帧索引按同侧继承"
+    }
+  ],
+  "materials": {
+    "area_each_mm2": 17360.00000000024,
+    "cut_cell_count": 32,
+    "material_reflect_center_error_mm": 1.3877787807814457e-14,
+    "material_reflect_area_error_mm2": 7.115076756936123e-14,
+    "foot_print_R_minus_L_reflection_mm": 0.0,
+    "CoM_R_minus_reflection_L_mm": [
+      0.004469301298326567,
+      0.0021816189763601557,
+      0.009488973552684854
+    ]
+  },
+  "preceding_stage": [
+    {
+      "stage": "01_原AA2齐平触地零载",
+      "provenance": "左右路径分别生成，此层只有微小数值差异",
+      "source_L": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\L_archive_warp_33及65点独立重建.json",
+      "source_R": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\R_archive_warp_33及65点独立重建.json",
+      "SHA_L": "b79b38c43b0b9d5ffea6d5a28e91e972737d579a0281e4d6ba9dd591dd1a658e",
+      "SHA_R": "d8dd34ce82a9a1846caf32173626720c11aa7bed73ddf981554513c25243d91f",
+      "pose_delta_R_minus_mirror_xyzrpyh_m_rad": [
+        -8.613894320053106e-11,
+        -6.323566670296543e-11,
+        -3.1519428594917187e-09,
+        -6.550940345739775e-11,
+        1.3877787807814457e-17,
+        4.774394213313826e-10
+      ],
+      "body_translation_max_mm": 4.774394213313826e-07,
+      "body_rotation_max_rad": 3.1519428594917187e-09,
+      "E_max_mm": 3.0578872767250687e-09,
+      "C_D_P_W_A_max_mm": 9.059287764401347e-07,
+      "feet_reference_error_mm": 0.0,
+      "CoM_delta_mm": [
+        2.942451837739668e-09,
+        4.163336342344337e-14,
+        3.335443032881358e-07
+      ],
+      "ankle_local_delta_RPY_deg": [
+        [
+          1.2723567976991035e-08,
+          1.0916767956281603e-07,
+          -1.3517357396219947e-14
+        ],
+        [
+          8.302631471224231e-09,
+          8.596823031226108e-09,
+          1.5902773407317584e-15
+        ]
+      ],
+      "Roll_mirror_required_loaded_R_minus_L_Nm": 3.552713678800501e-15,
+      "motor_angle_diff_deg": 4.706786853603262e-07,
+      "E_total_force_error_N": 0.0,
+      "E_total_moment_error_Nm": 4.306102141526935e-10,
+      "ankle_axes_error": 1.905252507844457e-09,
+      "grid_force_delta_max_N": 4.510409989944009e-09
+    },
+    {
+      "stage": "02_工程B固定姿态重配",
+      "provenance": "对应侧冻结原姿态并重配接触",
+      "source_L": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\B_L_全程定姿重配.json",
+      "source_R": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\B_R_全程定姿重配.json",
+      "SHA_L": "2c334f541203965e635d029d890e0ca89fed5e90cb5767cd4cf365d2cd12c501",
+      "SHA_R": "371de512b0198d2ff03f0d2826217cdfa5d9c385a1986ea3801b91ffcd438411",
+      "pose_delta_R_minus_mirror_xyzrpyh_m_rad": [
+        -8.613894320053106e-11,
+        -6.323566670296543e-11,
+        -3.1519428594917187e-09,
+        -6.550940345739775e-11,
+        1.3877787807814457e-17,
+        4.774394213313826e-10
+      ],
+      "body_translation_max_mm": 4.774394213313826e-07,
+      "body_rotation_max_rad": 3.1519428594917187e-09,
+      "E_max_mm": 3.0578872767250687e-09,
+      "C_D_P_W_A_max_mm": 9.059287764401347e-07,
+      "feet_reference_error_mm": 0.0,
+      "CoM_delta_mm": [
+        2.942451837739668e-09,
+        4.163336342344337e-14,
+        3.335443032881358e-07
+      ],
+      "ankle_local_delta_RPY_deg": [
+        [
+          1.2723567976991035e-08,
+          1.0916767956281603e-07,
+          -1.3517357396219947e-14
+        ],
+        [
+          8.302631471224231e-09,
+          8.596823031226108e-09,
+          1.5902773407317584e-15
+        ]
+      ],
+      "Roll_mirror_required_loaded_R_minus_L_Nm": 3.9968028886505635e-15,
+      "motor_angle_diff_deg": 4.706786853603262e-07,
+      "E_total_force_error_N": 2.842170943040401e-14,
+      "E_total_moment_error_Nm": 4.306031087253359e-10,
+      "ankle_axes_error": 1.905252507844457e-09,
+      "grid_force_delta_max_N": 4.510409989944009e-09
+    },
+    {
+      "stage": "03_工程C单侧局部优化锚点",
+      "provenance": "左右分开优化；对侧反射只是种子",
+      "source_L": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\C_L_各权衡端点与主节点搜索.json",
+      "source_R": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\C_R_各权衡端点与主节点搜索.json",
+      "SHA_L": "55e8512055a20a9ed26a89fa817f69e0d1d5ed71604ee04890d974b468a0f1f3",
+      "SHA_R": "a89dc8f75f4357030edb3203398dd157350bc8cae8348b2a79768ad6c1476ad8",
+      "pose_delta_R_minus_mirror_xyzrpyh_m_rad": [
+        4.6283886428188925e-06,
+        3.159749543790724e-06,
+        6.915643011973227e-06,
+        1.7140683772759457e-05,
+        -3.333494771884382e-09,
+        1.3327252601502693e-05
+      ],
+      "body_translation_max_mm": 0.013327252601502693,
+      "body_rotation_max_rad": 1.7140683772759457e-05,
+      "E_max_mm": 1.3214746186207549e-05,
+      "C_D_P_W_A_max_mm": 0.016469102174343497,
+      "feet_reference_error_mm": 0.0,
+      "CoM_delta_mm": [
+        0.0044664722651244215,
+        0.002179232151122701,
+        0.009477805050561727
+      ],
+      "ankle_local_delta_RPY_deg": [
+        [
+          -5.4994159595977976e-05,
+          0.0019783847157436307,
+          -1.1927080055488187e-14
+        ],
+        [
+          -4.223861925289896e-05,
+          0.0019983341319249615,
+          -3.021526947390341e-14
+        ]
+      ],
+      "Roll_mirror_required_loaded_R_minus_L_Nm": 0.0003206740110308637,
+      "motor_angle_diff_deg": 0.005338201602349102,
+      "E_total_force_error_N": 0.0,
+      "E_total_moment_error_Nm": 0.000656687852735871,
+      "ankle_axes_error": 3.487067776080863e-05,
+      "grid_force_delta_max_N": 0.003755662633271928
+    },
+    {
+      "stage": "04_工程D选定路径",
+      "provenance": "左右分别选用 balanced-2，保持各自 C 地面锚点",
+      "source_L": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-L-balanced-2_路径与节点.json",
+      "source_R": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-R-balanced-2_路径与节点.json",
+      "SHA_L": "0e64852599e6e75495452bca6aa9b43494966fcb00edb6b2b85be3fb521b02ac",
+      "SHA_R": "624d588ae3778d5c0294456226505229286f103e1a9decabdb0c33ad145faf66",
+      "pose_delta_R_minus_mirror_xyzrpyh_m_rad": [
+        4.6283886428188925e-06,
+        3.159749543790724e-06,
+        6.915643011973227e-06,
+        1.7140683772759457e-05,
+        -3.333494771884382e-09,
+        1.3327252601502693e-05
+      ],
+      "body_translation_max_mm": 0.013327252601502693,
+      "body_rotation_max_rad": 1.7140683772759457e-05,
+      "E_max_mm": 1.3214746186207549e-05,
+      "C_D_P_W_A_max_mm": 0.016469102174343497,
+      "feet_reference_error_mm": 0.0,
+      "CoM_delta_mm": [
+        0.0044664722651244215,
+        0.002179232151122701,
+        0.009477805050561727
+      ],
+      "ankle_local_delta_RPY_deg": [
+        [
+          -5.4994159595977976e-05,
+          0.0019783847157436307,
+          -1.1927080055488187e-14
+        ],
+        [
+          -4.223861925289896e-05,
+          0.0019983341319249615,
+          -3.021526947390341e-14
+        ]
+      ],
+      "Roll_mirror_required_loaded_R_minus_L_Nm": 0.0003206740110308637,
+      "motor_angle_diff_deg": 0.005338201602349102,
+      "E_total_force_error_N": 0.0,
+      "E_total_moment_error_Nm": 0.000656687852735871,
+      "ankle_axes_error": 3.487067776080863e-05,
+      "grid_force_delta_max_N": 0.003755662633271928
+    }
+  ]
+}

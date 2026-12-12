@@ -1,0 +1,60 @@
+{
+  "12": {
+    "status": "force",
+    "pointwise_failed": 73,
+    "first_failed_frame": [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+    ]
+  },
+  "15": {
+    "status": "pass",
+    "frames": 554,
+    "joint_peak": 10.768246248736748,
+    "elastic_peak": 16.594837091942907,
+    "stop_peak": 7.5490893333396984,
+    "CoP_min_mm": 2.999999999999982,
+    "friction_peak": 1.0000000000000009,
+    "min_terminal_aux_N": 10.0
+  },
+  "18": {
+    "status": "force",
+    "pointwise_failed": 83,
+    "first_failed_frame": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "20": {
+    "status": "force",
+    "pointwise_failed": 146,
+    "first_failed_frame": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}

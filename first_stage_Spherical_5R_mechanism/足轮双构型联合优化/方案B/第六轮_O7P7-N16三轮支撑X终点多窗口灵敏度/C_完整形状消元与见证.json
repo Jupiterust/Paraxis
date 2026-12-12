@@ -1,0 +1,998 @@
+{
+  "equations": {
+    "a": "A*beta",
+    "b": "f*beta-K*z",
+    "S_prime": "kL*z+f*beta",
+    "normalization": "beta=1/A; shape line h0=(0,1/A), n=(1,0), parameter z in mm/(unit of progression)",
+    "main": "d>0 at X_End; all material points have identical z derivative and all programmed contacts fixed as stated",
+    "a_zero": "beta=0: no positive g change; if z<0 then b>0 but ratios undefined; z=0 allows pure X and b=0",
+    "relation": "eta_S=eta_min+(kL/K)*rho; eta_min=-(f/A)*(1+kL/K)",
+    "comparison": "same frozen factors: eta_S<eta_X iff rho<rho_X iff z>z_X"
+  },
+  "coeff": {
+    "L": 1.654219319856898,
+    "R": 2.1121246705242385,
+    "K": 0.4579053506673405,
+    "A": 193.70179176862374,
+    "f": -617.8803048621868,
+    "intervals": {
+      "kL": [
+        1.6542192929456212,
+        1.6542193467681754
+      ],
+      "kR": [
+        2.1121246323768963,
+        2.112124708671581
+      ],
+      "K": [
+        0.45790528560872157,
+        0.4579054157259595
+      ],
+      "A": [
+        193.70179050781172,
+        193.70179302943575
+      ],
+      "f": [
+        -617.8803188996932,
+        -617.8802908246809
+      ]
+    }
+  },
+  "z_open_upper": -6.966184872174678,
+  "z_open_upper_outward": [
+    -6.966186065528266,
+    -6.966183678821435
+  ],
+  "a_positive_shape_family": "z∈(−∞,z0), finite p arbitrary",
+  "robust_set": {
+    "inner": "z < -6.966186065528",
+    "outer": "z < -6.966183678821",
+    "max_uncertainty_boundary": "numeric z interval outside inner but inside outer is not classified from rounded coefficients; exact rho=0 excluded"
+  },
+  "zero_lower_boundary_kind": "open, rho=0; eta_min is infimum, no minimum",
+  "z_baseline": -12.906437143267333,
+  "z_baseline_outward": [
+    -12.906437227275802,
+    -12.906437059258863
+  ],
+  "eta_min": 14.713450927952877,
+  "eta_min_outward": [
+    14.713448673183445,
+    14.713453182722949
+  ],
+  "etaX": 24.53993099961816,
+  "rhoX": 2.7200732992471477,
+  "positive_relation_slope": [
+    3.612578572199317,
+    3.612579716281545
+  ],
+  "questions": [
+    {
+      "query": "g↓、d↓、ηS<ηX",
+      "status": "有",
+      "exact": "z_X<z<z_0，等价 0<ρ<ρ_X",
+      "conservative_inner": [
+        -12.906437059258863,
+        -6.966186065528266
+      ],
+      "conservative_outer": [
+        -12.906437227275802,
+        -6.966183678821435
+      ]
+    },
+    {
+      "query": "同时ρ≥ρ_X",
+      "status": "严格改善空集",
+      "exact": "ρ≥ρ_X ⇒ z≤z_X；且 ηS下调 ⇒ z>z_X。z=z_X 时两指标相等。"
+    },
+    {
+      "query": "S′≥0且降足收差",
+      "status": "空集",
+      "exact": "z≥−(f/A)/kL>0，但严格降足收差要求 z<z0<0；η_S>η_min>0。"
+    }
+  ],
+  "shape_witnesses": {
+    "X_End基线": {
+      "input": [
+        13.570926408563402,
+        -12.906437143267333,
+        0.005162574857306933
+      ],
+      "a_mm": 1.0,
+      "a_mm_bound": [
+        0.9999999934909636,
+        1.0000000065090364
+      ],
+      "b_mm": 2.7200732992471477,
+      "b_mm_bound": [
+        2.720072387102495,
+        2.720074211391799
+      ],
+      "eta_B": 13.570926408563402,
+      "eta_L": 10.969004591054759,
+      "eta_S": 24.53993099961816,
+      "rho": 2.7200732992471477,
+      "etaS_bound": [
+        24.539930420088485,
+        24.53993157914785
+      ],
+      "rho_bound": [
+        2.720072369397445,
+        2.720074229096861
+      ],
+      "S_rate_mm": -24.53993099961816,
+      "eta_sum_numeric_error": 0.0,
+      "eta_sum_symbolic": "(p−p−kL·z−f·β)/a",
+      "a_goal": "1 mm/单位进度",
+      "sole_rates_world_mm": [
+        [
+          -10.969004591054759,
+          0.0,
+          -1.0
+        ],
+        [
+          -13.689077890301906,
+          0.0,
+          0.0
+        ]
+      ],
+      "coefficient_error_source": "冻结坐标闭式复核保护，非制造误差"
+    },
+    "半收差示例": {
+      "input": [
+        15.91454991069692,
+        -9.936311007721006,
+        0.005162574857306933
+      ],
+      "a_mm": 1.0,
+      "a_mm_bound": [
+        0.9999999934909636,
+        1.0000000065090364
+      ],
+      "b_mm": 1.360036649623574,
+      "b_mm_bound": [
+        1.360035930711226,
+        1.3600373685359208
+      ],
+      "eta_B": 15.91454991069692,
+      "eta_L": 3.7121410530886014,
+      "eta_S": 19.62669096378552,
+      "rho": 1.360036649623574,
+      "etaS_bound": [
+        19.626690496166187,
+        19.626691431404865
+      ],
+      "rho_bound": [
+        1.3600359218587028,
+        1.3600373773884533
+      ],
+      "S_rate_mm": -19.62669096378552,
+      "eta_sum_numeric_error": 0.0,
+      "eta_sum_symbolic": "(p−p−kL·z−f·β)/a",
+      "a_goal": "1 mm/单位进度",
+      "sole_rates_world_mm": [
+        [
+          -3.7121410530886014,
+          0.0,
+          -1.0
+        ],
+        [
+          -5.072177702712175,
+          0.0,
+          0.0
+        ]
+      ],
+      "coefficient_error_source": "冻结坐标闭式复核保护，非制造误差"
+    }
+  },
+  "baselines": {
+    "q_only_predicted": {
+      "eta_B": 13.57033309285062,
+      "eta_L": 11.271530156817784,
+      "eta_S": 24.841863249668403,
+      "rho": 2.8361526078240216
+    },
+    "Q_to_X_End_average": {
+      "eta_B": 13.570629580116256,
+      "eta_L": 11.119574077829382,
+      "eta_S": 24.690203657945638,
+      "rho": 2.7775004687742517
+    },
+    "actual_X_End_tangent": {
+      "input": [
+        13.570926408563402,
+        -12.906437143267333,
+        0.005162574857306933
+      ],
+      "a_mm": 1.0,
+      "a_mm_bound": [
+        0.9999999934909636,
+        1.0000000065090364
+      ],
+      "b_mm": 2.7200732992471477,
+      "b_mm_bound": [
+        2.720072387102495,
+        2.720074211391799
+      ],
+      "eta_B": 13.570926408563402,
+      "eta_L": 10.969004591054759,
+      "eta_S": 24.53993099961816,
+      "rho": 2.7200732992471477,
+      "etaS_bound": [
+        24.539930420088485,
+        24.53993157914785
+      ],
+      "rho_bound": [
+        2.720072369397445,
+        2.720074229096861
+      ],
+      "S_rate_mm": -24.53993099961816,
+      "eta_sum_numeric_error": 0.0,
+      "eta_sum_symbolic": "(p−p−kL·z−f·β)/a",
+      "a_goal": "1 mm/单位进度",
+      "sole_rates_world_mm": [
+        [
+          -10.969004591054759,
+          0.0,
+          -1.0
+        ],
+        [
+          -13.689077890301906,
+          0.0,
+          0.0
+        ]
+      ],
+      "coefficient_error_source": "冻结坐标闭式复核保护，非制造误差"
+    }
+  },
+  "translation_restore": [
+    {
+      "direction": "X_End基线",
+      "tangent_p": "任意有限实数，所有涉及 p 的正负行在原位均严格内点",
+      "linear_formula": "p∈[max_{B=+1}(−m/ℓ−A), min_{B=−1}(m/ℓ+A)] 且每条B=0均验m+ℓA≥0；计算保守区间时取m下界及A下界",
+      "unknown_constraints": "实机、包络及载荷率不参与该预测",
+      "examples": [
+        {
+          "ell": 0.1,
+          "compatible_p_mm_per_unit": [
+            16.10923661361856,
+            36.14424243134638
+          ],
+          "low_controller": "L足 X-",
+          "upper_controller": "机身 X+",
+          "given_p_inside": false,
+          "zero_column_check": [
+            {
+              "key": "机身 Y+",
+              "predicted_lower": 17.558674492989404
+            },
+            {
+              "key": "机身 Y-",
+              "predicted_lower": 22.441295683811163
+            },
+            {
+              "key": "机身 Z+",
+              "predicted_lower": 29.57579198852138
+            },
+            {
+              "key": "机身 Z-",
+              "predicted_lower": 10.424178188279186
+            },
+            {
+              "key": "机身 X+",
+              "predicted_lower": 3.079741182470203
+            },
+            {
+              "key": "机身 X-",
+              "predicted_lower": 2.920228994330361
+            },
+            {
+              "key": "机身 Y+",
+              "predicted_lower": 3.0000692146738657
+            },
+            {
+              "key": "机身 Y-",
+              "predicted_lower": 2.999900962126698
+            },
+            {
+              "key": "机身 Z+",
+              "predicted_lower": 3.1211364863015056
+            },
+            {
+              "key": "机身 Z-",
+              "predicted_lower": 2.878833690499058
+            },
+            {
+              "key": "L足 Y+",
+              "predicted_lower": 19.999985088400365
+            },
+            {
+              "key": "L足 Y-",
+              "predicted_lower": 19.9999850884002
+            },
+            {
+              "key": "L足 Z+",
+              "predicted_lower": 30.276090873822238
+            },
+            {
+              "key": "L足 Z-",
+              "predicted_lower": 9.723879302978327
+            },
+            {
+              "key": "L踝 Roll+",
+              "predicted_lower": 29.999985088400283
+            },
+            {
+              "key": "L踝 Roll-",
+              "predicted_lower": 29.999985088400283
+            },
+            {
+              "key": "L踝 Pitch+",
+              "predicted_lower": 165.04758187131515
+            },
+            {
+              "key": "L踝 Pitch-",
+              "predicted_lower": 54.95238830548541
+            },
+            {
+              "key": "L踝 Yaw+",
+              "predicted_lower": 0.049985088400281874
+            },
+            {
+              "key": "L踝 Yaw-",
+              "predicted_lower": 0.049985088400281874
+            },
+            {
+              "key": "L theta1−90+",
+              "predicted_lower": 9.999985088400281
+            },
+            {
+              "key": "L theta1−90-",
+              "predicted_lower": 9.999985088400281
+            },
+            {
+              "key": "L theta2−90+",
+              "predicted_lower": 9.999985088400281
+            },
+            {
+              "key": "L theta2−90-",
+              "predicted_lower": 9.999985088400281
+            },
+            {
+              "key": "L足 最低材料面",
+              "predicted_lower": 11.14134433388098
+            },
+            {
+              "key": "L腿 C",
+              "predicted_lower": 115.43011779600874
+            },
+            {
+              "key": "L腿 D",
+              "predicted_lower": 485.5846804253304
+            },
+            {
+              "key": "L腿 P",
+              "predicted_lower": 92.42509802221497
+            },
+            {
+              "key": "L腿 下部折叠正弦",
+              "predicted_lower": 0.9605392438793746
+            },
+            {
+              "key": "L腿 上部奇异值1",
+              "predicted_lower": 1.4131986507733771
+            },
+            {
+              "key": "L腿 上部奇异值2",
+              "predicted_lower": 1.4131986507733771
+            },
+            {
+              "key": "L腿 OC 原负根",
+              "predicted_lower": 199.67953811956818
+            },
+            {
+              "key": "L腿 OD/DP 近相切余量",
+              "predicted_lower": 79.3345797876115
+            },
+            {
+              "key": "L腿 OD/DP 远相切余量",
+              "predicted_lower": 220.66539038918913
+            },
+            {
+              "key": "LN16 曲柄圆非退化1",
+              "predicted_lower": 0.022903925209076196
+            },
+            {
+              "key": "LN16 曲柄圆非退化2",
+              "predicted_lower": 0.022903925209076196
+            },
+            {
+              "key": "R足 Y+",
+              "predicted_lower": 19.999985088400365
+            },
+            {
+              "key": "R足 Y-",
+              "predicted_lower": 19.9999850884002
+            },
+            {
+              "key": "R足 Z+",
+              "predicted_lower": 19.72142695698259
+            },
+            {
+              "key": "R足 Z-",
+              "predicted_lower": 20.278543219817976
+            },
+            {
+              "key": "R踝 Roll+",
+              "predicted_lower": 29.999985088400283
+            },
+            {
+              "key": "R踝 Roll-",
+              "predicted_lower": 29.999985088400283
+            },
+            {
+              "key": "R踝 Pitch+",
+              "predicted_lower": 168.18597140541772
+            },
+            {
+              "key": "R踝 Pitch-",
+              "predicted_lower": 51.81399877138284
+            },
+            {
+              "key": "R踝 Yaw+",
+              "predicted_lower": 0.049985088400281874
+            },
+            {
+              "key": "R踝 Yaw-",
+              "predicted_lower": 0.049985088400281874
+            },
+            {
+              "key": "R theta1−90+",
+              "predicted_lower": 9.999985088400281
+            },
+            {
+              "key": "R theta1−90-",
+              "predicted_lower": 9.999985088400281
+            },
+            {
+              "key": "R theta2−90+",
+              "predicted_lower": 9.999985088400281
+            },
+            {
+              "key": "R theta2−90-",
+              "predicted_lower": 9.999985088400281
+            },
+            {
+              "key": "R足 最低材料面",
+              "predicted_lower": 21.779016063220638
+            },
+            {
+              "key": "R腿 C",
+              "predicted_lower": 96.94130457025693
+            },
+            {
+              "key": "R腿 D",
+              "predicted_lower": 489.3631468038723
+            },
+            {
+              "key": "R腿 P",
+              "predicted_lower": 84.87796968744769
+            },
+            {
+              "key": "R腿 下部折叠正弦",
+              "predicted_lower": 0.9681799476956323
+            },
+            {
+              "key": "R腿 上部奇异值1",
+              "predicted_lower": 1.4131986507733771
+            },
+            {
+              "key": "R腿 上部奇异值2",
+              "predicted_lower": 1.4131986507733771
+            },
+            {
+              "key": "R腿 OC 原负根",
+              "predicted_lower": 165.88936732111537
+            },
+            {
+              "key": "R腿 OD/DP 近相切余量",
+              "predicted_lower": 88.53163610179337
+            },
+            {
+              "key": "R腿 OD/DP 远相切余量",
+              "predicted_lower": 211.46833407500725
+            },
+            {
+              "key": "RN16 曲柄圆非退化1",
+              "predicted_lower": 0.02237349821130619
+            },
+            {
+              "key": "RN16 曲柄圆非退化2",
+              "predicted_lower": 0.02237349821130619
+            },
+            {
+              "key": "L_M1 相对读角+",
+              "predicted_lower": 10.780755869379828
+            },
+            {
+              "key": "L_M1 相对读角-",
+              "predicted_lower": 87.21921430742074
+            },
+            {
+              "key": "L_M2 相对读角+",
+              "predicted_lower": 10.780755869379828
+            },
+            {
+              "key": "L_M2 相对读角-",
+              "predicted_lower": 87.21921430742074
+            },
+            {
+              "key": "L_M3 相对读角+",
+              "predicted_lower": 6.619118080296601
+            },
+            {
+              "key": "L_M3 相对读角-",
+              "predicted_lower": 91.38085209650397
+            },
+            {
+              "key": "L_M4 相对读角+",
+              "predicted_lower": 6.619118080296601
+            },
+            {
+              "key": "L_M4 相对读角-",
+              "predicted_lower": 91.38085209650397
+            },
+            {
+              "key": "R_M1 相对读角+",
+              "predicted_lower": 4.990561987688345
+            },
+            {
+              "key": "R_M1 相对读角-",
+              "predicted_lower": 93.00940818911222
+            },
+            {
+              "key": "R_M2 相对读角+",
+              "predicted_lower": 4.990561987688345
+            },
+            {
+              "key": "R_M2 相对读角-",
+              "predicted_lower": 93.00940818911222
+            },
+            {
+              "key": "R_M3 相对读角+",
+              "predicted_lower": 5.098613385500845
+            },
+            {
+              "key": "R_M3 相对读角-",
+              "predicted_lower": 92.90135679129973
+            },
+            {
+              "key": "R_M4 相对读角+",
+              "predicted_lower": 5.098613385500845
+            },
+            {
+              "key": "R_M4 相对读角-",
+              "predicted_lower": 92.90135679129973
+            },
+            {
+              "key": "L_N16_1 相对读角+",
+              "predicted_lower": 236.0614965222158
+            },
+            {
+              "key": "L_N16_1 相对读角-",
+              "predicted_lower": 123.93847365458475
+            },
+            {
+              "key": "L_N16_2 相对读角+",
+              "predicted_lower": 123.93847365458475
+            },
+            {
+              "key": "L_N16_2 相对读角-",
+              "predicted_lower": 236.0614965222158
+            },
+            {
+              "key": "R_N16_1 相对读角+",
+              "predicted_lower": 119.87032715349913
+            },
+            {
+              "key": "R_N16_1 相对读角-",
+              "predicted_lower": 240.12964302330144
+            },
+            {
+              "key": "R_N16_2 相对读角+",
+              "predicted_lower": 240.12964302330144
+            },
+            {
+              "key": "R_N16_2 相对读角-",
+              "predicted_lower": 119.87032715349913
+            },
+            {
+              "key": "d 距绝对值折点",
+              "predicted_lower": 36.34738738755946
+            },
+            {
+              "key": "WA-L 各胎带保持正隙",
+              "predicted_lower": 20.450570095864485
+            }
+          ],
+          "feasible": true
+        }
+      ]
+    },
+    {
+      "direction": "半收差示例",
+      "tangent_p": "任意有限实数，所有涉及 p 的正负行在原位均严格内点",
+      "linear_formula": "p∈[max_{B=+1}(−m/ℓ−A), min_{B=−1}(m/ℓ+A)] 且每条B=0均验m+ℓA≥0；计算保守区间时取m下界及A下界",
+      "unknown_constraints": "实机、包络及载荷率不参与该预测",
+      "examples": [
+        {
+          "ell": 0.1,
+          "compatible_p_mm_per_unit": [
+            11.195966876524563,
+            36.14427213260773
+          ],
+          "low_controller": "L足 X-",
+          "upper_controller": "机身 X+",
+          "given_p_inside": true,
+          "zero_column_check": [
+            {
+              "key": "机身 Y+",
+              "predicted_lower": 17.55867746311554
+            },
+            {
+              "key": "机身 Y-",
+              "predicted_lower": 22.4412986539373
+            },
+            {
+              "key": "机身 Z+",
+              "predicted_lower": 29.278782345092882
+            },
+            {
+              "key": "机身 Z-",
+              "predicted_lower": 10.721193771959953
+            },
+            {
+              "key": "机身 X+",
+              "predicted_lower": 3.0797441525963385
+            },
+            {
+              "key": "机身 X-",
+              "predicted_lower": 2.9202319644564967
+            },
+            {
+              "key": "机身 Y+",
+              "predicted_lower": 3.0000721848000014
+            },
+            {
+              "key": "机身 Y-",
+              "predicted_lower": 2.999903932252834
+            },
+            {
+              "key": "机身 Z+",
+              "predicted_lower": 3.1211394564276413
+            },
+            {
+              "key": "机身 Z-",
+              "predicted_lower": 2.878836660625194
+            },
+            {
+              "key": "L足 Y+",
+              "predicted_lower": 19.9999880585265
+            },
+            {
+              "key": "L足 Y-",
+              "predicted_lower": 19.999988058526338
+            },
+            {
+              "key": "L足 Z+",
+              "predicted_lower": 30.27609384394837
+            },
+            {
+              "key": "L足 Z-",
+              "predicted_lower": 9.723882273104463
+            },
+            {
+              "key": "L踝 Roll+",
+              "predicted_lower": 29.99998805852642
+            },
+            {
+              "key": "L踝 Roll-",
+              "predicted_lower": 29.99998805852642
+            },
+            {
+              "key": "L踝 Pitch+",
+              "predicted_lower": 165.04758484144128
+            },
+            {
+              "key": "L踝 Pitch-",
+              "predicted_lower": 54.95239127561154
+            },
+            {
+              "key": "L踝 Yaw+",
+              "predicted_lower": 0.049988058526417425
+            },
+            {
+              "key": "L踝 Yaw-",
+              "predicted_lower": 0.049988058526417425
+            },
+            {
+              "key": "L theta1−90+",
+              "predicted_lower": 9.999988058526418
+            },
+            {
+              "key": "L theta1−90-",
+              "predicted_lower": 9.999988058526418
+            },
+            {
+              "key": "L theta2−90+",
+              "predicted_lower": 9.999988058526418
+            },
+            {
+              "key": "L theta2−90-",
+              "predicted_lower": 9.999988058526418
+            },
+            {
+              "key": "L足 最低材料面",
+              "predicted_lower": 11.141347304007116
+            },
+            {
+              "key": "L腿 C",
+              "predicted_lower": 115.43012076613488
+            },
+            {
+              "key": "L腿 D",
+              "predicted_lower": 485.7454960861751
+            },
+            {
+              "key": "L腿 P",
+              "predicted_lower": 92.4251009923411
+            },
+            {
+              "key": "L腿 下部折叠正弦",
+              "predicted_lower": 0.9608015086019985
+            },
+            {
+              "key": "L腿 上部奇异值1",
+              "predicted_lower": 1.4132016208995126
+            },
+            {
+              "key": "L腿 上部奇异值2",
+              "predicted_lower": 1.4132016208995126
+            },
+            {
+              "key": "L腿 OC 原负根",
+              "predicted_lower": 199.18821708611105
+            },
+            {
+              "key": "L腿 OD/DP 近相切余量",
+              "predicted_lower": 79.6343771075105
+            },
+            {
+              "key": "L腿 OD/DP 远相切余量",
+              "predicted_lower": 220.3655990095424
+            },
+            {
+              "key": "LN16 曲柄圆非退化1",
+              "predicted_lower": 0.02290689533521174
+            },
+            {
+              "key": "LN16 曲柄圆非退化2",
+              "predicted_lower": 0.02290689533521174
+            },
+            {
+              "key": "R足 Y+",
+              "predicted_lower": 19.9999880585265
+            },
+            {
+              "key": "R足 Y-",
+              "predicted_lower": 19.999988058526338
+            },
+            {
+              "key": "R足 Z+",
+              "predicted_lower": 19.721429927108726
+            },
+            {
+              "key": "R足 Z-",
+              "predicted_lower": 20.278546189944112
+            },
+            {
+              "key": "R踝 Roll+",
+              "predicted_lower": 29.99998805852642
+            },
+            {
+              "key": "R踝 Roll-",
+              "predicted_lower": 29.99998805852642
+            },
+            {
+              "key": "R踝 Pitch+",
+              "predicted_lower": 168.18597437554385
+            },
+            {
+              "key": "R踝 Pitch-",
+              "predicted_lower": 51.814001741508974
+            },
+            {
+              "key": "R踝 Yaw+",
+              "predicted_lower": 0.049988058526417425
+            },
+            {
+              "key": "R踝 Yaw-",
+              "predicted_lower": 0.049988058526417425
+            },
+            {
+              "key": "R theta1−90+",
+              "predicted_lower": 9.999988058526418
+            },
+            {
+              "key": "R theta1−90-",
+              "predicted_lower": 9.999988058526418
+            },
+            {
+              "key": "R theta2−90+",
+              "predicted_lower": 9.999988058526418
+            },
+            {
+              "key": "R theta2−90-",
+              "predicted_lower": 9.999988058526418
+            },
+            {
+              "key": "R足 最低材料面",
+              "predicted_lower": 21.779019033346774
+            },
+            {
+              "key": "R腿 C",
+              "predicted_lower": 96.94130754038306
+            },
+            {
+              "key": "R腿 D",
+              "predicted_lower": 489.51259331096617
+            },
+            {
+              "key": "R腿 P",
+              "predicted_lower": 84.87797265757382
+            },
+            {
+              "key": "R腿 下部折叠正弦",
+              "predicted_lower": 0.968456434256803
+            },
+            {
+              "key": "R腿 上部奇异值1",
+              "predicted_lower": 1.4132016208995126
+            },
+            {
+              "key": "R腿 上部奇异值2",
+              "predicted_lower": 1.4132016208995126
+            },
+            {
+              "key": "R腿 OC 原负根",
+              "predicted_lower": 165.26204262269587
+            },
+            {
+              "key": "R腿 OD/DP 近相切余量",
+              "predicted_lower": 88.89183165442417
+            },
+            {
+              "key": "R腿 OD/DP 远相切余量",
+              "predicted_lower": 211.1081444626287
+            },
+            {
+              "key": "RN16 曲柄圆非退化1",
+              "predicted_lower": 0.022376468337441734
+            },
+            {
+              "key": "RN16 曲柄圆非退化2",
+              "predicted_lower": 0.022376468337441734
+            },
+            {
+              "key": "L_M1 相对读角+",
+              "predicted_lower": 10.694487800586073
+            },
+            {
+              "key": "L_M1 相对读角-",
+              "predicted_lower": 87.30548831646676
+            },
+            {
+              "key": "L_M2 相对读角+",
+              "predicted_lower": 10.694487800586073
+            },
+            {
+              "key": "L_M2 相对读角-",
+              "predicted_lower": 87.30548831646676
+            },
+            {
+              "key": "L_M3 相对读角+",
+              "predicted_lower": 6.673629117577245
+            },
+            {
+              "key": "L_M3 相对读角-",
+              "predicted_lower": 91.32634699947559
+            },
+            {
+              "key": "L_M4 相对读角+",
+              "predicted_lower": 6.673629117577245
+            },
+            {
+              "key": "L_M4 相对读角-",
+              "predicted_lower": 91.32634699947559
+            },
+            {
+              "key": "R_M1 相对读角+",
+              "predicted_lower": 4.886267234693032
+            },
+            {
+              "key": "R_M1 相对读角-",
+              "predicted_lower": 93.1137088823598
+            },
+            {
+              "key": "R_M2 相对读角+",
+              "predicted_lower": 4.886267234693032
+            },
+            {
+              "key": "R_M2 相对读角-",
+              "predicted_lower": 93.1137088823598
+            },
+            {
+              "key": "R_M3 相对读角+",
+              "predicted_lower": 5.158176028251381
+            },
+            {
+              "key": "R_M3 相对读角-",
+              "predicted_lower": 92.84180008880146
+            },
+            {
+              "key": "R_M4 相对读角+",
+              "predicted_lower": 5.158176028251381
+            },
+            {
+              "key": "R_M4 相对读角-",
+              "predicted_lower": 92.84180008880146
+            },
+            {
+              "key": "L_N16_1 相对读角+",
+              "predicted_lower": 236.06149949234197
+            },
+            {
+              "key": "L_N16_1 相对读角-",
+              "predicted_lower": 123.93847662471089
+            },
+            {
+              "key": "L_N16_2 相对读角+",
+              "predicted_lower": 123.93847662471089
+            },
+            {
+              "key": "L_N16_2 相对读角-",
+              "predicted_lower": 236.06149949234197
+            },
+            {
+              "key": "R_N16_1 相对读角+",
+              "predicted_lower": 119.87033012362527
+            },
+            {
+              "key": "R_N16_1 相对读角-",
+              "predicted_lower": 240.12964599342757
+            },
+            {
+              "key": "R_N16_2 相对读角+",
+              "predicted_lower": 240.12964599342757
+            },
+            {
+              "key": "R_N16_2 相对读角-",
+              "predicted_lower": 119.87033012362527
+            },
+            {
+              "key": "d 距绝对值折点",
+              "predicted_lower": 36.48339402264795
+            },
+            {
+              "key": "WA-L 各胎带保持正隙",
+              "predicted_lower": 20.450573065990618
+            }
+          ],
+          "feasible": true
+        }
+      ]
+    }
+  ],
+  "proof_scope": "仅 X_End、固定 C1、归档水平三轮平面族的一阶允许切向，悬空 WA-L 自转相位自由且与窗口无关。",
+  "numerical_note": "55 位有向标量以两端固定坐标不确定量传播。坐标总保护 1 nm 覆盖历史源尺寸、同支闭式和 8 mm 材料映射的浮点差；无实物公差。"
+}

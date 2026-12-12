@@ -1,0 +1,77 @@
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+WARNING: LP matrix packed vector contains 4320 |values| in [6.12323e-17, 1.83697e-16] less than or equal to 1e-09: ignored
+Coefficient ranges:
+  Matrix [6e-07, 1e+01]
+  Cost   [1e+00, 1e+00]
+  Bound  [2e-07, 2e+00]
+  RHS    [1e+00, 1e+02]
+Presolving model
+11175 rows, 4176 cols, 93960 nonzeros  0s
+11163 rows, 4176 cols, 68756 nonzeros  0s
+Presolve : Reductions: rows 11163(-396); columns 4176(-145); elements 68756(-28468)
+Solving the presolved LP
+IPX model has 11163 rows, 4188 columns and 68768 nonzeros
+Input
+    Number of variables:                                4188
+    Number of free variables:                           2784
+    Number of constraints:                              11163
+    Number of equality constraints:                     18
+    Number of matrix entries:                           68768
+    Matrix range:                                       [6e-07, 1e+00]
+    RHS range:                                          [1e+00, 4e+01]
+    Objective range:                                    [1e+00, 1e+00]
+    Bounds range:                                       [2e+00, 1e+01]
+Preprocessing
+    Dualized model:                                     yes
+    Number of dense columns:                            27
+    Range of scaling factors:                           [1.00e+00, 8.00e+00]
+IPX version 1.0
+Interior point solve
+ Iter     P.res    D.res            P.obj           D.obj        mu     Time
+   0   2.05e+00 2.06e+01   9.04835640e+00  9.47299144e+00  4.26e+01       0s
+   1   3.56e-01 5.82e+01   4.30859062e+03 -6.71198795e-01  5.61e+00       0s
+   2   5.20e-02 1.82e+01   2.63969776e+03  1.26701352e+00  1.37e+00       0s
+   3   2.96e-03 2.08e+00   1.05969041e+03  1.04274830e+00  1.77e-01       0s
+ Constructing starting basis...
+   4   7.07e-04 1.28e+00   4.00617481e+02  1.02492529e+00  1.09e-01       0s
+   5   4.31e-04 8.23e-01   3.19330488e+02  1.01667956e+00  7.43e-02       0s
+   6   6.55e-05 4.00e-01   1.64836890e+02  1.00916601e+00  3.56e-02       0s
+   7   2.71e-05 1.82e-01   1.04918838e+02  1.00470542e+00  1.75e-02       0s
+   8   1.40e-06 3.10e-02   2.27310962e+01  1.00097624e+00  2.78e-03       0s
+   9   1.40e-12 7.46e-03   5.90673757e+00  1.00023783e+00  4.65e-04       0s
+  10   2.50e-13 7.46e-09   2.26176049e+00  9.99999093e-01  9.04e-05       0s
+  11   1.21e-15 7.11e-15   1.00000124e+00  9.99999093e-01  1.54e-10       0s
+  12   1.12e-15 2.06e-13   1.00000011e+00  9.99999982e-01  9.78e-12       0s
+  13*  9.88e-16 1.14e-13   9.99999981e-01  9.99999980e-01  4.40e-14       0s
+Summary
+    Runtime:                                            0.25s
+    Status interior point solve:                        optimal
+    Status crossover:                                   not run
+    objective value:                                    -9.99999980e-01
+    interior solution primal residual (abs/rel):        5.68e-14 / 1.46e-15
+    interior solution dual residual (abs/rel):          8.07e-13 / 4.04e-13
+    interior solution objective gap (abs/rel):          5.26e-10 / 2.63e-10
+Ipx: IPM       optimal
+Model status        : Optimal
+IPM       iterations: 13
+Objective value     : -9.9999998000e-01
+Relative P-D gap    :  5.1883020102e-10
+HiGHS run time      :          0.29
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\D-P原预留槽独立正载\worker.py", line 381, in <module>
+    execute()
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\D-P原预留槽独立正载\worker.py", line 273, in execute
+    options=json.loads(json.dumps(called["options"],default=encode_aux,allow_nan=False))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\python_exe_doc\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "D:\python_exe_doc\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\python_exe_doc\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\D-Z零LP归档补正与证据复核\archive_patch.py", line 15, in encode_aux
+    raise TypeError(f"unsupported auxiliary type {type(value).__name__}")
+TypeError: unsupported auxiliary type HighsDebugLevel

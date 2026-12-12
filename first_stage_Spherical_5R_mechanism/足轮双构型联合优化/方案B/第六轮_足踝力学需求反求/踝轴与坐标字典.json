@@ -1,0 +1,18 @@
+{
+  "world_m": "x forward, y left-to-right in model, z up",
+  "axes": [
+    "L_Roll",
+    "L_Pitch",
+    "L_Yaw",
+    "R_Roll",
+    "R_Pitch",
+    "R_Yaw"
+  ],
+  "ordering": "intrinsic XYZ of sole^T*leg_frame*installed_neutral^T; Roll-first, angles in degrees in files",
+  "point": "common Roll and Pitch use their corresponding zero-offset origins; 14 mm Roll origin and Pitch/Yaw origins are reconstructed by axes_and_offset",
+  "sign": "Q = axis dot (ground moment at that axis + sole gravity moment); reacting support supplies -Q on shoe",
+  "locked_yaw": "right-hand world axis through the native locked yaw origin; reported rigid reaction; no free yaw command",
+  "cap_Nm": 11.16,
+  "pressure": "rigid flat polygon clipped to retained sole blocks; 5 mm finite cells, cap 100 kPa",
+  "virtual_work": "local_CPE feeds via pitch/roll/yaw constraints into CPE; C2_remote adds -decode*d(reference)/d(phi,theta) times pitch Q; a differential equivalent action, actual bilateral anchor geometry remains open"
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "physical": 0,
+  "research_inputs": 0,
+  "leaf": 32940,
+  "all_processes_exited": true,
+  "timeout": true,
+  "pid": 15884,
+  "exit": 1,
+  "seconds": 25.4073211,
+  "taskkill": "SUCCESS: The process with PID 31688 (child process of PID 15884) has been terminated.\r\nSUCCESS: The process with PID 32940 (child process of PID 15884) has been terminated.\r\nSUCCESS: The process with PID 15884 (child process of PID 42024) has been terminated.\r\n"
+}

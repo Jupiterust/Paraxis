@@ -1,0 +1,45 @@
+{
+  "schema_version": "O7P7-AA2-JM-v1.0",
+  "acceptance": [
+    "matched hardware",
+    "reference axes",
+    "frame id",
+    "paired pitch and roll",
+    "clearance",
+    "load path",
+    "evidence status"
+  ],
+  "part_rows_columns": [
+    "part_ID",
+    "frame_id",
+    "math_version",
+    "CAD_assembly_version",
+    "original_mass_kg",
+    "actual_mass_kg",
+    "original_CG_local_m",
+    "actual_CG_local_m",
+    "axis_origin_world_m",
+    "axis_vector_world",
+    "rigid_host",
+    "gear_ratio_and_efficiency",
+    "wrench_reference",
+    "source",
+    "verification_status"
+  ],
+  "sweep_rows_columns": [
+    "frame_id",
+    "prev_frame",
+    "next_frame",
+    "sample_resolution",
+    "part_pair",
+    "gap_mm",
+    "intersection_mm3",
+    "support_radial_N",
+    "axial_N",
+    "overturning_Nm",
+    "coverage",
+    "evidence",
+    "view_file"
+  ],
+  "example_state": "awaiting user forwarding and separate authorization"
+}

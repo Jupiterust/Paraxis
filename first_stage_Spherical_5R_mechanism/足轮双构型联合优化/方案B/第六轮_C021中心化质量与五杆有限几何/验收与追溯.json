@@ -1,0 +1,69 @@
+{
+  "total_calls": 607,
+  "R6_cumulative": 8904,
+  "budgets": {
+    "replay": 15,
+    "geometry": 282,
+    "centroid": 174,
+    "compat": 24,
+    "verify": 112
+  },
+  "verified_input_hashes": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_中心化质量布局下的C021下部五杆有限几何对照_正式任务书_v1.0_待三方审核.md": "e3810cd9a4a3d5048f9845e2a6df341a69e3e08ca6bd8a0dab7eeb08eb49f4f5",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_中心化质量布局下的C021下部五杆有限几何对照_v1.0_三方签批记录.md": "634b1410d8a49e021f582481ee720aff76649939be8fa8851735dffb7f0d7cbc",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/SolidWorks/P0_02_关节安装面与质量.json": "a64bea30fc75b1a19e58e3c266d7d6319359d948b24d503d6cf8581b4657ce6e",
+    "E:/Paraxis/关节电机手册.md": "9557885bc4e244a6a95833893671d14ba0ef279c9fe6215cfe23dafe95f30375",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_腿部与足踝联合力矩可行域/验收与追溯.json": "611e351654fad7cfaeca7de8d3a6190acce7a6f99bdad757a782b771f40c93d5",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_腿部与足踝联合力矩可行域/合并调用账.jsonl": "843107d8da5e7c27dc06c503afd28c85220b0c30fc9bcc8656748e2cf957b03d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_腿部与足踝联合力矩可行域/独立复核与关口.json": "ee66876f4ebe0ac9a5846dd8c66e9672366b112d6b444ec2b29d391d71b41ad2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_腿部与足踝联合力矩可行域/joint_core.py": "c31930552a3a6de9c4d06962ceaf3a6d53851228e3cc28db25329a03dee5ebf8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/输入回归与E0验收.json": "aa6fff04582d9fb0cf3edea4fae40c5478187791e6a7ddfe244f371f06a42391",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/关口I与独立复核_审计后.json": "cbc8c24268243aadf0cf7bcec8609a3e326fcb1a6eba9ab0e887acfd332730cf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_pressure.py": "c5857be54168d197d3106c6627cf03d143ba949400300961fbc3e31ebbc77985",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_replay.py": "787e53761aa183b33c072c81471ea93b96e0bb6401ea0e548bb7db91db4f50ec",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_model.py": "62caafd99e79a91d8e459c78d3f193141620e03f4cf3f99bf28aed3870c21daa",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_contact_model.py": "c995ca5d905aeddf46fb9d870d51da0be1343cde22631552f55b07ac9bf249be",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_detailed.py": "c797ce8f5ae32d8a57c3cda466731d630c30cf91f5a9ea72b66ce9b8b9a1304a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f"
+  },
+  "history_files_verified": 52,
+  "number_of_geometries": 13,
+  "number_of_combos": 2,
+  "whole_robot_promoted": 0,
+  "pose_proof_count": 78,
+  "pareto_count": 13,
+  "pareto_ids": [
+    "C021",
+    "OC-",
+    "OC+",
+    "OD-",
+    "OD+",
+    "DP-",
+    "DP+",
+    "CP-",
+    "CP+",
+    "PE-",
+    "PE+",
+    "组合1",
+    "组合2"
+  ],
+  "formal_ground_models": [],
+  "formal_lift_models": [],
+  "checked_wheel_geometry": [
+    "C021",
+    "组合1",
+    "OC-"
+  ],
+  "inputs_and_runtime": "See locked input hashes and software versions",
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7"
+  },
+  "python_version": "3.12.6",
+  "terminal_scope": "isolated endpoint comparisons only; whole-system promotion gate remains unchanged"
+}

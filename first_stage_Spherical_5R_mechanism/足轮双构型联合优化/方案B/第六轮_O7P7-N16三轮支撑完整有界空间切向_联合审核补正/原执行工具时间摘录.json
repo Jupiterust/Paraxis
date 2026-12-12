@@ -1,0 +1,150 @@
+{
+  "source_session": "rollout-2026-11-28T15-35-20-01a22114-7abb-7b81-bb72-1fd3d2b2f8dc",
+  "task_start_utc": "2026-12-09T10:24:13.312Z",
+  "task_complete_utc": "2026-12-09T10:38:57.920Z",
+  "task_elapsed_ms": 884608,
+  "tool_span_sum_ms": 24616,
+  "calls": [
+    {
+      "call_id": "call_8cd6239d0e0b4b1dae1e745c1b842529",
+      "label": "本轮任务书读取",
+      "start_utc": "2026-12-09T10:24:44.027Z",
+      "end_utc": "2026-12-09T10:24:44.557Z",
+      "elapsed_ms": 530
+    },
+    {
+      "call_id": "call_c85ba8b5d058498a9cb5399af607172a",
+      "label": "工作区及上游实现定位",
+      "start_utc": "2026-12-09T10:24:57.162Z",
+      "end_utc": "2026-12-09T10:24:57.609Z",
+      "elapsed_ms": 447
+    },
+    {
+      "call_id": "call_76abd8b8641148918967650b518b0d83",
+      "label": "上游数据结构读取",
+      "start_utc": "2026-12-09T10:25:07.319Z",
+      "end_utc": "2026-12-09T10:25:07.978Z",
+      "elapsed_ms": 659
+    },
+    {
+      "call_id": "call_582f8e143eda47a499fd89a464797c18",
+      "label": "A 初次核验",
+      "start_utc": "2026-12-09T10:28:46.908Z",
+      "end_utc": "2026-12-09T10:28:50.346Z",
+      "elapsed_ms": 3438
+    },
+    {
+      "call_id": "call_535e25cd04a64b89acd2ec02626eb8cf",
+      "label": "B 脚本归档",
+      "start_utc": "2026-12-09T10:30:43.534Z",
+      "end_utc": "2026-12-09T10:30:43.948Z",
+      "elapsed_ms": 414
+    },
+    {
+      "call_id": "call_5afd11a903104309967dccaf77468608",
+      "label": "B 正式运行，含 A 输入复用",
+      "start_utc": "2026-12-09T10:30:49.445Z",
+      "end_utc": "2026-12-09T10:30:51.901Z",
+      "elapsed_ms": 2456
+    },
+    {
+      "call_id": "call_f4d107ffd3ed48de8844d7800410bb6e",
+      "label": "C 特征预检，含 A 输入复用",
+      "start_utc": "2026-12-09T10:32:04.068Z",
+      "end_utc": "2026-12-09T10:32:06.608Z",
+      "elapsed_ms": 2540
+    },
+    {
+      "call_id": "call_fc7f74a82bb34dc892af8523411953e3",
+      "label": "C 特征输出回读",
+      "start_utc": "2026-12-09T10:32:16.614Z",
+      "end_utc": "2026-12-09T10:32:17.048Z",
+      "elapsed_ms": 434
+    },
+    {
+      "call_id": "call_593d4c03e56b4e1c983cf19078ee0515",
+      "label": "C 全表脚本归档",
+      "start_utc": "2026-12-09T10:33:32.412Z",
+      "end_utc": "2026-12-09T10:33:32.860Z",
+      "elapsed_ms": 448
+    },
+    {
+      "call_id": "call_aff408238735481bab7d81e719cf727f",
+      "label": "C 正式运行，含 A 输入复用",
+      "start_utc": "2026-12-09T10:33:48.344Z",
+      "end_utc": "2026-12-09T10:33:54.390Z",
+      "elapsed_ms": 6046
+    },
+    {
+      "call_id": "call_99f44ad650304122b47e97f2c0d2c73a",
+      "label": "分片及见证回读",
+      "start_utc": "2026-12-09T10:34:05.419Z",
+      "end_utc": "2026-12-09T10:34:05.865Z",
+      "elapsed_ms": 446
+    },
+    {
+      "call_id": "call_5715ab1c622c471e88804b1f6bfa5b44",
+      "label": "B11/B12 收尾，行键报错",
+      "start_utc": "2026-12-09T10:35:23.927Z",
+      "end_utc": "2026-12-09T10:35:24.899Z",
+      "elapsed_ms": 972
+    },
+    {
+      "call_id": "call_88fc3292fafe43d4bef5af7c07071d4d",
+      "label": "更正行键并重复收尾",
+      "start_utc": "2026-12-09T10:35:30.377Z",
+      "end_utc": "2026-12-09T10:35:31.557Z",
+      "elapsed_ms": 1180
+    },
+    {
+      "call_id": "call_ca85b6ff69274b87968cf587278569c1",
+      "label": "区间证书回读",
+      "start_utc": "2026-12-09T10:36:01.303Z",
+      "end_utc": "2026-12-09T10:36:01.729Z",
+      "elapsed_ms": 426
+    },
+    {
+      "call_id": "call_31eb91ba5e7641bca362442a3aa65168",
+      "label": "输入终检回读",
+      "start_utc": "2026-12-09T10:36:08.148Z",
+      "end_utc": "2026-12-09T10:36:08.585Z",
+      "elapsed_ms": 437
+    },
+    {
+      "call_id": "call_55224cf6de72432590f46a55351c1079",
+      "label": "顶点独立复核",
+      "start_utc": "2026-12-09T10:36:42.502Z",
+      "end_utc": "2026-12-09T10:36:43.495Z",
+      "elapsed_ms": 993
+    },
+    {
+      "call_id": "call_6f63f806e73d47c4a0178fa0d85124d3",
+      "label": "收紧断言后再次复核",
+      "start_utc": "2026-12-09T10:36:49.590Z",
+      "end_utc": "2026-12-09T10:36:50.247Z",
+      "elapsed_ms": 657
+    },
+    {
+      "call_id": "call_0cc867a314264e20a62c9fcc0c4be187",
+      "label": "A 秩证据回读",
+      "start_utc": "2026-12-09T10:36:59.320Z",
+      "end_utc": "2026-12-09T10:36:59.755Z",
+      "elapsed_ms": 435
+    },
+    {
+      "call_id": "call_3c3e0c243a454d498df3037b924b5b0a",
+      "label": "成果说明归档",
+      "start_utc": "2026-12-09T10:38:26.270Z",
+      "end_utc": "2026-12-09T10:38:27.168Z",
+      "elapsed_ms": 898
+    },
+    {
+      "call_id": "call_9b432a24a09b490eaa1c553c64fb9c70",
+      "label": "清单与打包",
+      "start_utc": "2026-12-09T10:38:40.732Z",
+      "end_utc": "2026-12-09T10:38:41.492Z",
+      "elapsed_ms": 760
+    }
+  ],
+  "scope": "原执行会话公开工具调用的起止事件，不含会话正文。调用跨度含启动、读写及报告时间；各包混合调用无法精确拆分。任务首尾跨度另作粗上界。"
+}

@@ -1,0 +1,96 @@
+{
+  "model": "O7P7-AA2-JM-v1.0, slot_mass, 15 kg, locked local CPE reference",
+  "preregistered": "2026-12-02T12:40:27.415+08:00",
+  "authorization": {
+    "source": "本对话项目负责人确认：忘记更新了，三方都已签订同意",
+    "version": "v1.0",
+    "signing_record_file_checked": false,
+    "task_sha256": "c4694188f0cdfd92aaf644c14e6d3efc9d98f167e8a2edcef1d8cd3189210a00"
+  },
+  "calls_start": 11651,
+  "local_budget": {
+    "A": 40,
+    "B": 140,
+    "C": 120,
+    "D": 80,
+    "E": 100
+  },
+  "overall_budget": 480,
+  "verified_dependency_counts": [
+    61,
+    52,
+    21
+  ],
+  "sources": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7水平A板主动Pitch与被动Roll及轻量化AA2对照_正式执行任务书_v1.0_待三方签批.md": "c4694188f0cdfd92aaf644c14e6d3efc9d98f167e8a2edcef1d8cd3189210a00",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\阶段交付_SHA256.json": "3b94529c5fb68e91906c7f9f0d7bd7bf074f8239ee813e6bb47f1064e6f735d5",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第三阶段足踝力矩需求与被动可行性\\阶段交付_SHA256.json": "7eb0ddc88a348ef53e45306bc65232514b02c645bb5fd556dcbe3f7a8b2bd952",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_构型参考补偿与载荷响应承力\\专项交付_SHA256.json": "c3f5f8c09918518b903bc30c31449050df54e9d49f020a2c8324fe65ebc57dd6",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_构型参考补偿与载荷响应承力\\三方联合结项归档记录.md": "01a7603dfc6ad6a9b008f0a04d529f9da01cfb6341b9c8f0dc303b010ce62f0e",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_构型参考补偿与载荷响应承力\\专项验收与调用总账.json": "8a2e45505668089d951efd055d1cb63b63bf2377f93a39b8319aed8232add91b",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第三阶段足踝力矩需求与被动可行性\\A_逐帧踝角载荷与力矩.csv": "bb4ac5525a53ead6d61ef8607e25a6df01551065eae04f72769afb5c46b866a9",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第三阶段足踝力矩需求与被动可行性\\hp3.py": "45890848aec882f5d000e0fc90bac5b9fdf4bf39add2f4b09f73bb1e29f639a1",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\hp_load.py": "ad725a1cd75f282237cc4d590002716870bc1c09706c67ad1f312d7b38359237",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7真实足踝机构双侧回代\\real_contact.py": "9fea902f398f666a9911cd3dd59a559fabafefbba56364d05941364f5a9c9b7e",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7真实足踝机构双侧回代\\real_model.py": "283565107db5bed7feaf5c6dfdb96e21a66f0c222610d079374d2aee96e877cf",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\实体_路径变换同帧扳手和轮式定姿.json": "649904da03a07d69927e78d752daf6633adaf676f7f9908aaf7ed6ba4f194a32",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_材料边界与镜像扫掠投影.geojson": "db6143ab409b65ca39ba1abd604fedd8ac83a048fe9a04933c9a0f8f3afb1d17",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_主动Pitch被动Roll与轻量化AA2\\roll_gate.py": "c184131e5742993793a51799fe1a9eebbd995e7324e182bcaad973494ed03c6d"
+  },
+  "frames": [
+    "C-L-balanced-2/L/000",
+    "C-L-balanced-2/L/064",
+    "C-R-balanced-2/R/064"
+  ],
+  "roll_directions": [
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "roll_q_reference_rad": 0.0,
+  "eq_gap_tolerance_Nm": 1e-07,
+  "archive_force_tolerance_N": 1e-05,
+  "archive_moment_tolerance_Nm": 1e-06,
+  "LP_tolerances": {
+    "primal": 1e-09,
+    "dual": 1e-09,
+    "timeout_s": 16
+  },
+  "seeds": "L/064 全精度两点只作诊断；无随机初值；确定性线性规划",
+  "primary_model": "共同法向载荷、80 kPa、μ0.45、凸包CoP留边、紧行程、腿轴11.16与净Pitch16不变；原双轴AA2个体/组合容量在主路线移除",
+  "B_plan": "24次二维支持；3次自由轴；全帧精确和 L∞；L/R064固定扳手解析校核",
+  "E_plan": "对偶单纯形重新计算全局精确判定和缺口、双侧零Roll与左右064四方向，核对原始角灵敏度",
+  "retry": "单次非最优且非不可行才用另一求解器重试；所有调用计账",
+  "numpy": "2.2.6",
+  "scipy": "1.16.3",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]"
+}

@@ -1,0 +1,1520 @@
+[
+  {
+    "case": "C3_Foot_common_22NmL",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 8.570533238522081,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 8.570533238522081,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_common_22NmL",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      3.552713678800501e-15,
+      4.440892098500626e-16
+    ],
+    "unit_axis": [
+      0.0,
+      0.9888331551144319,
+      0.14902681418603175
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      3.552713678800501e-15,
+      4.440892098500626e-16
+    ],
+    "center_line_error_mm": 3.580361673049448e-15,
+    "axis_error_deg": 1.5902773407317584e-15,
+    "radius_mm": 3,
+    "imposed_angle_deg": -5.046704087464576,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -5.046704087464576,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_common_22NmR",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -6.818837037030321,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -6.81883703703032,
+    "readback_error_deg": 8.881784197001252e-16
+  },
+  {
+    "case": "C3_Foot_common_22NmR",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      1.7763568394002505e-15,
+      -2.220446049250313e-16
+    ],
+    "unit_axis": [
+      0.0,
+      0.9929265269696643,
+      -0.11873041750099493
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      1.7763568394002505e-15,
+      -2.220446049250313e-16
+    ],
+    "center_line_error_mm": 1.790180836524724e-15,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -6.708863774195812,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -6.708863774195813,
+    "readback_error_deg": -8.881784197001252e-16
+  },
+  {
+    "case": "C3_Foot_common_24NmL",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -8.142959757949724,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -8.142959757949724,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_common_24NmL",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      -1.7763568394002505e-15,
+      0.0
+    ],
+    "unit_axis": [
+      0.0,
+      0.989917733213715,
+      -0.14164350132999426
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      -1.7763568394002505e-15,
+      0.0
+    ],
+    "center_line_error_mm": 1.7763568394002505e-15,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 10.271548706212464,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 10.271548706212464,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_common_24NmR",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -28.45583435672683,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -28.45583435672683,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_common_24NmR",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.0,
+      0.8791846626325683,
+      -0.47648119479330653
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.2165260410446166,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.2165260410446166,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_common_neutral",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_common_neutral",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_offset_22NmL",
+    "axis": "Roll",
+    "source_body": "roll_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 8.570533238522081,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 8.570533238522081,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_offset_22NmL",
+    "axis": "Pitch",
+    "source_body": "pitch_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.02329823044928503,
+      -0.15459005045217822
+    ],
+    "unit_axis": [
+      0.0,
+      0.9888331551144319,
+      0.14902681418603175
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      2.0863753986044444,
+      0.156335828397955
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      2.086375398604451,
+      0.15633582839795457
+    ],
+    "center_line_error_mm": 6.676124710113433e-15,
+    "axis_error_deg": 1.5902773407317584e-15,
+    "radius_mm": 3,
+    "imposed_angle_deg": -5.046704087464576,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -5.046704087464576,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_offset_22NmR",
+    "axis": "Roll",
+    "source_body": "roll_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -6.818837037030321,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -6.81883703703032,
+    "readback_error_deg": 8.881784197001252e-16
+  },
+  {
+    "case": "C3_Foot_offset_22NmR",
+    "axis": "Pitch",
+    "source_body": "pitch_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      -0.01175770968503187,
+      -0.09832814613474739
+    ],
+    "unit_axis": [
+      0.0,
+      0.9929265269696643,
+      -0.11873041750099493
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      -1.6622258450139291,
+      0.09902862242469901
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      -1.662225845013925,
+      0.09902862242470034
+    ],
+    "center_line_error_mm": 4.4242074104630714e-15,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -6.708863774195812,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -6.708863774195813,
+    "readback_error_deg": -8.881784197001252e-16
+  },
+  {
+    "case": "C3_Foot_offset_24NmL",
+    "axis": "Roll",
+    "source_body": "roll_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -8.142959757949724,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -8.142959757949724,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_offset_24NmL",
+    "axis": "Pitch",
+    "source_body": "pitch_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      -0.019993225965336592,
+      -0.1397286055582918
+    ],
+    "unit_axis": [
+      0.0,
+      0.989917733213715,
+      -0.14164350132999426
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      -1.9830090186199196,
+      0.1411517350079894
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      -1.9830090186199207,
+      0.14115173500798983
+    ],
+    "center_line_error_mm": 1.1957467920563633e-15,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 10.271548706212464,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 10.271548706212464,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_offset_24NmR",
+    "axis": "Roll",
+    "source_body": "roll_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -28.45583435672683,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -28.45583435672683,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_offset_24NmR",
+    "axis": "Pitch",
+    "source_body": "pitch_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      -0.8059273081746667,
+      -1.4870658827391523
+    ],
+    "unit_axis": [
+      0.0,
+      0.8791846626325683,
+      -0.47648119479330653
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      -6.670736727106291,
+      1.6914147231440424
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      -6.670736727106295,
+      1.6914147231440442
+    ],
+    "center_line_error_mm": 3.972054645195637e-15,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.2165260410446166,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.2165260410446166,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_offset_neutral",
+    "axis": "Roll",
+    "source_body": "roll_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_offset_neutral",
+    "axis": "Pitch",
+    "source_body": "pitch_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_reverse_22NmL",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0772586796758617e-17,
+      1.0,
+      -1.2198589505318915e-16
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 7.0164775638926606e-15,
+    "radius_mm": 3,
+    "imposed_angle_deg": -5.046704087464576,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -5.046704087464576,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_reverse_22NmL",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.9961233229962693,
+      0.0,
+      0.08796775194848551
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 8.570533238522081,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 8.570533238522081,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_reverse_22NmR",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.430638795380647e-17,
+      1.0,
+      -1.2162209701339865e-16
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 7.0164775638926606e-15,
+    "radius_mm": 3,
+    "imposed_angle_deg": -6.708863774195812,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -6.708863774195814,
+    "readback_error_deg": -1.7763568394002505e-15
+  },
+  {
+    "case": "C3_Foot_reverse_22NmR",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      -2.220446049250313e-16
+    ],
+    "unit_axis": [
+      0.9931525884524303,
+      0.0,
+      0.1168243812319917
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      -2.220446049250313e-16
+    ],
+    "center_line_error_mm": 2.220446049250313e-16,
+    "axis_error_deg": 1.5902773407317584e-15,
+    "radius_mm": 3,
+    "imposed_angle_deg": -6.818837037030321,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -6.8188370370303195,
+    "readback_error_deg": 1.7763568394002505e-15
+  },
+  {
+    "case": "C3_Foot_reverse_24NmL",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      -2.1836400001615244e-17,
+      1.0,
+      -1.2049804501812814e-16
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 7.016477563892662e-15,
+    "radius_mm": 3,
+    "imposed_angle_deg": 10.271548706212464,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 10.271548706212466,
+    "readback_error_deg": 1.7763568394002505e-15
+  },
+  {
+    "case": "C3_Foot_reverse_24NmL",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      1.7763568394002505e-15,
+      0.0,
+      -4.440892098500626e-16
+    ],
+    "unit_axis": [
+      0.983973704219452,
+      0.0,
+      -0.1783136265254304
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      1.7763568394002505e-15,
+      0.0,
+      -4.440892098500626e-16
+    ],
+    "center_line_error_mm": 1.831026719408895e-15,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -8.142959757949724,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -8.142959757949724,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_reverse_24NmR",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      -4.627889466523939e-19,
+      1.0,
+      -1.2245976092011707e-16
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 7.0164775638926606e-15,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.2165260410446166,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.21652604104461662,
+    "readback_error_deg": 2.7755575615628914e-17
+  },
+  {
+    "case": "C3_Foot_reverse_24NmR",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.9999928592390696,
+      0.0,
+      -0.003779083337334366
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 2.4848083448933725e-17,
+    "radius_mm": 3,
+    "imposed_angle_deg": -28.45583435672683,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -28.455834356726825,
+    "readback_error_deg": 3.552713678800501e-15
+  },
+  {
+    "case": "C3_Foot_reverse_neutral",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      -0.0,
+      1.0,
+      -1.2246063538223773e-16
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 7.0164775638926606e-15,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_reverse_neutral",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_single_neutral",
+    "axis": "Pitch",
+    "source_body": "pitch_pin",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_22NmL",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 8.570533238522081,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 8.570533238522081,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_22NmL",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      3.552713678800501e-15,
+      4.440892098500626e-16
+    ],
+    "unit_axis": [
+      0.0,
+      0.9888331551144319,
+      0.14902681418603175
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      3.552713678800501e-15,
+      4.440892098500626e-16
+    ],
+    "center_line_error_mm": 3.580361673049448e-15,
+    "axis_error_deg": 1.5902773407317584e-15,
+    "radius_mm": 3,
+    "imposed_angle_deg": -5.046704087464576,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -5.046704087464576,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_22NmL",
+    "axis": "Yaw",
+    "source_body": "yaw_housing",
+    "status": "native_cylinder",
+    "point_mm": [
+      -8.881784197001252e-16,
+      -8.881784197001252e-16,
+      7.105427357601002e-15
+    ],
+    "unit_axis": [
+      -0.08796775194848552,
+      -0.1484490853625375,
+      0.9849997683614733
+    ],
+    "expected_physical_center_mm": [
+      1.9352905428666811,
+      3.2658798779758254,
+      -21.66999490395241
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      1.9352905428666811,
+      3.265879877975825,
+      -21.66999490395241
+    ],
+    "center_line_error_mm": 4.440892098500626e-16,
+    "axis_error_deg": 9.939233379573487e-17,
+    "radius_mm": 4.08,
+    "imposed_angle_deg": 28.013172713723662,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 28.013172713723662,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_22NmR",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -6.818837037030321,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -6.81883703703032,
+    "readback_error_deg": 8.881784197001252e-16
+  },
+  {
+    "case": "C3_Foot_yaw_22NmR",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      1.7763568394002505e-15,
+      -2.220446049250313e-16
+    ],
+    "unit_axis": [
+      0.0,
+      0.9929265269696643,
+      -0.11873041750099493
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      1.7763568394002505e-15,
+      -2.220446049250313e-16
+    ],
+    "center_line_error_mm": 1.790180836524724e-15,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -6.708863774195812,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -6.708863774195813,
+    "readback_error_deg": -8.881784197001252e-16
+  },
+  {
+    "case": "C3_Foot_yaw_22NmR",
+    "axis": "Yaw",
+    "source_body": "yaw_housing",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      4.440892098500626e-16,
+      3.552713678800501e-15
+    ],
+    "unit_axis": [
+      -0.1168243812319917,
+      0.11791742146915084,
+      0.9861275504030039
+    ],
+    "expected_physical_center_mm": [
+      2.5701363871038168,
+      -2.5941832723213185,
+      -21.694806108866086
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      2.570136387103817,
+      -2.594183272321318,
+      -21.694806108866082
+    ],
+    "center_line_error_mm": 3.607797795906347e-15,
+    "axis_error_deg": 1.6026532265322784e-15,
+    "radius_mm": 4.08,
+    "imposed_angle_deg": 13.267997105368488,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 13.267997105368487,
+    "readback_error_deg": -1.7763568394002505e-15
+  },
+  {
+    "case": "C3_Foot_yaw_24NmL",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -8.142959757949724,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -8.142959757949724,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_24NmL",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      -1.7763568394002505e-15,
+      0.0
+    ],
+    "unit_axis": [
+      0.0,
+      0.989917733213715,
+      -0.14164350132999426
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      -1.7763568394002505e-15,
+      0.0
+    ],
+    "center_line_error_mm": 1.7763568394002505e-15,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 10.271548706212464,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 10.271548706212464,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_24NmL",
+    "axis": "Yaw",
+    "source_body": "yaw_housing",
+    "status": "native_cylinder",
+    "point_mm": [
+      8.881784197001252e-16,
+      0.0,
+      7.105427357601002e-15
+    ],
+    "unit_axis": [
+      0.1783136265254304,
+      0.13937348068228733,
+      0.9740530188228224
+    ],
+    "expected_physical_center_mm": [
+      -3.922899783559468,
+      -3.0662165750103205,
+      -21.429166414102088
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      -3.922899783559468,
+      -3.066216575010321,
+      -21.429166414102088
+    ],
+    "center_line_error_mm": 4.440892098500626e-16,
+    "axis_error_deg": 1.5902773407317584e-15,
+    "radius_mm": 4.08,
+    "imposed_angle_deg": 9.298357677385178,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 9.298357677385178,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_24NmR",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": -28.45583435672683,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -28.45583435672683,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_24NmR",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.0,
+      0.8791846626325683,
+      -0.47648119479330653
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.2165260410446166,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.2165260410446166,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_24NmR",
+    "axis": "Yaw",
+    "source_body": "yaw_housing",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.003779083337334366,
+      0.47647779235500665,
+      0.8791783845850788
+    ],
+    "expected_physical_center_mm": [
+      -0.08313983342135604,
+      -10.482511431810146,
+      -19.341924460871734
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      -0.08313983342135606,
+      -10.482511431810146,
+      -19.341924460871734
+    ],
+    "center_line_error_mm": 1.3877787807814457e-17,
+    "axis_error_deg": 2.7781001851201616e-17,
+    "radius_mm": 4.08,
+    "imposed_angle_deg": -12.296268625388318,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": -12.29626862538832,
+    "readback_error_deg": -1.7763568394002505e-15
+  },
+  {
+    "case": "C3_Foot_yaw_neutral",
+    "axis": "Roll",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_neutral",
+    "axis": "Pitch",
+    "source_body": "cross",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 3,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  },
+  {
+    "case": "C3_Foot_yaw_neutral",
+    "axis": "Yaw",
+    "source_body": "yaw_housing",
+    "status": "native_cylinder",
+    "point_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "expected_physical_center_mm": [
+      0.0,
+      0.0,
+      -22.0
+    ],
+    "nearest_native_point_to_expected_center_mm": [
+      0.0,
+      0.0,
+      -22.0
+    ],
+    "center_line_error_mm": 0.0,
+    "axis_error_deg": 0.0,
+    "radius_mm": 4.08,
+    "imposed_angle_deg": 0.0,
+    "rotation_sign": "right hand about listed signed axis",
+    "readback_native_deg": 0.0,
+    "readback_error_deg": 0.0
+  }
+]

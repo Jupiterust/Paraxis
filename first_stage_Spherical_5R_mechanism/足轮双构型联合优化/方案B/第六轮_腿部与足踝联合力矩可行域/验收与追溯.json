@@ -1,0 +1,85 @@
+{
+  "previous": 7494,
+  "used": 803,
+  "total_R6": 8297,
+  "by_package": {
+    "replay": 6,
+    "scan": 410,
+    "mass": 166,
+    "concept": 178,
+    "path": 0,
+    "verify": 43
+  },
+  "coverage": [
+    {
+      "mass_kg": 15.0,
+      "fixed_solved": 192,
+      "fixed_pruned": 192,
+      "untested_capacity_cells": 0,
+      "posture_refinements": 16,
+      "seeds": {
+        "R0": 120,
+        "R1": 83,
+        "R2": 92,
+        "R3": 99,
+        "R4": 85,
+        "R5": 76,
+        "R6": 120,
+        "R7": 98
+      },
+      "admissible_fixed_success": 142
+    },
+    {
+      "mass_kg": 14.0,
+      "fixed_solved": 70,
+      "fixed_pruned": 10,
+      "untested_capacity_cells": 304,
+      "posture_refinements": 2,
+      "seeds": {
+        "mass0": 28,
+        "mass1": 33
+      },
+      "admissible_fixed_success": 57
+    },
+    {
+      "mass_kg": 13.0,
+      "fixed_solved": 77,
+      "fixed_pruned": 3,
+      "untested_capacity_cells": 304,
+      "posture_refinements": 2,
+      "seeds": {
+        "mass0": 56,
+        "mass1": 56
+      },
+      "admissible_fixed_success": 64
+    }
+  ],
+  "official_E1_model_count": 0,
+  "entire_leg_promoted": 0,
+  "preregistered_inputs": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_腿部与足踝联合力矩可行域专项_正式任务书_v1.0_待三方审核.md": "4112c177f500351146f35eae25951644f68ea70a4e399ece3569f4dc4cf40f11",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_腿部与足踝联合力矩可行域专项_v1.0_三方签批记录.md": "80f86885c94e9d50a710e06b85d57febdf4e11037790859a2931775c658c2d65",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/验收与追溯.json": "6521a940bb90d8b476d59c0020060d6f3f442fda6c3dd598ab0d831276bed807",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/合并调用账.jsonl": "9c2f6c44a92b1037ff19f566a731490229ac903f015d6d2df92e06690689d1af",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/关口I与独立复核_审计后.json": "cbc8c24268243aadf0cf7bcec8609a3e326fcb1a6eba9ab0e887acfd332730cf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/关口I与独立复核.json": "3843a42d8dc8f5e4d5e2a033abd9363020efe3f2fe262a7bb3a66f7bdf6137da",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/初值迭代审计.json": "fe1f1963a897dd65481f3404febf9a8762980098d846a1dbf0a5e889d923427b",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/输入回归与E0验收.json": "aa6fff04582d9fb0cf3edea4fae40c5478187791e6a7ddfe244f371f06a42391",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_pressure.py": "c5857be54168d197d3106c6627cf03d143ba949400300961fbc3e31ebbc77985",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_replay.py": "787e53761aa183b33c072c81471ea93b96e0bb6401ea0e548bb7db91db4f50ec",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_verify.py": "bd09c13bc991b530dbb2fcd09d33632b1ebd694dc58b9ebe2bc02b8bd9b85884",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/踝轴与坐标字典.json": "dad8c208b52c608f8c0618f7bc97ed288fc7b92a20fdb4b3ea454d9b18162584",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-1基线回归/R6-1_统一验收配置.json": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝机械拓扑有限筛选/六概念固定筛选.json": "8b2518aace535e32d679e7e5954d2fc67a61e5d4a07e9d1db12dfc200e8d0608",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb"
+  },
+  "archive_verified": 42,
+  "pareto_points": 45,
+  "runtime": {
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7"
+  },
+  "python": "3.12.6"
+}

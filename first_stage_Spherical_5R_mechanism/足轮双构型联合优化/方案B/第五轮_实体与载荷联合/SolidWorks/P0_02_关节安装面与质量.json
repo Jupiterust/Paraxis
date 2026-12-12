@@ -1,0 +1,3821 @@
+{
+  "schema_version": "1.0",
+  "coordinate_frame": {
+    "units": {
+      "length": "mm",
+      "angle": "deg"
+    },
+    "O_mm": [
+      -1.0658141036401503e-14,
+      0.0,
+      0.0
+    ],
+    "positive_active_angle": "+X CAD, +Y toward +Z",
+    "math_axes": "x forward, y lateral, z up",
+    "CAD_X": "math -Y"
+  },
+  "math_to_cad": [
+    [
+      0.0,
+      -1.0,
+      -0.0
+    ],
+    [
+      0.832782966460542,
+      0.0,
+      0.5535996123311323
+    ],
+    [
+      -0.5535996123311323,
+      0.0,
+      0.832782966460542
+    ]
+  ],
+  "sources_and_hashes": [
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\Paraxis_Dual5R_Coplanar_Master.SLDASM",
+      "sha256": "6c69333170b412d418fce6f4a693ccc34b28d258c6d8b1184d7d2c61555a7860"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_C_pin.SLDPRT",
+      "sha256": "e682da8c334dc81a31dc29954bd1a19a6e6f94c16479968b5b8a2d94963003c6"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_CPE.SLDPRT",
+      "sha256": "2d9043201e11d749cc1035002523d054cee4e0b3ae838c2b22f52b96c5c88330"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_E_pin.SLDPRT",
+      "sha256": "d527841a893f47fe5544c4e3ea4de60a4f3418dd882d3df6f2256fc30abe2536"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J2_pin.SLDPRT",
+      "sha256": "f3a025a4933ddb08a2dbb6caa9275150a662c715afe4dbb733e91b33624c0cfc"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J2_thrust.SLDPRT",
+      "sha256": "3e7f9609717cde16cc6850e05956b6159273c2b6e80239d9051f306f78582266"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J3_pin.SLDPRT",
+      "sha256": "d206f9b96b70bf8735d47af7fb92b160e044c5ee89634cb6e5335b85623f8da6"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J3_thrust.SLDPRT",
+      "sha256": "085f7b92df2a2302446ff5860c3e266b9871a9dff8912a37265d02c39cf760b4"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J4_pin.SLDPRT",
+      "sha256": "96b4629d8c73affdc543ace006607cba9d53c9bd5206400455c1fb405dd7ad82"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J4_thrust.SLDPRT",
+      "sha256": "f7973917dcc64e6952c50bb2e09a96524bcd05e632aaec9d850c8c8cf5833a97"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L1.SLDPRT",
+      "sha256": "2f750c37c6cba56e4c9c0c06991733d223cc779fe571879754429d6df50dd42f"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L2.SLDPRT",
+      "sha256": "b3c7958abbb1c7a8cca90fada5df81a8df4806724081ee402170581d036f02c7"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L3.SLDPRT",
+      "sha256": "7a2be46ae486f7bf466316ea1112ae06f20a651c7c047d801c66db598dcf4956"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L4.SLDPRT",
+      "sha256": "8c4d80d9b7bd2563bcbf6ae8fbdc3bb152736a2cb514c74c00ca12c140e82623"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_OC_fork.SLDPRT",
+      "sha256": "c4137f8af2753a53f1ec05e27f8744f0724d6cad70d74292081bdebcfbf1dd78"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_axial_thrust_shim.SLDPRT",
+      "sha256": "bff4da99328499f444a7118c2c577ffd19fd5f0c8148938afab4d530d7eaf1fa"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_circlip_envelope.SLDPRT",
+      "sha256": "65e5d9dd337ff6e9a8b0b8a81e56b3b0d982b7a84d9f7881a5caf87652959966"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_pin.SLDPRT",
+      "sha256": "ec5bb6f2c1e90641c38621025d8df2e48089f7932dd64e5e0eecc379dd173b80"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_retaining_washer.SLDPRT",
+      "sha256": "dc8e2b704c06e2cf0457510ec302e42ed97225dac50266c57ee3b43fded8f05d"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_thrust_shim.SLDPRT",
+      "sha256": "312db21be623ec2390f25caac4e388a1131107e4876bb2fa0034b2721efa6f93"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_L1_output_flange.SLDPRT",
+      "sha256": "0233199266ad0880c31ef907980de9662e38bd16100e565d1a77689c030490ea"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_L4_output_flange.SLDPRT",
+      "sha256": "613c7a9f152ff7c394245cab866071c51e5363df539c4c1f70ad38f60bceded0"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_J3_flush_shoulder_pin.SLDPRT",
+      "sha256": "678be34b04e37e7d3bae8d9169fe8e73b357f84baa6a3e5c19c87f1b011114ef"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_retainer_circlip_envelope.SLDPRT",
+      "sha256": "8e2d44bd6239d1d08af76290f64314981463d56e97c36af4e7497fd1974493eb"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_retainer_washer.SLDPRT",
+      "sha256": "64c05a858987446cdb6cb95f126cca40c3d6c0fd365c3ff9087bd9aa9f1bcd47"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+      "sha256": "7c095f8a801b569196f3c9662b8ce95276eaa760bbdf2fc62fe513368b31d6e8"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_L2_output2_direct.SLDPRT",
+      "sha256": "515e50d305e48be555a5cde16d77e7f8ffa4550fc8a321cbd24c0d66b358af45"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_L3_output3_direct.SLDPRT",
+      "sha256": "799726e717aa070b99b05c1579ac541dfa2d86f2c2ca9531e1a849527f24201e"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_R2_FL_D_pin.SLDPRT",
+      "sha256": "2309945a9f91211673c63b9d20e8bacdfb5d2b4e10ff04e29548f0c0527f796a"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_R2_FL_DP.SLDPRT",
+      "sha256": "2a8172bc4e9585296a2b7a3ef8a41b078e18fe7e73787fd3ab53d3535628e40b"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_R2_FL_OD_fork.SLDPRT",
+      "sha256": "22353baebc2cde5f0f18fe464ba6cbec855e58ba93c746033753877f9b4a3929"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_R2_FL_P_pin.SLDPRT",
+      "sha256": "5d45732f508f60ce21a0237ad20b216cd27a1206d040e2bd2b4e4b60dc3812ff"
+    }
+  ],
+  "joints": [
+    {
+      "leg": "L",
+      "group": "G1",
+      "id": "L.G1.J1",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "CAD +X",
+      "point_mm": [
+        -55.99995326312435,
+        0.0,
+        0.0
+      ],
+      "unit_axis": [
+        1,
+        0,
+        0
+      ],
+      "point_math_mm": [
+        0.0,
+        55.99995326312435,
+        0.0
+      ],
+      "unit_axis_math": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "residual_to_O_mm": 0.0,
+      "point_role": "M1",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+      "cad_reference_zero_deg": 0,
+      "cad_center_angle_deg": 47.139785024802194,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "L",
+      "group": "G1",
+      "id": "L.G1.J5",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "CAD +X",
+      "point_mm": [
+        55.99995326312432,
+        0.0,
+        0.0
+      ],
+      "unit_axis": [
+        1,
+        0,
+        0
+      ],
+      "point_math_mm": [
+        0.0,
+        -55.99995326312432,
+        0.0
+      ],
+      "unit_axis_math": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "residual_to_O_mm": 0.0,
+      "point_role": "M2",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+      "cad_reference_zero_deg": 0,
+      "cad_center_angle_deg": 11.633210356864959,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "L",
+      "group": "G1",
+      "id": "L.G1.J2",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        -61.70391839727172,
+        -59.7622611001197,
+        -42.84861714351879
+      ],
+      "unit_axis": [
+        -0.6427876096865579,
+        -0.6225603955207069,
+        -0.4463660412291044
+      ],
+      "point_math_mm": [
+        -26.048015241770024,
+        61.70391839727172,
+        -68.76796307056978
+      ],
+      "unit_axis_math": [
+        -0.2713496256003682,
+        0.6427876096865579,
+        -0.7163752295550019
+      ],
+      "residual_to_O_mm": 3.734398104028927e-05,
+      "point_role": "L1",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_L1_output_flange.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "L",
+      "group": "G1",
+      "id": "L.G1.J3",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        -6.427969798411971e-06,
+        -82.18641919067674,
+        19.904714265787167
+      ],
+      "unit_axis": [
+        -6.24164300756444e-09,
+        -0.9719022270536982,
+        0.23538492102949543
+      ],
+      "point_math_mm": [
+        -79.46269207748313,
+        6.427969798411971e-06,
+        -28.92206281003087
+      ],
+      "unit_axis_math": [
+        -0.9396926207859089,
+        6.24164300756444e-09,
+        -0.3420201433256679
+      ],
+      "residual_to_O_mm": 9.674526035169909e-06,
+      "point_role": "L2",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_L2_output2_direct.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "L",
+      "group": "G1",
+      "id": "L.G1.J4",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        61.70400758706483,
+        -59.762273474667325,
+        -42.84859988435721
+      ],
+      "unit_axis": [
+        0.6427876096865579,
+        -0.6225603955207066,
+        -0.44636604122910467
+      ],
+      "point_math_mm": [
+        -26.048035101747658,
+        -61.70400758706483,
+        -68.76795554797877
+      ],
+      "unit_axis_math": [
+        -0.2713496256003678,
+        -0.6427876096865579,
+        -0.7163752295550019
+      ],
+      "residual_to_O_mm": 3.421046201139371e-05,
+      "point_role": "L4",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_L4_output_flange.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "L",
+      "group": "G2",
+      "id": "L.G2.J1",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "CAD +X",
+      "point_mm": [
+        -74.9999532631245,
+        0.0,
+        0.0
+      ],
+      "unit_axis": [
+        1,
+        0,
+        0
+      ],
+      "point_math_mm": [
+        0.0,
+        74.9999532631245,
+        0.0
+      ],
+      "unit_axis_math": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "residual_to_O_mm": 0.0,
+      "point_role": "M3",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+      "cad_reference_zero_deg": 0,
+      "cad_center_angle_deg": 0,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "L",
+      "group": "G2",
+      "id": "L.G2.J5",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "CAD +X",
+      "point_mm": [
+        74.99995326312447,
+        0.0,
+        -5.551115123125783e-14
+      ],
+      "unit_axis": [
+        1,
+        0,
+        0
+      ],
+      "point_math_mm": [
+        3.073095180167919e-14,
+        -74.99995326312447,
+        -4.622874119400666e-14
+      ],
+      "unit_axis_math": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "residual_to_O_mm": 5.551115123125783e-14,
+      "point_role": "M4",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+      "cad_reference_zero_deg": 0,
+      "cad_center_angle_deg": 0,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "L",
+      "group": "G2",
+      "id": "L.G2.J2",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        -71.9999532631245,
+        71.69007422872569,
+        -6.672820016448287
+      ],
+      "unit_axis": [
+        -0.7071067811865476,
+        0.7040634796753623,
+        -0.06553332425126014
+      ],
+      "point_math_mm": [
+        63.396343256235824,
+        71.9999532631245,
+        34.13058645305756
+      ],
+      "unit_axis_math": [
+        0.6226112960808476,
+        0.7071067811865476,
+        0.3351942332328036
+      ],
+      "residual_to_O_mm": 7.160723346098895e-15,
+      "point_role": "G2_L1",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L1.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "L",
+      "group": "G2",
+      "id": "L.G2.J3",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        0.0,
+        44.039809350985095,
+        -72.18933675908907
+      ],
+      "unit_axis": [
+        0.0,
+        0.5207963815509622,
+        -0.8536809292489932
+      ],
+      "point_math_mm": [
+        76.63959191794335,
+        0.0,
+        -35.73762862921092
+      ],
+      "unit_axis_math": [
+        0.9063077870366499,
+        0.0,
+        -0.42261826174069944
+      ],
+      "residual_to_O_mm": 1.0658141036401503e-14,
+      "point_role": "G2_L2",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L2.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "L",
+      "group": "G2",
+      "id": "L.G2.J4",
+      "native_standing_instance": true,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        71.9999532631245,
+        71.69007422872569,
+        -6.672820016448287
+      ],
+      "unit_axis": [
+        0.7071067811865476,
+        0.7040634796753623,
+        -0.06553332425126014
+      ],
+      "point_math_mm": [
+        63.396343256235824,
+        -71.9999532631245,
+        34.13058645305756
+      ],
+      "unit_axis_math": [
+        0.6226112960808476,
+        -0.7071067811865476,
+        0.3351942332328036
+      ],
+      "residual_to_O_mm": 7.160723346098895e-15,
+      "point_role": "G2_L4",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L4.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G1",
+      "id": "R.G1.J1",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "CAD +X",
+      "point_mm": [
+        -55.99995326312435,
+        0.0,
+        0.0
+      ],
+      "unit_axis": [
+        1,
+        0,
+        0
+      ],
+      "point_math_mm": [
+        0.0,
+        55.99995326312435,
+        0.0
+      ],
+      "unit_axis_math": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "residual_to_O_mm": 0.0,
+      "point_role": "M1",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+      "cad_reference_zero_deg": 0,
+      "cad_center_angle_deg": 47.139785024802194,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G1",
+      "id": "R.G1.J5",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "CAD +X",
+      "point_mm": [
+        55.99995326312432,
+        0.0,
+        0.0
+      ],
+      "unit_axis": [
+        1,
+        0,
+        0
+      ],
+      "point_math_mm": [
+        0.0,
+        -55.99995326312432,
+        0.0
+      ],
+      "unit_axis_math": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "residual_to_O_mm": 0.0,
+      "point_role": "M2",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+      "cad_reference_zero_deg": 0,
+      "cad_center_angle_deg": 11.633210356864959,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G1",
+      "id": "R.G1.J2",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        -61.70391839727172,
+        -59.7622611001197,
+        -42.84861714351879
+      ],
+      "unit_axis": [
+        -0.6427876096865579,
+        -0.6225603955207069,
+        -0.4463660412291044
+      ],
+      "point_math_mm": [
+        -26.048015241770024,
+        61.70391839727172,
+        -68.76796307056978
+      ],
+      "unit_axis_math": [
+        -0.2713496256003682,
+        0.6427876096865579,
+        -0.7163752295550019
+      ],
+      "residual_to_O_mm": 3.734398104028927e-05,
+      "point_role": "L1",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_L1_output_flange.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G1",
+      "id": "R.G1.J3",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        -6.427969798411971e-06,
+        -82.18641919067674,
+        19.904714265787167
+      ],
+      "unit_axis": [
+        -6.24164300756444e-09,
+        -0.9719022270536982,
+        0.23538492102949543
+      ],
+      "point_math_mm": [
+        -79.46269207748313,
+        6.427969798411971e-06,
+        -28.92206281003087
+      ],
+      "unit_axis_math": [
+        -0.9396926207859089,
+        6.24164300756444e-09,
+        -0.3420201433256679
+      ],
+      "residual_to_O_mm": 9.674526035169909e-06,
+      "point_role": "L2",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_L2_output2_direct.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G1",
+      "id": "R.G1.J4",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        61.70400758706483,
+        -59.762273474667325,
+        -42.84859988435721
+      ],
+      "unit_axis": [
+        0.6427876096865579,
+        -0.6225603955207066,
+        -0.44636604122910467
+      ],
+      "point_math_mm": [
+        -26.048035101747658,
+        -61.70400758706483,
+        -68.76795554797877
+      ],
+      "unit_axis_math": [
+        -0.2713496256003678,
+        -0.6427876096865579,
+        -0.7163752295550019
+      ],
+      "residual_to_O_mm": 3.421046201139371e-05,
+      "point_role": "L4",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_L4_output_flange.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "historical CAD angular reference",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G2",
+      "id": "R.G2.J1",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "CAD +X",
+      "point_mm": [
+        -74.9999532631245,
+        0.0,
+        0.0
+      ],
+      "unit_axis": [
+        1,
+        0,
+        0
+      ],
+      "point_math_mm": [
+        0.0,
+        74.9999532631245,
+        0.0
+      ],
+      "unit_axis_math": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "residual_to_O_mm": 0.0,
+      "point_role": "M3",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+      "cad_reference_zero_deg": 0,
+      "cad_center_angle_deg": 0,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G2",
+      "id": "R.G2.J5",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "CAD +X",
+      "point_mm": [
+        74.99995326312447,
+        0.0,
+        -5.551115123125783e-14
+      ],
+      "unit_axis": [
+        1,
+        0,
+        0
+      ],
+      "point_math_mm": [
+        3.073095180167919e-14,
+        -74.99995326312447,
+        -4.622874119400666e-14
+      ],
+      "unit_axis_math": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "residual_to_O_mm": 5.551115123125783e-14,
+      "point_role": "M4",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+      "cad_reference_zero_deg": 0,
+      "cad_center_angle_deg": 0,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G2",
+      "id": "R.G2.J2",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        -71.9999532631245,
+        71.69007422872569,
+        -6.672820016448287
+      ],
+      "unit_axis": [
+        -0.7071067811865476,
+        0.7040634796753623,
+        -0.06553332425126014
+      ],
+      "point_math_mm": [
+        63.396343256235824,
+        71.9999532631245,
+        34.13058645305756
+      ],
+      "unit_axis_math": [
+        0.6226112960808476,
+        0.7071067811865476,
+        0.3351942332328036
+      ],
+      "residual_to_O_mm": 7.160723346098895e-15,
+      "point_role": "G2_L1",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L1.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G2",
+      "id": "R.G2.J3",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        0.0,
+        44.039809350985095,
+        -72.18933675908907
+      ],
+      "unit_axis": [
+        0.0,
+        0.5207963815509622,
+        -0.8536809292489932
+      ],
+      "point_math_mm": [
+        76.63959191794335,
+        0.0,
+        -35.73762862921092
+      ],
+      "unit_axis_math": [
+        0.9063077870366499,
+        0.0,
+        -0.42261826174069944
+      ],
+      "residual_to_O_mm": 1.0658141036401503e-14,
+      "point_role": "G2_L2",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L2.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    },
+    {
+      "leg": "R",
+      "group": "G2",
+      "id": "R.G2.J4",
+      "native_standing_instance": false,
+      "instance_validation": "shared unmirrored module plan",
+      "axis_direction": "from O toward hardware",
+      "point_mm": [
+        71.9999532631245,
+        71.69007422872569,
+        -6.672820016448287
+      ],
+      "unit_axis": [
+        0.7071067811865476,
+        0.7040634796753623,
+        -0.06553332425126014
+      ],
+      "point_math_mm": [
+        63.396343256235824,
+        -71.9999532631245,
+        34.13058645305756
+      ],
+      "unit_axis_math": [
+        0.6226112960808476,
+        -0.7071067811865476,
+        0.3351942332328036
+      ],
+      "residual_to_O_mm": 7.160723346098895e-15,
+      "point_role": "G2_L4",
+      "evidence_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L4.SLDPRT",
+      "cad_reference_zero_deg": null,
+      "cad_center_angle_deg": null,
+      "cad_zero_basis": "simulation relative to standing",
+      "encoder_zero_deg": null,
+      "mechanical_limit_deg": null,
+      "software_limit_deg": null,
+      "tested_no_new_interference_interval_deg": null
+    }
+  ],
+  "assembly_angles": {
+    "G1": {
+      "alpha_deg": [
+        59.9999997665169,
+        60.00000029738722
+      ],
+      "beta_deg": [
+        49.999999999998614,
+        49.999999999998614
+      ],
+      "branch": "same positive azimuth side as physical outward J3 ray for both passive intermediate axes"
+    },
+    "G2": {
+      "alpha_deg": [
+        65.0,
+        65.0
+      ],
+      "beta_deg": [
+        45.0,
+        45.0
+      ],
+      "branch": "same positive azimuth side as physical outward J3 ray for both passive intermediate axes"
+    }
+  },
+  "motor_mount_faces": [
+    {
+      "group": "G1",
+      "side": "left",
+      "motor_output_face_X_mm": -55.99995326312435,
+      "flange_major_face_X_mm": [
+        -61.99995326312435,
+        -55.99995326312435
+      ],
+      "flange_thickness_mm": 6.0,
+      "axis": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "group": "G1",
+      "side": "right",
+      "motor_output_face_X_mm": 55.99995326312432,
+      "flange_major_face_X_mm": [
+        56.00004245291746,
+        62.000042452917455
+      ],
+      "flange_thickness_mm": 5.999999999999993,
+      "axis": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "group": "G2",
+      "side": "left",
+      "motor_output_face_X_mm": -74.9999532631245,
+      "flange_major_face_X_mm": [
+        -74.9999532631245,
+        -68.9999532631245
+      ],
+      "flange_thickness_mm": 6.0,
+      "axis": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "group": "G2",
+      "side": "right",
+      "motor_output_face_X_mm": 74.99995326312447,
+      "flange_major_face_X_mm": [
+        68.9999532631245,
+        74.9999532631245
+      ],
+      "flange_thickness_mm": 6.0,
+      "axis": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "motor_installation_gap_mm": [
+    19.00000000000015,
+    19.00000000000015
+  ],
+  "pose_results": [],
+  "mass_properties": {
+    "assembly": {
+      "mass_kg": 1.7475794391319792,
+      "center_mm": [
+        -0.0050712560876556585,
+        -20.619158576207987,
+        -26.691277046087365
+      ],
+      "inertia_about_com_kg_m2": [
+        [
+          0.02679309969428036,
+          -2.693368266337306e-08,
+          -1.4189100845669291e-07
+        ],
+        [
+          -2.693368266337306e-08,
+          0.024719385709826767,
+          -0.011266438400216386
+        ],
+        [
+          -1.4189100845669291e-07,
+          -0.011266438400216386,
+          0.018426526087576712
+        ]
+      ],
+      "solidworks_inertia_api_values_kg_m2": [
+        [
+          0.02679309969428036,
+          2.693368266337306e-08,
+          1.4189100845669291e-07
+        ],
+        [
+          2.693368266337306e-08,
+          0.024719385709826767,
+          0.011266438400216386
+        ],
+        [
+          1.4189100845669291e-07,
+          0.011266438400216386,
+          0.018426526087576712
+        ]
+      ],
+      "density_kg_m3": 1000.0000000000001,
+      "volume_m3": 0.001747579439131979,
+      "mass_overridden": false,
+      "com_overridden": false,
+      "inertia_overridden": false,
+      "material": null,
+      "config": "Default",
+      "reference_frame": "assembly CAD axes, inertia at assembly CoM",
+      "component_parallel_axis_max_abs_error_kg_m2": 5.898059818321144e-16
+    },
+    "parts": {
+      "L1": {
+        "mass_kg": 0.010250217066463046,
+        "center_mm": [
+          -32.71741622094467,
+          2.984754962966633,
+          0.45247512905596093
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            4.320165878868229e-07,
+            -1.734736591137015e-09,
+            1.9096920255509967e-07
+          ],
+          [
+            -1.734736591137015e-09,
+            6.076394684693325e-06,
+            -8.932869490853464e-10
+          ],
+          [
+            1.9096920255509967e-07,
+            -8.932869490853464e-10,
+            5.70574174946921e-06
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            4.320165878868229e-07,
+            1.734736591137015e-09,
+            -1.9096920255509967e-07
+          ],
+          [
+            1.734736591137015e-09,
+            6.076394684693325e-06,
+            8.932869490853464e-10
+          ],
+          [
+            -1.9096920255509967e-07,
+            8.932869490853464e-10,
+            5.70574174946921e-06
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 1.0250217066463045e-05,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -3.8292939521377065e-18,
+          0.8126948783623338,
+          0.5826894839308773,
+          1,
+          -3.739214132216124e-18,
+          1.1786954098211717e-17,
+          1.175799800426684e-17,
+          0.5826894839308773,
+          -0.8126948783623336,
+          -0.061999953263124345,
+          -6.661338147750939e-16,
+          5.551115123125783e-17,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_L1_output_flange.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "M3": {
+        "mass_kg": 0.3529893505573493,
+        "center_mm": [
+          20.000000000000004,
+          6.054540671150243e-32,
+          4.1045024537742725e-15
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            0.0004957735428578006,
+            -7.230691008297982e-37,
+            0.0
+          ],
+          [
+            -7.230691008297982e-37,
+            0.0002949520181698802,
+            8.385193035865652e-37
+          ],
+          [
+            0.0,
+            8.385193035865652e-37,
+            0.0002949520181698803
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            0.0004957735428578006,
+            7.230691008297982e-37,
+            0.0
+          ],
+          [
+            7.230691008297982e-37,
+            0.0002949520181698802,
+            -8.385193035865652e-37
+          ],
+          [
+            0.0,
+            -8.385193035865652e-37,
+            0.0002949520181698803
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 0.0003529893505573493,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          0.9992545129754498,
+          -0.03860593604870516,
+          0,
+          0.03860593604870516,
+          0.9992545129754498,
+          -0.11499995326312451,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+        "motor_measured_kg": 0.78
+      },
+      "J3_pin": {
+        "mass_kg": 0.00031107458893949244,
+        "center_mm": [
+          4.7506782726095e-15,
+          -1.1882385479034332e-14,
+          4.872341721919449
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            3.757546155593059e-09,
+            1.1918749514412078e-38,
+            -1.5116969472572346e-24
+          ],
+          [
+            1.1918749514412078e-38,
+            3.7575461555930675e-09,
+            8.259183321352534e-25
+          ],
+          [
+            -1.5116969472572346e-24,
+            8.259183321352534e-25,
+            1.525184180680852e-09
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            3.757546155593059e-09,
+            -1.1918749514412078e-38,
+            1.5116969472572346e-24
+          ],
+          [
+            -1.1918749514412078e-38,
+            3.7575461555930675e-09,
+            -8.259183321352534e-25
+          ],
+          [
+            1.5116969472572346e-24,
+            -8.259183321352534e-25,
+            1.525184180680852e-09
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 3.1107458893949243e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.870403147394028,
+          -0.11588933153688588,
+          -0.47850603323521823,
+          -0.4923396805119101,
+          0.20487977909983146,
+          0.8459467566634643,
+          6.241642869734916e-09,
+          0.9719022270536979,
+          -0.2353849210294961,
+          -6.427969705419124e-09,
+          -0.08218641919067671,
+          0.019904714265787347,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_J3_flush_shoulder_pin.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J2_shim": {
+        "mass_kg": 1.6402820731065917e-05,
+        "center_mm": [
+          4.0171126919902793e-14,
+          -9.502095349534816e-14,
+          -0.24341489854793744
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.0181880008009583e-10,
+            -3.3405557496729406e-38,
+            5.513202865792574e-26
+          ],
+          [
+            -3.3405557496729406e-38,
+            1.0181880008009513e-10,
+            1.4142648694558564e-25
+          ],
+          [
+            5.513202865792574e-26,
+            1.4142648694558564e-25,
+            2.0133853820668506e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.0181880008009583e-10,
+            3.3405557496729406e-38,
+            -5.513202865792574e-26
+          ],
+          [
+            3.3405557496729406e-38,
+            1.0181880008009513e-10,
+            -1.4142648694558564e-25
+          ],
+          [
+            -5.513202865792574e-26,
+            -1.4142648694558564e-25,
+            2.0133853820668506e-10
+          ]
+        ],
+        "density_kg_m3": 999.9999999999999,
+        "volume_m3": 1.6402820731065918e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          0.7595768062857761,
+          -0.44242189480383404,
+          -0.4767661296179557,
+          0.09933360048916422,
+          -0.6455086528678659,
+          0.7572657491835824,
+          -0.6427876096865585,
+          -0.6225603955207062,
+          -0.44636604122910406,
+          -0.06170391839727174,
+          -0.0597622611001197,
+          -0.04284861714351879,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_thrust_shim.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "M2": {
+        "mass_kg": 0.3529893505573493,
+        "center_mm": [
+          20.000000000000004,
+          6.054540671150243e-32,
+          4.1045024537742725e-15
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            0.0004957735428578006,
+            -7.230691008297982e-37,
+            0.0
+          ],
+          [
+            -7.230691008297982e-37,
+            0.0002949520181698802,
+            8.385193035865652e-37
+          ],
+          [
+            0.0,
+            8.385193035865652e-37,
+            0.0002949520181698803
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            0.0004957735428578006,
+            7.230691008297982e-37,
+            0.0
+          ],
+          [
+            7.230691008297982e-37,
+            0.0002949520181698802,
+            -8.385193035865652e-37
+          ],
+          [
+            0.0,
+            -8.385193035865652e-37,
+            0.0002949520181698803
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 0.0003529893505573493,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          0.9995194269731504,
+          -0.030998630667579435,
+          0,
+          0.030998630667579435,
+          0.9995194269731504,
+          0.015999953263124315,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+        "motor_measured_kg": 0.78
+      },
+      "L2": {
+        "mass_kg": 0.005436496662751817,
+        "center_mm": [
+          20.97323684248502,
+          71.9512095394966,
+          -0.000884660883550818
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            2.3701976582637737e-07,
+            -8.155105435774146e-07,
+            1.0713965862388678e-09
+          ],
+          [
+            -8.155105435774146e-07,
+            3.786731382320515e-06,
+            3.069059584184373e-10
+          ],
+          [
+            1.0713965862388678e-09,
+            3.069059584184373e-10,
+            3.954919463324804e-06
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            2.3701976582637737e-07,
+            8.155105435774146e-07,
+            -1.0713965862388678e-09
+          ],
+          [
+            8.155105435774146e-07,
+            3.786731382320515e-06,
+            -3.069059584184373e-10
+          ],
+          [
+            -1.0713965862388678e-09,
+            -3.069059584184373e-10,
+            3.954919463324804e-06
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 5.436496662751817e-06,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          0.7343641166056775,
+          0.009184695681914665,
+          0.6786935874215944,
+          -0.11151978060299547,
+          -0.9846873710820566,
+          0.1339929840169542,
+          0.6695316891501272,
+          -0.17408739930488537,
+          -0.7220947961500891,
+          -0.04112439490651431,
+          -0.0005143373424292275,
+          -0.038006844251265604,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_L2_output2_direct.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "L4": {
+        "mass_kg": 0.010216359139077034,
+        "center_mm": [
+          -32.62702686551121,
+          2.9883487683632612,
+          -0.4933229906952161
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            4.2828253200518654e-07,
+            -1.2406402931702667e-10,
+            -2.0470818526797946e-07
+          ],
+          [
+            -1.2406402931702667e-10,
+            6.050979317051147e-06,
+            8.690011134494602e-10
+          ],
+          [
+            -2.0470818526797946e-07,
+            8.690011134494602e-10,
+            5.6839285359590376e-06
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            4.2828253200518654e-07,
+            1.2406402931702667e-10,
+            2.0470818526797946e-07
+          ],
+          [
+            1.2406402931702667e-10,
+            6.050979317051147e-06,
+            -8.690011134494602e-10
+          ],
+          [
+            2.0470818526797946e-07,
+            -8.690011134494602e-10,
+            5.6839285359590376e-06
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 1.0216359139077034e-05,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          6.379415384452125e-17,
+          0.8126948783623336,
+          0.5826894839308772,
+          -1,
+          -5.394037860631584e-17,
+          4.764189729110924e-16,
+          4.024787277549717e-16,
+          -0.5826894839308769,
+          0.8126948783623335,
+          0.06200004245291746,
+          -2.220446049250313e-16,
+          2.220446049250313e-16,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_L4_output_flange.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "M1": {
+        "mass_kg": 0.3529893505573493,
+        "center_mm": [
+          20.000000000000004,
+          6.054540671150243e-32,
+          4.1045024537742725e-15
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            0.0004957735428578006,
+            -7.230691008297982e-37,
+            0.0
+          ],
+          [
+            -7.230691008297982e-37,
+            0.0002949520181698802,
+            8.385193035865652e-37
+          ],
+          [
+            0.0,
+            8.385193035865652e-37,
+            0.0002949520181698803
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            0.0004957735428578006,
+            7.230691008297982e-37,
+            0.0
+          ],
+          [
+            7.230691008297982e-37,
+            0.0002949520181698802,
+            -8.385193035865652e-37
+          ],
+          [
+            0.0,
+            -8.385193035865652e-37,
+            0.0002949520181698803
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 0.0003529893505573493,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          -0.05599995326312435,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+        "motor_measured_kg": 0.78
+      },
+      "M4": {
+        "mass_kg": 0.3529893505573493,
+        "center_mm": [
+          20.000000000000004,
+          6.054540671150243e-32,
+          4.1045024537742725e-15
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            0.0004957735428578006,
+            -7.230691008297982e-37,
+            0.0
+          ],
+          [
+            -7.230691008297982e-37,
+            0.0002949520181698802,
+            8.385193035865652e-37
+          ],
+          [
+            0.0,
+            8.385193035865652e-37,
+            0.0002949520181698803
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            0.0004957735428578006,
+            7.230691008297982e-37,
+            0.0
+          ],
+          [
+            7.230691008297982e-37,
+            0.0002949520181698802,
+            -8.385193035865652e-37
+          ],
+          [
+            0.0,
+            -8.385193035865652e-37,
+            0.0002949520181698803
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 0.0003529893505573493,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          0.9995831344575382,
+          0.02887139255462478,
+          0,
+          -0.02887139255462478,
+          0.9995831344575382,
+          0.07499995326312447,
+          0,
+          -5.551115123125783e-17,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_joint_motor_Paraxis_B_reference.SLDPRT",
+        "motor_measured_kg": 0.78
+      },
+      "L3": {
+        "mass_kg": 0.005387417596533099,
+        "center_mm": [
+          21.016226961580635,
+          70.00070515865455,
+          -0.0021891597145273036
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.664635782696426e-07,
+            -6.33955263052123e-07,
+            2.5196518519008333e-10
+          ],
+          [
+            -6.33955263052123e-07,
+            3.7747068110274285e-06,
+            8.144691127398384e-11
+          ],
+          [
+            2.5196518519008333e-10,
+            8.144691127398384e-11,
+            3.872858678981335e-06
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.664635782696426e-07,
+            6.33955263052123e-07,
+            -2.5196518519008333e-10
+          ],
+          [
+            6.33955263052123e-07,
+            3.7747068110274285e-06,
+            -8.144691127398384e-11
+          ],
+          [
+            -2.5196518519008333e-10,
+            -8.144691127398384e-11,
+            3.872858678981335e-06
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 5.387417596533099e-06,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.7331075821495477,
+          0.009512276877527448,
+          0.6800461672441432,
+          0.1123778613001586,
+          -0.9844636676258254,
+          0.13491665358402133,
+          0.6707641085243353,
+          0.17533055556095678,
+          0.7206488097556534,
+          0.04105401130979858,
+          -0.0005326948266775027,
+          -0.038082588874736305,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_L3_output3_direct.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J3_shim": {
+        "mass_kg": 1.3065491147198567e-05,
+        "center_mm": [
+          -1.773849099712013e-14,
+          -8.506806370434081e-14,
+          0.10000000000000417
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.2973692462002705e-10,
+            -3.0728772565704e-39,
+            -1.6931626425065464e-26
+          ],
+          [
+            -3.0728772565704e-39,
+            1.297369246200281e-10,
+            1.2786779037399816e-25
+          ],
+          [
+            -1.6931626425065464e-26,
+            1.2786779037399816e-25,
+            2.593867459657405e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.2973692462002705e-10,
+            3.0728772565704e-39,
+            1.6931626425065464e-26
+          ],
+          [
+            3.0728772565704e-39,
+            1.297369246200281e-10,
+            -1.2786779037399816e-25
+          ],
+          [
+            1.6931626425065464e-26,
+            -1.2786779037399816e-25,
+            2.593867459657405e-10
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 1.3065491147198568e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.870403147394028,
+          -0.11588933153688588,
+          -0.47850603323521823,
+          -0.4923396805119101,
+          0.20487977909983146,
+          0.8459467566634643,
+          6.241642869734916e-09,
+          0.9719022270536979,
+          -0.2353849210294961,
+          -6.403003151120573e-09,
+          -0.07829881028246194,
+          0.018963174581669358,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_axial_thrust_shim.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J3_washer": {
+        "mass_kg": 1.2855986187111928e-05,
+        "center_mm": [
+          -1.1962486662388176e-16,
+          -1.87350135405493e-16,
+          0.2500000000000024
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            8.735307822835433e-11,
+            1.58194656866184e-40,
+            -1.1043132482251225e-26
+          ],
+          [
+            1.58194656866184e-40,
+            8.735307822835531e-11,
+            8.690859228733547e-26
+          ],
+          [
+            -1.1043132482251225e-26,
+            8.690859228733547e-26,
+            1.7417049036557998e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            8.735307822835433e-11,
+            -1.58194656866184e-40,
+            1.1043132482251225e-26
+          ],
+          [
+            -1.58194656866184e-40,
+            8.735307822835531e-11,
+            -8.690859228733547e-26
+          ],
+          [
+            1.1043132482251225e-26,
+            -8.690859228733547e-26,
+            1.7417049036557998e-10
+          ]
+        ],
+        "density_kg_m3": 1000.0000000000001,
+        "volume_m3": 1.2855986187111927e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.870403147394028,
+          -0.11588933153688588,
+          -0.47850603323521823,
+          -0.4923396805119101,
+          0.20487977909983146,
+          0.8459467566634643,
+          6.241642869734916e-09,
+          0.9719022270536979,
+          -0.2353849210294961,
+          -6.3755399237413525e-09,
+          -0.07402244048342564,
+          0.01792748092913958,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_retainer_washer.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J3_clip": {
+        "mass_kg": 2.1684022212355962e-05,
+        "center_mm": [
+          -0.49931125936456217,
+          6.915076889146862e-16,
+          0.3249999999999895
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.6336623734990155e-10,
+            -7.939700458578277e-26,
+            -1.2663591321152368e-26
+          ],
+          [
+            -7.939700458578277e-26,
+            1.2110980962327322e-10,
+            1.353390212291757e-25
+          ],
+          [
+            -1.2663591321152368e-26,
+            1.353390212291757e-25,
+            2.829491304090548e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.6336623734990155e-10,
+            7.939700458578277e-26,
+            1.2663591321152368e-26
+          ],
+          [
+            7.939700458578277e-26,
+            1.2110980962327322e-10,
+            -1.353390212291757e-25
+          ],
+          [
+            1.2663591321152368e-26,
+            -1.353390212291757e-25,
+            2.829491304090548e-10
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 2.1684022212355962e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.870403147394028,
+          -0.11588933153688588,
+          -0.47850603323521823,
+          -0.4923396805119101,
+          0.20487977909983146,
+          0.8459467566634643,
+          6.241642869734916e-09,
+          0.9719022270536979,
+          -0.2353849210294961,
+          -6.371358026119689e-09,
+          -0.07337126599129969,
+          0.017769773032049813,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_retainer_circlip_envelope.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J2_pin": {
+        "mass_kg": 0.0003732761851179144,
+        "center_mm": [
+          1.1690189591818586e-13,
+          -6.23084016663303e-14,
+          7.40733835504032
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.0708777843873268e-08,
+            1.032570351721593e-36,
+            -1.1011630593179426e-22
+          ],
+          [
+            1.032570351721593e-36,
+            1.0708777843873261e-08,
+            4.964157712977387e-23
+          ],
+          [
+            -1.1011630593179426e-22,
+            4.964157712977387e-23,
+            1.5276330526669897e-09
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.0708777843873268e-08,
+            -1.032570351721593e-36,
+            1.1011630593179426e-22
+          ],
+          [
+            -1.032570351721593e-36,
+            1.0708777843873261e-08,
+            -4.964157712977387e-23
+          ],
+          [
+            1.1011630593179426e-22,
+            -4.964157712977387e-23,
+            1.5276330526669897e-09
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 3.732761851179144e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.7595768062857761,
+          0.44242189480383404,
+          0.4767661296179557,
+          0.09933360048916422,
+          -0.6455086528678659,
+          0.7572657491835824,
+          0.6427876096865585,
+          0.6225603955207062,
+          0.44636604122910406,
+          -0.06626771042604629,
+          -0.06418243990831671,
+          -0.04601781603624542,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_pin.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J2_clip": {
+        "mass_kg": 1.7263644444086434e-05,
+        "center_mm": [
+          -0.4519249538404132,
+          -5.975784644689007e-14,
+          0.29999999999989246
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.0159468406397232e-10,
+            2.8678580179375364e-25,
+            -1.0892528008800277e-25
+          ],
+          [
+            2.8678580179375364e-25,
+            7.468117548718208e-11,
+            1.1044998222810332e-26
+          ],
+          [
+            -1.0892528008800277e-25,
+            1.1044998222810332e-26,
+            1.7524004088451005e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.0159468406397232e-10,
+            -2.8678580179375364e-25,
+            1.0892528008800277e-25
+          ],
+          [
+            -2.8678580179375364e-25,
+            7.468117548718208e-11,
+            -1.1044998222810332e-26
+          ],
+          [
+            1.0892528008800277e-25,
+            -1.1044998222810332e-26,
+            1.7524004088451005e-10
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 1.7263644444086434e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.7595768062857761,
+          0.44242189480383404,
+          0.4767661296179557,
+          0.09933360048916422,
+          -0.6455086528678659,
+          0.7572657491835824,
+          0.6427876096865585,
+          0.6225603955207062,
+          0.44636604122910406,
+          -0.05624665159103284,
+          -0.0544767233421489,
+          -0.03905896945348369,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_circlip_envelope.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J4_shim": {
+        "mass_kg": 1.6402820731065917e-05,
+        "center_mm": [
+          4.0171126919902793e-14,
+          -9.502095349534816e-14,
+          -0.24341489854793744
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.0181880008009583e-10,
+            -3.3405557496729406e-38,
+            5.513202865792574e-26
+          ],
+          [
+            -3.3405557496729406e-38,
+            1.0181880008009513e-10,
+            1.4142648694558564e-25
+          ],
+          [
+            5.513202865792574e-26,
+            1.4142648694558564e-25,
+            2.0133853820668506e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.0181880008009583e-10,
+            3.3405557496729406e-38,
+            -5.513202865792574e-26
+          ],
+          [
+            3.3405557496729406e-38,
+            1.0181880008009513e-10,
+            -1.4142648694558564e-25
+          ],
+          [
+            -5.513202865792574e-26,
+            -1.4142648694558564e-25,
+            2.0133853820668506e-10
+          ]
+        ],
+        "density_kg_m3": 999.9999999999999,
+        "volume_m3": 1.6402820731065918e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          0.7364603501182984,
+          0.6625848058909153,
+          0.1364094120877715,
+          0.2108322592419724,
+          -0.4164131709391524,
+          0.8843923504482194,
+          0.6427876096865582,
+          -0.6225603955207064,
+          -0.4463660412291044,
+          0.06170400758706483,
+          -0.059762273474667324,
+          -0.04284859988435723,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_thrust_shim.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J4_pin": {
+        "mass_kg": 0.0003732761851179144,
+        "center_mm": [
+          1.1690189591818586e-13,
+          -6.23084016663303e-14,
+          7.40733835504032
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.0708777843873268e-08,
+            1.032570351721593e-36,
+            -1.1011630593179426e-22
+          ],
+          [
+            1.032570351721593e-36,
+            1.0708777843873261e-08,
+            4.964157712977387e-23
+          ],
+          [
+            -1.1011630593179426e-22,
+            4.964157712977387e-23,
+            1.5276330526669897e-09
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.0708777843873268e-08,
+            -1.032570351721593e-36,
+            1.1011630593179426e-22
+          ],
+          [
+            -1.032570351721593e-36,
+            1.0708777843873261e-08,
+            -4.964157712977387e-23
+          ],
+          [
+            1.1011630593179426e-22,
+            -4.964157712977387e-23,
+            1.5276330526669897e-09
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 3.732761851179144e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.7364603501182984,
+          -0.6625848058909153,
+          -0.1364094120877715,
+          0.2108322592419724,
+          -0.4164131709391524,
+          0.8843923504482194,
+          -0.6427876096865582,
+          0.6225603955207064,
+          0.4463660412291044,
+          0.06626779961583938,
+          -0.06418245228286434,
+          -0.04601779877708386,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_pin.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J4_washer": {
+        "mass_kg": 1.906728400039669e-05,
+        "center_mm": [
+          -5.472272790101918e-14,
+          4.25007251614319e-14,
+          0.2750000000000101
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.1605175291615028e-10,
+            6.3188390170448e-39,
+            3.043177758066673e-26
+          ],
+          [
+            6.3188390170448e-39,
+            1.1605175291614922e-10,
+            -2.546887818752671e-26
+          ],
+          [
+            3.043177758066673e-26,
+            -2.546887818752671e-26,
+            2.3114219693061271e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.1605175291615028e-10,
+            -6.3188390170448e-39,
+            -3.043177758066673e-26
+          ],
+          [
+            -6.3188390170448e-39,
+            1.1605175291614922e-10,
+            2.546887818752671e-26
+          ],
+          [
+            -3.043177758066673e-26,
+            2.546887818752671e-26,
+            2.3114219693061271e-10
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 1.906728400039669e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.7364603501182984,
+          -0.6625848058909153,
+          -0.1364094120877715,
+          0.2108322592419724,
+          -0.4164131709391524,
+          0.8843923504482194,
+          -0.6427876096865582,
+          0.6225603955207064,
+          0.4463660412291044,
+          0.05675454299247833,
+          -0.05496855842915789,
+          -0.039411581366893114,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_retaining_washer.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J4_clip": {
+        "mass_kg": 1.7263644444086434e-05,
+        "center_mm": [
+          -0.4519249538404132,
+          -5.975784644689007e-14,
+          0.29999999999989246
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.0159468406397232e-10,
+            2.8678580179375364e-25,
+            -1.0892528008800277e-25
+          ],
+          [
+            2.8678580179375364e-25,
+            7.468117548718208e-11,
+            1.1044998222810332e-26
+          ],
+          [
+            -1.0892528008800277e-25,
+            1.1044998222810332e-26,
+            1.7524004088451005e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.0159468406397232e-10,
+            -2.8678580179375364e-25,
+            1.0892528008800277e-25
+          ],
+          [
+            -2.8678580179375364e-25,
+            7.468117548718208e-11,
+            -1.1044998222810332e-26
+          ],
+          [
+            1.0892528008800277e-25,
+            -1.1044998222810332e-26,
+            1.7524004088451005e-10
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 1.7263644444086434e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.7364603501182984,
+          -0.6625848058909153,
+          -0.1364094120877715,
+          0.2108322592419724,
+          -0.4164131709391524,
+          0.8843923504482194,
+          -0.6427876096865582,
+          0.6225603955207064,
+          0.4463660412291044,
+          0.05624674078082595,
+          -0.05447673571669652,
+          -0.03905895219432212,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_circlip_envelope.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "J2_washer": {
+        "mass_kg": 1.906728400039669e-05,
+        "center_mm": [
+          -5.472272790101918e-14,
+          4.25007251614319e-14,
+          0.2750000000000101
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.1605175291615028e-10,
+            6.3188390170448e-39,
+            3.043177758066673e-26
+          ],
+          [
+            6.3188390170448e-39,
+            1.1605175291614922e-10,
+            -2.546887818752671e-26
+          ],
+          [
+            3.043177758066673e-26,
+            -2.546887818752671e-26,
+            2.3114219693061271e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.1605175291615028e-10,
+            -6.3188390170448e-39,
+            -3.043177758066673e-26
+          ],
+          [
+            -6.3188390170448e-39,
+            1.1605175291614922e-10,
+            2.546887818752671e-26
+          ],
+          [
+            -3.043177758066673e-26,
+            2.546887818752671e-26,
+            2.3114219693061271e-10
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 1.906728400039669e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          -0.7595768062857761,
+          0.44242189480383404,
+          0.4767661296179557,
+          0.09933360048916422,
+          -0.6455086528678659,
+          0.7572657491835824,
+          0.6427876096865585,
+          0.6225603955207062,
+          0.44636604122910406,
+          -0.056754453802685234,
+          -0.05496854605461024,
+          -0.03941159862605467,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FLB_Phi_BR_B_Flat_D5_retaining_washer.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "OC_fork": {
+        "mass_kg": 0.0038145452455956934,
+        "center_mm": [
+          2.2630590551736475e-05,
+          -101.02426582867035,
+          24.467073735601364
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            3.2052507747061517e-07,
+            -4.0930765997362124e-13,
+            5.911437165986214e-13
+          ],
+          [
+            -4.0930765997362124e-13,
+            2.406175828579813e-07,
+            4.866059468386849e-08
+          ],
+          [
+            5.911437165986214e-13,
+            4.866059468386849e-08,
+            4.297561699438639e-07
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            3.2052507747061517e-07,
+            4.0930765997362124e-13,
+            -5.911437165986214e-13
+          ],
+          [
+            4.0930765997362124e-13,
+            2.406175828579813e-07,
+            -4.866059468386849e-08
+          ],
+          [
+            -5.911437165986214e-13,
+            -4.866059468386849e-08,
+            4.297561699438639e-07
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 3.8145452455956935e-06,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_OC_fork.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_J2_thrust": {
+        "mass_kg": 5.799857560610081e-05,
+        "center_mm": [
+          -64.77098115668777,
+          64.49221473826317,
+          -6.00285250141543
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            5.159756280933356e-10,
+            -1.6085683170956676e-10,
+            1.4972347259531215e-11
+          ],
+          [
+            -1.6085683170956676e-10,
+            5.145880191580701e-10,
+            -1.4907908099487427e-11
+          ],
+          [
+            1.4972347259531215e-11,
+            -1.4907908099487427e-11,
+            3.5581110460658747e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            5.159756280933356e-10,
+            1.6085683170956676e-10,
+            -1.4972347259531215e-11
+          ],
+          [
+            1.6085683170956676e-10,
+            5.145880191580701e-10,
+            1.4907908099487427e-11
+          ],
+          [
+            -1.4972347259531215e-11,
+            1.4907908099487427e-11,
+            3.5581110460658747e-10
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 5.7998575606100813e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J2_thrust.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_J2_pin": {
+        "mass_kg": 0.0007098035901704443,
+        "center_mm": [
+          -68.98821587858589,
+          68.6912989952759,
+          -6.393697869932566
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            3.67243934820431e-08,
+            3.3442785582686383e-08,
+            -3.1128115215777013e-09
+          ],
+          [
+            3.3442785582686383e-08,
+            3.7012882989150244e-08,
+            3.0994143597066786e-09
+          ],
+          [
+            -3.1128115215777013e-09,
+            3.0994143597066786e-09,
+            7.002324538652143e-08
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            3.67243934820431e-08,
+            -3.3442785582686383e-08,
+            3.1128115215777013e-09
+          ],
+          [
+            -3.3442785582686383e-08,
+            3.7012882989150244e-08,
+            -3.0994143597066786e-09
+          ],
+          [
+            3.1128115215777013e-09,
+            -3.0994143597066786e-09,
+            7.002324538652143e-08
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 7.098035901704443e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J2_pin.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_L2": {
+        "mass_kg": 0.004119380400204863,
+        "center_mm": [
+          -38.057190322014996,
+          52.34132689418171,
+          -38.1068786303899
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            2.0841089600233247e-06,
+            4.210860979217304e-07,
+            1.4662649829646935e-06
+          ],
+          [
+            4.210860979217304e-07,
+            3.1060831351926527e-06,
+            -5.47168263184951e-07
+          ],
+          [
+            1.4662649829646935e-06,
+            -5.47168263184951e-07,
+            1.3698571645368101e-06
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            2.0841089600233247e-06,
+            -4.210860979217304e-07,
+            -1.4662649829646935e-06
+          ],
+          [
+            -4.210860979217304e-07,
+            3.1060831351926527e-06,
+            5.47168263184951e-07
+          ],
+          [
+            -1.4662649829646935e-06,
+            5.47168263184951e-07,
+            1.3698571645368101e-06
+          ]
+        ],
+        "density_kg_m3": 999.9999999999999,
+        "volume_m3": 4.119380400204863e-06,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L2.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_L1": {
+        "mass_kg": 0.056521249486485986,
+        "center_mm": [
+          -71.99997138689417,
+          4.188981809088682,
+          -0.3899101399820501
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            8.958984452186498e-05,
+            -4.6181076027338e-10,
+            4.3497158869518404e-11
+          ],
+          [
+            -4.6181076027338e-10,
+            3.76331863730321e-05,
+            1.3767183898794362e-06
+          ],
+          [
+            4.3497158869518404e-11,
+            1.3767183898794362e-06,
+            5.2295778860045015e-05
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            8.958984452186498e-05,
+            4.6181076027338e-10,
+            -4.3497158869518404e-11
+          ],
+          [
+            4.6181076027338e-10,
+            3.76331863730321e-05,
+            -1.3767183898794362e-06
+          ],
+          [
+            -4.3497158869518404e-11,
+            -1.3767183898794362e-06,
+            5.2295778860045015e-05
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 5.6521249486485985e-05,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L1.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_L4": {
+        "mass_kg": 0.05652124808737004,
+        "center_mm": [
+          71.99997144316876,
+          4.188980714545871,
+          -0.3899065897036435
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            8.958983982226876e-05,
+            4.6167391194226006e-10,
+            -4.30963869099789e-11
+          ],
+          [
+            4.6167391194226006e-10,
+            3.763318431272031e-05,
+            1.3767066432245202e-06
+          ],
+          [
+            -4.30963869099789e-11,
+            1.3767066432245202e-06,
+            5.229577618773419e-05
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            8.958983982226876e-05,
+            -4.6167391194226006e-10,
+            4.30963869099789e-11
+          ],
+          [
+            -4.6167391194226006e-10,
+            3.763318431272031e-05,
+            -1.3767066432245202e-06
+          ],
+          [
+            4.30963869099789e-11,
+            -1.3767066432245202e-06,
+            5.229577618773419e-05
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 5.652124808737004e-05,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L4.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_J4_pin": {
+        "mass_kg": 0.0007098035901704434,
+        "center_mm": [
+          68.98821587858589,
+          68.69129899527589,
+          -6.393697869932567
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            3.672439348204305e-08,
+            -3.344278558268635e-08,
+            3.1128115215776976e-09
+          ],
+          [
+            -3.344278558268635e-08,
+            3.701288298915021e-08,
+            3.099414359706674e-09
+          ],
+          [
+            3.1128115215776976e-09,
+            3.099414359706674e-09,
+            7.002324538652135e-08
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            3.672439348204305e-08,
+            3.344278558268635e-08,
+            -3.1128115215776976e-09
+          ],
+          [
+            3.344278558268635e-08,
+            3.701288298915021e-08,
+            -3.099414359706674e-09
+          ],
+          [
+            -3.1128115215776976e-09,
+            -3.099414359706674e-09,
+            7.002324538652135e-08
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 7.098035901704434e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J4_pin.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_J4_thrust": {
+        "mass_kg": 5.799857560610106e-05,
+        "center_mm": [
+          64.77098115668777,
+          64.49221473826319,
+          -6.00285250141543
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            5.159756280933374e-10,
+            1.608568317095673e-10,
+            -1.497234725953126e-11
+          ],
+          [
+            1.608568317095673e-10,
+            5.145880191580718e-10,
+            -1.4907908099487472e-11
+          ],
+          [
+            -1.497234725953126e-11,
+            -1.4907908099487472e-11,
+            3.5581110460658876e-10
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            5.159756280933374e-10,
+            -1.608568317095673e-10,
+            1.497234725953126e-11
+          ],
+          [
+            -1.608568317095673e-10,
+            5.145880191580718e-10,
+            1.4907908099487472e-11
+          ],
+          [
+            1.497234725953126e-11,
+            1.4907908099487472e-11,
+            3.5581110460658876e-10
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 5.7998575606101065e-08,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J4_thrust.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_J3_pin": {
+        "mass_kg": 0.0003134225618817123,
+        "center_mm": [
+          -2.82154730834014e-33,
+          41.62700055814495,
+          -68.23429996286981
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            3.816620204206032e-09,
+            1.4739730332778038e-42,
+            -4.813619795740912e-42
+          ],
+          [
+            1.4739730332778038e-42,
+            3.2199153964090406e-09,
+            9.781087827270772e-10
+          ],
+          [
+            -4.813619795740912e-42,
+            9.781087827270772e-10,
+            2.2133202502808647e-09
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            3.816620204206032e-09,
+            -1.4739730332778038e-42,
+            4.813619795740912e-42
+          ],
+          [
+            -1.4739730332778038e-42,
+            3.2199153964090406e-09,
+            -9.781087827270772e-10
+          ],
+          [
+            4.813619795740912e-42,
+            -9.781087827270772e-10,
+            2.2133202502808647e-09
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 3.134225618817123e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J3_pin.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_J3_thrust": {
+        "mass_kg": 4.160172390107106e-06,
+        "center_mm": [
+          5.47254541351901e-32,
+          41.90454418662616,
+          -68.6892449491682
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            2.8093782822807198e-11,
+            7.184275249267509e-44,
+            4.382837223711147e-44
+          ],
+          [
+            7.184275249267509e-44,
+            3.570881348984498e-11,
+            -1.2482433992219046e-11
+          ],
+          [
+            4.382837223711147e-44,
+            -1.2482433992219046e-11,
+            4.855478490971211e-11
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            2.8093782822807198e-11,
+            -7.184275249267509e-44,
+            -4.382837223711147e-44
+          ],
+          [
+            -7.184275249267509e-44,
+            3.570881348984498e-11,
+            1.2482433992219046e-11
+          ],
+          [
+            -4.382837223711147e-44,
+            1.2482433992219046e-11,
+            4.855478490971211e-11
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 4.160172390107106e-09,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_J3_thrust.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "G2_L3": {
+        "mass_kg": 0.0040194190837832084,
+        "center_mm": [
+          38.024952909107306,
+          51.24432678200622,
+          -36.32924295021169
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.8835705408364627e-06,
+            -4.626931785829898e-07,
+            -1.3614968818332645e-06
+          ],
+          [
+            -4.626931785829898e-07,
+            2.852334865448121e-06,
+            -5.66715555539071e-07
+          ],
+          [
+            -1.3614968818332645e-06,
+            -5.66715555539071e-07,
+            1.3869806428517207e-06
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.8835705408364627e-06,
+            4.626931785829898e-07,
+            1.3614968818332645e-06
+          ],
+          [
+            4.626931785829898e-07,
+            2.852334865448121e-06,
+            5.66715555539071e-07
+          ],
+          [
+            1.3614968818332645e-06,
+            5.66715555539071e-07,
+            1.3869806428517207e-06
+          ]
+        ],
+        "density_kg_m3": 1000.0000000000001,
+        "volume_m3": 4.019419083783208e-06,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_G2_L3.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "D_pin": {
+        "mass_kg": 0.0005796238445873169,
+        "center_mm": [
+          0.0,
+          57.287601970605856,
+          -93.90490221738928
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            2.608307300642926e-09,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.1603063707639788e-08,
+            -4.9121551923124735e-58
+          ],
+          [
+            0.0,
+            -4.9121551923124735e-58,
+            2.1603063707639788e-08
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            2.608307300642926e-09,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.1603063707639788e-08,
+            4.9121551923124735e-58
+          ],
+          [
+            0.0,
+            4.9121551923124735e-58,
+            2.1603063707639788e-08
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 5.796238445873169e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_R2_FL_D_pin.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "OD_fork": {
+        "mass_kg": 0.0038145374624217443,
+        "center_mm": [
+          2.2048654029091318e-05,
+          54.13412069985913,
+          -88.73580045394849
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            3.2052382892275973e-07,
+            -1.1091737944151355e-13,
+            -5.288987933285954e-13
+          ],
+          [
+            -1.1091737944151355e-13,
+            3.838467420873644e-07,
+            9.456875580949916e-08
+          ],
+          [
+            -5.288987933285954e-13,
+            9.456875580949916e-08,
+            2.8652584240995745e-07
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            3.2052382892275973e-07,
+            1.1091737944151355e-13,
+            5.288987933285954e-13
+          ],
+          [
+            1.1091737944151355e-13,
+            3.838467420873644e-07,
+            -9.456875580949916e-08
+          ],
+          [
+            5.288987933285954e-13,
+            -9.456875580949916e-08,
+            2.8652584240995745e-07
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 3.8145374624217443e-06,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_R2_FL_OD_fork.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "DP": {
+        "mass_kg": 0.05905886468572402,
+        "center_mm": [
+          2.1534281069708794e-15,
+          -103.24515084910604,
+          -197.5049557040443
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            0.0007320574126446257,
+            8.124474160528227e-21,
+            9.866103288318037e-21
+          ],
+          [
+            8.124474160528227e-21,
+            0.00021708638597043347,
+            -0.0003328526693260916
+          ],
+          [
+            9.866103288318037e-21,
+            -0.0003328526693260916,
+            0.0005180489876108464
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            0.0007320574126446257,
+            -8.124474160528227e-21,
+            -9.866103288318037e-21
+          ],
+          [
+            -8.124474160528227e-21,
+            0.00021708638597043347,
+            0.0003328526693260916
+          ],
+          [
+            -9.866103288318037e-21,
+            0.0003328526693260916,
+            0.0005180489876108464
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 5.905886468572402e-05,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_R2_FL_DP.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "C_pin": {
+        "mass_kg": 0.0005796238445873169,
+        "center_mm": [
+          0.0,
+          -106.90924497590686,
+          25.892341313244344
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            2.608307300642926e-09,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.1603063707639788e-08,
+            -4.912155192312468e-58
+          ],
+          [
+            0.0,
+            -4.912155192312468e-58,
+            2.1603063707639788e-08
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            2.608307300642926e-09,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.1603063707639788e-08,
+            4.912155192312468e-58
+          ],
+          [
+            0.0,
+            4.912155192312468e-58,
+            2.1603063707639788e-08
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 5.796238445873169e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_C_pin.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "P_pin": {
+        "mass_kg": 0.0008623671834103984,
+        "center_mm": [
+          -9.591976926600819e-16,
+          -261.05447711212804,
+          -299.3474417660811
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            3.880652325346792e-09,
+            -1.1988751127793567e-56,
+            1.918603452107663e-40
+          ],
+          [
+            -1.1988751127793567e-56,
+            6.879174885996697e-08,
+            -7.308328456855141e-58
+          ],
+          [
+            1.918603452107663e-40,
+            -7.308328456855141e-58,
+            6.879174885996697e-08
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            3.880652325346792e-09,
+            1.1988751127793567e-56,
+            -1.918603452107663e-40
+          ],
+          [
+            1.1988751127793567e-56,
+            6.879174885996697e-08,
+            7.308328456855141e-58
+          ],
+          [
+            -1.918603452107663e-40,
+            7.308328456855141e-58,
+            6.879174885996697e-08
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 8.623671834103983e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_R2_FL_P_pin.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "CPE": {
+        "mass_kg": 0.11095268508245355,
+        "center_mm": [
+          6.103602946962444e-05,
+          -261.0549667204711,
+          -299.34841680103386
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            0.004829077646190226,
+            -3.349620190462744e-10,
+            -8.731488121524484e-10
+          ],
+          [
+            -3.349620190462744e-10,
+            0.003943752966846919,
+            -0.001867817192984663
+          ],
+          [
+            -8.731488121524484e-10,
+            -0.001867817192984663,
+            0.0008879779620324156
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            0.004829077646190226,
+            3.349620190462744e-10,
+            8.731488121524484e-10
+          ],
+          [
+            3.349620190462744e-10,
+            0.003943752966846919,
+            0.001867817192984663
+          ],
+          [
+            8.731488121524484e-10,
+            0.001867817192984663,
+            0.0008879779620324156
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 0.00011095268508245355,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_CPE.SLDPRT",
+        "motor_measured_kg": null
+      },
+      "E_pin": {
+        "mass_kg": 0.0004241150082346221,
+        "center_mm": [
+          0.0,
+          -415.1997092483493,
+          -624.5872248454065
+        ],
+        "inertia_about_com_kg_m2": [
+          [
+            1.9085175370557997e-09,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            8.906415172927067e-09,
+            -3.594259896814004e-58
+          ],
+          [
+            0.0,
+            -3.594259896814004e-58,
+            8.906415172927066e-09
+          ]
+        ],
+        "solidworks_inertia_api_values_kg_m2": [
+          [
+            1.9085175370557997e-09,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            8.906415172927067e-09,
+            3.594259896814004e-58
+          ],
+          [
+            0.0,
+            3.594259896814004e-58,
+            8.906415172927066e-09
+          ]
+        ],
+        "density_kg_m3": 1000,
+        "volume_m3": 4.241150082346221e-07,
+        "mass_overridden": false,
+        "com_overridden": false,
+        "inertia_overridden": false,
+        "material": null,
+        "config": "Default",
+        "inertial_axes": "part native local",
+        "reference_frame": "part local; inertia at component CoM",
+        "transform_CAD_standing": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "component_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\800mm站立筛选\\E离地50mm\\双球面5R_下部共面版\\零件\\CP_FL_E_pin.SLDPRT",
+        "motor_measured_kg": null
+      }
+    }
+  },
+  "historical_G1": {
+    "samples": 41,
+    "raw": "E:\\solidwork_project\\11_26_2026_motify\\B_Theta90_Phi20_行程验证\\B_θ90_全过程_1度.csv",
+    "theta_range_deg": [
+      89.99999964238022,
+      89.99999964238025
+    ],
+    "nominal_CAD_active_ref_deg": [
+      47.139785024802194,
+      11.633210356864959
+    ],
+    "J1_range_deg": [
+      27.139785024802197,
+      67.1397850248022
+    ],
+    "J5_range_deg": [
+      -8.366789643135041,
+      31.63321035686497
+    ],
+    "interaction": "historical two axial overlaps",
+    "hard_and_software_limit": null,
+    "native_encoded_zero": null,
+    "continuous_expanded_G1_G2_window_validated": null
+  },
+  "known_axial_interference": [
+    {
+      "pair": [
+        "L2",
+        "J2_pin"
+      ],
+      "volume_mm3": 0.0008963680273593533,
+      "nominal_axial_span_mm": 5.8,
+      "nominal_axial_endplay_mm": 0,
+      "mechanical_stop": false
+    },
+    {
+      "pair": [
+        "L3",
+        "J4_shim"
+      ],
+      "volume_mm3": 0.0004676591813318818,
+      "nominal_axial_span_mm": 5.8,
+      "nominal_axial_endplay_mm": 0,
+      "mechanical_stop": false
+    }
+  ],
+  "open_items": [
+    "real stops, controller limits and encoder offsets unavailable",
+    "bilateral native instances pending",
+    "expanded sweep and N0372 full envelopes reported separately"
+  ]
+}

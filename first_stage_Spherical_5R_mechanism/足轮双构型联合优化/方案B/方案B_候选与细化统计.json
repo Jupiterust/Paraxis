@@ -1,0 +1,749 @@
+{
+  "local": [
+    {
+      "seed": 721,
+      "centers": 16,
+      "samples": 32768,
+      "offset_half_width": [
+        30.0,
+        58.0,
+        8.0,
+        8.0,
+        0.08,
+        9.0,
+        0.055,
+        30.0,
+        8.0,
+        7.0,
+        36.0,
+        13.0
+      ],
+      "counts": [
+        [
+          401,
+          244,
+          116
+        ],
+        [
+          4640,
+          3411,
+          1864
+        ],
+        [
+          10782,
+          7916,
+          6686
+        ],
+        [
+          15207,
+          11108,
+          10748
+        ]
+      ]
+    },
+    {
+      "seed": 773,
+      "centers": 15,
+      "samples": 30720,
+      "offset_half_width": [
+        12.0,
+        26.0,
+        3.0,
+        3.0,
+        0.035,
+        4.0,
+        0.025,
+        12.0,
+        3.0,
+        3.0,
+        15.0,
+        6.0
+      ],
+      "counts": [
+        [
+          8817,
+          8320,
+          8201
+        ],
+        [
+          16381,
+          15814,
+          14378
+        ],
+        [
+          18016,
+          17357,
+          17353
+        ],
+        [
+          22823,
+          21270,
+          20504
+        ]
+      ]
+    }
+  ],
+  "global_direct_path_counts": [
+    1,
+    13,
+    302,
+    3849
+  ],
+  "candidates": [
+    {
+      "name": "B1_最小行程",
+      "parameters": [
+        471.3440645635128,
+        319.3359643947333,
+        -66.89673492126167,
+        61.148368867114186,
+        0.15,
+        117.57698189280927,
+        0.5466123974882067,
+        450.0,
+        -4.617797430604696,
+        15.0,
+        48.35340856947005,
+        58.000020142644644,
+        -87.30960566215242,
+        -65.29976200961868,
+        76.89020083411116,
+        11.89020083411117,
+        25.387077343482588,
+        0.926811071365968,
+        41.58028630463792,
+        32.220300534533806,
+        25.387077343482588,
+        -321.48338267412583
+      ],
+      "lengths_mm": [
+        471.3440645635128,
+        319.3359643947333,
+        106.8311237253232,
+        658.4378718367979,
+        605.3763677768314
+      ],
+      "true_angle_window_need_deg": 11.890200834111155,
+      "walk": {
+        "valid": true,
+        "angle_need": [
+          11.358455563416655,
+          11.201133033244218
+        ],
+        "gamma_range_deg": [
+          [
+            -73.83083117376624,
+            -58.641544436583345
+          ],
+          [
+            53.79886696675578,
+            68.98815370393866
+          ]
+        ],
+        "min_wheel_gap_mm": 161.25544017827326,
+        "min_caster_gap_mm": 400.84975189122076,
+        "min_sigma_mm_per_rad": 386.9230033273997,
+        "min_transmission_deg": 62.61523313669079
+      },
+      "gamma_absolute_range_deg": [
+        [
+          -73.83083117376624,
+          -58.641544436583345
+        ],
+        [
+          53.79886696675578,
+          76.89020083411116
+        ]
+      ],
+      "rank2_on_active_segments": true,
+      "min_sigma_mm_per_rad": 235.70386761538907,
+      "max_inverse_velocity_rad_per_m": 4.2426117573588344,
+      "min_transmission_deg": 33.71711689553968,
+      "min_projected_gap_mm": 32.22030053453358,
+      "peak_normalized_drive_deg": [
+        2.3954571494541597,
+        23.612726086830662
+      ],
+      "transition_absolute_gamma_need_deg": [
+        4.700237990381325,
+        11.890200834111155
+      ],
+      "stand_E_100N_foot_torque_Nm": [
+        -91.77799638201932,
+        91.77799638201938
+      ],
+      "wheel_W_100N_support_torque_Nm": [
+        -93.00498202215682,
+        95.54368975650507
+      ],
+      "wheel_two_contacts_total_100N_torque_Nm": [
+        -89.29281570567206,
+        89.29281570567203
+      ],
+      "peak_active_contact_100N_torque_Nm": [
+        130.32579449800966,
+        162.42908273507413
+      ],
+      "first_main_contact_t": 0.7575000000000001,
+      "first_main_contact_H_mm": 484.31177282909886,
+      "caster_clearance_at_main_transfer_mm": 45.54418337003591,
+      "contact_sequence": [
+        {
+          "progress": 0.0,
+          "height_mm": 799.9999999999999,
+          "E": true,
+          "W": false,
+          "A": false
+        },
+        {
+          "progress": 0.7575000000000001,
+          "height_mm": 484.31177282909886,
+          "E": false,
+          "W": true,
+          "A": false
+        },
+        {
+          "progress": 1.0,
+          "height_mm": 449.9999999999999,
+          "E": false,
+          "W": true,
+          "A": true
+        }
+      ],
+      "vertical_caster_offset_mm": [
+        -45.54418337003591,
+        2.2737367544323206e-13
+      ],
+      "adjusted_caster_min_projected_gap_mm": 40.08380549541256,
+      "adjusted_wheel_phase_min_support_margin_mm": 5.470207976756768,
+      "adjusted_wheel_phase_min_drive_share": 0.926811071365968,
+      "foot_only_max_sagittal_offset_mm": 321.2277017012791,
+      "caster_gap_when_foot_offset_reaches_50mm": 425.2142081146193,
+      "rigid_wheel_phase_single_support_fraction": 0.24229808492922564
+    },
+    {
+      "name": "B2_目标高度与支撑",
+      "parameters": [
+        448.74339873343706,
+        292.5185464490205,
+        -63.43887573480606,
+        57.471796015277505,
+        0.15,
+        120.79717625677586,
+        0.55,
+        450.0,
+        3.010590996593237,
+        15.0,
+        64.34814655221999,
+        40.06815139204264,
+        -64.54470800706211,
+        -53.976316639504574,
+        80.79189780801862,
+        16.023683360495426,
+        91.42071823154515,
+        0.7012694081557652,
+        86.87690245747041,
+        27.68288231218554,
+        91.42071823154515,
+        -214.6099352316732
+      ],
+      "lengths_mm": [
+        448.74339873343706,
+        292.5185464490205,
+        102.05355343417479,
+        601.1089287229497,
+        578.3034694603239
+      ],
+      "true_angle_window_need_deg": 16.023683360495426,
+      "walk": {
+        "valid": true,
+        "angle_need": [
+          14.849921337415537,
+          14.85989183101826
+        ],
+        "gamma_range_deg": [
+          [
+            -70.33936539976735,
+            -55.15007866258446
+          ],
+          [
+            50.14010816898174,
+            65.32939490616462
+          ]
+        ],
+        "min_wheel_gap_mm": 151.31161559829002,
+        "min_caster_gap_mm": 412.40113279412833,
+        "min_sigma_mm_per_rad": 376.727713033798,
+        "min_transmission_deg": 65.92287456771825
+      },
+      "gamma_absolute_range_deg": [
+        [
+          -70.33936539976735,
+          -53.976316639504574
+        ],
+        [
+          50.14010816898174,
+          80.79189780801862
+        ]
+      ],
+      "rank2_on_active_segments": true,
+      "min_sigma_mm_per_rad": 241.32157303471308,
+      "max_inverse_velocity_rad_per_m": 4.143848340720679,
+      "min_transmission_deg": 35.34540924554777,
+      "min_projected_gap_mm": 27.682882312185527,
+      "peak_normalized_drive_deg": [
+        14.193825500515231,
+        34.98012030008249
+      ],
+      "transition_absolute_gamma_need_deg": [
+        16.023683360495426,
+        15.791897808018618
+      ],
+      "stand_E_100N_foot_torque_Nm": [
+        -88.48809271525202,
+        88.48809271525201
+      ],
+      "wheel_W_100N_support_torque_Nm": [
+        -90.51238780253942,
+        99.65445962569393
+      ],
+      "wheel_two_contacts_total_100N_torque_Nm": [
+        -75.27401541204802,
+        75.27401541204802
+      ],
+      "peak_active_contact_100N_torque_Nm": [
+        124.91320293083787,
+        158.97200634909274
+      ],
+      "first_main_contact_t": 0.655,
+      "first_main_contact_H_mm": 520.3155624730905,
+      "caster_clearance_at_main_transfer_mm": 89.22893466357459,
+      "contact_sequence": [
+        {
+          "progress": 0.0,
+          "height_mm": 799.9999999999999,
+          "E": true,
+          "W": false,
+          "A": false
+        },
+        {
+          "progress": 0.655,
+          "height_mm": 520.3155624730905,
+          "E": false,
+          "W": true,
+          "A": false
+        },
+        {
+          "progress": 1.0,
+          "height_mm": 450.00000000000006,
+          "E": false,
+          "W": true,
+          "A": true
+        }
+      ],
+      "vertical_caster_offset_mm": [
+        -89.22893466357459,
+        -1.1368683772161603e-13
+      ],
+      "adjusted_caster_min_projected_gap_mm": 27.682882312185683,
+      "adjusted_wheel_phase_min_support_margin_mm": 42.97637119657244,
+      "adjusted_wheel_phase_min_drive_share": 0.7012694081557653,
+      "foot_only_max_sagittal_offset_mm": 340.91811951969663,
+      "caster_gap_when_foot_offset_reaches_50mm": 434.53622906296204,
+      "rigid_wheel_phase_single_support_fraction": 0.3447127393838468
+    },
+    {
+      "name": "B3_紧凑杆长",
+      "parameters": [
+        313.0337141789496,
+        150.0,
+        -77.82936266064644,
+        43.81900639645755,
+        0.5734845513384789,
+        136.54452213831246,
+        0.31917194043286146,
+        450.0,
+        -4.372340014204383,
+        15.0,
+        -79.43622327782214,
+        48.17293464764953,
+        -112.98988843662352,
+        -34.42117291224771,
+        94.97422867587697,
+        35.5788270877523,
+        134.38279102015758,
+        0.5881475181290705,
+        47.65065653323035,
+        16.425946571398583,
+        134.38279102015758,
+        -191.90586070702037
+      ],
+      "lengths_mm": [
+        313.0337141789496,
+        150.0,
+        429.7300168635498,
+        421.25005512330705,
+        319.60144439479706
+      ],
+      "true_angle_window_need_deg": 35.57882708775229,
+      "walk": {
+        "valid": true,
+        "angle_need": [
+          14.292588401148166,
+          30.74210476818528
+        ],
+        "gamma_range_deg": [
+          [
+            -84.29258840114817,
+            -69.10330166396527
+          ],
+          [
+            34.25789523181472,
+            49.44718196899761
+          ]
+        ],
+        "min_wheel_gap_mm": 348.05923128228636,
+        "min_caster_gap_mm": 648.6679166135356,
+        "min_sigma_mm_per_rad": 166.25452070916864,
+        "min_transmission_deg": 57.082722322607836
+      },
+      "gamma_absolute_range_deg": [
+        [
+          -84.29258840114817,
+          -34.42117291224771
+        ],
+        [
+          34.25789523181472,
+          94.97422867587697
+        ]
+      ],
+      "rank2_on_active_segments": true,
+      "min_sigma_mm_per_rad": 93.89124049544338,
+      "max_inverse_velocity_rad_per_m": 10.650620811091859,
+      "min_transmission_deg": 57.906961533206996,
+      "min_projected_gap_mm": 17.89909547229945,
+      "peak_normalized_drive_deg": [
+        65.11222433345392,
+        76.73276237020036
+      ],
+      "transition_absolute_gamma_need_deg": [
+        35.57882708775229,
+        29.974228675876972
+      ],
+      "stand_E_100N_foot_torque_Nm": [
+        -12.314704427906676,
+        12.314704427906674
+      ],
+      "wheel_W_100N_support_torque_Nm": [
+        3.858694080712684,
+        9.579585021303076
+      ],
+      "wheel_two_contacts_total_100N_torque_Nm": [
+        -4.181279454607259,
+        4.181279454607261
+      ],
+      "peak_active_contact_100N_torque_Nm": [
+        31.15998717041161,
+        29.681296162572707
+      ],
+      "first_main_contact_t": 0.8183333333333334,
+      "first_main_contact_H_mm": 461.7874846269314,
+      "caster_clearance_at_main_transfer_mm": 30.82775285122335,
+      "contact_sequence": [
+        {
+          "progress": 0.0,
+          "height_mm": 800.0,
+          "E": true,
+          "W": false,
+          "A": false
+        },
+        {
+          "progress": 0.8183333333333334,
+          "height_mm": 461.7874846269314,
+          "E": false,
+          "W": true,
+          "A": false
+        },
+        {
+          "progress": 1.0,
+          "height_mm": 450.0,
+          "E": false,
+          "W": true,
+          "A": true
+        }
+      ],
+      "vertical_caster_offset_mm": [
+        -30.82775285122335,
+        5.684341886080802e-14
+      ],
+      "adjusted_caster_min_projected_gap_mm": 153.32665530824318,
+      "adjusted_wheel_phase_min_support_margin_mm": 105.8968611018551,
+      "adjusted_wheel_phase_min_drive_share": 0.5881475181290705,
+      "foot_only_max_sagittal_offset_mm": 608.7304694111549,
+      "caster_gap_when_foot_offset_reaches_50mm": 680.8970018436825,
+      "rigid_wheel_phase_single_support_fraction": 0.18151540383014156
+    },
+    {
+      "name": "B4_近水平与主轮基准",
+      "parameters": [
+        451.7664866745472,
+        265.55483806319535,
+        -63.93025120720267,
+        58.32554107159376,
+        0.15,
+        124.27450119704008,
+        0.55,
+        450.0,
+        0.20363430678844452,
+        15.0,
+        63.81893640384078,
+        49.36601208895445,
+        -73.79739396717959,
+        -58.61704552023287,
+        79.8227643755077,
+        14.822764375507688,
+        64.92848907510222,
+        0.792223507657022,
+        75.3695385102493,
+        27.048453353513025,
+        64.92848907510222,
+        -247.5634985551651
+      ],
+      "lengths_mm": [
+        451.7664866745472,
+        265.55483806319535,
+        102.7023221708428,
+        588.281394119968,
+        581.9798256347759
+      ],
+      "true_angle_window_need_deg": 14.822764375507703,
+      "walk": {
+        "valid": true,
+        "angle_need": [
+          14.353557891417005,
+          14.050028646408464
+        ],
+        "gamma_range_deg": [
+          [
+            -70.83572884576589,
+            -55.646442108582995
+          ],
+          [
+            50.949971353591536,
+            66.13925809077443
+          ]
+        ],
+        "min_wheel_gap_mm": 148.50658106521587,
+        "min_caster_gap_mm": 398.5800444226995,
+        "min_sigma_mm_per_rad": 384.18087957328197,
+        "min_transmission_deg": 67.6013734184632
+      },
+      "gamma_absolute_range_deg": [
+        [
+          -70.83572884576589,
+          -55.646442108582995
+        ],
+        [
+          50.949971353591536,
+          79.8227643755077
+        ]
+      ],
+      "rank2_on_active_segments": true,
+      "min_sigma_mm_per_rad": 234.85399159579376,
+      "max_inverse_velocity_rad_per_m": 4.257964675010063,
+      "min_transmission_deg": 36.18762586514183,
+      "min_projected_gap_mm": 27.048453353512954,
+      "peak_normalized_drive_deg": [
+        7.9698011510045035,
+        32.245805098616984
+      ],
+      "transition_absolute_gamma_need_deg": [
+        11.382954479767129,
+        14.822764375507703
+      ],
+      "stand_E_100N_foot_torque_Nm": [
+        -81.11852073567793,
+        81.11852073567796
+      ],
+      "wheel_W_100N_support_torque_Nm": [
+        -79.84171194624399,
+        86.33456085375421
+      ],
+      "wheel_two_contacts_total_100N_torque_Nm": [
+        -71.44880025830484,
+        71.44880025830484
+      ],
+      "peak_active_contact_100N_torque_Nm": [
+        108.38172913541177,
+        140.84991527983055
+      ],
+      "first_main_contact_t": 0.6716666666666667,
+      "first_main_contact_H_mm": 512.6443871532977,
+      "caster_clearance_at_main_transfer_mm": 78.42858561763387,
+      "contact_sequence": [
+        {
+          "progress": 0.0,
+          "height_mm": 800.0,
+          "E": true,
+          "W": false,
+          "A": false
+        },
+        {
+          "progress": 0.6716666666666667,
+          "height_mm": 512.6443871532977,
+          "E": false,
+          "W": true,
+          "A": false
+        },
+        {
+          "progress": 1.0,
+          "height_mm": 450.0,
+          "E": false,
+          "W": true,
+          "A": true
+        }
+      ],
+      "vertical_caster_offset_mm": [
+        -78.42858561763387,
+        4.547473508864641e-13
+      ],
+      "adjusted_caster_min_projected_gap_mm": 27.04845335351264,
+      "adjusted_wheel_phase_min_support_margin_mm": 25.892730155049513,
+      "adjusted_wheel_phase_min_drive_share": 0.7922235076570218,
+      "foot_only_max_sagittal_offset_mm": 324.97179845872466,
+      "caster_gap_when_foot_offset_reaches_50mm": 420.4042261349739,
+      "rigid_wheel_phase_single_support_fraction": 0.32805995004163196
+    },
+    {
+      "name": "B5_限角低力矩",
+      "parameters": [
+        448.0362237431109,
+        303.51897008903325,
+        -66.17010207474232,
+        54.62087959051132,
+        0.2750117902830243,
+        118.28217924199998,
+        0.55,
+        450.0,
+        -5.266918942332268,
+        15.0,
+        67.93688081949949,
+        59.258113810792565,
+        -88.56467678728471,
+        -63.596051585515546,
+        82.40957806965224,
+        17.978049620049006,
+        47.98682545101502,
+        0.8521312713170296,
+        39.316096030347694,
+        7.944642552296926,
+        47.98682545101502,
+        -276.53632341502055
+      ],
+      "lengths_mm": [
+        448.0362237431109,
+        303.51897008903325,
+        192.84411535934137,
+        568.1165008742511,
+        508.3771492303648
+      ],
+      "true_angle_window_need_deg": 17.978049620049006,
+      "walk": {
+        "valid": true,
+        "angle_need": [
+          12.128304974305266,
+          17.978049620049006
+        ],
+        "gamma_range_deg": [
+          [
+            -73.06098176287762,
+            -57.871695025694734
+          ],
+          [
+            47.021950379950994,
+            62.21123711713387
+          ]
+        ],
+        "min_wheel_gap_mm": 161.99484344992834,
+        "min_caster_gap_mm": 392.3391465367222,
+        "min_sigma_mm_per_rad": 410.0081368117451,
+        "min_transmission_deg": 70.77751632432877
+      },
+      "gamma_absolute_range_deg": [
+        [
+          -73.06098176287762,
+          -57.871695025694734
+        ],
+        [
+          47.021950379950994,
+          82.40957806965224
+        ]
+      ],
+      "rank2_on_active_segments": true,
+      "min_sigma_mm_per_rad": 234.3208161064681,
+      "max_inverse_velocity_rad_per_m": 4.267653282436636,
+      "min_transmission_deg": 43.70231734423323,
+      "min_projected_gap_mm": 7.9446425522968696,
+      "peak_normalized_drive_deg": [
+        3.8610721587683656,
+        41.68300912329141
+      ],
+      "transition_absolute_gamma_need_deg": [
+        6.403948414484454,
+        17.40957806965224
+      ],
+      "stand_E_100N_foot_torque_Nm": [
+        -53.774729634510464,
+        53.77472963451052
+      ],
+      "wheel_W_100N_support_torque_Nm": [
+        -40.29358359014475,
+        45.092266135246255
+      ],
+      "wheel_two_contacts_total_100N_torque_Nm": [
+        -39.45791580648827,
+        39.45791580648828
+      ],
+      "peak_active_contact_100N_torque_Nm": [
+        54.13152347055575,
+        82.03855375852794
+      ],
+      "first_main_contact_t": 0.7541666666666668,
+      "first_main_contact_H_mm": 481.90764902663904,
+      "caster_clearance_at_main_transfer_mm": 41.133124201527096,
+      "contact_sequence": [
+        {
+          "progress": 0.0,
+          "height_mm": 799.9999999999995,
+          "E": true,
+          "W": false,
+          "A": false
+        },
+        {
+          "progress": 0.7541666666666668,
+          "height_mm": 481.90764902663904,
+          "E": false,
+          "W": true,
+          "A": false
+        },
+        {
+          "progress": 1.0,
+          "height_mm": 450.0,
+          "E": false,
+          "W": true,
+          "A": true
+        }
+      ],
+      "vertical_caster_offset_mm": [
+        -41.133124201527096,
+        1.1368683772161603e-13
+      ],
+      "adjusted_caster_min_projected_gap_mm": 86.86118351918893,
+      "adjusted_wheel_phase_min_support_margin_mm": 27.113519806211805,
+      "adjusted_wheel_phase_min_drive_share": 0.8521312713170295,
+      "foot_only_max_sagittal_offset_mm": 335.2238924125363,
+      "caster_gap_when_foot_offset_reaches_50mm": 415.40111099733565,
+      "rigid_wheel_phase_single_support_fraction": 0.2456286427976686
+    }
+  ]
+}

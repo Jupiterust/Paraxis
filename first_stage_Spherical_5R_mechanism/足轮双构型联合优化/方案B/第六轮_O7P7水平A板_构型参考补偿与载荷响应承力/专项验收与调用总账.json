@@ -1,0 +1,28 @@
+{
+  "used": 7,
+  "budget": 600,
+  "per_pack": {
+    "A": 0,
+    "B": 5,
+    "C": 0,
+    "D": 0,
+    "E": 2
+  },
+  "starts": 11644,
+  "cumulative": 11651,
+  "full_r6_budget": 24000,
+  "robot_candidates_promoted": 0,
+  "route_promoted": 0,
+  "route_OC_exact": false,
+  "route_load_qualified": false,
+  "B_min_gap_Nm": 15.805046097073703,
+  "B_sensitivity_min_gap_Nm": 15.794665644192506,
+  "B_individual_force_relaxed_gap_Nm": 15.805046097073705,
+  "D_started": false,
+  "E_recovery_accepted": false,
+  "by_status": {
+    "2": 3,
+    "0": 4
+  },
+  "stop": "两条路线受阻，提交三方审核"
+}

@@ -1,0 +1,5 @@
+﻿alpha_deg,beta_deg,lead_at_theta90_deg,ideal_theta_reach_min_deg,ideal_theta_reach_max_deg,same_branch_min_projected_axis_separation_deg,reversed_branch_min_projected_axis_separation_deg,reversed_branch_min_path,reversed_branch_min_path_distance_mm,bore_mid_axis_radius_from_X_mm,bore_mid_axis_minus_motor_radius_mm,whole_circumference_bore_axial_upper_bound_mm,same_branch_abs_inv_jacobian_det_at_theta90,mixed_branch_abs_inv_jacobian_det_at_theta90
+70,40,57.853299,70,110,109.080112,0.443424,extend,29,60.415134,7.415134,3.553036,2.815093,0.000000
+65,45,53.296618,70,110,104.523431,0.011088,extend,33,71.999953,18.999953,3.385281,2.494573,0.000000
+60,50,49.254243,70,110,100.481057,1.972570,extend,35,85.806203,32.806203,3.256400,2.215113,0.000000
+55,55,45.556343,70,110,96.783156,5.670471,extend,35,102.826590,49.826590,3.177126,1.961532,0.000000

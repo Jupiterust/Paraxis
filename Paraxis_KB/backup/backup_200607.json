@@ -1,0 +1,71 @@
+{
+  "backup_version": "1.1",
+  "created": "2026-12-12T20:06:38+08:00",
+  "source_root": "E:\\Paraxis",
+  "target_root": "\\\\?\\D:\\Paraxis_Backups\\20261212T200607+0800_28652",
+  "target_drive": "D:",
+  "disk_mapping": [
+    {
+      "DiskNumber": 1,
+      "DriveLetter": "E"
+    },
+    {
+      "DiskNumber": 0,
+      "DriveLetter": "D"
+    }
+  ],
+  "layers": {
+    "A_KB": 1072,
+    "B_key_research": 920,
+    "C_full_engineering": 7725
+  },
+  "missing_key_research": [],
+  "restore_test": {
+    "verified_before_commands": {
+      "A-KB": 1072,
+      "B-key-research": 920
+    },
+    "restore_root": "\\\\?\\D:\\Paraxis_Backups\\20261212T200607+0800_28652\\restore_test\\Paraxis",
+    "commands": [
+      {
+        "command": [
+          "D:\\python_exe_doc\\python.exe",
+          "-X",
+          "utf8",
+          "\\\\?\\D:\\Paraxis_Backups\\20261212T200607+0800_28652\\restore_test\\Paraxis\\Paraxis_KB\\tools\\kb.py",
+          "check"
+        ],
+        "returncode": 0,
+        "stdout": "{\n  \"checked\": 39,\n  \"hashed\": 34,\n  \"failures\": [],\n  \"passed\": true,\n  \"time\": \"2026-12-12T20:06:19+08:00\",\n  \"pending\": []\n}\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "D:\\python_exe_doc\\python.exe",
+          "-X",
+          "utf8",
+          "\\\\?\\D:\\Paraxis_Backups\\20261212T200607+0800_28652\\restore_test\\Paraxis\\Paraxis_KB\\tools\\kb.py",
+          "selftest"
+        ],
+        "returncode": 0,
+        "stdout": "{\n  \"version\": \"1.1\",\n  \"tests\": [\n    {\n      \"test_id\": \"A\",\n      \"input_condition\": \"v1 -> v2 -> replay v1 with stale base\",\n      \"function\": \"publish_if_unchanged\",\n      \"actual_result\": [\n        true,\n        2\n      ],\n      \"expected_result\": [\n        true,\n        2\n      ],\n      \"status\": \"PASS\",\n      \"log\": \"publish_if_unchanged returned [True, 2]\"\n    },\n    {\n      \"test_id\": \"B\",\n      \"input_condition\": \"one session, two signatures\",\n      \"function\": \"append_jsonl/effective_roles\",\n      \"actual_result\": [\n        {\n          \"event_id\": \"role-1\",\n          \"role\": \"analysis-agent-1\",\n          \"status\": \"original\"\n        },\n        {\n          \"role-1\": \"analysis-agent-2\"\n        },\n        1\n      ],\n      \"expected_result\": [\n        {\n          \"event_id\": \"role-1\",\n          \"role\": \"analysis-agent-1\",\n          \"status\": \"original\"\n        },\n        {\n          \"role-1\": \"analysis-agent-2\"\n        },\n        1\n      ],\n      \"status\": \"PASS\",\n      \"log\": \"append_jsonl/effective_roles returned [{'event_id': 'role-1', 'role': 'analysis-agent-1', 'status': 'original'}, {'role-1': 'analysis-agent-2'}, 1]\"\n    },\n    {\n      \"test_id\": \"C\",\n      \"input_condition\": \"missing E1\",\n      \"function\": \"inspect_refs\",\n      \"actual_result\": [\n        {\n          \"file\": \"missing/source.json\",\n          \"affected\": \"E1\",\n          \"reason\": \"missing\"\n        }\n      ],\n      \"expected_result\": [\n        {\n          \"file\": \"missing/source.json\",\n          \"affected\": \"E1\",\n          \"reason\": \"missing\"\n        }\n      ],\n      \"status\": \"PASS\",\n      \"log\": \"inspect_refs returned [{'file': 'missing/source.json', 'affected': 'E1', 'reason': 'missing'}]\"\n    },\n    {\n      \"test_id\": \"D\",\n      \"input_condition\": \"same name, copy, different bytes\",\n      \"function\": \"same_name_different_hashes\",\n      \"actual_result\": [\n        \"receipt.json\",\n        2,\n        true,\n        true\n      ],\n      \"expected_result\": [\n        \"receipt.json\",\n        2,\n        true,\n        true\n      ],\n      \"status\": \"PASS\",\n      \"log\": \"same_name_different_hashes returned ['receipt.json', 2, True, True]\"\n    },\n    {\n      \"test_id\": \"E\",\n      \"input_condition\": \"interrupt after half write\",\n      \"function\": \"atomic_write/pending\",\n      \"actual_result\": [\n        \"{\\\"v\\\":1}\",\n        [\n          \"atomic.json.writing\"\n        ],\n        3\n      ],\n      \"expected_result\": [\n        \"{\\\"v\\\":1}\",\n        [\n          \"atomic.json.writing\"\n        ],\n        3\n      ],\n      \"status\": \"PASS\",\n      \"log\": \"atomic_write/pending returned ['{\\\"v\\\":1}', ['atomic.json.writing'], 3]\"\n    },\n    {\n      \"test_id\": \"F\",\n      \"input_condition\": \"duplicate event, overlapping receipts, distinct call\",\n      \"function\": \"append_jsonl/receipt_total\",\n      \"actual_result\": [\n        [\n          \"appended\",\n          1\n        ],\n        [\n          \"duplicate\",\n          1\n        ],\n        [\n          \"appended\",\n          1\n        ],\n        [\n          \"appended\",\n          2\n        ]\n      ],\n      \"expected_result\": [\n        [\n          \"appended\",\n          1\n        ],\n        [\n          \"duplicate\",\n          1\n        ],\n        [\n          \"appended\",\n          1\n        ],\n        [\n          \"appended\",\n          2\n        ]\n      ],\n      \"status\": \"PASS\",\n      \"log\": \"append_jsonl/receipt_total returned [['appended', 1], ['duplicate', 1], ['appended', 1], ['appended', 2]]\"\n    }\n  ],\n  \"passed\": true\n}\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "D:\\python_exe_doc\\python.exe",
+          "-X",
+          "utf8",
+          "\\\\?\\D:\\Paraxis_Backups\\20261212T200607+0800_28652\\restore_test\\Paraxis\\Paraxis_KB\\tools\\kb.py",
+          "coldstart"
+        ],
+        "returncode": 0,
+        "stdout": "{\n  \"time\": \"2026-12-12T20:06:20+08:00\",\n  \"mode\": \"self_check_only\",\n  \"external_fresh_agent\": false,\n  \"cold_start_external_acceptance\": \"see separate interview records\",\n  \"checks\": {\n    \"core_entries_read\": true,\n    \"current_model_located\": true,\n    \"current_stop_located\": true,\n    \"budget_located\": true,\n    \"authorization_boundary_located\": true,\n    \"evidence_paths_resolve\": true,\n    \"d_p_source_present\": true,\n    \"convex_source_present\": true\n  },\n  \"passed\": true,\n  \"note\": \"This run used only the KB entries and indexed source paths. It is an executable cold-start self-check, not an independent new-agent interview.\"\n}\n",
+        "stderr": ""
+      }
+    ],
+    "passed": true
+  },
+  "passed": true,
+  "cloud_upload": false
+}

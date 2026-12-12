@@ -1,0 +1,126 @@
+W0 v1.0a 发布校验
+ ['first_release', 'first_bytes', 'first_sha256', 'corrected_release', 'corrected_bytes', 'corrected_sha256', 'zip_entries', 'native_bytes_identical', 'original_entries_unchanged', 'amended_previous_entries', 'cad_reopen_warning_code', 'extra_kernel_calls', 'original_ledger_sha256']
+  first_release Paraxis_O7P7_N16_W0_整机十一配置_正式交付.zip
+  first_bytes 10426987
+  first_sha256 C1F09BC8DDC451DDD80E5C3EC7EDDA22C3BC74CAF79DFA841ED40898C81C5D15
+  corrected_release Paraxis_O7P7_N16_W0_整机十一配置_正式交付_v1.0a_复开警告勘误.zip
+  corrected_bytes 10462208
+  corrected_sha256 2005D74C5E2C28FC8B998F3BB770E8A3250A359AC9E006F8FDA31C2A66524008
+  zip_entries 255
+  native_bytes_identical 90
+  original_entries_unchanged 246
+  amended_previous_entries ['D/交付文件指纹.json', 'D/执行依据/D_发布.py', 'D/最终验收报告.md', 'D/终检摘要.json']
+  cad_reopen_warning_code 32
+  extra_kernel_calls 0
+  original_ledger_sha256 8A4568D41A09A5BD40F41A252DC7C6926576471D409DA4E2806AE0B15B799B26
+Q₁几何与滚动
+ ['key', 'only_mode', 'pass_', 'issues', 's', 'lambda_target', 'body', 'motion_world_mm', 'motion_world_rotation_rad', 'body_world_ref_m', 'feet_world_m', 'window', 'model_points', 'end_wheels', 'material', 'root_bounds', 'upper_motor_deg', 'theta_deg', 'local_ankle_deg', 'N16_angle_deg', 'origin_N16_angle_deg', 'left_sole_yaw_rad', 'N16_proxies', 'old_leg_root_key', 'leg_closure_max_m', 'tangent', 'endpoint_secants', 'position_input_error_m', 'rotation_input_error_rad', 'CPE_pitch_err_rad', 'starting_quantities', 'target_quantities', 'improvement_keys', 'improvements_mm', 'conservative_intervals_mm', 'ratios', 'contacts', 'nominal_phases', 'WA_L_relative_phase_increment_rad', 'arc', 'proof', 'residual_senses', 'math_rounding']
+  key X_End_等收差净恢复_K012_lambda0.1
+  only_mode K012
+  pass_ True
+  issues []
+  s 0.0166015625
+  lambda_target 0.1
+  body [0.014368306896734165, 4.0549262157740795e-07, 2.168404344971009e-19, 0.0035224574513870177, 0.002547132790648463, 0.4486127235137764]
+  motion_world_mm [-0.08241409907304084, 0.00040549262157740795, 0.09999999999998899]
+  motion_world_rotation_rad [-6.606858774606022e-20, 2.2204466495004115e-16, 0.002547132790648463]
+  body_world_ref_m [-0.0019348398494584364, -0.00244131059541088, 0.0013920155909465555, 0.0035224574513872398, 0.002109587821861966, 0.4567978866995708]
+  feet_world_m [[0.3476414249899053, -0.12500112836153018, 0.061141362217461324], [0.38398900612949366, 0.125, 0.07177903097482032]]
+  window {'body_xyz_mm': [16.303146746192603, 2.4417160880324573, -8.185163185794375], 'body_xyz_margin_mm': [3.6968532538073973, 17.558283911967543, 11.814836814205625], 'body_rotation_deg': [-0.07975590801243611, -0.00018570082
+  model_points [{'O': [0.014686698151283964, -0.12499918901475682, 0.4486127235137764], 'C': [-0.1826923650812752, -0.1249980393495965, 0.1223801275421553], 'D': [0.1578794137658992, -0.12500002306307814, 0.49328761796486936], 'P': [0.
+  end_wheels [{'wheel': 'WM-L', 'side': 'L', 'role': 1, 'center': [0.15395115393755965, -0.12500000018231566, 0.08350718781016767], 'axis': [-5.824656077850072e-06, -0.9999999999830367, 0.0], 'axis_points': [[0.15395121218412042, -0.
+  material [{'side': 'L', 'local_m': [[-0.15, 0.05, -0.05], [0.03, 0.05, -0.05], [0.03, -0.05, -0.05], [-0.15, -0.05, -0.05], [-0.15, -0.016, -0.05], [-0.13, -0.016, -0.05], [-0.13, 0.016, -0.05], [-0.15, 0.016, -0.05]], 'old_world
+  root_bounds [{'O': [[0.014686697148736832, 0.014686699153831096], [-0.12499919201475033, -0.12499918601476329], [0.4486127225137763, 0.44861272451377643]], 'C': [[-0.1826923721140795, -0.18269235804847067], [-0.12499804255466132, -0
+  upper_motor_deg [38.70701734231541, 38.539290601848435, 41.9512123749157, 42.29954603304967, 44.56686306894834, 44.4287074466997, 43.449952237298504, 43.79454010670625]
+  theta_deg [[89.9242809159386, 90.13963549628595], [89.93763054621553, 90.13813395576233]]
+  local_ankle_deg [[0.0, -55.047596783025625, 0.0], [0.0, -58.18598631701744, 0.0]]
+  N16_angle_deg [-56.06151714912694, 56.06151714912694, 60.12965793490117, -60.12965793490117]
+  origin_N16_angle_deg [-56.099234539342966, 56.099234539342966, 60.12965793490117, -60.12965793490117]
+  left_sole_yaw_rad -5.824656077883007e-06
+  N16_proxies [{'side': 'L', 'issue': False, 'resolution': {'rod_m': 0.0, 'min_B': 0.022916851445728182, 'min_A': 0.01465548798373343, 'power_W': 5.551115123125783e-17, 'J_map_max': 8.881784197001252e-16, 'min_branch_rad': 2.717838717
+  old_leg_root_key [{'side': 'L', 'C_negative_root_m': -0.19725703355250376, 'D_branch': 1.0, 'C_disc_m2': 0.0389103372859336, 'D_disc_m2': 0.020568485141192774, 'N16_branch': [1.0, 1.0], 'N16_disc_m4': [5.232498011515344e-05, 5.2324980115
+  leg_closure_max_m 2.7755575615628914e-17
+  tangent {'physical_24': [-0.0008241409907304041, 0.0, 0.001, 0.0, 0.0, 0.02547132790648463, -0.0037415686890830426, -0.013177180347348681, -0.006060399905136031, 0.024310788182301358, 0.006128826143162626, -0.01089965345913462, 
+  endpoint_secants {'foot_world_mm': [[0.08240316968571859, -0.001128361530183808, -0.09999702801937599], [-0.1894253198098106, 0.0, -4.163336342344337e-14]], 'foot_world_minus_first_order_mm': [[-1.0929387321875761e-05, -0.001128361530183
+  position_input_error_m 1.1018204577883939e-17
+  rotation_input_error_rad 2.2204466495004115e-16
+  CPE_pitch_err_rad 4.445228907190568e-18
+  starting_quantities [11.241359245480698, 36.61940962908389, 3.614439154734356, 0.8430843501996783]
+  target_quantities [11.141362217461321, 36.34758113958836, 3.6968532538073973, 0.9254875198853973]
+  improvement_keys ['left_full_material_face_drop', 'dual_foot_X_difference_shrink', 'body_plus_X_recover', 'left_minus_X_recover']
+  improvements_mm [0.09999702801937599, 0.2718284894955332, 0.08241409907304131, 0.08240316968571904]
+  conservative_intervals_mm [[0.09999171429708166, 0.10000234174167032], [0.27180492872161816, 0.2718520502694482], [0.08241409807304131, 0.08241410007304131], [0.08239408214255943, 0.08241225722887864]]
+  ratios {'rho_actual': 2.718365684256758, 'eta_actual': -1.6482216724163485, 'rho_interval': [2.7179856390138792, 2.7187457698920805], 'eta_interval': [-1.6484001545589122, -1.6480432092414314], 'one_point_rho': 2.72007329924714
+  contacts [{'key': 'WM-L', 'center': [0.15395115393755965, -0.12500000018231566, 0.08350718781016767], 'axis': [-5.824656077850072e-06, -0.9999999999830367, 0.0], 'geometry_bounds_m': [-4.959350347582102e-09, 4.959350333704314e-09
+  nominal_phases {'WM-L': 0.34614369595436484, 'WA-L': None, 'WM-R': -0.13270993621909027, 'WA-R': -0.17271286430113844}
+  WA_L_relative_phase_increment_rad 0
+  arc {'pass_': True, 'EVP': '把 z(W)=R 给左OC负根；右轮中心Y固定，右四胎带共享轴使轴在世界固定，WM-R与WA-R等式钉住右仰俯。', 'left_ode': 'yaw χ′=((O_L′)_X sinχ−(O_L′)_Y cosχ)/((W_L−O_L)·u)，u=(cosχ,sinχ,0)', 'translation_at_end_equation': 'B_y=O_R(0)_y−[R_B(τ)O_R
+  proof {'radius_complex_tau': 0.5, 'chi_proof_domain_rad': 0.004, 'chi_fixed_point_ball_rad': 0.002, 'variable_bounds': [{'side': 'L', 'ce_x_max_delta_m': 0.00016856970820067685, 'ce_z_max_delta_m': 0.0014336718505109666, 'cx_m
+  residual_senses 先核端点，解析接续覆盖K012与无滑。沿途载荷及代理仅有端点数据。
+  math_rounding 档案双端独立标量保护。+X一项的公共坐标基准严格抵消，独立输入率按签批源冻结。
+六输入、秩、配载与物理速度
+ ['key', 'signatures', 'reference_progress', 'Q1', 'headings', 'phases', 'branches', 'wheels', 'Q1_static', 'original_endpoint_derivative', 'row_keys', 'closed_basis', 'inverse_map', 'forward_basis_with_air_free_rotor', 'rank', 'input_caps', 'zero_descent_boundary', 'rank_argument', 'null_argument', 'coordinate_convention', 'material', 'actuator_coeff_rad', 'metric_coeff', 'metric_coeff_enclosure', 'b_fixed', 'D0_box', 'D0_coeff', 'inclusion', 'max_matrix_closure', 'max_inverse_roundtrip', 'fixed_angular_sign', 'algebra_budget']
+  key X_End_等收差净恢复_K012_lambda0.1
+  signatures C62259F91DAEC53BB5A4C39E5FF1089621B9BDA4D3A0F1D1D7E8D2AFA2280C02
+  reference_progress 0.0166015625
+  Q1 [0.014368306896734165, 4.0549262157740795e-07, 2.168404344971009e-19, 0.0035224574513870177, 0.002547132790648463, 0.4486127235137764]
+  headings [-5.824656077883007e-06, 0.0]
+  phases {'WM-L': 0.34614369595436484, 'WA-L': None, 'WM-R': -0.13270993621909027, 'WA-R': -0.17271286430113844}
+  branches [{'side': 'L', 'C_negative_root_m': -0.19725703355250376, 'D_branch': 1.0, 'C_disc_m2': 0.0389103372859336, 'D_disc_m2': 0.020568485141192774, 'N16_branch': [1.0, 1.0], 'N16_disc_m4': [5.232498011515344e-05, 5.2324980115
+  wheels [{'wheel': 'WM-L', 'side': 'L', 'band': -1, 'world_point': [0.15395115393755965, -0.12500000018231566, 0.0]}, {'wheel': 'WM-R', 'side': 'R', 'band': -1, 'world_point': [0.18936474866580344, 0.125, 0.0]}, {'wheel': 'WA-R'
+  Q1_static {'C': {'force_rows': [[0.0, 0.0, 69.8704344305693], [0.0, 0.0, 30.973808812377325], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 46.30575675705337]], 'three_normals_N': [69.8704344305693, 30.973808812377
+  original_endpoint_derivative {'max_point_readback_m': 0.0, 'max_oracle_vs_old_world_rate_m': 4.336808689942018e-19, 'fixed_old_lambda': 0.1, 'chi_rate_rad_per_old_lambda': -0.00011656557173766373, 'O_L_heading_integral_derivative_m': 0.0023597645746
+  row_keys [{'key': 'L/CPE=水平S+Roll+Pitch/X', 'row': [0.0, 0.0, 0.0, 1.0000000000000002, -1.6844573645131847e-18, -6.938893903907228e-18, 0.0031447342508079323, -1.4407390730379905, -0.0005976042144095379, -0.7812608547020357, 0.0,
+  closed_basis [[0.001, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0003183912545497991], [0.0, 0.001, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0], [4.73
+  inverse_map [[1000.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1000.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 
+  forward_basis_with_air_free_rotor [[0.0010000000000000002, 0.0, -3.8134746317533247e-17, 1.7333975598878748e-18, 1.785399486684511e-16, 6.586910727573924e-17, 0.0], [-4.553649124439119e-19, -3.4291519256659756e-19, -1.2000275599628414e-16, -2.12459097543
+  rank {'scaled_singular_values': [16.972875668515304, 15.297769590099865, 9.897397187180982, 6.200166814558697, 4.882849809983813, 3.23369431003314, 2.65367597176262, 2.0388997823252075, 1.389246431513663, 1.0355773102286279, 
+  input_caps [2.0, 2.0, 0.01, 0.002, 0.002, 0.05]
+  zero_descent_boundary a=0 不参与归一化；例如零构型速度与空中转子支路
+  rank_argument 主轮双缘钉住两侧倾角，K012右主辅轮纵向悬臂分开决定CPE朝向/俯仰，左悬臂非零决定转向，闭环固定根。独立输入加空中转子恢复全部24列。
+  null_argument 只有第21号空中转子在指定六输入全零后的核内。轮胎/轮毂轴对称，无接触力且没有实体相位代理。
+  coordinate_convention 世界m/rad；第一至三列机身线速，4-6列世界角速，随后八输出极方位、左右三踝/足姿、四轴相位；归档秩使用0.1m特征尺度。
+  material [{'side': 'L', 'sole_world_linear_coeff': [[0.000999999999936034, 0.0016528226987082915, -0.6176508149302586, -0.20660216713112728, -0.000526244292590635, 0.12499958750629248], [-1.3925640698203322e-08, -9.62712377772874
+  actuator_coeff_rad [[2.3971803941716773e-08, 0.005054157076041886, -1.7014492237534447, -1.5790805154661902, 0.9959811074930872, 0.5757757859624997], [-2.3986904214126327e-08, 0.00507867068093956, -1.7097015699700386, 0.3130932805249893, 1
+  metric_coeff {'a': [-5.3769090292768535e-12, -0.0, 193.69027105243208, -0.0, -0.0, -5.885045219876847e-07], 'b': [-6.396572160838332e-11, -0.4626554806918146, -617.6508149302591, -471.03608174534804, -1.1997940441020432, 249.99918201
+  metric_coeff_enclosure {'a': [[-5.385516673106882e-12, -5.368301729809991e-12], [-5e-324, 5e-324], [193.69025809714088, 193.69028400772325], [-1.4000028376452131e-05, 1.4000028376452131e-05], [-1.0005094264355056e-05, 1.0005094264355056e-05], 
+  b_fixed [2.7166477170095313, 2.716649704310192]
+  D0_box [[0.75, 1.0], [0.0, 0.03125]]
+  D0_coeff [[0.11805243228297481, -0.9421312642836501, 0.36828465420262435], [0.0, 1.000059495084764, 0.0], [0.005162881999538584, 5.597090546063912e-12, -1.4581579396288509e-10], [0.0, 0.0, -0.02547284332529748], [0.0, 0.0, 0.0], 
+  inclusion D0 逐列满足 a=1、b=rho、rB=rL，且六输入全域界内；D1 等分为 D2 同一底层多胞体的超平面截面；D1 施回 α、β 构造及固定 b 恢复 D0。
+  max_matrix_closure 8.036025512018861e-16
+  max_inverse_roundtrip 1.7853994866845112e-13
+  fixed_angular_sign 物理外向N16两端以杆长导数回读；上腿轴按原B分支 dq/dθ
+  algebra_budget 四历史方向、六独立列加仿射常数；显式分解/秩/逆映射保守计45次
+B11 符号证书
+ ['query', 'domains', 'goal', 'yaw_nonpositive_implies_collective_b_upper', 'max_world_omegaZ_under_nonpositive_k_rad_per_mm', 'affine_b_after_a_eq', 'affine_k_after_a_eq', 'closure', 'symbolic_region', 'symbolic_constraints', 'exact_extremum_rule']
+  query B11
+  domains ['D0', 'D1', 'D2']
+  goal 符号阈值域与κ=0/κ<0/κ≤0排除
+  yaw_nonpositive_implies_collective_b_upper -1.318725406611921
+  max_world_omegaZ_under_nonpositive_k_rad_per_mm 1.3953486490158806e-06
+  affine_b_after_a_eq [[-3.1888587098532852, -3.188857750289095], [-8.117464897474986e-11, -8.104949168073465e-11], [-0.4626557203674337, -0.4626552410162092], [-471.03617849612596, -471.0359849945765], [-1.199854876348715, -1.199733211857778
+  affine_k_after_a_eq [[-5e-324, 5e-324], [-1e-323, 1e-323], [-1e-323, 1e-323], [-9.578320321239278e-05, -9.566857680521617e-05], [0.03987789001111747, 0.03987800461100127], [57.295770261298614, 57.29577026135195]]
+  closure 以a=1消去γ′，以κ≤0给ωz上界，b的ωz系数正。其余四维输入仅用签批盒做标量外包。
+  symbolic_region 任意 tB,tL、任意非负σ上限，若 b≥ρ_min 且 ρ_min 大于上述上界，则 κ=0、κ<0 和 κ≤0 均排除。固定b=ρ0属于该域；ρ_min等于或低于界时不给出此解析排除。
+  symbolic_constraints 每域仍采用a=1、六输入盒、r_B>0、r_L>0、两条独立r阈值、−t_R≤ℓ≤t_R；D0原矩形且b=rho，D1另加r_B=r_L，D2独立。b≥ρ_min 作为单独半平面。
+  exact_extremum_rule tB,tL>0时域闭有界，非空最值取到。t≤0时严格正恢复为开边；若闭包最优面只在零恢复处且有严格可行v，线段凸组合给逼近但该面不取到。未运行的符号区保留条件式，不发布无证数值。
+同任务阈值证书
+33 {'domain': 'D0', 'case': {'id': 'B01', 'goal': 'min_k', 'tB': 0.6, 'tL': 0.6, 'roll': 0.0, 'fixed': True}, 'status': '有同点见证与全域边界', 'range': [1.434260496358494, 1.434262124827605], 'coordinates': ['alpha'], 'piv
+四轮运动副及驱动来源
+4 {'wheel': 'WM-L', 'physical_side': 'L', 'host': 'CPE轮架', 'host_center_m': [-0.1949773095928018, -7.867332703101471e-19, 1.3877787807814457e-17], 'host_axis': [1.5150844392344474e-17, -1.0, 0.0], 'E0': {'wheel':
+JP_计量补正与恢复授权关联.md # 辅助轮阶段 I 计量补正及恢复授权关联
+
+2026-12-10。JP 在本会话的原文为“我同意按补正意见修复计量并恢复 I-A”。该确认直接回复首次计量预检停点及补正意见（SHA-256 为 9DB15A7A335C321FEAC8112ED0370A41596DE3DD6D3E7BC371DD29980FBF291B）。原阶段 I 正式任务书 v1.0 指纹为 BDD98102BB476117B7361A2C8F6C4F096B4ED26200A8A1540B06CF376E2CB482。
+
+数学 Agent 按原额度在独立目录补正，并在有效计量覆盖下先作空数据验收，再按原关口推进。前次 I-A 的 26.5339169 秒计入原预算，恢复时 I-A 余 2,673.4660831 秒。既有停点记录、源码、停止标志及执行流水保留。此文件仅关联授权，具体成果与实际计量由执行端另交。
+Paraxis_O7P7-N16辅助轮接触约束释放_阶段I_v1.0_三方签批与JP原始执行授权关联.md # 辅助轮专项阶段 I · 三方签批与执行授权关联
+
+2026-12-10。执行对象为同目录《Paraxis O7P7–N16 辅助轮接触约束释放与足轮切换能力联合研究》阶段 I 正式执行任务书 v1.0，原稿 17,743 字节，SHA-256 为 `BDD98102BB476117B7361A2C8F6C4F096B4ED26200A8A1540B06CF376E2CB482`。
+
+- JP 原始授权定位为本项目当前会话中紧随上述指纹送签稿的消息，首句原文为“我同意签批这份辅助轮专项阶段 I 正式执行任务书 v1.0。”同条附载原项目分析 Agent 2 的具名签批、指纹与启动条件。按项目既有同版签批记录方法关联本消息。
+- 原项目分析 Agent 2 同意签批并核验原稿；其独立核验的直接输入为 6/11，其他 5 项由执行端核验。本项仅引用其提交的原始记录。
+- 分析 Agent 1
+Q dir ['audit.py', 'A_唯一目标与接触键.json', 'A_负责人原始确认关联.json', 'B_唯一端点四项改善与滚动.json', 'CD_两结果六维扳手.csv', 'CD_十二轴角度与力矩.csv', 'CD_原向量与门限复核.json', 'CD_同点力学矩阵.npz', 'CD_旧脚格索引诊断_保留.json', 'C_同点原始向量.npz', 'C_唯一端点主配载.json', 'C_轮带力变量索引.json', 'D_同点原始向量.npz', 'D_独立原长度与轮带回代.json', 'D_独立配载.json', 'family.py', 'geometry.py', 'model.py', 'report.py', 'run.py', 'static.py', '三方审核报告.md', '三方正式结项与余额封存_v1.0.md', '交付_SHA256.json', '分析Agent1_独立结项审核意见.md', '四项实际改善.csv', '四项结论.csv', '固定目标账.json', '复现说明.md', '执行账与输入终检.json', '求解调用.jsonl', '求解返回.jsonl', '联合审核机读.json']
+W dir ['audit_domains.py', 'A_B_旧效率区间独立回归.json', 'A_Q1速度和三域.json', 'A_原件与八行勘误.json', 'A_四项历史回归.csv', 'bounds_space.py', 'B_两笔收益和总差.csv', 'B_完整查询与十二轴证书.json', 'B_活动基逐次.jsonl', 'B_符号阈值下偏航零值与恢复证书.json', 'B_见证全部窗口速率.csv', 'B_逐域阈值摘要.csv', 'B_阈值原证书.json', 'C_全域分片尺度.json', 'C_全域分片逐行重排.csv', 'C_原表413物理行.csv', 'C_特征尝试.jsonl', 'C_胎环轮毂与整杆分侧同源导数.json', 'C_逐行处理.jsonl', 'finish.py', 'scale_study.py', 'verify_artifacts.py', 'wheel_study.py', '三方联合审核报告.md', '交付_SHA256.json', '分析Agent1_独立联合审核意见.md', '复现说明.md', '执行与输入终检.json', '求解调用.jsonl', '独立交付核验.json']
+cad dir [WindowsPath('E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行/D_独立复开与最终交付/D_发布勘误_v1.0a/27项原生读数.csv'), WindowsPath('E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行/D_独立复开与最终交付/D_发布勘误_v1.0a/修正版发布校验.json'), WindowsPath('E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行/D_独立复开与最终交付/D_发布勘误_v1.0a/发布变更清单.json'), WindowsPath('E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行/D_独立复开与最终交付/D_发布勘误_v1.0a/复开警告勘误.md'), WindowsPath('E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行/D_独立复开与最终交付/D_发布勘误_v1.0a/最终验收报告.md')]

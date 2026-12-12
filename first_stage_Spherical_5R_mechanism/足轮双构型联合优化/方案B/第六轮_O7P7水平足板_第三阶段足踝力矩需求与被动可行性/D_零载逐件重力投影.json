@@ -1,0 +1,1070 @@
+[
+  {
+    "frame_id": "C-L-balanced-2/L/080",
+    "physical_leg": "R",
+    "ground_clearance_mm": 4.999999999999997,
+    "physical_RPY_deg": [
+      10.526181541662133,
+      -0.722605980404646,
+      -2.3854160110976376e-15
+    ],
+    "mirror_RP_deg": [
+      -10.526181541662133,
+      -0.722605980404646
+    ],
+    "ground_force_N": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gravity_RPY_Nm": [
+      0.0,
+      -0.03692072591278969,
+      0.006748063816966807
+    ],
+    "neutral_torque_required_RPY_Nm": [
+      -0.0,
+      0.03692072591278969,
+      -0.006748063816966807
+    ],
+    "yaw_lock_reaction_on_CPE_Nm": 0.006748063816966807,
+    "distal_mass_kg_by_axis": [
+      0.2241,
+      0.5455999999999999,
+      0.5455999999999999
+    ],
+    "opposite_foot_ground_N": [
+      8.881784197001252e-16,
+      -1.7763568394002505e-15,
+      147.14999999999998
+    ],
+    "wheel_loads_N": [
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "reference": "fixed installed CPE transform; frozen AA2 parts/ mass and 14mm offset",
+    "exact_linear_static_balance": "无共用参数；零载重力需求独立登记",
+    "local_recovery": "无共用平衡，刚度矩阵、最弱方向和扰动验证不适用",
+    "gravity_axis_Nm": [
+      0.0,
+      -0.03692072591278969,
+      0.006748063816966807
+    ],
+    "positive_retaining_needed_Nm": [
+      -0.0,
+      0.03692072591278969,
+      -0.006748063816966807
+    ],
+    "components": [
+      {
+        "component": "archived sole before signed replacement",
+        "signed_mass_kg": 0.18,
+        "world_CoM_m": [
+          -0.025,
+          0.125,
+          0.03
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_motor_stator_rotor",
+        "signed_mass_kg": 0.17,
+        "world_CoM_m": [
+          0.0,
+          0.12609610885290198,
+          0.06310097081015953
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_reduction_housing",
+        "signed_mass_kg": 0.0385,
+        "world_CoM_m": [
+          0.0,
+          0.127374902514621,
+          0.05621877008867899
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_driven_flange",
+        "signed_mass_kg": 0.0165,
+        "world_CoM_m": [
+          0.0,
+          0.125,
+          0.053
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Pitch_driven_flange",
+        "signed_mass_kg": 0.0345,
+        "world_CoM_m": [
+          0.0,
+          0.127922956941072,
+          0.05326925549375876
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_Pitch_carrier_bearings",
+        "signed_mass_kg": 0.051000000000000004,
+        "world_CoM_m": [
+          0.0,
+          0.126644163279353,
+          0.0601514562152393
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "sole_side_seat",
+        "signed_mass_kg": 0.034,
+        "world_CoM_m": [
+          0.0,
+          0.125,
+          0.062
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "encoders_wires_fasteners",
+        "signed_mass_kg": 0.027500000000000004,
+        "world_CoM_m": [
+          0.0,
+          0.12609610885290198,
+          0.06310097081015953
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "subtract archived sole",
+        "signed_mass_kg": -0.18,
+        "world_CoM_m": [
+          -0.025,
+          0.125,
+          0.03
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "add A sole",
+        "signed_mass_kg": 0.17359999999999998,
+        "world_CoM_m": [
+          -0.022050691244239626,
+          0.125,
+          0.03
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "axes_world": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.9831715316400775,
+        0.18268480881700072
+      ],
+      [
+        -0.01261151921750118,
+        -0.18267028019177323,
+        0.9830933416098829
+      ]
+    ],
+    "actual_pivots_world_m": [
+      [
+        0.0,
+        0.125,
+        0.069
+      ],
+      [
+        0.0,
+        0.127557587323438,
+        0.05523559855703891
+      ],
+      [
+        0.0,
+        0.127557587323438,
+        0.05523559855703891
+      ]
+    ],
+    "world_moments_at_pivots_Nm": [
+      [
+        0.0,
+        -0.037552679999999984,
+        0.0
+      ],
+      [
+        0.008856566656155734,
+        -0.037552679999999984,
+        0.0
+      ],
+      [
+        0.008856566656155734,
+        -0.037552679999999984,
+        0.0
+      ]
+    ]
+  },
+  {
+    "frame_id": "C-R-balanced-2/R/080",
+    "physical_leg": "L",
+    "ground_clearance_mm": 4.999999999999997,
+    "physical_RPY_deg": [
+      -10.526180194117108,
+      -0.722608461532682,
+      -7.156248033292914e-15
+    ],
+    "mirror_RP_deg": [
+      -10.526180194117108,
+      -0.722608461532682
+    ],
+    "ground_force_N": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gravity_RPY_Nm": [
+      0.0,
+      -0.03692072607413784,
+      -0.006748062575591943
+    ],
+    "neutral_torque_required_RPY_Nm": [
+      -0.0,
+      0.03692072607413784,
+      0.006748062575591944
+    ],
+    "yaw_lock_reaction_on_CPE_Nm": -0.006748062575591944,
+    "distal_mass_kg_by_axis": [
+      0.2241,
+      0.5455999999999999,
+      0.5455999999999999
+    ],
+    "opposite_foot_ground_N": [
+      -1.7763568394002505e-15,
+      -4.773959005888173e-15,
+      147.15000000000012
+    ],
+    "wheel_loads_N": [
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "reference": "fixed installed CPE transform; frozen AA2 parts/ mass and 14mm offset",
+    "exact_linear_static_balance": "无共用参数；零载重力需求独立登记",
+    "local_recovery": "无共用平衡，刚度矩阵、最弱方向和扰动验证不适用",
+    "gravity_axis_Nm": [
+      0.0,
+      -0.03692072607413784,
+      -0.006748062575591943
+    ],
+    "positive_retaining_needed_Nm": [
+      -0.0,
+      0.03692072607413784,
+      0.006748062575591943
+    ],
+    "components": [
+      {
+        "component": "archived sole before signed replacement",
+        "signed_mass_kg": 0.18,
+        "world_CoM_m": [
+          -0.025,
+          -0.125,
+          0.03
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_motor_stator_rotor",
+        "signed_mass_kg": 0.17,
+        "world_CoM_m": [
+          0.0,
+          -0.12609610871416216,
+          0.06310097078438004
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_reduction_housing",
+        "signed_mass_kg": 0.0385,
+        "world_CoM_m": [
+          0.0,
+          -0.127374902214018,
+          0.05621877003282343
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_driven_flange",
+        "signed_mass_kg": 0.0165,
+        "world_CoM_m": [
+          0.0,
+          -0.125,
+          0.053
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Pitch_driven_flange",
+        "signed_mass_kg": 0.0345,
+        "world_CoM_m": [
+          0.0,
+          -0.1279229565710991,
+          0.053269255425013456
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_Pitch_carrier_bearings",
+        "signed_mass_kg": 0.051000000000000004,
+        "world_CoM_m": [
+          0.0,
+          -0.12664416307124324,
+          0.06015145617657007
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "sole_side_seat",
+        "signed_mass_kg": 0.034,
+        "world_CoM_m": [
+          0.0,
+          -0.125,
+          0.062
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "encoders_wires_fasteners",
+        "signed_mass_kg": 0.027500000000000004,
+        "world_CoM_m": [
+          0.0,
+          -0.12609610871416216,
+          0.06310097078438004
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "subtract archived sole",
+        "signed_mass_kg": -0.18,
+        "world_CoM_m": [
+          -0.025,
+          -0.125,
+          0.03
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "add A sole",
+        "signed_mass_kg": 0.17359999999999998,
+        "world_CoM_m": [
+          -0.022050691244239626,
+          -0.125,
+          0.03
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "axes_world": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.9831715359366591,
+        -0.18268478569369354
+      ],
+      [
+        -0.012611562517910674,
+        0.18267025697053574,
+        0.983093345369185
+      ]
+    ],
+    "actual_pivots_world_m": [
+      [
+        0.0,
+        -0.125,
+        0.069
+      ],
+      [
+        0.0,
+        -0.1275575869997117,
+        0.05523559849688677
+      ],
+      [
+        0.0,
+        -0.1275575869997117,
+        0.05523559849688677
+      ]
+    ],
+    "world_moments_at_pivots_Nm": [
+      [
+        0.0,
+        -0.037552679999999984,
+        0.0
+      ],
+      [
+        -0.008856565535136883,
+        -0.037552679999999984,
+        0.0
+      ],
+      [
+        -0.008856565535136883,
+        -0.037552679999999984,
+        0.0
+      ]
+    ]
+  },
+  {
+    "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+    "physical_leg": "L",
+    "ground_clearance_mm": 21.779030974820575,
+    "physical_RPY_deg": [
+      7.458049316219737e-15,
+      -58.185986317017424,
+      4.711896303272351e-15
+    ],
+    "mirror_RP_deg": [
+      7.458049316219737e-15,
+      -58.185986317017424
+    ],
+    "ground_force_N": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gravity_RPY_Nm": [
+      0.0,
+      -0.03755268000000001,
+      2.57684924638485e-18
+    ],
+    "neutral_torque_required_RPY_Nm": [
+      -0.0,
+      0.03755268000000001,
+      -2.57684924638485e-18
+    ],
+    "yaw_lock_reaction_on_CPE_Nm": 2.57684924638485e-18,
+    "distal_mass_kg_by_axis": [
+      0.2241,
+      0.5455999999999999,
+      0.5455999999999999
+    ],
+    "opposite_foot_ground_N": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wheel_loads_N": [
+      [
+        [
+          0.0,
+          1.2376591083766371e-08,
+          52.86819530450328
+        ],
+        [
+          0.0,
+          0.0,
+          20.706804695496714
+        ]
+      ],
+      [
+        [
+          0.0,
+          -1.2376591083766371e-08,
+          52.86819530450331
+        ],
+        [
+          0.0,
+          0.0,
+          20.70680469549669
+        ]
+      ]
+    ],
+    "reference": "fixed installed CPE transform; frozen AA2 parts/ mass and 14mm offset",
+    "exact_linear_static_balance": "无共用参数；零载重力需求独立登记",
+    "local_recovery": "无共用平衡，刚度矩阵、最弱方向和扰动验证不适用",
+    "gravity_axis_Nm": [
+      0.0,
+      -0.03755268000000001,
+      2.57684924638485e-18
+    ],
+    "positive_retaining_needed_Nm": [
+      -0.0,
+      0.03755268000000001,
+      -2.57684924638485e-18
+    ],
+    "components": [
+      {
+        "component": "archived sole before signed replacement",
+        "signed_mass_kg": 0.18,
+        "world_CoM_m": [
+          0.34790677256137076,
+          -0.12499999999999992,
+          0.04677903097482058
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_motor_stator_rotor",
+        "signed_mass_kg": 0.17,
+        "world_CoM_m": [
+          0.3729067725613708,
+          -0.12499999999999992,
+          0.07977903097482059
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_reduction_housing",
+        "signed_mass_kg": 0.0385,
+        "world_CoM_m": [
+          0.3729067725613708,
+          -0.12499999999999992,
+          0.07277903097482058
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_driven_flange",
+        "signed_mass_kg": 0.0165,
+        "world_CoM_m": [
+          0.3729067725613708,
+          -0.12499999999999992,
+          0.06977903097482058
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Pitch_driven_flange",
+        "signed_mass_kg": 0.0345,
+        "world_CoM_m": [
+          0.3729067725613708,
+          -0.12499999999999992,
+          0.06977903097482058
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_Pitch_carrier_bearings",
+        "signed_mass_kg": 0.051000000000000004,
+        "world_CoM_m": [
+          0.3729067725613708,
+          -0.12499999999999992,
+          0.07677903097482058
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "sole_side_seat",
+        "signed_mass_kg": 0.034,
+        "world_CoM_m": [
+          0.3729067725613708,
+          -0.12499999999999992,
+          0.07877903097482059
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "encoders_wires_fasteners",
+        "signed_mass_kg": 0.027500000000000004,
+        "world_CoM_m": [
+          0.3729067725613708,
+          -0.12499999999999992,
+          0.07977903097482059
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "subtract archived sole",
+        "signed_mass_kg": -0.18,
+        "world_CoM_m": [
+          0.34790677256137076,
+          -0.12499999999999992,
+          0.04677903097482058
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "add A sole",
+        "signed_mass_kg": 0.17359999999999998,
+        "world_CoM_m": [
+          0.35085608131713114,
+          -0.12499999999999992,
+          0.04677903097482058
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "axes_world": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        1.3016751634414614e-16
+      ],
+      [
+        -0.8497637821321431,
+        -6.86195831132385e-17,
+        0.5271636506593331
+      ]
+    ],
+    "actual_pivots_world_m": [
+      [
+        0.3729067725613708,
+        -0.12499999999999992,
+        0.08577903097482058
+      ],
+      [
+        0.3729067725613708,
+        -0.12499999999999992,
+        0.07177903097482058
+      ],
+      [
+        0.3729067725613708,
+        -0.12499999999999992,
+        0.07177903097482058
+      ]
+    ],
+    "world_moments_at_pivots_Nm": [
+      [
+        0.0,
+        -0.03755268000000001,
+        0.0
+      ],
+      [
+        0.0,
+        -0.03755268000000001,
+        0.0
+      ],
+      [
+        0.0,
+        -0.03755268000000001,
+        0.0
+      ]
+    ]
+  },
+  {
+    "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+    "physical_leg": "R",
+    "ground_clearance_mm": 21.779030974820575,
+    "physical_RPY_deg": [
+      7.458049316219737e-15,
+      -58.185986317017424,
+      4.711896303272351e-15
+    ],
+    "mirror_RP_deg": [
+      -7.458049316219737e-15,
+      -58.185986317017424
+    ],
+    "ground_force_N": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gravity_RPY_Nm": [
+      0.0,
+      -0.03755268000000001,
+      2.57684924638485e-18
+    ],
+    "neutral_torque_required_RPY_Nm": [
+      -0.0,
+      0.03755268000000001,
+      -2.57684924638485e-18
+    ],
+    "yaw_lock_reaction_on_CPE_Nm": 2.57684924638485e-18,
+    "distal_mass_kg_by_axis": [
+      0.2241,
+      0.5455999999999999,
+      0.5455999999999999
+    ],
+    "opposite_foot_ground_N": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wheel_loads_N": [
+      [
+        [
+          0.0,
+          1.2376591083766371e-08,
+          52.86819530450328
+        ],
+        [
+          0.0,
+          0.0,
+          20.706804695496714
+        ]
+      ],
+      [
+        [
+          0.0,
+          -1.2376591083766371e-08,
+          52.86819530450331
+        ],
+        [
+          0.0,
+          0.0,
+          20.70680469549669
+        ]
+      ]
+    ],
+    "reference": "fixed installed CPE transform; frozen AA2 parts/ mass and 14mm offset",
+    "exact_linear_static_balance": "无共用参数；零载重力需求独立登记",
+    "local_recovery": "无共用平衡，刚度矩阵、最弱方向和扰动验证不适用",
+    "gravity_axis_Nm": [
+      0.0,
+      -0.03755268000000001,
+      2.57684924638485e-18
+    ],
+    "positive_retaining_needed_Nm": [
+      -0.0,
+      0.03755268000000001,
+      -2.57684924638485e-18
+    ],
+    "components": [
+      {
+        "component": "archived sole before signed replacement",
+        "signed_mass_kg": 0.18,
+        "world_CoM_m": [
+          0.34790677256137076,
+          0.12500000000000008,
+          0.04677903097482058
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_motor_stator_rotor",
+        "signed_mass_kg": 0.17,
+        "world_CoM_m": [
+          0.3729067725613708,
+          0.12500000000000008,
+          0.07977903097482059
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_reduction_housing",
+        "signed_mass_kg": 0.0385,
+        "world_CoM_m": [
+          0.3729067725613708,
+          0.12500000000000008,
+          0.07277903097482058
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_driven_flange",
+        "signed_mass_kg": 0.0165,
+        "world_CoM_m": [
+          0.3729067725613708,
+          0.12500000000000008,
+          0.06977903097482058
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Pitch_driven_flange",
+        "signed_mass_kg": 0.0345,
+        "world_CoM_m": [
+          0.3729067725613708,
+          0.12500000000000008,
+          0.06977903097482058
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "Roll_Pitch_carrier_bearings",
+        "signed_mass_kg": 0.051000000000000004,
+        "world_CoM_m": [
+          0.3729067725613708,
+          0.12500000000000008,
+          0.07677903097482058
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "sole_side_seat",
+        "signed_mass_kg": 0.034,
+        "world_CoM_m": [
+          0.3729067725613708,
+          0.12500000000000008,
+          0.07877903097482059
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "encoders_wires_fasteners",
+        "signed_mass_kg": 0.027500000000000004,
+        "world_CoM_m": [
+          0.3729067725613708,
+          0.12500000000000008,
+          0.07977903097482059
+        ],
+        "downstream_of_axes": [
+          1,
+          2
+        ]
+      },
+      {
+        "component": "subtract archived sole",
+        "signed_mass_kg": -0.18,
+        "world_CoM_m": [
+          0.34790677256137076,
+          0.12500000000000008,
+          0.04677903097482058
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "component": "add A sole",
+        "signed_mass_kg": 0.17359999999999998,
+        "world_CoM_m": [
+          0.35085608131713114,
+          0.12500000000000008,
+          0.04677903097482058
+        ],
+        "downstream_of_axes": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "axes_world": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        1.3016751634414614e-16
+      ],
+      [
+        -0.8497637821321431,
+        -6.86195831132385e-17,
+        0.5271636506593331
+      ]
+    ],
+    "actual_pivots_world_m": [
+      [
+        0.3729067725613708,
+        0.12500000000000008,
+        0.08577903097482058
+      ],
+      [
+        0.3729067725613708,
+        0.12500000000000008,
+        0.07177903097482058
+      ],
+      [
+        0.3729067725613708,
+        0.12500000000000008,
+        0.07177903097482058
+      ]
+    ],
+    "world_moments_at_pivots_Nm": [
+      [
+        0.0,
+        -0.03755268000000001,
+        0.0
+      ],
+      [
+        0.0,
+        -0.03755268000000001,
+        0.0
+      ],
+      [
+        0.0,
+        -0.03755268000000001,
+        0.0
+      ]
+    ]
+  }
+]

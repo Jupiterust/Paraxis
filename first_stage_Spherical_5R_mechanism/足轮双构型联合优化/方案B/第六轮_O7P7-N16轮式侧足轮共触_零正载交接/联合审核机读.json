@@ -1,0 +1,55 @@
+{
+  "used": 8,
+  "prior": 12357,
+  "cumulative": 12365,
+  "box": 0,
+  "certificate": 1,
+  "promotions": 0,
+  "audit": {
+    "A_calls": 0,
+    "release": "WA-L",
+    "strict_four_rank": [
+      [
+        20,
+        19,
+        19,
+        19
+      ],
+      [
+        20,
+        19,
+        19,
+        19
+      ]
+    ],
+    "finite_b_probe": [
+      0.00390625,
+      0.0078125,
+      0.01171875,
+      0.0166015625,
+      0.0234375,
+      0.03125
+    ],
+    "S_best": 0.0166015625,
+    "max_slip": 2.7755575615628914e-16,
+    "actual_calls_by_bucket": {
+      "B4": 0,
+      "B3": 6,
+      "C4": 0,
+      "C3": 0,
+      "D0": 0,
+      "D4": 0,
+      "D3": 2
+    }
+  },
+  "co_touch": false,
+  "C_open": false,
+  "recommendation": [],
+  "forward_covered_only": true,
+  "remaining_zero_contact_mm": 11.485242171064266,
+  "force_lower_bound_N": [
+    69.7382237028354,
+    29.460488391233287,
+    47.948883389180864
+  ]
+}

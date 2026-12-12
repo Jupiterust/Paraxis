@@ -1,0 +1,61 @@
+{
+  "baseline_interval_used": 31,
+  "additional_interval": 17,
+  "original_ABC_D": {
+    "A": 2,
+    "B": 1,
+    "C": 15,
+    "D": 13
+  },
+  "added": {
+    "C": 8,
+    "D": 9
+  },
+  "combined_ABC_D": {
+    "A": 2,
+    "B": 1,
+    "C": 23,
+    "D": 22
+  },
+  "combined_total": 48,
+  "extra_caps": {
+    "C": 65,
+    "D": 19
+  },
+  "technical_CD_complete": true,
+  "formal_acceptance": "提交三方审核，待联合认定",
+  "new_optimization": 0,
+  "cumulative_optimization": 11931,
+  "previous_robot_promotions": 0,
+  "robot_promoted": 0,
+  "unresolved_C": [],
+  "unresolved_D": [],
+  "max_absolute_torque_Nm": 9.373127696517106,
+  "worst_motor": {
+    "t": [
+      0.0,
+      0.0625
+    ],
+    "old_C_id": 11,
+    "new_C_id": 32,
+    "new_D_id": 41,
+    "side": "R",
+    "quantity": "腿轴",
+    "component": 1,
+    "old_bound": [
+      4.844864788415856,
+      9.373127420776033
+    ],
+    "corrected_bound": [
+      4.844864462902769,
+      9.373127696517106
+    ],
+    "independent_bound": [
+      4.844864462902769,
+      9.373127696517106
+    ],
+    "limit_Nm": 11.16,
+    "margin_Nm_lower": 1.7868723034828942
+  },
+  "stop": "C/D 补证交三方联合审核"
+}

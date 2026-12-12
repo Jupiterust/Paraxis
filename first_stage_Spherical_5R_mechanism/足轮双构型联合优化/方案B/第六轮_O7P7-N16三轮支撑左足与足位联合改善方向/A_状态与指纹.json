@@ -1,0 +1,2706 @@
+{
+  "frozen_geometry": {
+    "track": 0.25,
+    "OC": 0.381295425199762,
+    "OD": 0.15000000000000002,
+    "CE": 0.5338577668998531,
+    "CP": 0.20054955038444355,
+    "DP": 0.41850420415893297,
+    "w": 0.634776673335582,
+    "aux": [
+      -0.03229221996888518,
+      -0.0417436760936372
+    ],
+    "cross_branch": -1.0,
+    "chart_neutral_pitch_rad": [
+      1.0757247654429183,
+      1.0757247654429183
+    ]
+  },
+  "source_hashes": [
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向_正式执行任务书_v1.0_待三方签批.md",
+      "expected": "E756BB1E33EF6424F0B8D773FC8DB4B919303E4AAB05B159082FE89FCB1E5D53",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向_v1.0_三方签批记录.md",
+      "bytes": 13538,
+      "sha256": "E756BB1E33EF6424F0B8D773FC8DB4B919303E4AAB05B159082FE89FCB1E5D53"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向_v1.0_三方签批记录.md",
+      "expected": null,
+      "origin": "本次登记",
+      "bytes": 1857,
+      "sha256": "E202C354DD5CB9E1B455669D8F8611015BFF9D3732318A3223697C70E537BECF"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16轮式侧足轮共触专项_v1.0_三方正式结项归档记录.md",
+      "expected": null,
+      "origin": "本次登记",
+      "bytes": 2288,
+      "sha256": "AE71F7F2B0E6FA39A45B095495D461F230BDEA56E88FC321ED79E6E0FAB752C7"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "expected": "ECC16EE9B97E7C7166BC238A262A42D822A678EDFCDF417A4B60996D1619823D",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16轮式侧足轮共触专项_v1.0_三方正式结项归档记录.md",
+      "bytes": 6385,
+      "sha256": "ECC16EE9B97E7C7166BC238A262A42D822A678EDFCDF417A4B60996D1619823D"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\A0_指纹与前置账.json",
+      "expected": "7067F30806DBDA968C6A7A26D4344B4CDF8606F012DE03F32CB5DECD2A80480E",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 82528,
+      "sha256": "7067F30806DBDA968C6A7A26D4344B4CDF8606F012DE03F32CB5DECD2A80480E"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\A_两锚点原姿态载荷相位.json",
+      "expected": "E4A3A250E6637F08BBC292D8254BCAAD1AC235DA358499D1371882AF77F938C4",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 88720,
+      "sha256": "E4A3A250E6637F08BBC292D8254BCAAD1AC235DA358499D1371882AF77F938C4"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\A_速度矩阵与卸轮条件.json",
+      "expected": "4AC4865DC3E87804DF33C2635630B694B311B99CFD4DFC4488C91E64BEB70E93",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 1230241,
+      "sha256": "4AC4865DC3E87804DF33C2635630B694B311B99CFD4DFC4488C91E64BEB70E93"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\B3_三轮初筛与卸载锚点.json",
+      "expected": "5E7EE8D702F05AC35647730381BCDE132E28AD6A43C21DF1AEAA4AAC56FC11C9",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 598892,
+      "sha256": "5E7EE8D702F05AC35647730381BCDE132E28AD6A43C21DF1AEAA4AAC56FC11C9"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\B3_初次负索引诊断_锚0.json",
+      "expected": "86FF01DFD1E48B187E53CC4BA14EFA79D76D205CC06AB9B906119BD3A5F13CD6",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641820,
+      "sha256": "86FF01DFD1E48B187E53CC4BA14EFA79D76D205CC06AB9B906119BD3A5F13CD6"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\B3_初次负索引诊断_锚1.json",
+      "expected": "FE95B571AC4B3311C25951713743DD3820D74915812F25D2279103ED7A425208",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641813,
+      "sha256": "FE95B571AC4B3311C25951713743DD3820D74915812F25D2279103ED7A425208"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\B4_四轮分支与共触边界.json",
+      "expected": "96F1229CD9318A42C8949CB794B365C441CEA22A42840D3FA3ACE70FEA9E2C87",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 257804,
+      "sha256": "96F1229CD9318A42C8949CB794B365C441CEA22A42840D3FA3ACE70FEA9E2C87"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\BCD_三轮降足有限接续与复核.json",
+      "expected": "53830D708C46B618F75FE32B22196AFF062A265CC09A0F8676002DC1027E8790",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 353572,
+      "sha256": "53830D708C46B618F75FE32B22196AFF062A265CC09A0F8676002DC1027E8790"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_a.py",
+      "expected": "A839E6C2E55FC0D71102FCD5917D773CA06B4270996AD6F75AE9F96C0B6B233A",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 7026,
+      "sha256": "A839E6C2E55FC0D71102FCD5917D773CA06B4270996AD6F75AE9F96C0B6B233A"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_d.py",
+      "expected": "9606F7674CFE4B84A56339B3165D1200D4A3F15AA7735646FA2581CE03983E9C",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 3195,
+      "sha256": "9606F7674CFE4B84A56339B3165D1200D4A3F15AA7735646FA2581CE03983E9C"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_follow.py",
+      "expected": "3DCCA3BBC5FC7595FCEF536B223C93FCB07B84421B2E1CB8AAD6F3B5D0A5292C",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 3963,
+      "sha256": "3DCCA3BBC5FC7595FCEF536B223C93FCB07B84421B2E1CB8AAD6F3B5D0A5292C"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_geom.py",
+      "expected": "38813EDFBEDB8B62A0C66C5649974D07DB81AF7FD3372AAF1040E8F4DD1360ED",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 3932,
+      "sha256": "38813EDFBEDB8B62A0C66C5649974D07DB81AF7FD3372AAF1040E8F4DD1360ED"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_load.py",
+      "expected": "44AF4E850F028E655E40669FFD32A7D57094A66CFE514F6BBF5E986D7688859E",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 6453,
+      "sha256": "44AF4E850F028E655E40669FFD32A7D57094A66CFE514F6BBF5E986D7688859E"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_model.py",
+      "expected": "BEA8356FB5C96FB1C64593AB3C62896514535AA839232D0F1949A2676E49D550",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 8473,
+      "sha256": "BEA8356FB5C96FB1C64593AB3C62896514535AA839232D0F1949A2676E49D550"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_probe.py",
+      "expected": "D5421C8183D9B0A4E0D568147B70A168B2484D3123738318807400338FED68CF",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 1115,
+      "sha256": "D5421C8183D9B0A4E0D568147B70A168B2484D3123738318807400338FED68CF"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_report.py",
+      "expected": "F4C571A65124805FB50A459132841C3F2CB9492FDB64D1115853C2B8F2E75757",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 13492,
+      "sha256": "F4C571A65124805FB50A459132841C3F2CB9492FDB64D1115853C2B8F2E75757"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_run.py",
+      "expected": "000AAC513F96F7D07FBB74F669468CBF73CBCFEE6CFAD534FBBC60654F9F3829",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 8540,
+      "sha256": "000AAC513F96F7D07FBB74F669468CBF73CBCFEE6CFAD534FBBC60654F9F3829"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\co_space.py",
+      "expected": "2521381A334E560708AC3ADDC4CBE214FAA313549DCF6D627E31CE3C729B51C1",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 4569,
+      "sha256": "2521381A334E560708AC3ADDC4CBE214FAA313549DCF6D627E31CE3C729B51C1"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\D_首次轮相位符号诊断_原始.json",
+      "expected": "0DD93121DCC722F68820B22C6C93DC26334120F710D4E9EA67BC11283322F4F2",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 349884,
+      "sha256": "0DD93121DCC722F68820B22C6C93DC26334120F710D4E9EA67BC11283322F4F2"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\Paraxis_轮式侧共触专项_三方审核报告.md",
+      "expected": "1AA7A98697D50703024EB1B737BDD4DBEDAE3C0C196B8E66C2EE8358C2A569BB",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 7135,
+      "sha256": "1AA7A98697D50703024EB1B737BDD4DBEDAE3C0C196B8E66C2EE8358C2A569BB"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\三轮相位与无滑位移.csv",
+      "expected": "72CA891DF449110C7EA377BAE4D82B15D06C6AEBB63E53CCC1152DA8E34013D8",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 6941,
+      "sha256": "72CA891DF449110C7EA377BAE4D82B15D06C6AEBB63E53CCC1152DA8E34013D8"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "expected": "A478DC21AB9524F1EF1E2A33C7D9C740C47FF107EF055E025EE8820534A8FECC",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 84051,
+      "sha256": "A478DC21AB9524F1EF1E2A33C7D9C740C47FF107EF055E025EE8820534A8FECC"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\001.npz",
+      "expected": "3A415E6F71B3804413F0AE6AC535A8F8FA4C23C894172F468B87BD385B0602B7",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "3A415E6F71B3804413F0AE6AC535A8F8FA4C23C894172F468B87BD385B0602B7"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\002.npz",
+      "expected": "39A1E0E2AC0DFE91DC8B86DAACCCA73FC50A9AE8206DB95502F9A31AE1B5AA15",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "39A1E0E2AC0DFE91DC8B86DAACCCA73FC50A9AE8206DB95502F9A31AE1B5AA15"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\003.npz",
+      "expected": "3347213761D25F9AB253FCD0660C854F7B40003B114E4E4CFAC000431CF90FD0",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "3347213761D25F9AB253FCD0660C854F7B40003B114E4E4CFAC000431CF90FD0"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\004.npz",
+      "expected": "DA0549267E826B01E56C555B2A4E220ABA5DC561679A1A718B4B1C9F50A9ACEF",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "DA0549267E826B01E56C555B2A4E220ABA5DC561679A1A718B4B1C9F50A9ACEF"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\005.npz",
+      "expected": "689266F59993EF10BE9A76780D4EFAEF7C34753B8A6890CBB2E67E1F0F4D1F71",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "689266F59993EF10BE9A76780D4EFAEF7C34753B8A6890CBB2E67E1F0F4D1F71"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\006.npz",
+      "expected": "844B105F9FD8B725296A6F79348A7609AD6BFEF960452E01011EC31C0343D369",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 232,
+      "sha256": "844B105F9FD8B725296A6F79348A7609AD6BFEF960452E01011EC31C0343D369"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\007.npz",
+      "expected": "844B105F9FD8B725296A6F79348A7609AD6BFEF960452E01011EC31C0343D369",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 232,
+      "sha256": "844B105F9FD8B725296A6F79348A7609AD6BFEF960452E01011EC31C0343D369"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原始解\\008.npz",
+      "expected": "3A415E6F71B3804413F0AE6AC535A8F8FA4C23C894172F468B87BD385B0602B7",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 233,
+      "sha256": "3A415E6F71B3804413F0AE6AC535A8F8FA4C23C894172F468B87BD385B0602B7"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_释放后探针1.json",
+      "expected": "421AE418C44014D448E535A0C7BF2F6D828F65BA6AE00A30ADFCA06D7AFE0826",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641627,
+      "sha256": "421AE418C44014D448E535A0C7BF2F6D828F65BA6AE00A30ADFCA06D7AFE0826"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_释放后探针2.json",
+      "expected": "6A1C93696C1A70314D08DF9570B0A143A55188424538F163F13CFB2EC0478DC8",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641649,
+      "sha256": "6A1C93696C1A70314D08DF9570B0A143A55188424538F163F13CFB2EC0478DC8"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_释放后探针3.json",
+      "expected": "13271F52AA91F20A34C52654541C19DC0D9B3EF05DC236F381704D35A61EBD4D",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641650,
+      "sha256": "13271F52AA91F20A34C52654541C19DC0D9B3EF05DC236F381704D35A61EBD4D"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_释放后探针4.json",
+      "expected": "51860585B44DF6DA312D0B7E1382A7AE2F7F8567CEEEF63AA2BA8014F3539BE8",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641624,
+      "sha256": "51860585B44DF6DA312D0B7E1382A7AE2F7F8567CEEEF63AA2BA8014F3539BE8"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_锚0_WA-L零载.json",
+      "expected": "4126C437D3D3D9CCC24CBD07F6FD229D8A42D6A709ADF379838DEF4CB779CF8C",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641753,
+      "sha256": "4126C437D3D3D9CCC24CBD07F6FD229D8A42D6A709ADF379838DEF4CB779CF8C"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\B3_锚1_WA-L零载.json",
+      "expected": "24E5159CB1E1EA888F981357F16CE7750AC7D2DF43EDFCAE6FADB87AE455CCEA",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641746,
+      "sha256": "24E5159CB1E1EA888F981357F16CE7750AC7D2DF43EDFCAE6FADB87AE455CCEA"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\D3_WA-L始端零载独立复配.json",
+      "expected": "43CC1AF5C2E552F31E9D4C5CB37F3A1493D37168422BD1B010A4743F1D5361C5",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641767,
+      "sha256": "43CC1AF5C2E552F31E9D4C5CB37F3A1493D37168422BD1B010A4743F1D5361C5"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧\\D3_三轮最小已查足隙独立复配.json",
+      "expected": "37E904C21606356378102DE38B4AAA3A28376160FEDD34827C31A6146BC0CF02",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 641644,
+      "sha256": "37E904C21606356378102DE38B4AAA3A28376160FEDD34827C31A6146BC0CF02"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\同帧四接口与十二轴.csv",
+      "expected": "E1E1A92F424A3C4C8883953629A289DCB407E8946F3C9EAC598F0B74733EE5A7",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 38717,
+      "sha256": "E1E1A92F424A3C4C8883953629A289DCB407E8946F3C9EAC598F0B74733EE5A7"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\复现.md",
+      "expected": "84AE72B3074ED23252C5D531B523922CC1ADA68FD202BB4C27817EE650ED8D89",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 1148,
+      "sha256": "84AE72B3074ED23252C5D531B523922CC1ADA68FD202BB4C27817EE650ED8D89"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\联合审核机读.json",
+      "expected": "756A78EF6C8ACB4F22CFCBFE07E2627CD035D5F7B2D50BACB4AA124A445E1B2F",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 975,
+      "sha256": "756A78EF6C8ACB4F22CFCBFE07E2627CD035D5F7B2D50BACB4AA124A445E1B2F"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\调用.jsonl",
+      "expected": "1208E5D051BE6484E55333AFC26F9AFCAE926A10B37F614090892E92420CFED4",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 2953,
+      "sha256": "1208E5D051BE6484E55333AFC26F9AFCAE926A10B37F614090892E92420CFED4"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\调试试点登记.md",
+      "expected": "D810E21F70A57A1EF58067A5E67213C4C6CC978D8F8F916307C073E2D16AE7F8",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 1635,
+      "sha256": "D810E21F70A57A1EF58067A5E67213C4C6CC978D8F8F916307C073E2D16AE7F8"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\返回.jsonl",
+      "expected": "08F17788C3145977532DF2CA883B6283BC31EC83178D9723B110D4D5ABA80958",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 4065,
+      "sha256": "08F17788C3145977532DF2CA883B6283BC31EC83178D9723B110D4D5ABA80958"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\逐节点足轮间隙与状态.csv",
+      "expected": "9E0D3DD52C89E400935E4F5AAC576A79E1AC12D10AEBF69336091BDEAC105FDD",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\交付_SHA256.json",
+      "bytes": 8972,
+      "sha256": "9E0D3DD52C89E400935E4F5AAC576A79E1AC12D10AEBF69336091BDEAC105FDD"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\交付_SHA256.json",
+      "expected": "BD63CB1CC4413B45D878AA07A0359CED2AE2D90637E48697759F534135D8D9E6",
+      "origin": "阶段III正式归档指纹，由上轮前置核验继承",
+      "bytes": 12028,
+      "sha256": "BD63CB1CC4413B45D878AA07A0359CED2AE2D90637E48697759F534135D8D9E6"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向研究提案_v1.0_待三方联合审核.md",
+      "expected": "8B70476ED81CC4CCAB6A19499F8BCC55D1AF537C00B3908B0C85DC029D44D5D9",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16三轮支撑下左足净空与双足相对纵向偏差联合改善方向_正式执行任务书_v1.0_待三方签批.md",
+      "bytes": 8961,
+      "sha256": "8B70476ED81CC4CCAB6A19499F8BCC55D1AF537C00B3908B0C85DC029D44D5D9"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16轮式侧足轮共触构型搜索与零载—正载交接_正式执行任务书_v1.0_待三方签批.md",
+      "expected": "FF32D97CED4B5538F5AF2331AC2808BFCAD3BEAB45D15B5F827C9D889F42AB18",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 15373,
+      "sha256": "FF32D97CED4B5538F5AF2331AC2808BFCAD3BEAB45D15B5F827C9D889F42AB18"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\A_450端点原键重建.json",
+      "expected": "4D0FC97FD98A2859835DC311525224B1113B270D97EA796709CD6938E1924853",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\交付_SHA256.json",
+      "bytes": 109611,
+      "sha256": "4D0FC97FD98A2859835DC311525224B1113B270D97EA796709CD6938E1924853"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\同帧见证\\C_L_接续_80.json",
+      "expected": "7EA3640EDC588EF6BABD7C2DB29E0412FB16432224C18A3771D96B0EBF70F0D6",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 614117,
+      "sha256": "7EA3640EDC588EF6BABD7C2DB29E0412FB16432224C18A3771D96B0EBF70F0D6"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\A0_签批附录34项指纹.json",
+      "expected": "D7FC8A96BFFC29ABDD95345BE3BD370BD7210EB38D3849140416FAEA055230A0",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 15498,
+      "sha256": "D7FC8A96BFFC29ABDD95345BE3BD370BD7210EB38D3849140416FAEA055230A0"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_材料边界与镜像扫掠投影.geojson",
+      "expected": "DB6143AB409B65CA39BA1ABD604FEDD8AC83A048FE9A04933C9A0F8F3AFB1D17",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 113314,
+      "sha256": "DB6143AB409B65CA39BA1ABD604FEDD8AC83A048FE9A04933C9A0F8F3AFB1D17"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_CPE指定安装区高置同轴双驱动联合优化\\B_冻结种子杆长与分支.csv",
+      "expected": "E49A4B95D1C611A18C31CE356AA875D92D3B82C2F7A2FAC8AA836293EB5D3A76",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 27622,
+      "sha256": "E49A4B95D1C611A18C31CE356AA875D92D3B82C2F7A2FAC8AA836293EB5D3A76"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3.py",
+      "expected": "D73F20B16A51322070127EA6FC3123FC5F947EDE654D87D3D94479EEA3AD4218",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\交付_SHA256.json",
+      "bytes": 8169,
+      "sha256": "D73F20B16A51322070127EA6FC3123FC5F947EDE654D87D3D94479EEA3AD4218"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3_route.py",
+      "expected": "9CD5A70959AFB626A49EBF5064197C15D17D0556C159E73C6223C46D29D6165A",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\交付_SHA256.json",
+      "bytes": 10286,
+      "sha256": "9CD5A70959AFB626A49EBF5064197C15D17D0556C159E73C6223C46D29D6165A"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\n16_model.py",
+      "expected": "D819777177AD8E166960B81F560162D467E5704B0DE793A760075CD1AE617D92",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 19962,
+      "sha256": "D819777177AD8E166960B81F560162D467E5704B0DE793A760075CD1AE617D92"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\differential.py",
+      "expected": "1731CE65910F6CF557F715512A7F2DBBB958B03A2EC9BCC9A83611E67B3A7442",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 8837,
+      "sha256": "1731CE65910F6CF557F715512A7F2DBBB958B03A2EC9BCC9A83611E67B3A7442"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_contact_model.py",
+      "expected": "C995CA5D905AEDDF46FB9D870D51DA0BE1343CDE22631552F55B07AC9BF249BE",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 12184,
+      "sha256": "C995CA5D905AEDDF46FB9D870D51DA0BE1343CDE22631552F55B07AC9BF249BE"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_stage_b_ankle.py",
+      "expected": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 16116,
+      "sha256": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\screen_four_angles.py",
+      "expected": "DF53000E209EA7D1112E028F0B1E97763DC71B5DB7BDC929F2767C3D1B55E209",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 12332,
+      "sha256": "DF53000E209EA7D1112E028F0B1E97763DC71B5DB7BDC929F2767C3D1B55E209"
+    },
+    {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\search_footwheel.py",
+      "expected": "9A14CD68EDDE2707F179AF5D619262D8583C7D25884B06C63836DD3C7BCE522F",
+      "origin": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16轮式侧足轮共触_零正载交接\\原件终检与实际读取.json",
+      "bytes": 10011,
+      "sha256": "9A14CD68EDDE2707F179AF5D619262D8583C7D25884B06C63836DD3C7BCE522F"
+    }
+  ],
+  "states": [
+    {
+      "row": 1,
+      "s": 0.0,
+      "seed": "A_C_450",
+      "key": "B3_锚0_WA-L零载",
+      "source": "A_两锚点原姿态载荷相位.json；B3_三轮初筛与卸载锚点.json/release/0",
+      "body": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        0.0,
+        0.45
+      ],
+      "foot_xyz": [
+        [
+          0.3729067725613708,
+          -0.12499999999999992,
+          0.07177903097482058
+        ],
+        [
+          0.3729067725613708,
+          0.12500000000000008,
+          0.07177903097482058
+        ]
+      ],
+      "reference_body": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        0.0,
+        0.45
+      ],
+      "reference_foot": [
+        [
+          0.3729067725613708,
+          -0.12499999999999992,
+          0.07177903097482058
+        ],
+        [
+          0.3729067725613708,
+          0.12500000000000008,
+          0.07177903097482058
+        ]
+      ],
+      "leg_axes_deg": [
+        [
+          [
+            45.19186225753591,
+            45.19186225753591
+          ],
+          [
+            43.545987306571554,
+            43.545987306571554
+          ]
+        ],
+        [
+          [
+            45.19186225753591,
+            45.19186225753591
+          ],
+          [
+            43.545987306571554,
+            43.545987306571554
+          ]
+        ]
+      ],
+      "N16_crank_deg": [
+        [
+          -60.12965793490117,
+          60.12965793490117
+        ],
+        [
+          60.12965793490117,
+          -60.12965793490117
+        ]
+      ],
+      "theta": [
+        [
+          90.0,
+          90.0
+        ],
+        [
+          90.0,
+          90.0
+        ]
+      ],
+      "branch": "原450 wheel_root_1同平面装配支",
+      "wheels": [
+        {
+          "key": "WM-L",
+          "axis": [
+            1.0322522651504597e-16,
+            -1.0,
+            -1.1517199938387113e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.17828251509768056,
+              -0.12499999999999993,
+              3.0531133177191805e-16
+            ]
+          ],
+          "center_m": [
+            0.17828251509768056,
+            -0.12499999999999994,
+            0.08350718781016797
+          ],
+          "gap_m": 3.0531133177191805e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-L",
+          "axis": [
+            1.0322522651504597e-16,
+            -1.0,
+            -1.1517199938387113e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.19472900730786907,
+              -0.11299999999999996,
+              1.4015994207075103e-16
+            ],
+            [
+              -0.19472900730786907,
+              -0.10499999999999995,
+              1.41081318065822e-16
+            ],
+            [
+              -0.19472900730786907,
+              -0.13699999999999996,
+              1.373958140855381e-16
+            ],
+            [
+              -0.19472900730786907,
+              -0.14499999999999996,
+              1.3647443809046714e-16
+            ]
+          ],
+          "center_m": [
+            -0.19472900730786907,
+            -0.12499999999999997,
+            0.06416565212421133
+          ],
+          "gap_m": 1.3647443809046714e-16,
+          "host": "同侧 CPE",
+          "contact": "不承载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WM-R",
+          "axis": [
+            1.0322522651504597e-16,
+            -1.0,
+            -1.1517199938387113e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.17828251509768056,
+              0.12500000000000006,
+              3.0531133177191805e-16
+            ]
+          ],
+          "center_m": [
+            0.17828251509768056,
+            0.12500000000000006,
+            0.08350718781016797
+          ],
+          "gap_m": 3.0531133177191805e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-R",
+          "axis": [
+            1.0322522651504597e-16,
+            -1.0,
+            -1.1517199938387113e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.19472900730786907,
+              0.13700000000000004,
+              1.4015994207075103e-16
+            ],
+            [
+              -0.19472900730786907,
+              0.14500000000000002,
+              1.41081318065822e-16
+            ],
+            [
+              -0.19472900730786907,
+              0.11300000000000003,
+              1.373958140855381e-16
+            ],
+            [
+              -0.19472900730786907,
+              0.10500000000000002,
+              1.3647443809046714e-16
+            ]
+          ],
+          "center_m": [
+            -0.19472900730786907,
+            0.12500000000000003,
+            0.06416565212421133
+          ],
+          "gap_m": 1.3647443809046714e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        }
+      ],
+      "g_m": [
+        0.021779030974820576,
+        0.021779030974820576
+      ],
+      "source_geometry_constraints": null,
+      "original_issues": [],
+      "phase": {
+        "WM-L": 0.0,
+        "WA-L": 0.0,
+        "WM-R": 0.0,
+        "WA-R": 0.0
+      },
+      "phase_missing": null,
+      "source_matrix": "两锚点原矩阵＋同点解析",
+      "load_records": [
+        "B3_锚0_WA-L零载",
+        "D3_WA-L始端零载独立复配"
+      ],
+      "load_absent": false
+    },
+    {
+      "row": 2,
+      "s": 0.0166015625,
+      "seed": "D_C1四轮裕量末节点",
+      "key": "B3_锚1_WA-L零载",
+      "source": "A_两锚点原姿态载荷相位.json；B3_三轮初筛与卸载锚点.json/release/1",
+      "body": [
+        -0.0019348398494584364,
+        0.0,
+        0.0,
+        -0.0,
+        0.0,
+        0.4567978866995708
+      ],
+      "foot_xyz": [
+        [
+          0.38658466208218967,
+          -0.12499999999999992,
+          0.07177903097482025
+        ],
+        [
+          0.38658466208218967,
+          0.12500000000000008,
+          0.07177903097482025
+        ]
+      ],
+      "reference_body": [
+        -0.0019348398494584364,
+        -0.00244131059541088,
+        0.0013920155909465557,
+        0.0035224574513872398,
+        0.0021095878218619656,
+        0.4567978866995708
+      ],
+      "reference_foot": [
+        [
+          0.3667159374700199,
+          -0.12499999999999992,
+          0.07141746503090265
+        ],
+        [
+          0.3667159374700199,
+          0.12500000000000008,
+          0.07150047284340266
+        ]
+      ],
+      "leg_axes_deg": [
+        [
+          [
+            47.750875939710724,
+            47.750875939710724
+          ],
+          [
+            42.17159555017597,
+            42.17159555017597
+          ]
+        ],
+        [
+          [
+            47.750875939710724,
+            47.750875939710724
+          ],
+          [
+            42.17159555017597,
+            42.17159555017597
+          ]
+        ]
+      ],
+      "N16_crank_deg": [
+        [
+          -60.12965793490117,
+          60.12965793490117
+        ],
+        [
+          60.12965793490117,
+          -60.12965793490117
+        ]
+      ],
+      "theta": [
+        [
+          90.0,
+          90.0
+        ],
+        [
+          90.0,
+          90.0
+        ]
+      ],
+      "branch": "原450 wheel_root_1同平面装配支",
+      "wheels": [
+        {
+          "key": "WM-L",
+          "axis": [
+            9.676488609118893e-17,
+            -1.0,
+            -1.0574388537680585e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.19196040461849945,
+              -0.12499999999999993,
+              -2.7755575615628914e-17
+            ]
+          ],
+          "center_m": [
+            0.19196040461849945,
+            -0.12499999999999994,
+            0.08350718781016764
+          ],
+          "gap_m": -2.7755575615628914e-17,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-L",
+          "axis": [
+            9.676488609118893e-17,
+            -1.0,
+            -1.0574388537680585e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.1810511177870502,
+              -0.11299999999999998,
+              -1.9302010268488073e-16
+            ],
+            [
+              -0.1810511177870502,
+              -0.10499999999999997,
+              -1.9217415160186627e-16
+            ],
+            [
+              -0.1810511177870502,
+              -0.13699999999999998,
+              -1.9555795593392406e-16
+            ],
+            [
+              -0.1810511177870502,
+              -0.14499999999999996,
+              -1.9640390701693852e-16
+            ]
+          ],
+          "center_m": [
+            -0.1810511177870502,
+            -0.12499999999999997,
+            0.06416565212421099
+          ],
+          "gap_m": -1.9640390701693852e-16,
+          "host": "同侧 CPE",
+          "contact": "不承载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WM-R",
+          "axis": [
+            9.676488609118893e-17,
+            -1.0,
+            -1.0574388537680585e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.19196040461849945,
+              0.12500000000000006,
+              -2.7755575615628914e-17
+            ]
+          ],
+          "center_m": [
+            0.19196040461849945,
+            0.12500000000000006,
+            0.08350718781016764
+          ],
+          "gap_m": -2.7755575615628914e-17,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-R",
+          "axis": [
+            9.676488609118893e-17,
+            -1.0,
+            -1.0574388537680585e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.1810511177870502,
+              0.13700000000000004,
+              -1.9302010268488073e-16
+            ],
+            [
+              -0.1810511177870502,
+              0.14500000000000002,
+              -1.9217415160186627e-16
+            ],
+            [
+              -0.1810511177870502,
+              0.11300000000000003,
+              -1.9555795593392406e-16
+            ],
+            [
+              -0.1810511177870502,
+              0.10500000000000002,
+              -1.9640390701693852e-16
+            ]
+          ],
+          "center_m": [
+            -0.1810511177870502,
+            0.12500000000000003,
+            0.06416565212421099
+          ],
+          "gap_m": -1.9640390701693852e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        }
+      ],
+      "g_m": [
+        0.021779030974820243,
+        0.021779030974820243
+      ],
+      "source_geometry_constraints": null,
+      "original_issues": [],
+      "phase": {
+        "WM-L": -0.1637929605761786,
+        "WA-L": -0.2131652849774014,
+        "WM-R": -0.1637929605761786,
+        "WA-R": -0.2131652849774014
+      },
+      "phase_missing": null,
+      "source_matrix": "两锚点原矩阵＋同点解析",
+      "load_records": [
+        "B3_锚1_WA-L零载"
+      ],
+      "load_absent": false
+    },
+    {
+      "row": 3,
+      "s": 0.00390625,
+      "seed": "A_C_450",
+      "key": "B3_释放后探针1",
+      "source": "BCD_三轮降足有限接续与复核.json/probes/0",
+      "body": [
+        0.003270438782571998,
+        0.0,
+        0.0,
+        0.00082854914947883,
+        0.0,
+        0.450390625
+      ],
+      "foot_xyz": [
+        [
+          0.3658752016701408,
+          -0.12499999999999992,
+          0.06886109598068357
+        ],
+        [
+          0.3770250092919651,
+          0.12500000000000008,
+          0.07177903097482041
+        ]
+      ],
+      "reference_body": [
+        -0.0004552564351666909,
+        -0.0005744260224496188,
+        0.0003282010556865169,
+        0.000828549149479052,
+        0.0004968139399516222,
+        0.45159950275284017
+      ],
+      "reference_foot": [
+        [
+          0.37145010548105295,
+          -0.12499999999999992,
+          0.07169395663507519
+        ],
+        [
+          0.37145010548105295,
+          0.12500000000000008,
+          0.07171348788507519
+        ]
+      ],
+      "leg_axes_deg": [
+        [
+          [
+            43.517736283943265,
+            43.517736283943265
+          ],
+          [
+            43.075006821443246,
+            43.075006821443246
+          ]
+        ],
+        [
+          [
+            45.28465745947673,
+            45.28465745947673
+          ],
+          [
+            43.42007470604947,
+            43.42007470604947
+          ]
+        ]
+      ],
+      "N16_crank_deg": [
+        [
+          -59.00191171844073,
+          59.00191171844073
+        ],
+        [
+          60.12965793490117,
+          -60.12965793490122
+        ]
+      ],
+      "theta": [
+        [
+          90.0,
+          90.0
+        ],
+        [
+          90.0,
+          90.0
+        ]
+      ],
+      "branch": "wheel_root_1，C 负根＋原D支",
+      "wheels": [
+        {
+          "key": "WM-L",
+          "axis": [
+            1.0367878093892402e-16,
+            -1.0,
+            -1.199273689559432e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.17144875478039906,
+              -0.12499999999999993,
+              1.942890293094024e-16
+            ]
+          ],
+          "center_m": [
+            0.17144875478039906,
+            -0.12499999999999994,
+            0.08350718781016786
+          ],
+          "gap_m": 1.942890293094024e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-L",
+          "axis": [
+            1.0367878093892402e-16,
+            -1.0,
+            -1.199273689559432e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.20181091677149307,
+              -0.11299999999999996,
+              0.005597138901428629
+            ],
+            [
+              -0.20181091677149307,
+              -0.10499999999999995,
+              0.00559713890142863
+            ],
+            [
+              -0.20181091677149307,
+              -0.13699999999999996,
+              0.005597138901428626
+            ],
+            [
+              -0.20181091677149307,
+              -0.14499999999999996,
+              0.005597138901428625
+            ]
+          ],
+          "center_m": [
+            -0.20181091677149307,
+            -0.12499999999999997,
+            0.06976279102563981
+          ],
+          "gap_m": 0.005597138901428625,
+          "host": "同侧 CPE",
+          "contact": "不承载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WM-R",
+          "axis": [
+            1.0283232071755413e-16,
+            -1.0,
+            -1.1460914440446973e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.18240075182827492,
+              0.12500000000000006,
+              1.3877787807814457e-16
+            ]
+          ],
+          "center_m": [
+            0.18240075182827492,
+            0.12500000000000006,
+            0.0835071878101678
+          ],
+          "gap_m": 1.3877787807814457e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-R",
+          "axis": [
+            1.0283232071755413e-16,
+            -1.0,
+            -1.1460914440446973e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.19061077057727469,
+              0.13700000000000004,
+              -8.18914171140331e-17
+            ],
+            [
+              -0.19061077057727469,
+              0.14500000000000002,
+              -8.097454395879735e-17
+            ],
+            [
+              -0.19061077057727469,
+              0.11300000000000003,
+              -8.464203657974038e-17
+            ],
+            [
+              -0.19061077057727469,
+              0.10500000000000002,
+              -8.555890973497613e-17
+            ]
+          ],
+          "center_m": [
+            -0.19061077057727469,
+            0.12500000000000003,
+            0.0641656521242111
+          ],
+          "gap_m": -8.555890973497613e-17,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        }
+      ],
+      "g_m": [
+        0.01886109598068357,
+        0.02177903097482041
+      ],
+      "source_geometry_constraints": {
+        "leg_margin_deg": [
+          5.482263716056735,
+          5.482263716056735,
+          5.924993178556754,
+          5.924993178556754,
+          3.7153425405232667,
+          3.7153425405232667,
+          5.579925293950531,
+          5.579925293950531
+        ],
+        "theta_margin_deg": [
+          [
+            10.0,
+            10.0
+          ],
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "roll_margin_deg": [
+          29.999999999999993,
+          29.999999999999993
+        ],
+        "pitch_margin_deg": [
+          52.67345037567877,
+          51.81401368298256
+        ],
+        "yaw_margin_deg": [
+          0.04999999999999539,
+          0.04999999999999531
+        ],
+        "passive_leg_sine_margin": [
+          0.9687500872337494,
+          0.9710996148438827
+        ],
+        "upper_sigma_margin": [
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ],
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ]
+        ],
+        "leg_closure_margin_m": 5e-05,
+        "above_ground_proxy_m": 0.0848779845990474
+      },
+      "original_issues": [],
+      "phase": {
+        "WM-L": 0.09683439649310513,
+        "WM-R": -0.04931595517210015,
+        "WA-R": -0.06418132745884607,
+        "WA-L": null
+      },
+      "phase_missing": "离地WA-L自由相位未指定",
+      "source_matrix": "本状态解析恢复，禁止邻点替代",
+      "load_records": [
+        "B3_释放后探针1"
+      ],
+      "load_absent": false
+    },
+    {
+      "row": 4,
+      "s": 0.0078125,
+      "seed": "A_C_450",
+      "key": "B3_释放后探针2",
+      "source": "BCD_三轮降足有限接续与复核.json/probes/1",
+      "body": [
+        0.006265639153493549,
+        0.0,
+        0.0,
+        0.0016572612070429038,
+        0.0,
+        0.45078125
+      ],
+      "foot_xyz": [
+        [
+          0.359113364285459,
+          -0.12499999999999994,
+          0.06594645629542023
+        ],
+        [
+          0.38087351251601115,
+          0.1250000000000001,
+          0.07177903097482013
+        ]
+      ],
+      "reference_body": [
+        -0.0009105128703333818,
+        -0.0011488520448992377,
+        0.000655990773629155,
+        0.0016572612070429038,
+        0.0009933564337934787,
+        0.4531990055056803
+      ],
+      "reference_foot": [
+        [
+          0.36999343840073506,
+          -0.12499999999999992,
+          0.07160888229532979
+        ],
+        [
+          0.36999343840073506,
+          0.12500000000000008,
+          0.0716479447953298
+        ]
+      ],
+      "leg_axes_deg": [
+        [
+          [
+            41.933463254884934,
+            41.933463254884934
+          ],
+          [
+            42.56301559923679,
+            42.56301559923679
+          ]
+        ],
+        [
+          [
+            45.37819504202239,
+            45.37819504202239
+          ],
+          [
+            43.29411501098111,
+            43.29411501098111
+          ]
+        ]
+      ],
+      "N16_crank_deg": [
+        [
+          -57.88468985520187,
+          57.88468985520187
+        ],
+        [
+          60.12965793490117,
+          -60.12965793490117
+        ]
+      ],
+      "theta": [
+        [
+          90.0,
+          90.0
+        ],
+        [
+          90.0,
+          90.0
+        ]
+      ],
+      "branch": "wheel_root_1，C 负根＋原D支",
+      "wheels": [
+        {
+          "key": "WM-L",
+          "axis": [
+            1.0389475839205386e-16,
+            -1.0000000000000002,
+            -1.2450738205559396e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.1649284730999853,
+              -0.12499999999999996,
+              8.326672684688674e-17
+            ]
+          ],
+          "center_m": [
+            0.1649284730999853,
+            -0.12499999999999997,
+            0.08350718781016775
+          ],
+          "gap_m": 8.326672684688674e-17,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-L",
+          "axis": [
+            1.0389475839205386e-16,
+            -1.0000000000000002,
+            -1.2450738205559396e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.2084953657468278,
+              -0.11299999999999999,
+              0.011197370234150102
+            ],
+            [
+              -0.2084953657468278,
+              -0.10499999999999998,
+              0.011197370234150102
+            ],
+            [
+              -0.2084953657468278,
+              -0.13699999999999998,
+              0.011197370234150099
+            ],
+            [
+              -0.2084953657468278,
+              -0.145,
+              0.011197370234150099
+            ]
+          ],
+          "center_m": [
+            -0.2084953657468278,
+            -0.125,
+            0.07536302235836129
+          ],
+          "gap_m": 0.011197370234150099,
+          "host": "同侧 CPE",
+          "contact": "不承载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WM-R",
+          "axis": [
+            1.0244229399276346e-16,
+            -1.0000000000000002,
+            -1.1404916563870099e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.1862492550523209,
+              0.12500000000000008,
+              -1.3877787807814457e-16
+            ]
+          ],
+          "center_m": [
+            0.1862492550523209,
+            0.12500000000000008,
+            0.08350718781016753
+          ],
+          "gap_m": -1.3877787807814457e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-R",
+          "axis": [
+            1.0244229399276346e-16,
+            -1.0000000000000002,
+            -1.1404916563870099e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.18676226735322887,
+              0.13700000000000007,
+              -1.92920439321738e-16
+            ],
+            [
+              -0.18676226735322887,
+              0.14500000000000007,
+              -1.9200804599662837e-16
+            ],
+            [
+              -0.18676226735322887,
+              0.11300000000000004,
+              -1.956576192970668e-16
+            ],
+            [
+              -0.18676226735322887,
+              0.10500000000000005,
+              -1.9657001262217642e-16
+            ]
+          ],
+          "center_m": [
+            -0.18676226735322887,
+            0.12500000000000006,
+            0.06416565212421099
+          ],
+          "gap_m": -1.9657001262217642e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        }
+      ],
+      "g_m": [
+        0.015946456295420228,
+        0.021779030974820132
+      ],
+      "source_geometry_constraints": {
+        "leg_margin_deg": [
+          7.066536745115066,
+          7.066536745115066,
+          6.436984400763208,
+          6.436984400763208,
+          3.6218049579776093,
+          3.6218049579776093,
+          5.705884989018891,
+          5.705884989018891
+        ],
+        "theta_margin_deg": [
+          [
+            10.0,
+            10.0
+          ],
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "roll_margin_deg": [
+          29.999999999999993,
+          29.999999999999993
+        ],
+        "pitch_margin_deg": [
+          53.53288706837503,
+          51.81401368298259
+        ],
+        "yaw_margin_deg": [
+          0.0499999999999955,
+          0.04999999999999533
+        ],
+        "passive_leg_sine_margin": [
+          0.966914552063405,
+          0.9714530899907825
+        ],
+        "upper_sigma_margin": [
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ],
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ]
+        ],
+        "leg_closure_margin_m": 5e-05,
+        "above_ground_proxy_m": 0.08487798459904723
+      },
+      "original_issues": [],
+      "phase": {
+        "WM-L": 0.18991488095674186,
+        "WM-R": -0.09540184699729895,
+        "WA-R": -0.12415894938959332,
+        "WA-L": null
+      },
+      "phase_missing": "离地WA-L自由相位未指定",
+      "source_matrix": "本状态解析恢复，禁止邻点替代",
+      "load_records": [
+        "B3_释放后探针2"
+      ],
+      "load_absent": false
+    },
+    {
+      "row": 5,
+      "s": 0.01171875,
+      "seed": "A_C_450",
+      "key": "B3_释放后探针3",
+      "source": "BCD_三轮降足有限接续与复核.json/probes/2",
+      "body": [
+        0.008377688218601952,
+        0.0,
+        0.0,
+        0.0024861358794947552,
+        0.0,
+        0.451171875
+      ],
+      "foot_xyz": [
+        [
+          0.3532290837851448,
+          -0.12499999999999992,
+          0.06342360767435751
+        ],
+        [
+          0.38384445885568974,
+          0.12500000000000008,
+          0.07177903097482019
+        ]
+      ],
+      "reference_body": [
+        -0.0013657693055000727,
+        -0.0017232780673488565,
+        0.000983369522033897,
+        0.0024861358794947552,
+        0.0014896281094515557,
+        0.4547985082585206
+      ],
+      "reference_foot": [
+        [
+          0.36853677132041723,
+          -0.12499999999999992,
+          0.0715238079555844
+        ],
+        [
+          0.36853677132041723,
+          0.12500000000000008,
+          0.0715824017055844
+        ]
+      ],
+      "leg_axes_deg": [
+        [
+          [
+            40.63206520963534,
+            40.63206520963534
+          ],
+          [
+            42.07399740152231,
+            42.07399740152231
+          ]
+        ],
+        [
+          [
+            45.47248810699851,
+            45.47248810699851
+          ],
+          [
+            43.16810328800517,
+            43.16810328800517
+          ]
+        ]
+      ],
+      "N16_crank_deg": [
+        [
+          -56.92467237852557,
+          56.92467237852557
+        ],
+        [
+          60.12965793490117,
+          -60.12965793490117
+        ]
+      ],
+      "theta": [
+        [
+          90.0,
+          90.0
+        ],
+        [
+          90.0,
+          90.0
+        ]
+      ],
+      "branch": "wheel_root_1，C 负根＋原D支",
+      "wheels": [
+        {
+          "key": "WM-L",
+          "axis": [
+            1.0384929855160186e-16,
+            -1.0,
+            -1.2826390795326604e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.15928888407148104,
+              -0.12499999999999992,
+              -2.7755575615628914e-17
+            ]
+          ],
+          "center_m": [
+            0.15928888407148104,
+            -0.12499999999999993,
+            0.08350718781016764
+          ],
+          "gap_m": -2.7755575615628914e-17,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-L",
+          "axis": [
+            1.0384929855160186e-16,
+            -1.0,
+            -1.2826390795326604e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.21420927207411378,
+              -0.11299999999999996,
+              0.016052431577240595
+            ],
+            [
+              -0.21420927207411378,
+              -0.10499999999999995,
+              0.016052431577240598
+            ],
+            [
+              -0.21420927207411378,
+              -0.13699999999999996,
+              0.016052431577240595
+            ],
+            [
+              -0.21420927207411378,
+              -0.14499999999999996,
+              0.01605243157724059
+            ]
+          ],
+          "center_m": [
+            -0.21420927207411378,
+            -0.12499999999999997,
+            0.08021808370145178
+          ],
+          "gap_m": 0.01605243157724059,
+          "host": "同侧 CPE",
+          "contact": "不承载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WM-R",
+          "axis": [
+            1.0205509869280423e-16,
+            -1.0,
+            -1.134920028007751e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.18922020139199952,
+              0.12500000000000006,
+              -8.326672684688674e-17
+            ]
+          ],
+          "center_m": [
+            0.18922020139199952,
+            0.12500000000000006,
+            0.08350718781016758
+          ],
+          "gap_m": -8.326672684688674e-17,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-R",
+          "axis": [
+            1.0205509869280423e-16,
+            -1.0,
+            -1.134920028007751e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.1837913210135502,
+              0.13700000000000004,
+              -2.4843827650705093e-16
+            ],
+            [
+              -0.1837913210135502,
+              0.14500000000000002,
+              -2.475303404846447e-16
+            ],
+            [
+              -0.1837913210135502,
+              0.11300000000000003,
+              -2.511620845742695e-16
+            ],
+            [
+              -0.1837913210135502,
+              0.10500000000000002,
+              -2.520700205966757e-16
+            ]
+          ],
+          "center_m": [
+            -0.1837913210135502,
+            0.12500000000000003,
+            0.06416565212421094
+          ],
+          "gap_m": -2.520700205966757e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        }
+      ],
+      "g_m": [
+        0.013423607674357504,
+        0.021779030974820188
+      ],
+      "source_geometry_constraints": {
+        "leg_margin_deg": [
+          8.367934790364657,
+          8.367934790364657,
+          6.926002598477687,
+          6.926002598477687,
+          3.5275118930014884,
+          3.5275118930014884,
+          5.83189671199483,
+          5.83189671199483
+        ],
+        "theta_margin_deg": [
+          [
+            10.0,
+            10.0
+          ],
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "roll_margin_deg": [
+          29.999999999999993,
+          29.999999999999993
+        ],
+        "pitch_margin_deg": [
+          54.27773220204511,
+          51.814013682982576
+        ],
+        "yaw_margin_deg": [
+          0.0499999999999956,
+          0.049999999999995354
+        ],
+        "passive_leg_sine_margin": [
+          0.9654909022825608,
+          0.9718052627842545
+        ],
+        "upper_sigma_margin": [
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ],
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ]
+        ],
+        "leg_closure_margin_m": 5e-05,
+        "above_ground_proxy_m": 0.08487798459904723
+      },
+      "original_issues": [],
+      "phase": {
+        "WM-L": 0.2704490558750069,
+        "WM-R": -0.13097898014699055,
+        "WA-R": -0.17046014389670383,
+        "WA-L": null
+      },
+      "phase_missing": "离地WA-L自由相位未指定",
+      "source_matrix": "本状态解析恢复，禁止邻点替代",
+      "load_records": [
+        "B3_释放后探针3"
+      ],
+      "load_absent": false
+    },
+    {
+      "row": 6,
+      "s": 0.0166015625,
+      "seed": "A_C_450",
+      "key": "B3_释放后探针4",
+      "source": "BCD_三轮降足有限接续与复核.json/probes/3",
+      "body": [
+        0.00883326975807403,
+        0.0,
+        0.0,
+        0.0035224574513872398,
+        0.0,
+        0.45166015625
+      ],
+      "foot_xyz": [
+        [
+          0.3480502052754905,
+          -0.12499999999999992,
+          0.06148524217106427
+        ],
+        [
+          0.38538166966454923,
+          0.12500000000000008,
+          0.07177903097482025
+        ]
+      ],
+      "reference_body": [
+        -0.0019348398494584364,
+        -0.00244131059541088,
+        0.0013920155909465557,
+        0.0035224574513872398,
+        0.0021095878218619656,
+        0.4567978866995708
+      ],
+      "reference_foot": [
+        [
+          0.3667159374700199,
+          -0.12499999999999992,
+          0.07141746503090265
+        ],
+        [
+          0.3667159374700199,
+          0.12500000000000008,
+          0.07150047284340266
+        ]
+      ],
+      "leg_axes_deg": [
+        [
+          [
+            39.69800749160395,
+            39.69800749160395
+          ],
+          [
+            41.62417820583706,
+            41.62417820583706
+          ]
+        ],
+        [
+          [
+            45.59143740762724,
+            45.59143740762724
+          ],
+          [
+            43.010507786051626,
+            43.010507786051626
+          ]
+        ]
+      ],
+      "N16_crank_deg": [
+        [
+          -56.19126215102644,
+          56.19126215102644
+        ],
+        [
+          60.12965793490117,
+          -60.12965793490122
+        ]
+      ],
+      "theta": [
+        [
+          90.0,
+          90.0
+        ],
+        [
+          90.0,
+          90.0
+        ]
+      ],
+      "branch": "wheel_root_1，C 负根＋原D支",
+      "wheels": [
+        {
+          "key": "WM-L",
+          "axis": [
+            1.0352274993250138e-16,
+            -1.0,
+            -1.3078701574567055e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.1543205349451158,
+              -0.12499999999999992,
+              -1.942890293094024e-16
+            ]
+          ],
+          "center_m": [
+            0.1543205349451158,
+            -0.12499999999999993,
+            0.08350718781016747
+          ],
+          "gap_m": -1.942890293094024e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-L",
+          "axis": [
+            1.0352274993250138e-16,
+            -1.0,
+            -1.3078701574567055e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.21919183694120128,
+              -0.11299999999999996,
+              0.019787515343150125
+            ],
+            [
+              -0.21919183694120128,
+              -0.10499999999999995,
+              0.01978751534315013
+            ],
+            [
+              -0.21919183694120128,
+              -0.13699999999999996,
+              0.019787515343150125
+            ],
+            [
+              -0.21919183694120128,
+              -0.14499999999999996,
+              0.01978751534315012
+            ]
+          ],
+          "center_m": [
+            -0.21919183694120128,
+            -0.12499999999999997,
+            0.08395316746736131
+          ],
+          "gap_m": 0.01978751534315012,
+          "host": "同侧 CPE",
+          "contact": "不承载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WM-R",
+          "axis": [
+            1.0157501453351459e-16,
+            -1.0,
+            -1.127994178898178e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.190757412200859,
+              0.12500000000000006,
+              -2.7755575615628914e-17
+            ]
+          ],
+          "center_m": [
+            0.190757412200859,
+            0.12500000000000006,
+            0.08350718781016764
+          ],
+          "gap_m": -2.7755575615628914e-17,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-R",
+          "axis": [
+            1.0157501453351459e-16,
+            -1.0,
+            -1.127994178898178e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.18225411020469062,
+              0.13700000000000004,
+              -1.9293543629472459e-16
+            ],
+            [
+              -0.18225411020469062,
+              0.14500000000000002,
+              -1.9203304095160605e-16
+            ],
+            [
+              -0.18225411020469062,
+              0.11300000000000003,
+              -1.956426223240802e-16
+            ],
+            [
+              -0.18225411020469062,
+              0.10500000000000002,
+              -1.9654501766719874e-16
+            ]
+          ],
+          "center_m": [
+            -0.18225411020469062,
+            0.12500000000000003,
+            0.06416565212421099
+          ],
+          "gap_m": -1.9654501766719874e-16,
+          "host": "同侧 CPE",
+          "contact": "归档正载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        }
+      ],
+      "g_m": [
+        0.011485242171064267,
+        0.021779030974820243
+      ],
+      "source_geometry_constraints": {
+        "leg_margin_deg": [
+          9.301992508396047,
+          9.301992508396047,
+          7.375821794162938,
+          7.375821794162938,
+          3.4085625923727605,
+          3.4085625923727605,
+          5.989492213948374,
+          5.989492213948374
+        ],
+        "theta_margin_deg": [
+          [
+            10.0,
+            10.0
+          ],
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "roll_margin_deg": [
+          29.999999999999993,
+          29.999999999999993
+        ],
+        "pitch_margin_deg": [
+          54.85068999717596,
+          51.81401368298256
+        ],
+        "yaw_margin_deg": [
+          0.04999999999999569,
+          0.049999999999995375
+        ],
+        "passive_leg_sine_margin": [
+          0.9646297764957539,
+          0.9722435830062088
+        ],
+        "upper_sigma_margin": [
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ],
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ]
+        ],
+        "leg_closure_margin_m": 5e-05,
+        "above_ground_proxy_m": 0.08487798459904729
+      },
+      "original_issues": [],
+      "phase": {
+        "WM-L": 0.33994512150302875,
+        "WM-R": -0.1493871058325777,
+        "WA-R": -0.19441705476677282,
+        "WA-L": null
+      },
+      "phase_missing": "离地WA-L自由相位未指定",
+      "source_matrix": "本状态解析恢复，禁止邻点替代",
+      "load_records": [
+        "B3_释放后探针4",
+        "D3_三轮最小已查足隙独立复配"
+      ],
+      "load_absent": false
+    },
+    {
+      "row": 7,
+      "s": 0.0625,
+      "seed": "D_C1四轮裕量末节点",
+      "key": "正式粗站_seed1_1/16",
+      "source": "B3_三轮初筛与卸载锚点.json/coarse/1/nodes/2",
+      "body": [
+        -0.01615803917161491,
+        0.0,
+        0.0,
+        0.013276172076077453,
+        0.0,
+        0.45569204404544283
+      ],
+      "foot_xyz": [
+        [
+          0.3295128916654401,
+          -0.12499999999999992,
+          0.06128954027089295
+        ],
+        [
+          0.36968730688713014,
+          0.12500000000000008,
+          0.07177903097482008
+        ]
+      ],
+      "reference_body": [
+        -0.007284102962667054,
+        -0.009190816359193901,
+        0.005202060736067201,
+        0.013276172076077675,
+        0.007916800367507405,
+        0.47559204404544286
+      ],
+      "reference_foot": [
+        [
+          0.3496000992762851,
+          -0.12499999999999992,
+          0.07041784153889427
+        ],
+        [
+          0.3496000992762851,
+          0.12500000000000008,
+          0.0707303415388943
+        ]
+      ],
+      "leg_axes_deg": [
+        [
+          [
+            40.26443609149542,
+            40.26443609149542
+          ],
+          [
+            40.30330816192975,
+            40.30330816192975
+          ]
+        ],
+        [
+          [
+            46.55536830364775,
+            46.55536830364775
+          ],
+          [
+            41.63639382191444,
+            41.63639382191444
+          ]
+        ]
+      ],
+      "N16_crank_deg": [
+        [
+          -56.11741098615934,
+          56.11741098615928
+        ],
+        [
+          60.12965793490117,
+          -60.12965793490117
+        ]
+      ],
+      "theta": [
+        [
+          90.0,
+          90.0
+        ],
+        [
+          90.0,
+          90.0
+        ]
+      ],
+      "branch": "wheel_root_1，C 负根＋原D支",
+      "wheels": [
+        {
+          "key": "WM-L",
+          "axis": [
+            9.978624973685826e-17,
+            -1.0,
+            -1.2524853091652947e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.13580556760703538,
+              -0.12499999999999993,
+              -8.326672684688674e-17
+            ]
+          ],
+          "center_m": [
+            0.13580556760703538,
+            -0.12499999999999994,
+            0.08350718781016758
+          ],
+          "gap_m": -8.326672684688674e-17,
+          "host": "同侧 CPE",
+          "contact": "名义接地",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-L",
+          "axis": [
+            9.978624973685826e-17,
+            -1.0,
+            -1.2524853091652947e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.2377061631335873,
+              -0.11299999999999996,
+              0.020164851628727803
+            ],
+            [
+              -0.2377061631335873,
+              -0.10499999999999995,
+              0.020164851628727807
+            ],
+            [
+              -0.2377061631335873,
+              -0.13699999999999996,
+              0.020164851628727803
+            ],
+            [
+              -0.2377061631335873,
+              -0.14499999999999996,
+              0.0201648516287278
+            ]
+          ],
+          "center_m": [
+            -0.2377061631335873,
+            -0.12499999999999997,
+            0.08433050375293899
+          ],
+          "gap_m": 0.0201648516287278,
+          "host": "同侧 CPE",
+          "contact": "不承载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WM-R",
+          "axis": [
+            9.776546815106863e-17,
+            -1.0,
+            -1.0723004440496002e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.17506304942343995,
+              0.12500000000000006,
+              -1.3877787807814457e-16
+            ]
+          ],
+          "center_m": [
+            0.17506304942343995,
+            0.12500000000000006,
+            0.08350718781016753
+          ],
+          "gap_m": -1.3877787807814457e-16,
+          "host": "同侧 CPE",
+          "contact": "名义接地",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-R",
+          "axis": [
+            9.776546815106863e-17,
+            -1.0,
+            -1.0723004440496002e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.19794847298210963,
+              0.13700000000000004,
+              -1.9300226877654287e-16
+            ],
+            [
+              -0.19794847298210963,
+              0.14500000000000002,
+              -1.921444284213032e-16
+            ],
+            [
+              -0.19794847298210963,
+              0.11300000000000003,
+              -1.9557578984226192e-16
+            ],
+            [
+              -0.19794847298210963,
+              0.10500000000000002,
+              -1.964336301975016e-16
+            ]
+          ],
+          "center_m": [
+            -0.19794847298210963,
+            0.12500000000000003,
+            0.06416565212421099
+          ],
+          "gap_m": -1.964336301975016e-16,
+          "host": "同侧 CPE",
+          "contact": "名义接地",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        }
+      ],
+      "g_m": [
+        0.011289540270892948,
+        0.021779030974820077
+      ],
+      "source_geometry_constraints": {
+        "leg_margin_deg": [
+          8.73556390850458,
+          8.73556390850458,
+          8.696691838070251,
+          8.696691838070251,
+          2.4446316963522605,
+          2.4446316963522605,
+          7.363606178085561,
+          7.363606178085561
+        ],
+        "theta_margin_deg": [
+          [
+            10.0,
+            10.0
+          ],
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "roll_margin_deg": [
+          29.999999999999993,
+          29.999999999999993
+        ],
+        "pitch_margin_deg": [
+          54.90857239937952,
+          51.81401368298259
+        ],
+        "yaw_margin_deg": [
+          0.04999999999999587,
+          0.049999999999995576
+        ],
+        "passive_leg_sine_margin": [
+          0.9679320857732391,
+          0.9757708548119094
+        ],
+        "upper_sigma_margin": [
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ],
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ]
+        ],
+        "leg_closure_margin_m": 5e-05,
+        "above_ground_proxy_m": 0.08487798459904723
+      },
+      "original_issues": [
+        "原参考姿态或足位越绝对窗"
+      ],
+      "phase": null,
+      "phase_missing": "粗站相位未归档",
+      "source_matrix": "本状态解析恢复，禁止邻点替代",
+      "load_records": [],
+      "load_absent": true
+    },
+    {
+      "row": 8,
+      "s": 0.0625,
+      "seed": "A_C_450",
+      "key": "正式粗站_seed0_1/16",
+      "source": "B3_三轮初筛与卸载锚点.json/coarse/0/nodes/2",
+      "body": [
+        0.0019128804905402443,
+        0.0,
+        0.0,
+        0.013276172076077453,
+        0.0,
+        0.45569204404544283
+      ],
+      "foot_xyz": [
+        [
+          0.31144197200328494,
+          -0.12499999999999992,
+          0.0500000000000001
+        ],
+        [
+          0.38775822654928527,
+          0.12500000000000008,
+          0.07177903097482008
+        ]
+      ],
+      "reference_body": [
+        -0.007284102962667054,
+        -0.009190816359193901,
+        0.005202060736067201,
+        0.013276172076077675,
+        0.007916800367507405,
+        0.47559204404544286
+      ],
+      "reference_foot": [
+        [
+          0.3496000992762851,
+          -0.12499999999999992,
+          0.07041784153889427
+        ],
+        [
+          0.3496000992762851,
+          0.12500000000000008,
+          0.0707303415388943
+        ]
+      ],
+      "leg_axes_deg": [
+        [
+          [
+            34.66303095898994,
+            34.66303095898994
+          ],
+          [
+            38.31684250961378,
+            38.31684250961378
+          ]
+        ],
+        [
+          [
+            46.55536830364775,
+            46.55536830364775
+          ],
+          [
+            41.63639382191444,
+            41.63639382191444
+          ]
+        ]
+      ],
+      "N16_crank_deg": [
+        [
+          -51.912011219450754,
+          51.912011219450704
+        ],
+        [
+          60.12965793490117,
+          -60.12965793490117
+        ]
+      ],
+      "theta": [
+        [
+          90.0,
+          90.0
+        ],
+        [
+          90.0,
+          90.0
+        ]
+      ],
+      "branch": "wheel_root_1，C 负根＋原D支",
+      "wheels": [
+        {
+          "key": "WM-L",
+          "axis": [
+            9.886474470595318e-17,
+            -1.0,
+            -1.4250972556522051e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.11936537368609947,
+              -0.12499999999999992,
+              -2.7755575615628914e-17
+            ]
+          ],
+          "center_m": [
+            0.11936537368609947,
+            -0.12499999999999993,
+            0.08350718781016764
+          ],
+          "gap_m": -2.7755575615628914e-17,
+          "host": "同侧 CPE",
+          "contact": "名义接地",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-L",
+          "axis": [
+            9.886474470595318e-17,
+            -1.0,
+            -1.4250972556522051e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.2534590261684995,
+              -0.11299999999999996,
+              0.04200555393195668
+            ],
+            [
+              -0.2534590261684995,
+              -0.10499999999999995,
+              0.04200555393195668
+            ],
+            [
+              -0.2534590261684995,
+              -0.13699999999999996,
+              0.04200555393195668
+            ],
+            [
+              -0.2534590261684995,
+              -0.14499999999999996,
+              0.04200555393195668
+            ]
+          ],
+          "center_m": [
+            -0.2534590261684995,
+            -0.12499999999999997,
+            0.10617120605616787
+          ],
+          "gap_m": 0.04200555393195668,
+          "host": "同侧 CPE",
+          "contact": "不承载",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WM-R",
+          "axis": [
+            9.776546815106863e-17,
+            -1.0,
+            -1.0723004440496002e-16
+          ],
+          "point_xyz_m": [
+            [
+              0.1931339690855951,
+              0.12500000000000006,
+              -1.3877787807814457e-16
+            ]
+          ],
+          "center_m": [
+            0.1931339690855951,
+            0.12500000000000006,
+            0.08350718781016753
+          ],
+          "gap_m": -1.3877787807814457e-16,
+          "host": "同侧 CPE",
+          "contact": "名义接地",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        },
+        {
+          "key": "WA-R",
+          "axis": [
+            9.776546815106863e-17,
+            -1.0,
+            -1.0723004440496002e-16
+          ],
+          "point_xyz_m": [
+            [
+              -0.17987755331995448,
+              0.13700000000000004,
+              -1.9300226877654287e-16
+            ],
+            [
+              -0.17987755331995448,
+              0.14500000000000002,
+              -1.921444284213032e-16
+            ],
+            [
+              -0.17987755331995448,
+              0.11300000000000003,
+              -1.9557578984226192e-16
+            ],
+            [
+              -0.17987755331995448,
+              0.10500000000000002,
+              -1.964336301975016e-16
+            ]
+          ],
+          "center_m": [
+            -0.17987755331995448,
+            0.12500000000000003,
+            0.06416565212421099
+          ],
+          "gap_m": -1.964336301975016e-16,
+          "host": "同侧 CPE",
+          "contact": "名义接地",
+          "rotor_mode": "自由轴、正载节点零切向，双带共转"
+        }
+      ],
+      "g_m": [
+        9.71445146547012e-17,
+        0.021779030974820077
+      ],
+      "source_geometry_constraints": {
+        "leg_margin_deg": [
+          14.336969041010057,
+          14.336969041010057,
+          10.683157490386222,
+          10.683157490386222,
+          2.4446316963522605,
+          2.4446316963522605,
+          7.363606178085561,
+          7.363606178085561
+        ],
+        "theta_margin_deg": [
+          [
+            10.0,
+            10.0
+          ],
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "roll_margin_deg": [
+          29.999999999999993,
+          29.999999999999993
+        ],
+        "pitch_margin_deg": [
+          58.261011008809575,
+          51.81401368298259
+        ],
+        "yaw_margin_deg": [
+          0.0499999999999963,
+          0.049999999999995576
+        ],
+        "passive_leg_sine_margin": [
+          0.9614892051361914,
+          0.9757708548119094
+        ],
+        "upper_sigma_margin": [
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ],
+          [
+            1.4132135623730953,
+            1.4132135623730953
+          ]
+        ],
+        "leg_closure_margin_m": 5e-05,
+        "above_ground_proxy_m": 0.08487798459904723
+      },
+      "original_issues": [
+        "原参考姿态或足位越绝对窗"
+      ],
+      "phase": null,
+      "phase_missing": "粗站相位未归档",
+      "source_matrix": "本状态解析恢复，禁止邻点替代",
+      "load_records": [],
+      "load_absent": true
+    }
+  ],
+  "reference_derivative": {
+    "linear_m_per_s": [
+      -0.11654564740267287,
+      -0.14705306174710242,
+      0.40947270472708547
+    ],
+    "world_omega_rad_per_s": [
+      0.0840721529712365,
+      -0.21208770498026716,
+      0.12721916734033792
+    ],
+    "foot_m_per_s": [
+      [
+        -0.37290677256137045,
+        0.0,
+        -0.021779030974820843
+      ],
+      [
+        -0.37290677256137045,
+        0.0,
+        -0.016779030974820378
+      ]
+    ]
+  },
+  "runtime": {
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3"
+  },
+  "ledger": {
+    "task_SHA256": "E756BB1E33EF6424F0B8D773FC8DB4B919303E4AAB05B159082FE89FCB1E5D53",
+    "task_bytes": 13538,
+    "manifest_SHA256": "ECC16EE9B97E7C7166BC238A262A42D822A678EDFCDF417A4B60996D1619823D",
+    "source_files": 45,
+    "prior": 12365,
+    "prior_project_calls": 8,
+    "prior_closed_unused": 152,
+    "excluded_explicit_diagnostics": 30,
+    "A_calls": 0,
+    "B_calls": 0,
+    "C_calls": 0,
+    "new_poses": 0,
+    "new_explicit_geometry_trials": 0,
+    "numerical_difference_probes": 0,
+    "root_calls": 0,
+    "load_calls": 0,
+    "interval_boxes": 0,
+    "optimizations": 0,
+    "mass_replay": 0,
+    "cumulative": 12365,
+    "certificate": 1,
+    "promotions": 0
+  }
+}

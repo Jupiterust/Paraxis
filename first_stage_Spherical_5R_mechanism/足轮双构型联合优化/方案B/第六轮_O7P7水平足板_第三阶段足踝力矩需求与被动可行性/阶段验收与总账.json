@@ -1,0 +1,49 @@
+{
+  "used": 337,
+  "by_package": {
+    "A": 0,
+    "B": 240,
+    "C": 77,
+    "D": 20
+  },
+  "status_by_package": {
+    "A": {},
+    "B": {
+      "0": 240
+    },
+    "C": {
+      "0": 40,
+      "2": 37
+    },
+    "D": {
+      "0": 17,
+      "2": 3
+    }
+  },
+  "cumulative": 11644,
+  "global_budget": 24000,
+  "project_promoted": 0,
+  "A_checked_poses": 36,
+  "B_solved_directions": 240,
+  "B_checked_poses": 10,
+  "minimum_independent_gap_Nm": 7.939074135720788,
+  "C_min_gap_raw_lower_upper_Nm": [
+    7.939074135720788,
+    7.939074135720783
+  ],
+  "C_min_gap_interval_Nm": [
+    7.939074134720788,
+    7.939074136720783
+  ],
+  "C_free_exact_pass_count": 0,
+  "C_same_angles": 2,
+  "C_near_with_large_load_change": 0,
+  "checked_zero_states": 4,
+  "AA2_touching_support_rows": 0,
+  "no_new_pose_or_CAD": true,
+  "stop": "提交三方联合审核",
+  "max_B_certificate_residuals": {
+    "dual_primal_difference_Nm": 2.220446049250313e-14,
+    "dual_stationarity": 1.2492795845965283e-15
+  }
+}

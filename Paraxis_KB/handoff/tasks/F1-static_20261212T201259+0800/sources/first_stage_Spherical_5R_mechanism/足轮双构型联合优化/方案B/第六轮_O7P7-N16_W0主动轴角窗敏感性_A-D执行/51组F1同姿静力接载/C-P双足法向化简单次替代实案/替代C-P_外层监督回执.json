@@ -1,0 +1,41 @@
+{
+  "run": "eebebed6f656443b924d69a3fd6dfea6",
+  "passed_deadline": true,
+  "tree_confirmed": true,
+  "start_ns": 173384301417400,
+  "planned_termination_request_ns": 173407301417400,
+  "original_deadline_ns": 173409301417400,
+  "termination_requested_ns": null,
+  "whole_tree_confirmation_ns": 173386010748700,
+  "confirmation_elapsed_s": 1.7093313,
+  "remaining_at_confirmation_s": 23.2906687,
+  "worker_exit_code": 1,
+  "exit_kind": "worker_return",
+  "taskkill_code": null,
+  "job_before": {
+    "counts": {
+      "total": 2,
+      "active": 2
+    },
+    "members": [
+      {
+        "pid": 43828,
+        "image": "python.exe"
+      },
+      {
+        "pid": 10404,
+        "image": "conhost.exe"
+      }
+    ]
+  },
+  "job_after": {
+    "total": 2,
+    "active": 0
+  },
+  "handles_at_confirmation": {
+    "43828": 0,
+    "10404": 0
+  },
+  "actual_LP_reservations": 1,
+  "math_total": 12529
+}

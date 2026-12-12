@@ -1,0 +1,15 @@
+{"n": 1, "pack": "E0", "label": "严格装配点值、AA2质量与H目标", "t": 0.0, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.0117683999997098}
+{"n": 2, "pack": "E0", "label": "严格装配点值、AA2质量与H目标", "t": 0.0, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.011451099999248981}
+{"n": 3, "pack": "E0", "label": "L 逐格及上游传力独立回算", "t": 0.0, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.28423380000458565}
+{"n": 4, "pack": "E0", "label": "R 逐格及上游传力独立回算", "t": 0.0, "bits": 256, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.34025709998968523}
+{"n": 5, "pack": "E0", "label": "L 逐格及上游传力独立回算", "t": 0.0, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.28099239998846315}
+{"n": 6, "pack": "E0", "label": "R 逐格及上游传力独立回算", "t": 0.0, "bits": 256, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.3011282000079518}
+{"n": 7, "pack": "E0", "label": "严格装配点值、AA2质量与H目标", "t": 0.0, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.010547199999564327}
+{"n": 8, "pack": "E0", "label": "L 逐格及上游传力独立回算", "t": 0.0, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.285970199998701}
+{"n": 9, "pack": "E0", "label": "R 逐格及上游传力独立回算", "t": 0.0, "bits": 256, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.35974569999962114}
+{"n": 10, "pack": "E0", "label": "L 逐格及上游传力独立回算", "t": 0.0, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.2918383999931393}
+{"n": 11, "pack": "E0", "label": "R 逐格及上游传力独立回算", "t": 0.0, "bits": 256, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.29850980000628624}
+{"n": 12, "pack": "mid", "label": "严格装配点值、AA2质量与H目标", "t": 0.5, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.012169699999503791}
+{"n": 13, "pack": "mid", "label": "L 逐格及上游传力独立回算", "t": 0.5, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.2835112000029767}
+{"n": 14, "pack": "mid", "label": "L 逐格及上游传力独立回算", "t": 0.5, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.29048759999568574}
+{"n": 15, "pack": "K", "label": "原K及两个同源端点极限", "t": null, "bits": 128, "engine": "mpmath.iv directed rounding", "status": "evaluated", "elapsed_s": 0.298655200007488}

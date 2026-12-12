@@ -1,0 +1,18 @@
+{"call": 1, "package": "air", "method": "HiGHS_IPM", "case": "common_C2/unload_posture_lift/right_support", "status": 2}
+{"call": 2, "package": "air", "method": "bounded energy minimization", "case": "common_C2/unload_posture_lift/0", "status": 0}
+{"call": 3, "package": "air", "method": "bounded energy minimization", "case": "common_C2/unload_posture_lift/1", "status": 0}
+{"call": 4, "package": "air", "method": "HiGHS_IPM", "case": "common_C2/swing_snapshot/right_support", "status": 2}
+{"call": 5, "package": "air", "method": "bounded energy minimization", "case": "common_C2/swing_snapshot/0", "status": 0}
+{"call": 6, "package": "air", "method": "bounded energy minimization", "case": "common_C2/swing_snapshot/1", "status": 0}
+{"call": 7, "package": "air", "method": "HiGHS_IPM", "case": "common_C2/landing_approach/right_support", "status": 2}
+{"call": 8, "package": "air", "method": "bounded energy minimization", "case": "common_C2/landing_approach/0", "status": 0}
+{"call": 9, "package": "air", "method": "bounded energy minimization", "case": "common_C2/landing_approach/1", "status": 0}
+{"call": 10, "package": "air", "method": "HiGHS_IPM", "case": "offset14_C2/unload_posture_lift/right_support", "status": 2}
+{"call": 11, "package": "air", "method": "bounded energy minimization", "case": "offset14_C2/unload_posture_lift/0", "status": 0}
+{"call": 12, "package": "air", "method": "bounded energy minimization", "case": "offset14_C2/unload_posture_lift/1", "status": 0}
+{"call": 13, "package": "air", "method": "HiGHS_IPM", "case": "offset14_C2/swing_snapshot/right_support", "status": 2}
+{"call": 14, "package": "air", "method": "bounded energy minimization", "case": "offset14_C2/swing_snapshot/0", "status": 0}
+{"call": 15, "package": "air", "method": "bounded energy minimization", "case": "offset14_C2/swing_snapshot/1", "status": 0}
+{"call": 16, "package": "air", "method": "HiGHS_IPM", "case": "offset14_C2/landing_approach/right_support", "status": 2}
+{"call": 17, "package": "air", "method": "bounded energy minimization", "case": "offset14_C2/landing_approach/0", "status": 0}
+{"call": 18, "package": "air", "method": "bounded energy minimization", "case": "offset14_C2/landing_approach/1", "status": 0}

@@ -1,0 +1,243 @@
+{
+  "tries": 19,
+  "calls": {
+    "calls": 434,
+    "methods": {
+      "LP_HiGHS_IPM": 236,
+      "Brent_scalar": 198
+    },
+    "per_configuration": {
+      "N0372/nominal/5": 22,
+      "H4008-control/nominal/4": 26,
+      "H2624-control/nominal/4": 18,
+      "C021/coupled/3": 24,
+      "C021/fixed/4": 26,
+      "C014/coupled/5": 20,
+      "C014/fixed/3": 16,
+      "C022/coupled/4": 24,
+      "C022/fixed/4": 26,
+      "C015/coupled/4": 22,
+      "C015/fixed/4": 26,
+      "C016/coupled/5": 24,
+      "C016/fixed/5": 24,
+      "C013/coupled/5": 18,
+      "C013/fixed/4": 26,
+      "H2489/nominal/5": 18,
+      "H4252/nominal/4": 26,
+      "H4648/nominal/4": 24,
+      "H2944/nominal/4": 24
+    }
+  },
+  "cases": [
+    {
+      "id": "N0372",
+      "pair_case": "nominal",
+      "old_template_index": 5,
+      "baseline_pointwise_frames": 2,
+      "refit_pointwise_frames": 10,
+      "local_first_fail_frame": 10,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "H4008-control",
+      "pair_case": "nominal",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 1,
+      "refit_pointwise_frames": 12,
+      "local_first_fail_frame": 12,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "H2624-control",
+      "pair_case": "nominal",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 1,
+      "refit_pointwise_frames": 8,
+      "local_first_fail_frame": 8,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C021",
+      "pair_case": "coupled",
+      "old_template_index": 3,
+      "baseline_pointwise_frames": 3,
+      "refit_pointwise_frames": 11,
+      "local_first_fail_frame": 11,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C021",
+      "pair_case": "fixed",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 5,
+      "refit_pointwise_frames": 13,
+      "local_first_fail_frame": 13,
+      "local_status": "mathematical_angle_window",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C014",
+      "pair_case": "coupled",
+      "old_template_index": 5,
+      "baseline_pointwise_frames": 2,
+      "refit_pointwise_frames": 9,
+      "local_first_fail_frame": 9,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C014",
+      "pair_case": "fixed",
+      "old_template_index": 3,
+      "baseline_pointwise_frames": 5,
+      "refit_pointwise_frames": 7,
+      "local_first_fail_frame": 7,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C022",
+      "pair_case": "coupled",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 2,
+      "refit_pointwise_frames": 11,
+      "local_first_fail_frame": 11,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C022",
+      "pair_case": "fixed",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 4,
+      "refit_pointwise_frames": 12,
+      "local_first_fail_frame": 12,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C015",
+      "pair_case": "coupled",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 2,
+      "refit_pointwise_frames": 10,
+      "local_first_fail_frame": 10,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C015",
+      "pair_case": "fixed",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 3,
+      "refit_pointwise_frames": 12,
+      "local_first_fail_frame": 12,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C016",
+      "pair_case": "coupled",
+      "old_template_index": 5,
+      "baseline_pointwise_frames": 1,
+      "refit_pointwise_frames": 11,
+      "local_first_fail_frame": 11,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C016",
+      "pair_case": "fixed",
+      "old_template_index": 5,
+      "baseline_pointwise_frames": 2,
+      "refit_pointwise_frames": 11,
+      "local_first_fail_frame": 11,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C013",
+      "pair_case": "coupled",
+      "old_template_index": 5,
+      "baseline_pointwise_frames": 6,
+      "refit_pointwise_frames": 8,
+      "local_first_fail_frame": 8,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "C013",
+      "pair_case": "fixed",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 6,
+      "refit_pointwise_frames": 12,
+      "local_first_fail_frame": 12,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "H2489",
+      "pair_case": "nominal",
+      "old_template_index": 5,
+      "baseline_pointwise_frames": 9,
+      "refit_pointwise_frames": 8,
+      "local_first_fail_frame": 8,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "H4252",
+      "pair_case": "nominal",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 2,
+      "refit_pointwise_frames": 12,
+      "local_first_fail_frame": 12,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "H4648",
+      "pair_case": "nominal",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 2,
+      "refit_pointwise_frames": 11,
+      "local_first_fail_frame": 11,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    },
+    {
+      "id": "H2944",
+      "pair_case": "nominal",
+      "old_template_index": 4,
+      "baseline_pointwise_frames": 2,
+      "refit_pointwise_frames": 11,
+      "local_first_fail_frame": 11,
+      "local_status": "force_status_2",
+      "coupled_prefix_lp_status": 0,
+      "E1_reached": false
+    }
+  ],
+  "scope": "same E1 templates, only local fore-aft path correction"
+}

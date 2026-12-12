@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "provenance_eval": 40,
+  "reviewed_box_ids": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "reviewed_C_ids": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "shared_parameters": [
+    0.0625,
+    0.125,
+    0.1875,
+    0.25,
+    0.3125,
+    0.375,
+    0.4375
+  ],
+  "original_interpolation_endpoints": [
+    0.0,
+    0.5
+  ],
+  "shared_boundary_reason": "相邻盒使用同一严格闭环根与同一冻结格力函数，所有叶盒的界含公共边界",
+  "missing_D_coverage": [],
+  "closed_interval": [
+    0.0,
+    0.5
+  ]
+}

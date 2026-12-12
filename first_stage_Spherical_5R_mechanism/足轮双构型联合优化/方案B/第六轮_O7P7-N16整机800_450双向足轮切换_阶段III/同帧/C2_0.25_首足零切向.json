@@ -1,0 +1,12 @@
+{
+  "key": "C2_0.25_首足零切向",
+  "passed": false,
+  "call": 19,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "foot": [
+    true,
+    false
+  ],
+  "wheels": []
+}

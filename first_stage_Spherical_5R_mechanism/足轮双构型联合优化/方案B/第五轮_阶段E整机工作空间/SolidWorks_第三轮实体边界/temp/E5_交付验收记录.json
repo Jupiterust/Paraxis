@@ -1,0 +1,23 @@
+{
+  "schema": "paraxis.e5.delivery_audit/1",
+  "native_full_snapshots": 17,
+  "native_local_foot_snapshots": 8,
+  "sweep_cases": {
+    "SweepTrack": 65,
+    "SweepUpper": 23,
+    "SweepSegment": 43,
+    "SweepRight": 99,
+    "SweepRegress": 8,
+    "SweepHorizontalUpper": 394,
+    "SweepAnkle": 234
+  },
+  "source_hashes": 102,
+  "reference_parts": 55,
+  "max_center_or_axis_line_residual_mm": 6.1224512715380965e-06,
+  "max_axis_angular_residual_deg": 7.19043236167627e-15,
+  "max_ground_residual_mm": 4.134141761369392e-06,
+  "max_actuator_angular_residual_deg": 5.012626296263534e-07,
+  "reports_links": 48,
+  "zip_integrity_pass": true,
+  "physical_operating_validation_pass": null
+}

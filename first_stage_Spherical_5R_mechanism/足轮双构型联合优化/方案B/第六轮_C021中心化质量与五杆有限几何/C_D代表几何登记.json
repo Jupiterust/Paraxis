@@ -1,0 +1,27 @@
+{
+  "variants": [
+    "C021",
+    "组合1",
+    "OC-"
+  ],
+  "rank_to_verify": [
+    "C021",
+    "组合1",
+    "PE-",
+    "组合2",
+    "OC-",
+    "CP-",
+    "CP+",
+    "DP+",
+    "OC+",
+    "OD+",
+    "PE+"
+  ],
+  "reasoning": "baseline, best worst-side unloading, different geometry with lower ankle holding if available",
+  "timestamps": "2026-12-01T13:45:05+08:00",
+  "centroid_plan": [
+    "base same pose, then eight signed single shifts for both sides and key event conditions",
+    "choose highest-magnitude simultaneous comparison using common offsets once the fixed results are saved"
+  ],
+  "terminal_plan": "same branch; 450 mm horizontal flat foot then deterministic pitch-only proxy controls"
+}

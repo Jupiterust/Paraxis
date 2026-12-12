@@ -1,0 +1,146 @@
+{
+  "24Nm": {
+    "left_right_roll_range_deg": [
+      [
+        -8.168404302935198,
+        6.012409068185507e-15
+      ],
+      [
+        -28.45583435672683,
+        6.012409068185507e-15
+      ]
+    ],
+    "max_abs_yaw_residual_deg": [
+      9.298357677385178,
+      12.296268625388318
+    ],
+    "final_contact_world_moment_Nm": [
+      -3.322441944189625e-07,
+      -3.679246422190206,
+      0.0
+    ],
+    "neutral_unpreloaded_endpoint_k_Nm_rad": -6.689731838219834e-07,
+    "endpoint_roll_relative_deg": -28.455834356726836,
+    "neutral_basis": "standing roll angle per side; roll axis foot world X; pitch axis carried by roll frame",
+    "trials": {
+      "Short_ideal_pitch_no_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "Short_ideal_pitch_adjust_preload": {
+        "status": "pass",
+        "k_Nm_rad": 0.0,
+        "bias_Nm": [
+          -0.0,
+          3.322441946007615e-07
+        ],
+        "peak_motor_Nm": 24.018046531344226
+      },
+      "Short_CE_pitch_no_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "Short_CE_pitch_adjust_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "C_ideal_pitch_no_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "C_ideal_pitch_adjust_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "C_CE_pitch_no_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "C_CE_pitch_adjust_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "Short_ideal_pitch_adjust_preload_max_k": {
+        "status": "pass",
+        "k_Nm_rad": 4.026996311316578,
+        "bias_Nm": [
+          0.5723225896765327,
+          2.0
+        ],
+        "peak_motor_Nm": 24.01804653134422
+      }
+    }
+  },
+  "22Nm": {
+    "left_right_roll_range_deg": [
+      [
+        6.012409068185507e-15,
+        8.570533238522081
+      ],
+      [
+        -6.818837037030321,
+        6.012409068185507e-15
+      ]
+    ],
+    "max_abs_yaw_residual_deg": [
+      28.013172713723662,
+      13.267997105368488
+    ],
+    "final_contact_world_moment_Nm": [
+      1.0759621485558368,
+      12.799262059897627,
+      -0.0
+    ],
+    "neutral_unpreloaded_endpoint_k_Nm_rad": 9.040851056168652,
+    "endpoint_roll_relative_deg": -6.8188370370303275,
+    "neutral_basis": "standing roll angle per side; roll axis foot world X; pitch axis carried by roll frame",
+    "trials": {
+      "Short_ideal_pitch_no_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "Short_ideal_pitch_adjust_preload": {
+        "status": "pass",
+        "k_Nm_rad": 0.0,
+        "bias_Nm": [
+          -0.0,
+          -1.0759621485558377
+        ],
+        "peak_motor_Nm": 22.116894765621264
+      },
+      "Short_CE_pitch_no_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "Short_CE_pitch_adjust_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "C_ideal_pitch_no_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "C_ideal_pitch_adjust_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "C_CE_pitch_no_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "C_CE_pitch_adjust_preload": {
+        "status": "no_solution",
+        "solver": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "Short_ideal_pitch_adjust_preload_max_k": {
+        "status": "pass",
+        "k_Nm_rad": 13.370411832849399,
+        "bias_Nm": [
+          -2.0,
+          0.5152660392963786
+        ],
+        "peak_motor_Nm": 22.116894765621264
+      }
+    }
+  }
+}

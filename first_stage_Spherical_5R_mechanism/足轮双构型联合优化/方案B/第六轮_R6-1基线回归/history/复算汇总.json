@@ -1,0 +1,23 @@
+{
+  "source_counts": {
+    "R1": 1358,
+    "R3_165_250": 2065,
+    "R3_200": 1877
+  },
+  "unique": [
+    4414,
+    5300,
+    5300
+  ],
+  "rows": 5300,
+  "archived_samples_only": true,
+  "prior_gait_pass": 3227,
+  "ground_proxy": {
+    "triggered_at_endpoint": 197,
+    "endpoint_floor_no_penetration": 0,
+    "endpoint_floor_penetration_even_with_aux_height": 197,
+    "gait_and_endpoint_floor_no_penetration": 0,
+    "penetrates_even_using_H_with_aux": 197
+  },
+  "seed_for_historical_reconstruction": 649
+}

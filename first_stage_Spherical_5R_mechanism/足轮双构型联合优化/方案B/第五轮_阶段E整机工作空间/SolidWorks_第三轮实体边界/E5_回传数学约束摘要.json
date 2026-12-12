@@ -1,0 +1,269 @@
+{
+  "scope": {
+    "SweepTrack": 65,
+    "SweepUpper": 23,
+    "SweepSegment": 43,
+    "SweepRight": 99,
+    "SweepRegress": 8,
+    "SweepHorizontalUpper": 394,
+    "SweepAnkle": 234
+  },
+  "native_poses": [
+    {
+      "tag": "E5_H_100",
+      "case": "E2_horizontal",
+      "step": 100,
+      "variant": "current",
+      "blocking_interferences": 6
+    },
+    {
+      "tag": "E5_H_213",
+      "case": "E2_horizontal",
+      "step": 213,
+      "variant": "current",
+      "blocking_interferences": 6
+    },
+    {
+      "tag": "E5_H_214",
+      "case": "E2_horizontal",
+      "step": 214,
+      "variant": "current",
+      "blocking_interferences": 6
+    },
+    {
+      "tag": "E5_H_232",
+      "case": "E2_horizontal",
+      "step": 232,
+      "variant": "current",
+      "blocking_interferences": 6
+    },
+    {
+      "tag": "E5_H_233",
+      "case": "E2_horizontal",
+      "step": 233,
+      "variant": "current",
+      "blocking_interferences": 7
+    },
+    {
+      "tag": "E5_H_244",
+      "case": "E2_horizontal",
+      "step": 244,
+      "variant": "current",
+      "blocking_interferences": 7
+    },
+    {
+      "tag": "E5_H_253",
+      "case": "E2_horizontal",
+      "step": 253,
+      "variant": "current",
+      "blocking_interferences": 8
+    },
+    {
+      "tag": "E5_H_254",
+      "case": "E2_horizontal",
+      "step": 254,
+      "variant": "current",
+      "blocking_interferences": 8
+    },
+    {
+      "tag": "E5_H_255",
+      "case": "E2_horizontal",
+      "step": 255,
+      "variant": "current",
+      "blocking_interferences": 8
+    },
+    {
+      "tag": "E5_H_264",
+      "case": "E2_horizontal",
+      "step": 264,
+      "variant": "current",
+      "blocking_interferences": 8
+    },
+    {
+      "tag": "E5_H_295",
+      "case": "E2_horizontal",
+      "step": 295,
+      "variant": "current",
+      "blocking_interferences": 8
+    },
+    {
+      "tag": "E5_H_336",
+      "case": "E2_horizontal",
+      "step": 336,
+      "variant": "current",
+      "blocking_interferences": 8
+    },
+    {
+      "tag": "E5_H_377",
+      "case": "E2_horizontal",
+      "step": 377,
+      "variant": "current",
+      "blocking_interferences": 10
+    },
+    {
+      "tag": "E5_H_393",
+      "case": "E2_horizontal",
+      "step": 393,
+      "variant": "current",
+      "blocking_interferences": 10
+    },
+    {
+      "tag": "E5_R_0794",
+      "case": "B4_C2_regression",
+      "step": 794,
+      "variant": "current",
+      "blocking_interferences": 7
+    },
+    {
+      "tag": "E5_S_common_free_C2_080",
+      "case": "unjoined_single_endpoint",
+      "step": 80,
+      "variant": "current",
+      "blocking_interferences": 2
+    },
+    {
+      "tag": "E5_S_ideal_080",
+      "case": "single_ideal_short",
+      "step": 80,
+      "variant": "current",
+      "blocking_interferences": 2
+    }
+  ],
+  "intended_math_model_ready": false,
+  "nominal_endpoints_use_requires": "recompute with material wheel/sole and true reference transmission",
+  "hardware_stop_or_encoder_zero_verified": false,
+  "contact_load_models_remain_independent": true,
+  "test_case_scope": [
+    "E2 horizontals track explicit stage inputs; E3 spatial endpoint separate; archived B4 394 regression"
+  ],
+  "source_hashes_matched": 102,
+  "left_top_obstruction_boundary": {
+    "first_positive": {
+      "id": "E5_T_+39.6",
+      "sweep_scope": "SweepTrack",
+      "a": "body_track",
+      "b": "L.G2_L1",
+      "volume_mm3": 0.03435509893670609,
+      "aabb_lower_mm": 0,
+      "explicit_boolean": true,
+      "boolean_code": 0,
+      "classification": "横梁占位相交",
+      "overlap_pieces": [
+        {
+          "volume_mm3": 0.03435509893670609,
+          "centroid_mm": [
+            14.97726764288348,
+            -128.00004673687553,
+            516.0559735651349
+          ],
+          "box_mm": [
+            14.931802928650443,
+            -131.0000467368755,
+            516,
+            14.99999999999999,
+            -125.0000467368755,
+            516.1679206954045
+          ]
+        }
+      ]
+    },
+    "preceding": {
+      "id": "E5_T_+39.5",
+      "sweep_scope": "SweepTrack",
+      "a": "body_track",
+      "b": "L.G2_L1",
+      "volume_mm3": 0,
+      "aabb_lower_mm": 0,
+      "explicit_boolean": true,
+      "boolean_code": 0,
+      "classification": "横梁占位净距",
+      "overlap_pieces": null
+    }
+  },
+  "left_sole_main_wheel_collision_onset": {
+    "first_positive": {
+      "id": "E5_H_233",
+      "sweep_scope": "SweepSegment",
+      "a": "L.sole",
+      "b": "L.main_wheel",
+      "volume_mm3": 1.2106607403441514,
+      "aabb_lower_mm": 0,
+      "explicit_boolean": true,
+      "boolean_code": 0,
+      "classification": "非配合交体",
+      "overlap_pieces": [
+        {
+          "volume_mm3": 1.2106607403441514,
+          "centroid_mm": [
+            44.54387757414624,
+            -199.99999999999974,
+            28.788933565574975
+          ],
+          "box_mm": [
+            44.44656063632863,
+            -213.99999999999994,
+            28.591679570367596,
+            44.73830190566656,
+            -185.99999999999994,
+            28.88766685571606
+          ]
+        }
+      ]
+    },
+    "preceding": {
+      "id": "E5_H_232",
+      "sweep_scope": "SweepSegment",
+      "a": "L.sole",
+      "b": "L.main_wheel",
+      "volume_mm3": 0,
+      "aabb_lower_mm": 0,
+      "explicit_boolean": true,
+      "boolean_code": 0,
+      "classification": "非配合净距",
+      "overlap_pieces": null
+    }
+  },
+  "right_sole_main_wheel_collision_onset": {
+    "first_positive": {
+      "id": "E5_H_356",
+      "sweep_scope": "SweepRight",
+      "a": "R.sole",
+      "b": "R.main_wheel",
+      "volume_mm3": 1.2106607403482013,
+      "aabb_lower_mm": 0,
+      "explicit_boolean": true,
+      "boolean_code": 0,
+      "classification": "非配合交体",
+      "overlap_pieces": [
+        {
+          "volume_mm3": 1.2106607403482013,
+          "centroid_mm": [
+            -261.91927129621024,
+            199.99999999999986,
+            28.788933565488037
+          ],
+          "box_mm": [
+            -262.0165882339417,
+            186.00000000000006,
+            28.591679570367788,
+            -261.72484696460356,
+            214.00000000000006,
+            28.88766685571646
+          ]
+        }
+      ]
+    },
+    "preceding": {
+      "id": "E5_H_355",
+      "sweep_scope": "SweepRight",
+      "a": "R.sole",
+      "b": "R.main_wheel",
+      "volume_mm3": 0,
+      "aabb_lower_mm": 0,
+      "explicit_boolean": true,
+      "boolean_code": 0,
+      "classification": "非配合净距",
+      "overlap_pieces": null
+    }
+  }
+}

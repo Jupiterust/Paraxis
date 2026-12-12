@@ -1,0 +1,11 @@
+﻿version,item,available_mm,required_or_reference_mm,shortfall_mm,reference_note,evidence,manufacturing_tolerance
+F1-G1,耳名义轴承面轴向宽度,8.0,8.0,0.0,20–28 mm；中心 +24；相对负侧 −24,source native surfaces and direct algebra,
+F1-G1,固定支座与耳座间轴向腔,2.0,2.0,0.0,28–30 mm；装入整体肩宽 1.50，余 0.50 的空腔，未包含轮廓径向避让,source native surfaces and direct algebra,
+F1-G1,向 +X 外抽时轴肩首个受阻位移,0.25,8.0,7.75,清出中间架耳需要轴尾 x20 到 x28；与固定支座轴向挡肩在 x30 首触,source native surfaces and direct algebra,
+F1-G1,向 +X 抽出完整固定支座长度,0.25,18.0,17.75,清出支座需轴尾 x20 到 x38；启动 0.25 后即首触,source native surfaces and direct algebra,
+F1-G1,向 −X 内抽时轴肩首个受阻位移,0.25,19.0,18.75,整体肩内侧面 x28.25 到 x28；即使先解除外侧固定端，也要把轴外端 x39 移到耳座内端 x20 才能清出耳座,source native surfaces and direct algebra,
+F1-G1,整体肩穿过支座的孔直径,10.0,13.0,3.0,零间隙包络下限；实际装配需正间隙,source native surfaces and direct algebra,
+F1-G1,整体肩穿过耳座的孔直径,10.16,13.0,2.84,零间隙包络下限；扩大该孔会失去原 Ø10 轴颈定位,source native surfaces and direct algebra,
+F1-G1,向内夹环的轴料长度,0.0,1.45,1.45,x18.55–19.65 环宽 1.10，原轴实体从 x20 起；差值未含端部余量,source native surfaces and direct algebra,
+F1-G1,保持原支座径向壁厚的外径,14.0,17.2,3.2,用 Ø13.20 孔作 0.10 单边通行量规，并保持原名义 2.00 mm 壁厚,source native surfaces and direct algebra,
+F1-G1,原外径不变时可保留的径向壁厚,0.4,2.0,1.6,0.40 是扩孔后名义壁厚；2.00 为原内外径差值对照，结构最低许可厚度未知,source native surfaces and direct algebra,

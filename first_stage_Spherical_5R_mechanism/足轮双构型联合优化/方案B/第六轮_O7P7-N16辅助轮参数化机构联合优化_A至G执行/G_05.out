@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\G_05.py", line 1, in <module>
+    from deliver import *
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\deliver.py", line 27, in <module>
+    md('三方联合审核报告.md','''# Paraxis O7P7–N16 辅助轮参数化机构联合优化 A～G 联合审核报告
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\deliver.py", line 6, in md
+    reserve(ST,'交付 '+name);p=P/name;p.write_text(data,encoding='utf-8');assert txt(ST,p)==data
+                                                                                 ^^^^^^^^^^^^^^^
+AssertionError

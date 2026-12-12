@@ -1,0 +1,19 @@
+static void Run(){
+ sw=Connect();Need(sw.GetProcessID()==20176,"独立进程号不符");mu=(IMathUtility)sw.GetMathUtility();
+ var file=Path.Combine(wd,"Native","Paraxis_O7P7_N16_W0.SLDASM");var d=(IModelDoc2)sw.GetOpenDocumentByName(file);Need(d!=null,"E0");var a=(IAssemblyDoc)d;
+ var src=ser.Deserialize<Dictionary<string,Dictionary<string,object>>>(File.ReadAllText(Path.Combine(wd,"B_实例原生读回.json")));var list=Arr(K("fork.instances",()=>a.GetComponents(false))).Cast<IComponent2>().ToDictionary(c=>c.Name2);
+ var add=new Dictionary<string,object>();var gaps=new List<object>();var newFaces=new Dictionary<string,object>();string lib=Path.Combine(parts,"AA2_CPE_other.SLDPRT");
+ foreach(var side in new[]{"L.","R."}){var key=side+"CPE_other";var host=list[src[side+"CPE"]["component"].ToString()];var tf=(double[])host.Transform2.ArrayData;
+ var cc=Arr(K(key+".insert",()=>a.AddComponents3(new[]{lib},tf,new[]{""})));Need(cc.Length==1,"CPE other");var n=(IComponent2)cc[0];if(!n.IsFixed()){d.ClearSelection2(true);Need(n.Select4(false,null,false),"select");K(key+".fix",()=>{a.FixComponent();return 1;});}d.ClearSelection2(true);
+ var tr=(double[])n.Transform2.ArrayData;Need(tf.Zip(tr,(x,y)=>Math.Abs(x-y)).Max()<1e-9,"wrong second rail");
+ src[key]=new Dictionary<string,object>{{"component",n.Name2},{"source",n.GetPathName()},{"transform",tr},{"category","简化功能实体"}};
+ var mdl=(IModelDoc2)n.GetModelDoc2();var pt=(IPartDoc)mdl;string meshID="AA2_CPE_other";string meshfile=Path.Combine(wd,"B_原生显示网格",meshID+".f32");
+ if(!File.Exists(meshfile)){var flat=(float[])K("fork native triangles",()=>pt.GetTessTriangles(true));byte[] bytes=new byte[flat.Length*4];Buffer.BlockCopy(flat,0,bytes,0,bytes.Length);File.WriteAllBytes(meshfile,bytes);}
+ var mass=K(key+".mass",()=> (IMassProperty)mdl.Extension.CreateMassProperty());mass.UseSystemUnits=true;string db="";var material=pt.GetMaterialPropertyName2(mdl.ConfigurationManager.ActiveConfiguration.Name,out db);
+ add[key]=new{part=meshID,transform=tr,isFixed=n.IsFixed(),swName=n.Name2,mass_kg=mass.Mass,density=mass.Density,material=material,database=db,overridden=mass.OverrideMass};
+ newFaces[key]=WorldFaces(key,n,tr);
+ foreach(var ca in new[]{"clamp1","clamp2","bridge"}){var x=list[src[side+ca]["component"].ToString()];object p=null,q=null;double dis=K(side+ca+" vs second rail",()=>d.ClosestDistance(x,n,out p,out q),true);gaps.Add(new{a=side+ca,b=key,distance_mm=dis*1000,p_m=p,q_m=q});}
+ }
+ K("final fork rebuild",()=>d.ForceRebuild3(false));Save(d,file);
+ File.WriteAllText(Path.Combine(wd,"B_实例原生读回.json"),ser.Serialize(src));File.WriteAllText(Path.Combine(wd,"B_第二轮架杆原生数据.json"),ser.Serialize(new{components=add,gaps=gaps,faces=newFaces}));foreach(var v in new[]{"Front","Right","Isometric","Top"}){d.ShowNamedView2("*"+v,-1);d.ViewZoomtofit2();d.GraphicsRedraw2();d.SaveBMP(Path.Combine(wd,"E0_"+v+".bmp"),1400,1100);}
+ }

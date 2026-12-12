@@ -1,0 +1,260 @@
+{
+  "approval": "JP 在 W3 A～D 签批消息末尾回复“我也同意”，下一条给出完整指纹。",
+  "task": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_A-D正式执行任务书_v1.0_待三方签批.md",
+  "team": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_A-D正式执行任务书_v1.0_分析Agent1签批与三方登记.md",
+  "JP": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_A-D正式执行任务书_v1.0_两方签批登记.md",
+  "expected_task_sha": "ACBC55AFD8F4F0C9EA7AC687A253C710A1F37A7266FA03DDE5E6FC5C602F21EA",
+  "direct_count": 18,
+  "signatures": {
+    "Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_A-D正式执行任务书_v1.0_待三方签批.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_A-D正式执行任务书_v1.0_待三方签批.md",
+      "sha256": "ACBC55AFD8F4F0C9EA7AC687A253C710A1F37A7266FA03DDE5E6FC5C602F21EA",
+      "size": 18893,
+      "expected": "ACBC55AFD8F4F0C9EA7AC687A253C710A1F37A7266FA03DDE5E6FC5C602F21EA",
+      "uses": "签批原稿",
+      "measured_final_sha256": "ACBC55AFD8F4F0C9EA7AC687A253C710A1F37A7266FA03DDE5E6FC5C602F21EA",
+      "measured_final_bytes": 18893
+    },
+    "Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_A-D正式执行任务书_v1.0_分析Agent1签批与三方登记.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_A-D正式执行任务书_v1.0_分析Agent1签批与三方登记.md",
+      "sha256": "DDF95B605DFC673989C7FB9A3DAA4E259483AD2A166299D3E9550E761FD902A6",
+      "size": 1699,
+      "expected": null,
+      "uses": "分析Agent1与三方签批",
+      "measured_final_sha256": "DDF95B605DFC673989C7FB9A3DAA4E259483AD2A166299D3E9550E761FD902A6",
+      "measured_final_bytes": 1699
+    },
+    "Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_A-D正式执行任务书_v1.0_两方签批登记.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_A-D正式执行任务书_v1.0_两方签批登记.md",
+      "sha256": "352DEE1D9D6F176AE29B1A983D183414C216D5BD63D252C9F04FE1A531ABDF54",
+      "size": 1183,
+      "expected": null,
+      "uses": "JP原始授权及原项目分析Agent2",
+      "measured_final_sha256": "352DEE1D9D6F176AE29B1A983D183414C216D5BD63D252C9F04FE1A531ABDF54",
+      "measured_final_bytes": 1183
+    },
+    "Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_正式研究提案_v1.0_待联合审核.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_正式研究提案_v1.0_待联合审核.md",
+      "sha256": "2BEB59E665C8270E03949CDB100BEEC0B81D788764A4EEAF66D3F63902F24D91",
+      "size": 13538,
+      "expected": "2BEB59E665C8270E03949CDB100BEEC0B81D788764A4EEAF66D3F63902F24D91",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "2BEB59E665C8270E03949CDB100BEEC0B81D788764A4EEAF66D3F63902F24D91",
+      "measured_final_bytes": 13538
+    },
+    "Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_v1.0_提案审核登记与任务书编制交接.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W3辅助轮滚子接触几何纠错与Q1受限同点比较_v1.0_提案审核登记与任务书编制交接.md",
+      "sha256": "34467407E0B4E8034A3E23C217CEDCFC4C5D76AB5EA2DC3AB5F555D64640459E",
+      "size": 3148,
+      "expected": "34467407E0B4E8034A3E23C217CEDCFC4C5D76AB5EA2DC3AB5F555D64640459E",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "34467407E0B4E8034A3E23C217CEDCFC4C5D76AB5EA2DC3AB5F555D64640459E",
+      "measured_final_bytes": 3148
+    },
+    "三方结项记录_Q1同点技术停点_v1.0.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\三方结项记录_Q1同点技术停点_v1.0.md",
+      "sha256": "CBF69D50C6D5EAF8F00970B5E953E1191371F749DF94774FE4C18AA06D1A2144",
+      "size": 2370,
+      "expected": "CBF69D50C6D5EAF8F00970B5E953E1191371F749DF94774FE4C18AA06D1A2144",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "CBF69D50C6D5EAF8F00970B5E953E1191371F749DF94774FE4C18AA06D1A2144",
+      "measured_final_bytes": 2370
+    },
+    "分析Agent1_联合审核意见_v1.0.md": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\分析Agent1_联合审核意见_v1.0.md",
+      "sha256": "CCB8135A7FF1F52C7B5A1F1709DF05C00F93D62E950639CFE078B3E16E542DF6",
+      "size": 4633,
+      "expected": "CCB8135A7FF1F52C7B5A1F1709DF05C00F93D62E950639CFE078B3E16E542DF6",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "CCB8135A7FF1F52C7B5A1F1709DF05C00F93D62E950639CFE078B3E16E542DF6",
+      "measured_final_bytes": 4633
+    },
+    "G_endpoint.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\\G_endpoint.json",
+      "sha256": "7AD2A777870DBB7369FF5904FD1E1D9B05309997D0812A7C5AA66B6F33436540",
+      "size": 454896,
+      "expected": "7AD2A777870DBB7369FF5904FD1E1D9B05309997D0812A7C5AA66B6F33436540",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "7AD2A777870DBB7369FF5904FD1E1D9B05309997D0812A7C5AA66B6F33436540",
+      "measured_final_bytes": 454896
+    },
+    "base.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\\base.py",
+      "sha256": "B31BABD99D19ACA10565F711044DE435FB650729916CCCE8BB9EDA54BD2412D4",
+      "size": 6720,
+      "expected": "B31BABD99D19ACA10565F711044DE435FB650729916CCCE8BB9EDA54BD2412D4",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "B31BABD99D19ACA10565F711044DE435FB650729916CCCE8BB9EDA54BD2412D4",
+      "measured_final_bytes": 6720
+    },
+    "engine.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\\engine.py",
+      "sha256": "2EFDA17353C57635A895150B5C5A690F2E0D8AE5EFCE5A7D05E9F4742A3CF686",
+      "size": 7245,
+      "expected": "2EFDA17353C57635A895150B5C5A690F2E0D8AE5EFCE5A7D05E9F4742A3CF686",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "2EFDA17353C57635A895150B5C5A690F2E0D8AE5EFCE5A7D05E9F4742A3CF686",
+      "measured_final_bytes": 7245
+    },
+    "B_W3具名接触端点失配.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\B_W3具名接触端点失配.json",
+      "sha256": "576BFC2A882B96B8E8C7D5F398B9A59E23629F2EEDEDCD27EB82768B8DD42CB2",
+      "size": 748,
+      "expected": "576BFC2A882B96B8E8C7D5F398B9A59E23629F2EEDEDCD27EB82768B8DD42CB2",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "576BFC2A882B96B8E8C7D5F398B9A59E23629F2EEDEDCD27EB82768B8DD42CB2",
+      "measured_final_bytes": 748
+    },
+    "D_W3母线与原载荷错位诊断.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\D_W3母线与原载荷错位诊断.json",
+      "sha256": "CBF2D9B63032F0FB834DFF67F654B2854ABC355593BA08028FF9BD2C9E79F3DB",
+      "size": 2225,
+      "expected": "CBF2D9B63032F0FB834DFF67F654B2854ABC355593BA08028FF9BD2C9E79F3DB",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "CBF2D9B63032F0FB834DFF67F654B2854ABC355593BA08028FF9BD2C9E79F3DB",
+      "measured_final_bytes": 2225
+    },
+    "C_上部与姿态锚点.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行\\C_十配置\\C_上部与姿态锚点.json",
+      "sha256": "2EDA6A8E7F473D96EDDA453F2DB45C03D5C0F664E52DAA963E003B14E656B9C9",
+      "size": 199246,
+      "expected": "2EDA6A8E7F473D96EDDA453F2DB45C03D5C0F664E52DAA963E003B14E656B9C9",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "2EDA6A8E7F473D96EDDA453F2DB45C03D5C0F664E52DAA963E003B14E656B9C9",
+      "measured_final_bytes": 199246
+    },
+    "D_W0双侧22张定姿接口记录.csv": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机SolidWorks冻结构型三维重建_G0及执行\\D_独立复开与最终交付\\交付资料\\D_W0双侧22张定姿接口记录.csv",
+      "sha256": "472D4605F0B949D6681EB296273DFAF2942627486D34D1EEC89ED3B50F0F8D87",
+      "size": 15603,
+      "expected": "472D4605F0B949D6681EB296273DFAF2942627486D34D1EEC89ED3B50F0F8D87",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "472D4605F0B949D6681EB296273DFAF2942627486D34D1EEC89ED3B50F0F8D87",
+      "measured_final_bytes": 15603
+    },
+    "B_唯一端点四项改善与滚动.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑X终点首个空间有限步\\B_唯一端点四项改善与滚动.json",
+      "sha256": "195583F9CD1B3168EF1F339EECA12E892A6E03C7FA2D8BF85044FE72876E6A61",
+      "size": 1934594,
+      "expected": "195583F9CD1B3168EF1F339EECA12E892A6E03C7FA2D8BF85044FE72876E6A61",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "195583F9CD1B3168EF1F339EECA12E892A6E03C7FA2D8BF85044FE72876E6A61",
+      "measured_final_bytes": 1934594
+    },
+    "A_Q1速度和三域.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16三轮支撑完整有界空间切向\\A_Q1速度和三域.json",
+      "sha256": "13E2DD9AED0EE752759B6D2770971DC31E6114AD74C6AAEFDF1009AA91F581C2",
+      "size": 73277,
+      "expected": "13E2DD9AED0EE752759B6D2770971DC31E6114AD74C6AAEFDF1009AA91F581C2",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "13E2DD9AED0EE752759B6D2770971DC31E6114AD74C6AAEFDF1009AA91F581C2",
+      "measured_final_bytes": 73277
+    },
+    "physical.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\physical.py",
+      "sha256": "CFAF1F2B5EB7259A681A8077332284AC56DDF422BD87698072FD079950B7C8BC",
+      "size": 13546,
+      "expected": "CFAF1F2B5EB7259A681A8077332284AC56DDF422BD87698072FD079950B7C8BC",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "CFAF1F2B5EB7259A681A8077332284AC56DDF422BD87698072FD079950B7C8BC",
+      "measured_final_bytes": 13546
+    },
+    "B_W0_物理矩阵.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\B_W0_物理矩阵.json",
+      "sha256": "F61EFFD4A1A463B7F7A1D95CEA0394761AE558BD0B6C82A8FB739AD1851D1066",
+      "size": 108601,
+      "expected": "F61EFFD4A1A463B7F7A1D95CEA0394761AE558BD0B6C82A8FB739AD1851D1066",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "F61EFFD4A1A463B7F7A1D95CEA0394761AE558BD0B6C82A8FB739AD1851D1066",
+      "measured_final_bytes": 108601
+    },
+    "D_W0_独立任务与速度核验.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\D_W0_独立任务与速度核验.json",
+      "sha256": "01342E10731ABE31FFACDA90CE43E9BB191CC4996FEA635A5C962BE656938D06",
+      "size": 32945,
+      "expected": "01342E10731ABE31FFACDA90CE43E9BB191CC4996FEA635A5C962BE656938D06",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "01342E10731ABE31FFACDA90CE43E9BB191CC4996FEA635A5C962BE656938D06",
+      "measured_final_bytes": 32945
+    },
+    "D_零偏航与收差排除证书.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\D_零偏航与收差排除证书.json",
+      "sha256": "6EE6A10846A86FAA5949BEA067BD4CCF9A058842563BAA72B8A72D0378FF769E",
+      "size": 3972,
+      "expected": "6EE6A10846A86FAA5949BEA067BD4CCF9A058842563BAA72B8A72D0378FF769E",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "6EE6A10846A86FAA5949BEA067BD4CCF9A058842563BAA72B8A72D0378FF769E",
+      "measured_final_bytes": 3972
+    },
+    "D_尺度阈值与W0共同域有据对照.json": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\D_尺度阈值与W0共同域有据对照.json",
+      "sha256": "2321E932CEA0C07AE0D23C5EE2DEB2CEC40E7C5F82DDB0CC365B5113F1E1822F",
+      "size": 1208,
+      "expected": "2321E932CEA0C07AE0D23C5EE2DEB2CEC40E7C5F82DDB0CC365B5113F1E1822F",
+      "uses": "附录直接冻结文件",
+      "measured_final_sha256": "2321E932CEA0C07AE0D23C5EE2DEB2CEC40E7C5F82DDB0CC365B5113F1E1822F",
+      "measured_final_bytes": 1208
+    },
+    "certificates.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\certificates.py",
+      "sha256": "A7AE90241CBAAEAAD36369D0D3424BCC99D871061312D72B5412DB99DC7AC762",
+      "size": 8195,
+      "expected_matches": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\交付_SHA256.json"
+      ],
+      "expected_status": "上游文档匹配",
+      "measured_final_sha256": "A7AE90241CBAAEAAD36369D0D3424BCC99D871061312D72B5412DB99DC7AC762",
+      "measured_final_bytes": 8195
+    },
+    "run_b.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\run_b.py",
+      "sha256": "73F8EC2B2EACF4BC702E3226DBB35BFDF19C419A87091AD171410C80D23DBFCE",
+      "size": 4322,
+      "expected_matches": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\交付_SHA256.json"
+      ],
+      "expected_status": "上游文档匹配",
+      "measured_final_sha256": "73F8EC2B2EACF4BC702E3226DBB35BFDF19C419A87091AD171410C80D23DBFCE",
+      "measured_final_bytes": 4322
+    },
+    "lp_worker.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\lp_worker.py",
+      "sha256": "DF7C69308CAFF55E986B27D298D15CA9D605519BA1170ADA12AF0CC2688D9E6A",
+      "size": 946,
+      "expected_matches": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\交付_SHA256.json"
+      ],
+      "expected_status": "上游文档匹配",
+      "measured_final_sha256": "DF7C69308CAFF55E986B27D298D15CA9D605519BA1170ADA12AF0CC2688D9E6A",
+      "measured_final_bytes": 946
+    },
+    "run_c.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\run_c.py",
+      "sha256": "654648FBC2DED8F60A8C6776FC16AD54D376B2DE8DB7E815C8899F6801609EA3",
+      "size": 6536,
+      "expected_matches": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\交付_SHA256.json"
+      ],
+      "expected_status": "上游文档匹配",
+      "measured_final_sha256": "654648FBC2DED8F60A8C6776FC16AD54D376B2DE8DB7E815C8899F6801609EA3",
+      "measured_final_bytes": 6536
+    },
+    "statics.py": {
+      "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\\statics.py",
+      "sha256": "BB2E27BDBC149D04CA668CB822174893EB7B78BA6387E2F59120D380B47B62EF",
+      "size": 5975,
+      "expected_matches": [
+        "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\\交付指纹清单.json"
+      ],
+      "expected_status": "上游文档匹配",
+      "measured_final_sha256": "BB2E27BDBC149D04CA668CB822174893EB7B78BA6387E2F59120D380B47B62EF",
+      "measured_final_bytes": 5975
+    }
+  },
+  "prior_manifest": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16辅助轮更换后十二轴与零偏航_A-D执行\\交付_SHA256.json",
+    "sha256": "56747D8C699AA45FDC1F31004C816F7E63E25ABD14CE680167A7F857F7441924",
+    "size": 16849
+  },
+  "signed_envelope_note": "上游发布矩阵源已登记。其余未执行历史求解器导入、CAD重新打开或新工况。"
+}

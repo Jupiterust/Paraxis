@@ -1,0 +1,99 @@
+{
+  "frames": [
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "bearing_physical_leg": "L",
+      "q_rad": [
+        0.18299681866933812,
+        -0.18257824481341967
+      ],
+      "theta_deg": [
+        10.484945374073904,
+        -10.46096285871526
+      ],
+      "tau_Nm": [
+        -3.098890934966669,
+        0.0
+      ],
+      "b_Nm": -1.5476713930766144,
+      "k_Nm_per_rad": 8.476756881183793,
+      "closure_mm": 1.2690380079248553e-05,
+      "support_Fz_N": [
+        147.14999999999992,
+        0.0
+      ],
+      "contact_roll_transfer_Nm": [
+        -3.098890934966669,
+        0.0
+      ]
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "bearing_physical_leg": "R",
+      "q_rad": [
+        -0.182579204642574,
+        0.1829975558723156
+      ],
+      "theta_deg": [
+        -10.461017852874855,
+        10.484987612693157
+      ],
+      "tau_Nm": [
+        -0.0,
+        -3.098569909734297
+      ],
+      "b_Nm": -1.5475120159495437,
+      "k_Nm_per_rad": 8.475839397915163,
+      "closure_mm": 1.2689749327287475e-05,
+      "support_Fz_N": [
+        0.0,
+        147.15000000000063
+      ],
+      "contact_roll_transfer_Nm": [
+        0.0,
+        -3.098569909734297
+      ]
+    }
+  ],
+  "crossfit": [
+    {
+      "parameter_from": "C-L-balanced-2/L/064",
+      "test_frame": "C-L-balanced-2/L/064",
+      "signed_residual_L_R_Nm": [
+        0.0,
+        -2.220446049250313e-16
+      ]
+    },
+    {
+      "parameter_from": "C-L-balanced-2/L/064",
+      "test_frame": "C-R-balanced-2/R/064",
+      "signed_residual_L_R_Nm": [
+        8.136238388578576e-06,
+        -0.00032727432278401025
+      ]
+    },
+    {
+      "parameter_from": "C-R-balanced-2/R/064",
+      "test_frame": "C-L-balanced-2/L/064",
+      "signed_residual_L_R_Nm": [
+        0.00032727364641216283,
+        -8.135357761673845e-06
+      ]
+    },
+    {
+      "parameter_from": "C-R-balanced-2/R/064",
+      "test_frame": "C-R-balanced-2/R/064",
+      "signed_residual_L_R_Nm": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "stiffness_difference_Nm_per_rad": -0.0009174832686298373,
+  "preload_difference_Nm": 0.0001593771270707034,
+  "min_input_move_angle_deg_if_only_one_variable": [
+    5.4994159595712347e-05,
+    0.0022121004178082926
+  ],
+  "unchanged_global_geometry": true
+}

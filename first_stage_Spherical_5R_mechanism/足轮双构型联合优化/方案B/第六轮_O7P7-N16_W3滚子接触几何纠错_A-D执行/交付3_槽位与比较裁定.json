@@ -1,0 +1,35 @@
+{
+  "b11_old": "DB134E9BCBED0E9AF582AD51B6CE2B1A178884C1642C718EC4125524174D2975",
+  "B11_pass": true,
+  "fixed_rho": 2.7166487106598143,
+  "b11_k_cap": 0.29,
+  "b11_rho_upper": -0.049485167853939936,
+  "zero_omega_k_bound": 7.994757562842731e-05,
+  "nominal_W3": [
+    1.5342454524515743,
+    1.5342454524515754
+  ],
+  "kappa_W3_lower": 1.5331506043738246,
+  "W0_lower_valid": 1.4151277373064977,
+  "W0_upper_conditional": 1.4151292285649564,
+  "conditional_gap": 0.11802137580886818,
+  "recommendation_count": 0,
+  "slots": [
+    {
+      "pair": "C1/D-LP1",
+      "status": "解析封存",
+      "proof": "κ=0 和 ρ≥0 不相容"
+    },
+    {
+      "pair": "C2/D-LP2",
+      "status": "解析封存",
+      "proof": "κ>0.29°/mm；世界 ωz=0 同样排除"
+    },
+    {
+      "pair": "C3/D-LP3",
+      "status": "名义已走",
+      "proof": "主、独后端各一次，保守下界单列"
+    }
+  ],
+  "label_correction": "B1 tasks 最后字段原写 omega_z_deg，物理行 I[5] 实为世界偏航角速率 rad/mm。D2同时记录两种单位；矩阵和结果不受影响。"
+}

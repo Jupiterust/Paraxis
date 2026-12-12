@@ -1,0 +1,4 @@
+{"event": "preflight", "physical_key": "A/F1/+16mm/W0/51", "ratio": 0.4, "monotonic_ns": 176538594016900, "evidence": "70C74618C0D38689879DCE973B2524443F0EE231195DE522D541C6879F77D4E2", "generation_count": 0, "LP": 0, "arithmetic_correction": 0}
+{"event": "generation_reserve", "physical_key": "A/F1/+16mm/W0/51", "ratio": 0.4, "monotonic_ns": 176546480546800, "id": "f4fdd12b33874566b87ee5882355ab60", "generation_limit": 1, "LP": 0, "arithmetic_correction": 0}
+{"event": "generation_return", "physical_key": "A/F1/+16mm/W0/51", "ratio": 0.4, "monotonic_ns": 176546491148800, "id": "f4fdd12b33874566b87ee5882355ab60", "evidence": "DE582143C48A586F64559C594FAEBC40B28653CBBD9F00A39512D34F4FE04CBF", "generation_count": 1}
+{"event": "verdict", "physical_key": "A/F1/+16mm/W0/51", "ratio": 0.4, "monotonic_ns": 176546647719600, "id": "f4fdd12b33874566b87ee5882355ab60", "evidence": "831A04BFB82A3BDC5A7A2C89DD970E7626F102ED24FB7C825215286A9477763B", "passed": true}

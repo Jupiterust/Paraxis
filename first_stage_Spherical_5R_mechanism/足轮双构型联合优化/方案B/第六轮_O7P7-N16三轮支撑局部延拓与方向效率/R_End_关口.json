@@ -1,0 +1,14 @@
+{
+  "route": "R",
+  "node": "End",
+  "key": "R_End",
+  "parent": "R_Half",
+  "B": true,
+  "C": true,
+  "D": true,
+  "reason": [],
+  "B_solver_calls": 0,
+  "C_call": 3,
+  "D_call": 4,
+  "passed_all": true
+}

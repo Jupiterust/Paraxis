@@ -1,0 +1,281 @@
+{
+  "C1_cubic": {
+    "transitions": [
+      {
+        "order": 1,
+        "start_rad": -2.5240400466616544,
+        "width_rad": 0.21431354490937643,
+        "first_and_second_derivative_caps": [
+          8.418100011268237,
+          157.11746105133716
+        ],
+        "stow_first_and_second_derivative_caps": [
+          1.65,
+          32.99999999999999
+        ]
+      },
+      {
+        "order": 1,
+        "start_rad": -2.6248230062851627,
+        "width_rad": 0.21431354490937643,
+        "first_and_second_derivative_caps": [
+          8.418100011268237,
+          157.11746105133716
+        ],
+        "stow_first_and_second_derivative_caps": [
+          1.65,
+          32.99999999999999
+        ]
+      }
+    ],
+    "max_abs_reference_source_torque_Nm": 26.597499153269464,
+    "max_abs_reference_motor_component_Nm": 12.920643812989201,
+    "max_abs_stow_Nm": 3.2126519502404403,
+    "fixed_path": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.768246248736741,
+      "elastic_peak": 12.920643812989201,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.0000000000000009,
+      "min_terminal_aux_N": 10.0
+    },
+    "refined394_mu45_CoP5": {
+      "status": "pass",
+      "frames": 1090,
+      "joint_peak": 10.80177322860498,
+      "elastic_peak": 12.920643812989201,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 4.999999999999984,
+      "friction_peak": 1.0000000000000007,
+      "min_terminal_aux_N": 10.0
+    }
+  },
+  "C2_quintic_width_0.9": {
+    "transitions": [
+      {
+        "order": 2,
+        "start_rad": -2.5026086921707167,
+        "width_rad": 0.1928821904184388,
+        "first_and_second_derivative_caps": [
+          11.691805571205885,
+          186.64981158925937
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      },
+      {
+        "order": 2,
+        "start_rad": -2.6033916517942246,
+        "width_rad": 0.1928821904184388,
+        "first_and_second_derivative_caps": [
+          11.691805571205885,
+          186.64981158925937
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      }
+    ],
+    "max_abs_reference_source_torque_Nm": 41.03008562678159,
+    "max_abs_reference_motor_component_Nm": 20.06865643741803,
+    "max_abs_stow_Nm": 3.785326007319615,
+    "fixed_path": {
+      "status": "force",
+      "pointwise_failed": 17,
+      "first_failed_frame": [
+        135,
+        136,
+        340,
+        341,
+        342,
+        343,
+        543,
+        544,
+        545,
+        546
+      ]
+    }
+  },
+  "C2_quintic_width_1": {
+    "transitions": [
+      {
+        "order": 2,
+        "start_rad": -2.5240400466616544,
+        "width_rad": 0.21431354490937643,
+        "first_and_second_derivative_caps": [
+          10.522625014085298,
+          151.1863473873001
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      },
+      {
+        "order": 2,
+        "start_rad": -2.6248230062851623,
+        "width_rad": 0.21431354490937643,
+        "first_and_second_derivative_caps": [
+          10.522625014085298,
+          151.1863473873001
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      }
+    ],
+    "max_abs_reference_source_torque_Nm": 33.694642161460784,
+    "max_abs_reference_motor_component_Nm": 16.46271158125946,
+    "max_abs_stow_Nm": 3.2671992169953206,
+    "fixed_path": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.768246248736748,
+      "elastic_peak": 16.46271158125946,
+      "stop_peak": 7.677264497036247,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.000000000000001,
+      "min_terminal_aux_N": 10.0
+    }
+  },
+  "C2_quintic_width_1.1": {
+    "transitions": [
+      {
+        "order": 2,
+        "start_rad": -2.545471401152592,
+        "width_rad": 0.2357448994003141,
+        "first_and_second_derivative_caps": [
+          9.56602274007754,
+          124.94739453495875
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      },
+      {
+        "order": 2,
+        "start_rad": -2.6462543607761,
+        "width_rad": 0.2357448994003141,
+        "first_and_second_derivative_caps": [
+          9.56602274007754,
+          124.94739453495875
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      }
+    ],
+    "max_abs_reference_source_torque_Nm": 29.120749160924333,
+    "max_abs_reference_motor_component_Nm": 13.972012207609394,
+    "max_abs_stow_Nm": 2.830720271845897,
+    "fixed_path": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.768246248736755,
+      "elastic_peak": 13.972012207609394,
+      "stop_peak": 6.651626301523573,
+      "CoP_min_mm": 2.999999999999878,
+      "friction_peak": 1.0000000000000009,
+      "min_terminal_aux_N": 10.0
+    }
+  },
+  "C2_quintic_width_1.25": {
+    "transitions": [
+      {
+        "order": 2,
+        "start_rad": -2.5776184328889986,
+        "width_rad": 0.26789193113672055,
+        "first_and_second_derivative_caps": [
+          8.418100011268237,
+          96.75926232787205
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      },
+      {
+        "order": 2,
+        "start_rad": -2.6784013925125065,
+        "width_rad": 0.26789193113672055,
+        "first_and_second_derivative_caps": [
+          8.418100011268237,
+          96.75926232787205
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      }
+    ],
+    "max_abs_reference_source_torque_Nm": 25.618970996895627,
+    "max_abs_reference_motor_component_Nm": 12.200614246015997,
+    "max_abs_stow_Nm": 2.3162829895682417,
+    "fixed_path": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.768246248736741,
+      "elastic_peak": 12.200614246015997,
+      "stop_peak": 5.442801610749378,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.0000000000000009,
+      "min_terminal_aux_N": 10.0
+    },
+    "refined394_mu45_CoP5": {
+      "status": "pass",
+      "frames": 1090,
+      "joint_peak": 10.80177322860499,
+      "elastic_peak": 12.200614246015997,
+      "stop_peak": 5.442801610749378,
+      "CoP_min_mm": 4.999999999999984,
+      "friction_peak": 1.0000000000000004,
+      "min_terminal_aux_N": 10.0
+    }
+  },
+  "C2_quintic_width_1.5": {
+    "transitions": [
+      {
+        "order": 2,
+        "start_rad": -2.6311968191163424,
+        "width_rad": 0.3214703173640646,
+        "first_and_second_derivative_caps": [
+          7.015083342723532,
+          67.1939321721334
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      },
+      {
+        "order": 2,
+        "start_rad": -2.7319797787398503,
+        "width_rad": 0.3214703173640646,
+        "first_and_second_derivative_caps": [
+          7.015083342723532,
+          67.1939321721334
+        ],
+        "stow_first_and_second_derivative_caps": [
+          2.0624999999999996,
+          31.754264805429415
+        ]
+      }
+    ],
+    "max_abs_reference_source_torque_Nm": 21.357210799963315,
+    "max_abs_reference_motor_component_Nm": 10.018642615514167,
+    "max_abs_stow_Nm": 1.7385336183964273,
+    "fixed_path": {
+      "status": "force",
+      "pointwise_failed": 0,
+      "first_failed_frame": []
+    }
+  }
+}

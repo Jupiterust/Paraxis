@@ -1,0 +1,14 @@
+{
+  "route": "X",
+  "node": "End",
+  "key": "X_End",
+  "parent": "X_Half",
+  "B": true,
+  "C": true,
+  "D": true,
+  "reason": [],
+  "B_solver_calls": 0,
+  "C_call": 7,
+  "D_call": 8,
+  "passed_all": true
+}

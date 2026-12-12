@@ -1,0 +1,12 @@
+{
+  "common_E0": true,
+  "endpoint450_numeric": true,
+  "bridge": "包络未分离",
+  "axes": "主轮有E0原生证据；辅助轮有两侧原模型同轴、轴销概念和刚性分带数据，实际支承自由度/制动未知",
+  "handover": {
+    "L": true,
+    "R": true
+  },
+  "executable_solid_endpoint": null,
+  "conditional_analysis": true
+}

@@ -1,0 +1,92 @@
+{
+  "397": {
+    "common_profile": {
+      "fixed_pose_max_wheel_N": 16.49788027007413,
+      "reached": true,
+      "touch_mm": 397.0,
+      "progress": 1.0,
+      "depth_mm": 12.0,
+      "shift_mm": 0.0,
+      "pitch_change_deg": 0.0,
+      "endpoint": {
+        "peak_joint_Nm": 6.373335655019273,
+        "peak_ankle_Nm": 4.864714792728724,
+        "cop_margin_mm": 3.0000000000000027,
+        "friction_util": 0.8619546070944978,
+        "wheel_friction_util": 0.8619546070944978,
+        "L_wheel_N": 29.43,
+        "R_wheel_N": 0.0,
+        "compression_L_mm": 3.8801604918391783,
+        "compression_R_mm": 0.0,
+        "mode_L": "spring",
+        "mode_R": "open"
+      },
+      "max_joint_rough_Nm": 10.11056868519225,
+      "smoothed_delta_N": 1.7735491262207033,
+      "min_mu_at_29N": 0.4603027343750001,
+      "all_max_joint_Nm": 10.976643400475034,
+      "dense_smooth": true
+    },
+    "hardware": {
+      "stiffness": 4.0,
+      "stroke": 20.0,
+      "preload": 5.0,
+      "guide_deg": 0.0,
+      "extension": 0.0,
+      "added_kg": 0.15
+    },
+    "success_by_extension_preload": {
+      "伸出0预紧0": 5,
+      "伸出0预紧5": 30,
+      "伸出0预紧10": 25,
+      "伸出8预紧0": 12,
+      "伸出8预紧5": 8,
+      "伸出8预紧10": 8
+    }
+  },
+  "450": {
+    "common_profile": {
+      "fixed_pose_max_wheel_N": 17.342942868799266,
+      "reached": true,
+      "touch_mm": 450.0,
+      "progress": 1.0,
+      "depth_mm": 27.0,
+      "shift_mm": -18.0,
+      "pitch_change_deg": 4.0,
+      "endpoint": {
+        "peak_joint_Nm": 10.540870363706066,
+        "peak_ankle_Nm": 7.950869093359511,
+        "cop_margin_mm": 2.999999999999989,
+        "friction_util": 0.9946219232287802,
+        "wheel_friction_util": 0.9946219232287802,
+        "L_wheel_N": 29.43,
+        "R_wheel_N": 0.0,
+        "compression_L_mm": 2.6946655099281216,
+        "compression_R_mm": 0.0,
+        "mode_L": "spring",
+        "mode_R": "open"
+      },
+      "max_joint_rough_Nm": 10.540870363706066,
+      "smoothed_delta_N": 0.6414423452148448,
+      "min_mu_at_29N": 0.5440917968750001,
+      "all_max_joint_Nm": 10.540870363706066,
+      "dense_smooth": true
+    },
+    "hardware": {
+      "stiffness": 4.0,
+      "stroke": 20.0,
+      "preload": 5.0,
+      "guide_deg": 0.0,
+      "extension": 0.0,
+      "added_kg": 0.15
+    },
+    "success_by_extension_preload": {
+      "伸出0预紧0": 41,
+      "伸出0预紧5": 38,
+      "伸出0预紧10": 25,
+      "伸出8预紧0": 15,
+      "伸出8预紧5": 8,
+      "伸出8预紧10": 0
+    }
+  }
+}

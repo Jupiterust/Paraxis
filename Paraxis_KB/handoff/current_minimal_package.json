@@ -1,0 +1,121 @@
+{
+  "created": "2026-12-12T20:16:16+08:00",
+  "root_mapping": {
+    "package_root": "Paraxis_KB",
+    "project_root": "E:\\Paraxis"
+  },
+  "read_first": [
+    "Paraxis_KB/START_HERE.md",
+    "Paraxis_KB/CURRENT_STATE.md",
+    "Paraxis_KB/BASELINE.md",
+    "Paraxis_KB/WORKFLOW.md"
+  ],
+  "included": [
+    {
+      "path": "Paraxis_KB/tools/kb.py",
+      "exists": true,
+      "bytes": 29963
+    },
+    {
+      "path": "Paraxis_KB/tools/verify.py",
+      "exists": true,
+      "bytes": 1315
+    },
+    {
+      "path": "Paraxis_KB/tools/restore.py",
+      "exists": true,
+      "bytes": 2954
+    },
+    {
+      "path": "Paraxis_KB/tools/backup.py",
+      "exists": true,
+      "bytes": 9822
+    },
+    {
+      "path": "Paraxis_KB/backup/PLAN.md",
+      "exists": true,
+      "bytes": 3840
+    },
+    {
+      "path": "Paraxis_KB/START_HERE.md",
+      "exists": true,
+      "bytes": 3176
+    },
+    {
+      "path": "Paraxis_KB/BASELINE.md",
+      "exists": true,
+      "bytes": 3121
+    },
+    {
+      "path": "Paraxis_KB/CURRENT_STATE.md",
+      "exists": true,
+      "bytes": 6297
+    },
+    {
+      "path": "Paraxis_KB/WORKFLOW.md",
+      "exists": true,
+      "bytes": 5448
+    },
+    {
+      "path": "Paraxis_KB/index/SCHEMA.md",
+      "exists": true,
+      "bytes": 1843
+    },
+    {
+      "path": "Paraxis_KB/index/evidence.jsonl",
+      "exists": true,
+      "bytes": 22392
+    },
+    {
+      "path": "Paraxis_KB/index/study_index.jsonl",
+      "exists": true,
+      "bytes": 3545
+    },
+    {
+      "path": "Paraxis_KB/index/events.jsonl",
+      "exists": true,
+      "bytes": 7263
+    },
+    {
+      "path": "Paraxis_KB/index/authorizations.jsonl",
+      "exists": true,
+      "bytes": 3457
+    },
+    {
+      "path": "Paraxis_KB/index/scan.json",
+      "exists": true,
+      "bytes": 1164
+    },
+    {
+      "path": "Paraxis_KB/index/scan_history.jsonl",
+      "exists": true,
+      "bytes": 11218
+    },
+    {
+      "path": "Paraxis_KB/index/last_check.json",
+      "exists": true,
+      "bytes": 152
+    },
+    {
+      "path": "Paraxis_KB/tests/synthetic_checks.json",
+      "exists": true,
+      "bytes": 3514
+    },
+    {
+      "path": "Paraxis_KB/tests/behavior_tests.json",
+      "exists": true,
+      "bytes": 3514
+    },
+    {
+      "path": "Paraxis_KB/tests/cold_start_self_check.json",
+      "exists": true,
+      "bytes": 641
+    }
+  ],
+  "excluded": [
+    "full matrices and vectors unless explicitly listed in evidence records",
+    "CAD native sources",
+    "complete historical archive"
+  ],
+  "evidence_rule": "Pointers do not replace source files. Missing or unhashable originals remain evidence gaps."
+}

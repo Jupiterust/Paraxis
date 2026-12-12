@@ -1,0 +1,13 @@
+{"call": 1, "package": "verify", "method": "HiGHS_IPM", "case": "common_C2/0/inverse", "status": 0}
+{"call": 2, "package": "verify", "method": "HiGHS_IPM", "case": "common_C2/0/C2", "status": 0}
+{"call": 3, "package": "verify", "method": "HiGHS_IPM", "case": "common_C2/8/inverse", "status": 0}
+{"call": 4, "package": "verify", "method": "HiGHS_IPM", "case": "common_C2/8/C2", "status": 2}
+{"call": 5, "package": "verify", "method": "HiGHS_IPM", "case": "common_C2/16/inverse", "status": 4}
+{"call": 6, "package": "verify", "method": "HiGHS_DS", "case": "common_C2/16/inverse", "status": 2}
+{"call": 7, "package": "verify", "method": "HiGHS_IPM", "case": "common_C2/16/C2", "status": 2}
+{"call": 8, "package": "verify", "method": "HiGHS_IPM", "case": "offset14_C2/0/inverse", "status": 0}
+{"call": 9, "package": "verify", "method": "HiGHS_IPM", "case": "offset14_C2/0/C2", "status": 0}
+{"call": 10, "package": "verify", "method": "HiGHS_IPM", "case": "offset14_C2/8/inverse", "status": 0}
+{"call": 11, "package": "verify", "method": "HiGHS_IPM", "case": "offset14_C2/8/C2", "status": 2}
+{"call": 12, "package": "verify", "method": "HiGHS_IPM", "case": "offset14_C2/16/inverse", "status": 2}
+{"call": 13, "package": "verify", "method": "HiGHS_IPM", "case": "offset14_C2/16/C2", "status": 2}

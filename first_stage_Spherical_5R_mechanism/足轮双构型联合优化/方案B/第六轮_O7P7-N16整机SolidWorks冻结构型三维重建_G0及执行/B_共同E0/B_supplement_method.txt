@@ -1,0 +1,17 @@
+static void Run(){
+ sw=Connect();Need(sw.GetProcessID()==40312,"独立进程号不符");mu=(IMathUtility)sw.GetMathUtility();mod=(IModeler)sw.GetModeler();
+ string outfile=Path.Combine(wd,"Native","Paraxis_O7P7_N16_W0.SLDASM");var d=(IModelDoc2)sw.GetOpenDocumentByName(outfile);Need(d!=null,"E0未打开");
+ int er=0;K("supplement.activate",()=>sw.ActivateDoc3(d.GetTitle(),false,1,ref er));var a=(IAssemblyDoc)d;var allComps=Arr(K("readback component list",()=>a.GetComponents(false))).Cast<IComponent2>().ToDictionary(c=>c.Name2);
+ var source=ser.Deserialize<Dictionary<string,Dictionary<string,object>>>(File.ReadAllText(Path.Combine(wd,"B_实例原生读回.json")));var by=source.ToDictionary(p=>p.Key,p=>allComps[p.Value["component"].ToString()]);
+ var mesh=Path.Combine(wd,"B_原生显示网格");Directory.CreateDirectory(mesh);var table=new Dictionary<string,object>();var uniq=new Dictionary<string,object>();
+ foreach(var e in by){var c=e.Value;string path=c.GetPathName();string id=Path.GetFileNameWithoutExtension(path);var mdl=(IModelDoc2)c.GetModelDoc2();var part=(IPartDoc)mdl;
+ if(!uniq.ContainsKey(id)){var flat=(float[])K("native mesh "+id,()=>part.GetTessTriangles(true));Need(flat!=null&&flat.Length>0&&flat.Length%9==0,"invalid mesh "+id);byte[] bytes=new byte[flat.Length*4];Buffer.BlockCopy(flat,0,bytes,0,bytes.Length);File.WriteAllBytes(Path.Combine(mesh,id+".f32"),bytes);
+ var mass=K("mass "+id,()=> (IMassProperty)mdl.Extension.CreateMassProperty());mass.UseSystemUnits=true;string db="";var mat=part.GetMaterialPropertyName2(mdl.ConfigurationManager.ActiveConfiguration.Name,out db);
+ uniq[id]=new{triangles=flat.Length/9,mass_kg=mass.Mass,density=mass.Density,material=mat,database=db,overridden=mass.OverrideMass};}
+ table[e.Key]=new{part=id,transform=(double[])c.Transform2.ArrayData,isFixed=c.IsFixed(),swName=c.Name2};}
+ File.WriteAllText(Path.Combine(wd,"B_原生显示索引及CAD质量.json"),ser.Serialize(new{components=table,parts=uniq}));
+ var gaps=new List<object>();foreach(var side in new[]{"L.","R."}){string[,] slots={{"clamp1","CPE"},{"clamp2","CPE"},{"bridge","CPE"},{"N1_case","N2_case"},{"N1_rod","wheel"},{"N2_rod","wheel"},{"N1_rod","missing_hub"},{"N2_rod","missing_hub"},{"N1_rod","carrier"},{"N2_rod","carrier"},{"N1_rod","aux_wheel"},{"N2_rod","aux_wheel"},{"N1_rod","footplate"},{"N2_rod","footplate"},{"N1_Upin","bridge_cross"},{"N2_Upin","bridge_cross"},{"N1_Veye","missing_ear1"},{"N2_Veye","missing_ear2"}};
+ for(int i=0;i<slots.GetLength(0);i++){string ka=side+slots[i,0],kb=side+slots[i,1];if(!by.ContainsKey(kb)||i==1){gaps.Add(new{side=side,slot=i+1,a=ka,b=kb,status=i==1?"分叉面须另作局部特征核验":"当前注册集无对应独立实体"});continue;}
+ object p=null,q=null;double dis=K(ka+" / "+kb,()=>d.ClosestDistance(by[ka],by[kb],out p,out q),true);gaps.Add(new{side=side,slot=i+1,a=ka,b=kb,distance_mm=dis*1000,p_m=p,q_m=q,status=dis<0?"无可靠读数":dis>0?"E0研究实体分离":"零距离；交体与设计接触须分辨"});}}
+ File.WriteAllText(Path.Combine(wd,"B_定姿白名单件对.json"),ser.Serialize(gaps));
+ var upperFaces=new Dictionary<string,object>();foreach(var k in new[]{"L.L1","L.L4","L.G2_L1","L.G2_L4","R.L1","R.L4","R.G2_L1","R.G2_L4","L.aux_wheel","R.aux_wheel"}){var c=by[k];upperFaces[k]=WorldFaces(k,c,(double[])c.Transform2.ArrayData);}File.WriteAllText(Path.Combine(wd,"B_主动连杆和辅助轮面读回.json"),ser.Serialize(upperFaces));}

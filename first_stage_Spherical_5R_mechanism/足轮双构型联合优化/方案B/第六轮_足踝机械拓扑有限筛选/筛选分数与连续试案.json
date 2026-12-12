@@ -1,0 +1,68 @@
+{
+  "all_fixed": [
+    {
+      "name": "A_CPE",
+      "family": "A",
+      "level": true,
+      "static_count": 2,
+      "air_count": 1,
+      "wheel_isolated": false,
+      "added_mass_kg": 0.38,
+      "fit_slack_Nm": 0.7857214855355433
+    },
+    {
+      "name": "B1_OC",
+      "family": "B",
+      "level": true,
+      "static_count": 2,
+      "air_count": 0,
+      "wheel_isolated": false,
+      "added_mass_kg": 0.5,
+      "fit_slack_Nm": 0.6999985580415844
+    },
+    {
+      "name": "B2_OC",
+      "family": "B",
+      "level": true,
+      "static_count": 2,
+      "air_count": 0,
+      "wheel_isolated": false,
+      "added_mass_kg": 0.5700000000000001,
+      "fit_slack_Nm": 0.6765467803936829
+    },
+    {
+      "name": "C1_OC",
+      "family": "C",
+      "level": true,
+      "static_count": 1,
+      "air_count": 0,
+      "wheel_isolated": false,
+      "added_mass_kg": 0.638,
+      "fit_slack_Nm": 3.2499184153128855
+    },
+    {
+      "name": "C2_OC",
+      "family": "C",
+      "level": true,
+      "static_count": 3,
+      "air_count": 1,
+      "wheel_isolated": false,
+      "added_mass_kg": 0.728,
+      "fit_slack_Nm": 1.1122471600624715
+    },
+    {
+      "name": "C3_OD",
+      "family": "C",
+      "level": false,
+      "static_count": 0,
+      "air_count": 0,
+      "wheel_isolated": false,
+      "added_mass_kg": 0.698,
+      "fit_slack_Nm": 5.03880563799213
+    }
+  ],
+  "selected_for_investigation": [
+    "B2_OC",
+    "C2_OC"
+  ]
+}

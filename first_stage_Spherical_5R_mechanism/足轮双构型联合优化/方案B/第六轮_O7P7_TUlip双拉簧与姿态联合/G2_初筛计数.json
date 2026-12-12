@@ -1,0 +1,182 @@
+{
+  "groups": {
+    "L": {
+      "calls": 4,
+      "new_poses": 128,
+      "formula_pose_calls": 128,
+      "main_iterations": 0,
+      "adaptive_batches": 1,
+      "closed_loop_stopping_reasons": {
+        "None": 34,
+        "active49": 26,
+        "active_deg": 28,
+        "球面倾转": 40
+      },
+      "known_non_roll_margins_pass": 6
+    },
+    "R": {
+      "calls": 4,
+      "new_poses": 128,
+      "formula_pose_calls": 128,
+      "main_iterations": 0,
+      "adaptive_batches": 1,
+      "closed_loop_stopping_reasons": {
+        "None": 34,
+        "active49": 24,
+        "球面倾转": 32,
+        "active_deg": 38
+      },
+      "known_non_roll_margins_pass": 6
+    }
+  },
+  "global_unique": 256,
+  "record_rows": 264,
+  "summaries": {
+    "L": {
+      "best": {
+        "group": "L",
+        "type": "平行式",
+        "physical_support": "L",
+        "body": [
+          -0.11425675520092908,
+          -0.14640087930326312,
+          0.07198682248311514,
+          0.21661808966432927,
+          0.11999999665521077,
+          0.8560048721380421
+        ],
+        "delta_world_rotvec_and_xyz": [
+          0.005,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repeated_local": false,
+        "repeated_global": false,
+        "stop": null,
+        "q_rad": [
+          0.1829968186693381,
+          -0.18257824481341955
+        ],
+        "Q_required_Nm": [
+          3.0952763864036865,
+          -0.0
+        ],
+        "pitch_Nm": [
+          -15.34283579862631,
+          0.03692851094450643
+        ],
+        "active_margin_deg": 0.15670203545310812,
+        "theta_margin_deg": 0.920365712462285,
+        "leg_Nm": [
+          3.134183322825592,
+          11.048835975986751,
+          -11.136645796008498,
+          -4.280016209951698,
+          -0.41562965772437854,
+          -1.5791928933016703,
+          2.3583038711109072,
+          1.3179003150914619
+        ],
+        "cop_edge_mm": 28.96516217190835,
+        "pressure_extent_margin_mm": 23.804611713192745,
+        "sole_gap_mm": [
+          0.0,
+          0.0
+        ],
+        "wheel_min_gap_mm": 132.89743708579817,
+        "leg_margin_Nm": 0.02335420399150223,
+        "pitch_margin_Nm": 0.6571642013736891,
+        "roll_one_sided_lower_gap_Nm": 3.090253500132664,
+        "CoM_world_m": [
+          -0.10629236650261364,
+          -0.10396516217190835,
+          0.6318204334635233
+        ],
+        "known_margins_pass": true,
+        "Q_reference_springs_Nm": [
+          -1.1152408569438506,
+          1.1138158785943364
+        ],
+        "Q_reference_max_gap_Nm": 4.210517243347537
+      },
+      "eligible_after_roll_necessary_bound": 0,
+      "best_leg_margin_from_uncertified_order": -0.16108515187810823
+    },
+    "R": {
+      "best": {
+        "group": "R",
+        "type": "平行式",
+        "physical_support": "R",
+        "body": [
+          -0.11425212681228626,
+          0.1464040390528069,
+          -0.07197990684010315,
+          0.21663523034810206,
+          -0.11999999998870554,
+          0.8560181993906436
+        ],
+        "delta_world_rotvec_and_xyz": [
+          0.005,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repeated_local": false,
+        "repeated_global": false,
+        "stop": null,
+        "q_rad": [
+          -0.182579204642574,
+          0.18299755587231561
+        ],
+        "Q_required_Nm": [
+          0.0,
+          3.0949556523705755
+        ],
+        "pitch_Nm": [
+          0.03692850440011166,
+          -15.342187249854518
+        ],
+        "active_margin_deg": 0.15138207648722357,
+        "theta_margin_deg": 0.9201121020418412,
+        "leg_Nm": [
+          -1.5790483759647085,
+          -0.41548163639212077,
+          1.3176922023279707,
+          2.3582332287109695,
+          11.04815266334273,
+          3.133672620808316,
+          -4.279240176559606,
+          -11.136206753554735
+        ],
+        "cop_edge_mm": 28.967341811956675,
+        "pressure_extent_margin_mm": 23.80679135324108,
+        "sole_gap_mm": [
+          0.0,
+          0.0
+        ],
+        "wheel_min_gap_mm": 132.9006709761007,
+        "leg_margin_Nm": 0.02379324644526548,
+        "pitch_margin_Nm": 0.6578127501454816,
+        "roll_one_sided_lower_gap_Nm": 3.089935437613676,
+        "CoM_world_m": [
+          -0.10628789872879611,
+          0.10396734181195667,
+          0.6318299111087657
+        ],
+        "known_margins_pass": true,
+        "Q_reference_springs_Nm": [
+          1.1138191460603042,
+          -1.1152433667622637
+        ],
+        "Q_reference_max_gap_Nm": 4.210199019132839
+      },
+      "eligible_after_roll_necessary_bound": 0,
+      "best_leg_margin_from_uncertified_order": -0.16038935820703593
+    }
+  }
+}

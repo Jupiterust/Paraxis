@@ -1,0 +1,259 @@
+{
+  "dual_simplex_exact_status": 2,
+  "dual_simplex_gap_Nm": 7.939074135720788,
+  "independent_certificate": [
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "physical_leg": "L",
+      "axis": "Pitch",
+      "inequality_sign": 1,
+      "dual": -0.49999999999999994,
+      "rhs": -15.84121141270918,
+      "row": [
+        0.0,
+        1.0,
+        0.0,
+        0.013222544403853398,
+        -1.0
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/071",
+      "physical_leg": "R",
+      "axis": "Pitch",
+      "inequality_sign": -1,
+      "dual": -0.4942996081656639,
+      "rhs": -0.03692975692113332,
+      "row": [
+        -0.0,
+        -1.0,
+        -0.0,
+        -0.0017395785945952804,
+        -1.0
+      ]
+    },
+    {
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "physical_leg": "L",
+      "axis": "Pitch",
+      "inequality_sign": -1,
+      "dual": -0.005700391834336161,
+      "rhs": -0.03755268000000001,
+      "row": [
+        -0.0,
+        -1.0,
+        -0.0,
+        -1.0089480427646171,
+        -1.0
+      ]
+    }
+  ],
+  "simple_orientation_order_proof": [
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "load_leg": "L",
+      "free_leg": "R",
+      "loaded_Pitch_angle_deg": -1.1351177073850907,
+      "unloaded_Pitch_angle_deg": -0.5808441243894641,
+      "loaded_Pitch_Nm": -15.84121141270918,
+      "unloaded_Pitch_Nm": 0.03692851094450643,
+      "conflicting_signed_order_Nm": 15.878139923653686,
+      "minimax_lower_from_pair_Nm": 7.939069961826843,
+      "forced_slope_from_pair_Nm_per_rad": -1641.338198415835
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "load_leg": "R",
+      "free_leg": "L",
+      "loaded_Pitch_angle_deg": -1.1331193732531657,
+      "unloaded_Pitch_angle_deg": -0.5788657396737205,
+      "loaded_Pitch_Nm": -15.840562574927043,
+      "unloaded_Pitch_Nm": 0.03692850440011166,
+      "conflicting_signed_order_Nm": 15.877491079327156,
+      "minimax_lower_from_pair_Nm": 7.938745539663578,
+      "forced_slope_from_pair_Nm_per_rad": -1641.3302015306758
+    }
+  ],
+  "free_status_GROUNDS": [
+    2,
+    2
+  ],
+  "support_collapsed_dimensions": [
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "direction_id": "L_Roll_+1",
+      "delta_variable_basis_Nm": 3.1086244689504383e-15,
+      "difference_from_uniquely_forced_Nm": -3.552713678800501e-15,
+      "LP_residual": {
+        "eq": 1.7763568394002505e-15,
+        "ub": 1.1102230246251565e-16,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "direction_id": "L_Roll_-1",
+      "delta_variable_basis_Nm": 8.881784197001252e-16,
+      "difference_from_uniquely_forced_Nm": 8.881784197001252e-16,
+      "LP_residual": {
+        "eq": 2.842170943040401e-14,
+        "ub": 1.1102230246251565e-16,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "direction_id": "L_Pitch_+1",
+      "delta_variable_basis_Nm": 0.0,
+      "difference_from_uniquely_forced_Nm": -7.105427357601002e-15,
+      "LP_residual": {
+        "eq": 2.842170943040401e-14,
+        "ub": 1.1102230246251565e-16,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "direction_id": "L_Pitch_-1",
+      "delta_variable_basis_Nm": 3.552713678800501e-15,
+      "difference_from_uniquely_forced_Nm": 5.329070518200751e-15,
+      "LP_residual": {
+        "eq": 1.7763568394002505e-15,
+        "ub": 1.1102230246251565e-16,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "direction_id": "R_Roll_+1",
+      "delta_variable_basis_Nm": 0.0,
+      "difference_from_uniquely_forced_Nm": 0.0,
+      "LP_residual": {
+        "eq": 2.842170943040401e-14,
+        "ub": 0.0,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "direction_id": "R_Roll_-1",
+      "delta_variable_basis_Nm": 0.0,
+      "difference_from_uniquely_forced_Nm": 0.0,
+      "LP_residual": {
+        "eq": 2.842170943040401e-14,
+        "ub": 0.0,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "direction_id": "R_Pitch_+1",
+      "delta_variable_basis_Nm": 0.0,
+      "difference_from_uniquely_forced_Nm": 0.0,
+      "LP_residual": {
+        "eq": 2.842170943040401e-14,
+        "ub": 0.0,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "direction_id": "R_Pitch_-1",
+      "delta_variable_basis_Nm": 0.0,
+      "difference_from_uniquely_forced_Nm": 0.0,
+      "LP_residual": {
+        "eq": 2.842170943040401e-14,
+        "ub": 0.0,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "direction_id": "L_Roll_+1",
+      "delta_variable_basis_Nm": 0.0,
+      "difference_from_uniquely_forced_Nm": 0.0,
+      "LP_residual": {
+        "eq": 9.992007221626409e-16,
+        "ub": 0.0,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "direction_id": "L_Roll_-1",
+      "delta_variable_basis_Nm": 0.0,
+      "difference_from_uniquely_forced_Nm": 0.0,
+      "LP_residual": {
+        "eq": 9.992007221626409e-16,
+        "ub": 0.0,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "direction_id": "L_Pitch_+1",
+      "delta_variable_basis_Nm": 0.0,
+      "difference_from_uniquely_forced_Nm": 0.0,
+      "LP_residual": {
+        "eq": 9.992007221626409e-16,
+        "ub": 0.0,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "direction_id": "L_Pitch_-1",
+      "delta_variable_basis_Nm": 0.0,
+      "difference_from_uniquely_forced_Nm": 0.0,
+      "LP_residual": {
+        "eq": 9.992007221626409e-16,
+        "ub": 0.0,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "direction_id": "R_Roll_+1",
+      "delta_variable_basis_Nm": 4.440892098500626e-16,
+      "difference_from_uniquely_forced_Nm": 1.1102230246251565e-14,
+      "LP_residual": {
+        "eq": 2.842170943040401e-14,
+        "ub": 1.1102230246251565e-16,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "direction_id": "R_Roll_-1",
+      "delta_variable_basis_Nm": 2.6645352591003757e-15,
+      "difference_from_uniquely_forced_Nm": -8.43769498715119e-15,
+      "LP_residual": {
+        "eq": 2.842170943040401e-14,
+        "ub": 1.1102230246251565e-16,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "direction_id": "R_Pitch_+1",
+      "delta_variable_basis_Nm": 1.7763568394002505e-15,
+      "difference_from_uniquely_forced_Nm": 5.861977570020827e-14,
+      "LP_residual": {
+        "eq": 2.842170943040401e-14,
+        "ub": 1.1102230246251565e-16,
+        "bounds": 0.0
+      }
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "direction_id": "R_Pitch_-1",
+      "delta_variable_basis_Nm": 7.105427357601002e-15,
+      "difference_from_uniquely_forced_Nm": -6.039613253960852e-14,
+      "LP_residual": {
+        "eq": 6.217248937900877e-15,
+        "ub": 1.1102230246251565e-16,
+        "bounds": 0.0
+      }
+    }
+  ]
+}

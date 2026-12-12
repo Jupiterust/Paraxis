@@ -1,0 +1,65 @@
+{
+  "status": "三方审核",
+  "choice": "等收差且净恢复",
+  "current": "同点一阶见证，有限步另审",
+  "accepted_branches": [
+    "Knone",
+    "K0",
+    "K1",
+    "K2",
+    "K01",
+    "K02",
+    "K12",
+    "K012"
+  ],
+  "archive": "X_End",
+  "s": 0.0166015625,
+  "sources": 314,
+  "plane_space_rank": [
+    20,
+    17
+  ],
+  "planar_shape_rank": 2,
+  "spatial_shape_after_quotient_rank": 5,
+  "rho": 2.720073299247146,
+  "eta_plane": 24.539930999618157,
+  "eta_space": -1.648281981460807,
+  "same_rho_residual": [
+    -26.188217483826303,
+    -26.188208478332896
+  ],
+  "combined_restore": [
+    1.6482818820798542,
+    1.64828208084176
+  ],
+  "leg_and_ankle_rates_deg": [
+    0.6218256074675287,
+    -1.0505777967530379,
+    -2.084587756211343,
+    1.3901170827597846,
+    1.042829547735028,
+    -0.3405178049897077,
+    -1.9232499198261175,
+    1.5221917161923182,
+    0.3772310552744158,
+    -0.3772310552744158,
+    0.0,
+    0.0
+  ],
+  "closest_linear_quantified_window": [
+    2.138654778532781,
+    "机身",
+    "旋转对数Z+"
+  ],
+  "robust_above_rho_excess": [
+    0.09999891491692964,
+    0.10000108508304646
+  ],
+  "passes_three_claims": true,
+  "static_only_archive": true,
+  "solver_count": 0,
+  "new_poses": 0,
+  "certificate": 1,
+  "cumulative": 12375,
+  "whole_machine_promotion": 0
+}

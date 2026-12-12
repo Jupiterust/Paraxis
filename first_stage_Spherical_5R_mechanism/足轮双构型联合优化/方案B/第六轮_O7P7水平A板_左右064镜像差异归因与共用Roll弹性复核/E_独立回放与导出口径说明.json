@@ -1,0 +1,11 @@
+{
+  "hardware_part_paired_errors_mm": {
+    "L_mother": 2.774473359390406e-13,
+    "R_mother": 3.3263322651855276e-13
+  },
+  "raw_mass_metadata_readback": "B 派生输入原 baseline_item_centroid_mirror_error_mm 使用名称 L_/R_ 替换，未覆盖 L.Mx/R.Mx；E 按实物侧和部件名正确配对，见逐件核验表。",
+  "raw_friction_metadata_readback": "B 源指标对近零切向力可能打印 -1（旧公式把不等式剩余量与利用率混用）；独立 E 由世界接触力与内接八边形逐格重算。",
+  "corrected_friction_max": 1.0000000000000058,
+  "roll_gap_max_Nm": 2.6645352591003757e-15,
+  "stage_b_mathematics_unchanged": true
+}

@@ -1,0 +1,1572 @@
+{
+  "pin": {
+    "user_approved_document": "525d5661139ede420a6bbfc323c538257881a298557c0188d22057aef5eaa160",
+    "sources_verified": 68,
+    "candidate_assemblies": 60,
+    "candidate_parts": 22
+  },
+  "F": [
+    {
+      "gate": "F",
+      "candidate": "F1",
+      "path_id": "C-L-balanced-2",
+      "frame_id": "C-L-balanced-2/L/038",
+      "physical_leg": "R",
+      "result": "fail",
+      "source_original_volume_mm3": 840.1609078157152,
+      "residual_native_doc_mm3": 0.002628337214956636,
+      "residual_kernel_mm3": 0.002628337214956636,
+      "positive_kernel_frame_leg_count": 32,
+      "center_world_mm": [
+        -20.018121321568312,
+        124.00377370636106,
+        72.90888969958884
+      ],
+      "ear_geometry": "旧离散耳座改一体耳，分段轴颈",
+      "axial_positive_two_way": "欠内侧反向挡止、锁紧与端隙/装拆实体依据",
+      "tolerance": "源报告描述 F1 肩部数值接触带，未提供定量布尔、距离或制造容差；交体全精度为正，不能据显示精度判零",
+      "input_volume_document_pair": "AA2_FW_F1_F_L038_R_max_original_clash_reduced",
+      "carrier_post_pos_max_mm3": 0.0,
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "F",
+      "candidate": "F2",
+      "path_id": "C-L-balanced-2",
+      "frame_id": "C-L-balanced-2/L/038",
+      "physical_leg": "R",
+      "result": "fail",
+      "source_original_volume_mm3": 840.1609078157152,
+      "residual_native_doc_mm3": 0.002628337214956636,
+      "residual_kernel_mm3": 0.002628337214956636,
+      "positive_kernel_frame_leg_count": 32,
+      "center_world_mm": [
+        -20.018121321568312,
+        124.00377370636106,
+        72.90888969958884
+      ],
+      "ear_geometry": "旧离散耳座改一体耳，分段轴颈",
+      "axial_positive_two_way": "欠内侧反向挡止、锁紧与端隙/装拆实体依据",
+      "tolerance": "源报告描述 F1 肩部数值接触带，未提供定量布尔、距离或制造容差；交体全精度为正，不能据显示精度判零",
+      "input_volume_document_pair": "AA2_FW_F2_F_L038_R_max_original_clash_reduced",
+      "carrier_post_pos_max_mm3": 9.609546186972471,
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    }
+  ],
+  "W1": [
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 0,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 21.779030974820586,
+      "clearance_target_met": null,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 107.01370809046097
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE",
+          "volume_mm3": 707.207003361795
+        },
+        {
+          "part_a": "footplate",
+          "part_b": "wheel",
+          "volume_mm3": 3501.2857279884233
+        },
+        {
+          "part_a": "roll_case",
+          "part_b": "CPE",
+          "volume_mm3": 3852.123338188999
+        },
+        {
+          "part_a": "roll_wire",
+          "part_b": "CPE",
+          "volume_mm3": 1.6927690141805198
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE_seat",
+          "volume_mm3": 162.67482059246865
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_O7P7_AA2_JM_v1_0_wheel_0_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 0,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 21.779030974820586,
+      "clearance_target_met": null,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 107.01370809046072
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE",
+          "volume_mm3": 707.2070033618023
+        },
+        {
+          "part_a": "footplate",
+          "part_b": "wheel",
+          "volume_mm3": 3501.2857279884224
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE_seat",
+          "volume_mm3": 162.67482059246515
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_O7P7_AA2_JM_v1_0_wheel_0_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/20",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 20,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/20",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 18.0642966183417,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 427.69139074814757
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 181.48790385775118
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 220.2049245708031
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_O7P7_AA2_JM_v1_0_wheel_20_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/20",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 20,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/20",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 18.0642966183417,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 427.6913907481492
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 181.48790385774953
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 220.2049245708008
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_O7P7_AA2_JM_v1_0_wheel_20_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/39",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 33.6421454541777,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 396.2952740426961
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 270.02204263471714
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 308.8323854546735
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_O7P7_AA2_JM_v1_0_wheel_39_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/39",
+      "physical_leg": "L",
+      "body_concept": "light",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 33.6421454541777,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 396.2952740426961
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 270.0220426347172
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 308.8323854546735
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_O7P7_AA2_JM_v1_0_wheel_39_L_light",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/39",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 33.6421454541777,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 396.2952740427057
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 270.0220426347202
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 308.83238545467424
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_O7P7_AA2_JM_v1_0_wheel_39_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/20/88.0",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 20,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/20",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 146.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 23.199836289069452,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 403.4291264118851
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 208.75647061892278
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 259.73888407217015
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_FW_W1_20_88_0_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/20/88.0",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 20,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/20",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 146.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 23.199836289069452,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 403.42912641190327
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 208.75647061892295
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 259.73888407217004
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_FW_W1_20_88_0_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/95.0",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 153.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 41.59862652591579,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 421.96670393687884
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 337.1567050733161
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 302.5785376870711
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_FW_W1_39_95_0_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/95.0",
+      "physical_leg": "L",
+      "body_concept": "light",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 153.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 41.59862652591579,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 421.96670393687884
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 337.1567050733161
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 302.5785376870711
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_FW_W1_39_95_0_L_light",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F1",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/95.0",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 153.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 41.59862652591579,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 421.96670393688373
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 337.15670507331566
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE_seat",
+          "volume_mm3": 302.5785376870614
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F1_W1_FW_W1_39_95_0_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 0,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 21.779030974820586,
+      "clearance_target_met": null,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 107.01370809046097
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354318793681816
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE",
+          "volume_mm3": 707.207003361795
+        },
+        {
+          "part_a": "footplate",
+          "part_b": "wheel",
+          "volume_mm3": 3501.285727988423
+        },
+        {
+          "part_a": "roll_case",
+          "part_b": "CPE",
+          "volume_mm3": 3852.123338188999
+        },
+        {
+          "part_a": "roll_wire",
+          "part_b": "CPE",
+          "volume_mm3": 1.6927690141805198
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE_seat",
+          "volume_mm3": 162.67482059246865
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_O7P7_AA2_JM_v1_0_wheel_0_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/0",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 0,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/0",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 21.779030974820586,
+      "clearance_target_met": null,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 107.01370809046072
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354318793681802
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE",
+          "volume_mm3": 707.2070033618023
+        },
+        {
+          "part_a": "footplate",
+          "part_b": "wheel",
+          "volume_mm3": 3501.285727988423
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE_seat",
+          "volume_mm3": 162.67482059246515
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_O7P7_AA2_JM_v1_0_wheel_0_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/20",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 20,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/20",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 18.0642966183417,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 125.94069977357563
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.35407358447317
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 112.79605939720395
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_O7P7_AA2_JM_v1_0_wheel_20_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/20",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 20,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/20",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 18.0642966183417,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 125.94069977357334
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354073584478439
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 112.79605939720538
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_O7P7_AA2_JM_v1_0_wheel_20_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/39",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 33.6421454541777,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 97.32237637990328
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354086906355423
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 80.44324688326509
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_O7P7_AA2_JM_v1_0_wheel_39_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/39",
+      "physical_leg": "L",
+      "body_concept": "light",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 33.6421454541777,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 97.32237637990328
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354086906355422
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 80.44324688326509
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_O7P7_AA2_JM_v1_0_wheel_39_L_light",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "O7P7-AA2-JM-v1.0/wheel/39",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "source exact pose",
+      "relative_pitch_deg": null,
+      "full_plate_CAD_oriented_Z_mm": 33.6421454541777,
+      "clearance_target_met": false,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 97.32237637990123
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354086906354887
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 80.44324688326382
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_O7P7_AA2_JM_v1_0_wheel_39_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/20/107.0",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 20,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/20",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 165.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 74.03065489279723,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 11.100873209224309
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354192501173184
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 24.71506780330553
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_FW_W1_20_107_0_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/20/107.0",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 20,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/20",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 165.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 74.03065489279723,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 11.100873209223895
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354192501173452
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 24.715067803305367
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_FW_W1_20_107_0_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/110.0",
+      "physical_leg": "L",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 168.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 82.1790400869019,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 2.0913835397308653
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354213971117002
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 6.515945808345925
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_FW_W1_39_110_0_L_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/110.0",
+      "physical_leg": "L",
+      "body_concept": "light",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 168.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 82.1790400869019,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 2.0913835397308653
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354213971117002
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 6.515945808345925
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_FW_W1_39_110_0_L_light",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W1",
+      "candidate": "F2",
+      "path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W1/39/110.0",
+      "physical_leg": "R",
+      "body_concept": "reduced",
+      "result": "fail",
+      "grade_mm": 39,
+      "source_math_frame": "O7P7-AA2-JM-v1.0/wheel/39",
+      "frame_kind": "alternative geometric frame",
+      "relative_pitch_deg": 168.1859863170174,
+      "full_plate_CAD_oriented_Z_mm": 82.1790400869019,
+      "clearance_target_met": true,
+      "rigid_contact_Z_by_wheel_mm": {
+        "wheel": 3.0531133177191805e-13,
+        "aux_wheel": 1.3877787807814457e-13
+      },
+      "wheel_geometry": "main and auxiliary on this side touch",
+      "forbidden_pair_volume_mm3": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 2.0914160842764082
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.35421397111552
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 6.51594580834588
+        }
+      ],
+      "aux_each_min_N_required": 10.0,
+      "new_force_state": "no evidence for F1/F2; archived load allocation is source comparison only",
+      "native_id": "AA2_FW_F2_W1_FW_W1_39_110_0_R_reduced",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    }
+  ],
+  "W2": [
+    {
+      "gate": "W2",
+      "candidate": "F2",
+      "path_id": "FW-W2/aux_first",
+      "original_path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W2/aux_first/A000",
+      "physical_leg": "L",
+      "result": "fail",
+      "continuously_passed_intervals": 0,
+      "largest_blocking_pair": [
+        "roll_case",
+        "CPE"
+      ],
+      "most_mm3": 3923.208455764231,
+      "all_blocking_pairs": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 311.73226228619575,
+          "centroid_world_mm": [
+            314.6485709892418,
+            -124.99999978665689,
+            251.78329237441733
+          ]
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354129547133681,
+          "centroid_world_mm": [
+            343.0198936119454,
+            -116.2152480827891,
+            273.67726648042714
+          ]
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE",
+          "volume_mm3": 585.666625485986,
+          "centroid_world_mm": [
+            307.04646853308134,
+            -124.99937366765147,
+            246.021455126743
+          ]
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE_seat",
+          "volume_mm3": 219.08611877914757,
+          "centroid_world_mm": [
+            303.9035206521346,
+            -125.00002879499314,
+            246.7458716642392
+          ]
+        },
+        {
+          "part_a": "roll_case",
+          "part_b": "CPE",
+          "volume_mm3": 3923.208455764231,
+          "centroid_world_mm": [
+            283.4745650827302,
+            -125.0000111057652,
+            240.57608841943915
+          ]
+        },
+        {
+          "part_a": "roll_wire",
+          "part_b": "CPE",
+          "volume_mm3": 416.66705981380557,
+          "centroid_world_mm": [
+            260.3399107494734,
+            -124.99999515209262,
+            231.59559574665892
+          ]
+        }
+      ],
+      "native_saved_on_this_leg": true,
+      "body_pitch_delta_deg": 8.0,
+      "body_tilt_deg": -19.0,
+      "start_wheel_contact": {
+        "footplate": "air",
+        "wheel": "air",
+        "aux_wheel": "touch"
+      },
+      "geometry_contact_events": {
+        "wheel": "FW-W2/aux_first/B075",
+        "aux_wheel": "FW-W2/aux_first/A000",
+        "footplate": null
+      },
+      "downstream": "geometry diagnosis only",
+      "primary_condition": "already in wheel branch; no approach from foot travel",
+      "samples_only": 410,
+      "aux_5N_and_terminal_load": "none",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W2",
+      "candidate": "F2",
+      "path_id": "FW-W2/aux_first",
+      "original_path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W2/aux_first/A000",
+      "physical_leg": "R",
+      "result": "fail",
+      "continuously_passed_intervals": 0,
+      "largest_blocking_pair": [
+        "roll_case",
+        "CPE"
+      ],
+      "most_mm3": 3923.208455764228,
+      "all_blocking_pairs": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 311.7322622861906,
+          "centroid_world_mm": [
+            314.6485709892419,
+            125.00000021334313,
+            251.78329237441733
+          ]
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354129547134804,
+          "centroid_world_mm": [
+            343.01989361194535,
+            133.78475191721128,
+            273.6772664804272
+          ]
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE",
+          "volume_mm3": 585.666625485997,
+          "centroid_world_mm": [
+            307.0464685330812,
+            125.00062633234852,
+            246.02145512674298
+          ]
+        },
+        {
+          "part_a": "post_neg",
+          "part_b": "CPE_seat",
+          "volume_mm3": 219.08611877915104,
+          "centroid_world_mm": [
+            303.90352065213455,
+            124.99997120500684,
+            246.7458716642392
+          ]
+        },
+        {
+          "part_a": "roll_case",
+          "part_b": "CPE",
+          "volume_mm3": 3923.208455764228,
+          "centroid_world_mm": [
+            283.4745650827301,
+            124.99998889423483,
+            240.57608841943915
+          ]
+        },
+        {
+          "part_a": "roll_wire",
+          "part_b": "CPE",
+          "volume_mm3": 416.66705981380244,
+          "centroid_world_mm": [
+            260.33991074947335,
+            125.00000484790738,
+            231.59559574665892
+          ]
+        }
+      ],
+      "native_saved_on_this_leg": false,
+      "body_pitch_delta_deg": 8.0,
+      "body_tilt_deg": -19.0,
+      "start_wheel_contact": {
+        "footplate": "air",
+        "wheel": "air",
+        "aux_wheel": "touch"
+      },
+      "geometry_contact_events": {
+        "wheel": "FW-W2/aux_first/B075",
+        "aux_wheel": "FW-W2/aux_first/A000",
+        "footplate": null
+      },
+      "downstream": "geometry diagnosis only",
+      "primary_condition": "already in wheel branch; no approach from foot travel",
+      "samples_only": 410,
+      "aux_5N_and_terminal_load": "none",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W2",
+      "candidate": "F2",
+      "path_id": "FW-W2/main_first",
+      "original_path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W2/main_first/A000",
+      "physical_leg": "L",
+      "result": "fail",
+      "continuously_passed_intervals": 0,
+      "largest_blocking_pair": [
+        "post_pos",
+        "CPE"
+      ],
+      "most_mm3": 31.02675870540819,
+      "all_blocking_pairs": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 16.546742680849253,
+          "centroid_world_mm": [
+            360.4705951276313,
+            -124.99999929862744,
+            57.41332149906554
+          ]
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354160961357142,
+          "centroid_world_mm": [
+            356.9880077355693,
+            -116.21524369036138,
+            51.97676671186234
+          ]
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 31.02675870540819,
+          "centroid_world_mm": [
+            354.84749999689,
+            -125.00001277391858,
+            58.520793705179095
+          ]
+        }
+      ],
+      "native_saved_on_this_leg": true,
+      "body_pitch_delta_deg": 164.0,
+      "body_tilt_deg": 3.0,
+      "start_wheel_contact": {
+        "footplate": "air",
+        "wheel": "touch",
+        "aux_wheel": "air"
+      },
+      "geometry_contact_events": {
+        "wheel": "FW-W2/main_first/A000",
+        "aux_wheel": "FW-W2/main_first/B011",
+        "footplate": null
+      },
+      "downstream": "geometry diagnosis only",
+      "primary_condition": "already in wheel branch; no approach from foot travel",
+      "samples_only": 23,
+      "aux_5N_and_terminal_load": "none",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    },
+    {
+      "gate": "W2",
+      "candidate": "F2",
+      "path_id": "FW-W2/main_first",
+      "original_path_id": "O7P7-AA2-JM-v1.0/wheel",
+      "frame_id": "FW-W2/main_first/A000",
+      "physical_leg": "R",
+      "result": "fail",
+      "continuously_passed_intervals": 0,
+      "largest_blocking_pair": [
+        "post_pos",
+        "CPE"
+      ],
+      "most_mm3": 31.02675870540847,
+      "all_blocking_pairs": [
+        {
+          "part_a": "carrier",
+          "part_b": "CPE",
+          "volume_mm3": 16.546742680849338,
+          "centroid_world_mm": [
+            360.47059512763144,
+            125.00000070137254,
+            57.41332149906553
+          ]
+        },
+        {
+          "part_a": "carrier",
+          "part_b": "post_pos",
+          "volume_mm3": 13.354160961357213,
+          "centroid_world_mm": [
+            356.98800773556934,
+            133.78475630963857,
+            51.9767667118624
+          ]
+        },
+        {
+          "part_a": "post_pos",
+          "part_b": "CPE",
+          "volume_mm3": 31.02675870540847,
+          "centroid_world_mm": [
+            354.84749999688995,
+            124.99998722608132,
+            58.520793705179095
+          ]
+        }
+      ],
+      "native_saved_on_this_leg": false,
+      "body_pitch_delta_deg": 164.0,
+      "body_tilt_deg": 3.0,
+      "start_wheel_contact": {
+        "footplate": "air",
+        "wheel": "touch",
+        "aux_wheel": "air"
+      },
+      "geometry_contact_events": {
+        "wheel": "FW-W2/main_first/A000",
+        "aux_wheel": "FW-W2/main_first/B011",
+        "footplate": null
+      },
+      "downstream": "geometry diagnosis only",
+      "primary_condition": "already in wheel branch; no approach from foot travel",
+      "samples_only": 23,
+      "aux_5N_and_terminal_load": "none",
+      "frozen_math_version": "O7P7-AA2-JM-v1.0",
+      "CAD_study_version": "O7P7-AA2-FW-v1.0"
+    }
+  ],
+  "roll64": [
+    {
+      "candidate": "F1",
+      "path_id": "C-L-balanced-2",
+      "frame_id": "C-L-balanced-2/L/064",
+      "physical_leg": "L",
+      "station": "Roll",
+      "wrench_F_N": [
+        0.0,
+        0.0,
+        136.84949999999998
+      ],
+      "wrench_M_E_Nm": [
+        2.7551694709081085,
+        16.127953747109473,
+        0.0
+      ],
+      "E_world_m": [
+        -9.71445146547012e-17,
+        -0.12245233236310227,
+        0.050233759060226535
+      ],
+      "hinge_world_m": [
+        0.0,
+        -0.125,
+        0.064
+      ],
+      "mid_world_m": [
+        0.0,
+        -0.125,
+        0.064
+      ],
+      "span_mm": 48.0,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "equivalent_radial_A_N": 404.4237863981143,
+      "equivalent_radial_B_N": 267.5742863981143,
+      "M_mid_Nm": [
+        3.1038165131837445,
+        16.127953747109487,
+        0.0
+      ],
+      "analytic_difference": 2.842170943040401e-14,
+      "loading": "force and couple on the upstream CPE; equivalent radial benchmark, no actual bearing split"
+    },
+    {
+      "candidate": "F2",
+      "path_id": "C-L-balanced-2",
+      "frame_id": "C-L-balanced-2/L/064",
+      "physical_leg": "L",
+      "station": "Roll",
+      "wrench_F_N": [
+        0.0,
+        0.0,
+        136.84949999999998
+      ],
+      "wrench_M_E_Nm": [
+        2.7551694709081085,
+        16.127953747109473,
+        0.0
+      ],
+      "E_world_m": [
+        -9.71445146547012e-17,
+        -0.12245233236310227,
+        0.050233759060226535
+      ],
+      "hinge_world_m": [
+        0.0,
+        -0.125,
+        0.064
+      ],
+      "mid_world_m": [
+        -0.00825,
+        -0.125,
+        0.064
+      ],
+      "span_mm": 31.5,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "equivalent_radial_A_N": 544.5817459399836,
+      "equivalent_radial_B_N": 407.7322459399837,
+      "M_mid_Nm": [
+        3.1038165131837445,
+        14.998945372109485,
+        0.0
+      ],
+      "analytic_difference": 1.1368683772161603e-13,
+      "loading": "force and couple on the upstream CPE; equivalent radial benchmark, no actual bearing split"
+    }
+  ],
+  "safety_status": "F/W1/W2 fail; independent math unchanged",
+  "math_solve_calls": 0,
+  "cumulative_calls": 11184,
+  "reviewed_contact_rows": 2598,
+  "screened_math_frame_rows": 1368,
+  "candidate_change_items": 16,
+  "hardware_assumptions": {
+    "strength": null,
+    "stiffness": null,
+    "limit_deg": null,
+    "encoder_zero": null,
+    "capacity": null
+  },
+  "support_max_difference": 2.2737367544323206e-13,
+  "inputs": {
+    "Paraxis_O7P7-AA2中间架避让与Roll支承闭合及轮式收纳专项_正式执行任务书_v1.0_待三方签批.md": "525d5661139ede420a6bbfc323c538257881a298557c0188d22057aef5eaa160",
+    "Paraxis_O7P7-AA2中间架避让与Roll支承闭合及轮式收纳专项_v1.0_三方签批记录.md": "bf354bb6d8b22abc6e8030327dc0d5ecaa100d27f03f69e113864a1b822700c5",
+    "实体_路径变换同帧扳手和轮式定姿.json": "649904da03a07d69927e78d752daf6633adaf676f7f9908aaf7ed6ba4f194a32",
+    "AA2_SolidWorks内核采样布尔.csv": "ebb2da6e2136545b467f33909af5044fad9bdb90edec68b431f0c852bb906851",
+    "FW_F_171帧双侧筛查.csv": "487b50da5dfcd74b121f697c79ac0703e71bbb87fbde9dd0c3580fb2db240f61",
+    "FW_F_W1_W2验收矩阵.csv": "5921d792c041c6683d941e0a6bddd0e314ccc62ae22bf196cb4aea5b0bdc510b",
+    "FW_SolidWorks内核采样.csv": "e4db048d92b304683b473ddb32b7bda30653a8d4e3d9dbd04ef4983d6e184153",
+    "FW_W2_逐轮与足板接地.csv": "a08c3845321cf3fc82ffb10c7e502bd323d9f4b50437c7b34f22b9378e4d9a50",
+    "FW_原扳手按实际占位跨距换算.csv": "9e0dccdc3a51dcf390e6a9ece76820d478c2bdee0048769b0a10eb4393653122",
+    "FW_原生定姿逐对.csv": "fefd4e39c3e8cad2fdcaed80dad18a2d4c85d69fe7ddf5993ef5a8af354a7c30",
+    "FW_轴线回读.csv": "1e976d68d5cc2c1b06b9b0927223132003abd31970cf32d7e39491315cb4ff35",
+    "FW_逐件变化账.csv": "a553fed046f6591e6bf243a0ddd62a4352650132c2c76235c6ee2ec0c16988e6",
+    "FW_W2_接地时序.json": "b71ce91541e63d7de5402eeab5d920b02cfd42b10a905b5d711d8aa7ffe0edab",
+    "FW_几何输入.json": "6f6b97022eee7f17f0b77f71ebd795904c8bfbcfd99c2244987c07a5868e0746",
+    "FW_实体见证机读.json": "a451cb2daf3826f2cb6befef35242cd295eba42013c2ac524ba684c53b8a419d",
+    "FW_SolidWorks原生与三方审核资料.zip": "0f7b659b52300ba35aaadb44d96ee68774cd62ef47ebb53a1801f6239d2d1631"
+  }
+}

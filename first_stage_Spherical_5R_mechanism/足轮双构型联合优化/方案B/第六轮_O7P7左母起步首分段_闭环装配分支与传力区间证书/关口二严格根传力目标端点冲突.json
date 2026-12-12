@@ -1,0 +1,352 @@
+{
+  "entered": true,
+  "passed": false,
+  "relation": "true limit=archived midpoint grid + K(H_exact_mid-H_archived_mid). K injective, H_leftRoll differs.",
+  "original_endpoint_grid_unmodified": true,
+  "strict_real_root_endpoint_continuity": false,
+  "source_consistency": {
+    "AA2_sole_parts": [
+      {
+        "part": "Roll_driven_flange",
+        "kg": 0.0165,
+        "host": "sole",
+        "offset_mm": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "sphere_proxy_mm": 16.5,
+        "membership": "reducer output flange",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "sole_side_seat",
+        "kg": 0.034,
+        "host": "sole",
+        "offset_mm": [
+          0.0,
+          0.0,
+          7.0
+        ],
+        "sphere_proxy_mm": 25.0,
+        "membership": "foot/axis carrier",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      }
+    ],
+    "source": "real_model.masses -> local_g, hp_load.augmented -> A-board delta, hp3.INDEX/SIGNS",
+    "foot_CoM_local_y_m": 0.0,
+    "board_CoM_delta_y_m": 0.0,
+    "gravity_Roll_left_Nm_exact": 0.0
+  },
+  "results": [
+    {
+      "id": 4,
+      "gate": 2,
+      "t": [
+        0.5,
+        0.5
+      ],
+      "depth": 0,
+      "state_box": {
+        "roll_root_rad": [
+          0.0015222238083801515,
+          0.0015222238083802658
+        ],
+        "twist_root_rad": [
+          0.0,
+          0.0
+        ],
+        "matches_gate1_box_id": 1
+      },
+      "precision_bit": 53,
+      "method": "锁定点严格根复算与归档 H / K 两路独立审计",
+      "purpose": "初步向外界",
+      "exact_branch_roll_rad": [
+        0.0015222238083801515,
+        0.0015222238083802658
+      ],
+      "AA2_H_leftRoll_Nm": [
+        -1.560574914219004,
+        -1.5605749142190024
+      ],
+      "archived_H_leftRoll_Nm": -1.5605749126557713,
+      "archived_H_leftRoll_hex": "-0x1.8f81d664d0894p+0",
+      "branch_H_leftRoll_minus_archive_Nm": [
+        -1.5632324323888726e-09,
+        -1.5632313221658476e-09
+      ],
+      "branch_delta_excludes_zero": true,
+      "archived_four_update_real_reconstruction_roll_rad": [
+        [
+          0.001493824546001111,
+          0.0014938245460012236
+        ],
+        [
+          0.0015216939793278217,
+          0.0015216939793279364
+        ],
+        [
+          0.00152221392365776,
+          0.0015222139236578751
+        ],
+        [
+          0.0015222236239664495,
+          0.0015222236239665645
+        ]
+      ],
+      "four_pass_real_extension_H_leftRoll_minus_archive_Nm": [
+        -2.2204460492503135e-15,
+        -1.1102230246251563e-15
+      ],
+      "four_pass_sign_resolved": true,
+      "right_inverse_scaled_identity_error_inf_upper": 5.779304389865026e-13,
+      "scaled_identity_row_bounds": [
+        [
+          8.30342904182483e-17,
+          7.369369207417495e-14
+        ],
+        [
+          -5e-324,
+          3.294890759631353e-13
+        ],
+        [
+          2.8776474780801364e-15,
+          1.446017540944947e-13
+        ],
+        [
+          1.1554184527593796e-16,
+          3.076105694744316e-13
+        ],
+        [
+          1.8850243422929232e-15,
+          2.7391818085873965e-13
+        ],
+        [
+          -5e-324,
+          5.779304389865026e-13
+        ],
+        [
+          1.3410087653821352e-15,
+          7.706328943168571e-14
+        ],
+        [
+          2.9639271011204067e-15,
+          1.5256612636728576e-13
+        ]
+      ],
+      "physical_wrench_operator_scaled_infty_upper": 5472.000000000715,
+      "strict_branch_candidate_force_jump_infty_lower_N": 5.713564773993931e-12,
+      "candidate_limit_equals_stored_right_endpoint_on_strict_branch": false,
+      "stop": "端点函数取值按归档，但严格闭环根的单侧极限与该原始数组不同",
+      "elapsed_s": 1.2167095000040717
+    },
+    {
+      "id": 5,
+      "gate": 2,
+      "t": [
+        0.5,
+        0.5
+      ],
+      "depth": 0,
+      "state_box": {
+        "roll_root_rad": [
+          0.0015222238083802036,
+          0.001522223808380204
+        ],
+        "twist_root_rad": [
+          0.0,
+          0.0
+        ],
+        "matches_gate1_box_id": 1
+      },
+      "precision_bit": 128,
+      "method": "锁定点严格根复算与归档 H / K 两路独立审计",
+      "purpose": "独立精度复核",
+      "exact_branch_roll_rad": [
+        0.0015222238083802036,
+        0.001522223808380204
+      ],
+      "AA2_H_leftRoll_Nm": [
+        -1.5605749142190033,
+        -1.5605749142190029
+      ],
+      "archived_H_leftRoll_Nm": -1.5605749126557713,
+      "archived_H_leftRoll_hex": "-0x1.8f81d664d0894p+0",
+      "branch_H_leftRoll_minus_archive_Nm": [
+        -1.563231772944415e-09,
+        -1.5632317729444145e-09
+      ],
+      "branch_delta_excludes_zero": true,
+      "archived_four_update_real_reconstruction_roll_rad": [
+        [
+          0.0014938245460011622,
+          0.0014938245460011626
+        ],
+        [
+          0.0015216939793278737,
+          0.0015216939793278742
+        ],
+        [
+          0.0015222139236578125,
+          0.001522213923657813
+        ],
+        [
+          0.001522223623966502,
+          0.0015222236239665024
+        ]
+      ],
+      "four_pass_real_extension_H_leftRoll_minus_archive_Nm": [
+        -1.659028084766466e-15,
+        -1.6590280847664656e-15
+      ],
+      "four_pass_sign_resolved": true,
+      "right_inverse_scaled_identity_error_inf_upper": 4.5222269102205296e-14,
+      "scaled_identity_row_bounds": [
+        [
+          6.4997421152811585e-15,
+          6.499742115281161e-15
+        ],
+        [
+          6.552530757036153e-15,
+          6.5525307570361556e-15
+        ],
+        [
+          1.482176234256735e-14,
+          1.4821762342567356e-14
+        ],
+        [
+          3.142432919981592e-15,
+          3.1424329199815927e-15
+        ],
+        [
+          9.998662660187111e-15,
+          9.998662660187114e-15
+        ],
+        [
+          1.1900303930106778e-14,
+          1.1900303930106781e-14
+        ],
+        [
+          9.743238688201011e-15,
+          9.743238688201014e-15
+        ],
+        [
+          4.5222269102205283e-14,
+          4.5222269102205296e-14
+        ]
+      ],
+      "physical_wrench_operator_scaled_infty_upper": 5472.0,
+      "strict_branch_candidate_force_jump_infty_lower_N": 5.713566421580204e-12,
+      "candidate_limit_equals_stored_right_endpoint_on_strict_branch": false,
+      "stop": "端点函数取值按归档，但严格闭环根的单侧极限与该原始数组不同",
+      "elapsed_s": 1.1489652000018395
+    },
+    {
+      "id": 6,
+      "gate": 2,
+      "t": [
+        0.5,
+        0.5
+      ],
+      "depth": 0,
+      "state_box": {
+        "roll_root_rad": [
+          0.0015222238083802036,
+          0.001522223808380204
+        ],
+        "twist_root_rad": [
+          0.0,
+          0.0
+        ],
+        "matches_gate1_box_id": 1
+      },
+      "precision_bit": 256,
+      "method": "锁定点严格根复算与归档 H / K 两路独立审计",
+      "purpose": "区分严格根与四次固定更新的端点差异",
+      "exact_branch_roll_rad": [
+        0.0015222238083802036,
+        0.001522223808380204
+      ],
+      "AA2_H_leftRoll_Nm": [
+        -1.5605749142190033,
+        -1.5605749142190029
+      ],
+      "archived_H_leftRoll_Nm": -1.5605749126557713,
+      "archived_H_leftRoll_hex": "-0x1.8f81d664d0894p+0",
+      "branch_H_leftRoll_minus_archive_Nm": [
+        -1.563231772944415e-09,
+        -1.5632317729444145e-09
+      ],
+      "branch_delta_excludes_zero": true,
+      "archived_four_update_real_reconstruction_roll_rad": [
+        [
+          0.0014938245460011622,
+          0.0014938245460011626
+        ],
+        [
+          0.0015216939793278737,
+          0.0015216939793278742
+        ],
+        [
+          0.0015222139236578125,
+          0.001522213923657813
+        ],
+        [
+          0.001522223623966502,
+          0.0015222236239665024
+        ]
+      ],
+      "four_pass_real_extension_H_leftRoll_minus_archive_Nm": [
+        -1.659028084766466e-15,
+        -1.6590280847664656e-15
+      ],
+      "four_pass_sign_resolved": true,
+      "right_inverse_scaled_identity_error_inf_upper": 4.5222269102205296e-14,
+      "scaled_identity_row_bounds": [
+        [
+          6.4997421152811585e-15,
+          6.499742115281161e-15
+        ],
+        [
+          6.552530757036153e-15,
+          6.5525307570361556e-15
+        ],
+        [
+          1.482176234256735e-14,
+          1.4821762342567356e-14
+        ],
+        [
+          3.142432919981592e-15,
+          3.1424329199815927e-15
+        ],
+        [
+          9.998662660187111e-15,
+          9.998662660187114e-15
+        ],
+        [
+          1.1900303930106778e-14,
+          1.1900303930106781e-14
+        ],
+        [
+          9.743238688201011e-15,
+          9.743238688201014e-15
+        ],
+        [
+          4.5222269102205283e-14,
+          4.5222269102205296e-14
+        ]
+      ],
+      "physical_wrench_operator_scaled_infty_upper": 5472.0,
+      "strict_branch_candidate_force_jump_infty_lower_N": 5.713566421580204e-12,
+      "candidate_limit_equals_stored_right_endpoint_on_strict_branch": false,
+      "stop": "端点函数取值按归档，但严格闭环根的单侧极限与该原始数组不同",
+      "elapsed_s": 1.145648899997468
+    }
+  ],
+  "other_terms": "端点连续性是必验项。其他 H 分量全段余项、八腿轴等停止在本关，未形成全段证书。",
+  "third_gate_entered": false
+}

@@ -1,0 +1,132 @@
+{
+  "task_sha256": "8F6A45C21BBD15ACCAECEE98A0ACA967EAE49CA8BF930ABC7C69698C7C2E2CAB",
+  "order": "先计量并落盘；签批和源读取在A包内；内部控制、失败、中断、重试均保留",
+  "physical_actual": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 0
+  },
+  "configured_physical_after_A_gate": {
+    "A": 0,
+    "B": 12,
+    "C": 24,
+    "D": 6
+  },
+  "blocked_test_calls": 9,
+  "actual_new_poses": 0,
+  "new_targets": 0,
+  "cumulative": "12377/24000",
+  "sealed": 12,
+  "full_model_certificate": 1,
+  "promotions": 0,
+  "measured_wall_s": {
+    "A": 0.519487,
+    "B": 0.0,
+    "C": 0.0,
+    "D": 0.0
+  },
+  "clock_limits_s": {
+    "A": 1200,
+    "B": 1800,
+    "C": 3000,
+    "D": 1200
+  },
+  "operation_counts": [
+    {
+      "package": "A",
+      "category": "meter_dummy",
+      "used": 1
+    },
+    {
+      "package": "A",
+      "category": "independent",
+      "used": 1
+    },
+    {
+      "package": "A",
+      "category": "minor",
+      "used": 15
+    },
+    {
+      "package": "A",
+      "category": "release",
+      "used": 1
+    }
+  ],
+  "fail_records": [
+    {
+      "seq": 16,
+      "event": "interrupt",
+      "session": "5ffa5a8025f4427ca5fe583e835d918f",
+      "clock_ns": 78097867068100,
+      "task_sha256": "8F6A45C21BBD15ACCAECEE98A0ACA967EAE49CA8BF930ABC7C69698C7C2E2CAB",
+      "id": "71005abb10284ac483c7a26b563a8f02",
+      "start_seq": 15,
+      "parent": "88572707412144a8ac99247a009aed3c",
+      "pack": "A",
+      "category": "read",
+      "key": "签批原稿与关联记录",
+      "source": "8F6A45C21BBD15ACCAECEE98A0ACA967EAE49CA8BF930ABC7C69698C7C2E2CAB",
+      "used": 0,
+      "remaining": null,
+      "balance_s": 1199.9913346,
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: 'E:\\\\Paraxis\\\\first_stage_Spherical_5R_mechanism\\\\足轮双构型联合优化\\\\方案B\\\\第六轮_任务书待联合审核\\\\Paraxis_O7P7-N16三轮支撑跨姿态非线性降足效率与调姿成本_正式执行任务书_v1.0_三方签批与负责人执行授权关联.md'"
+    },
+    {
+      "seq": 17,
+      "event": "pack_interrupt",
+      "session": "5ffa5a8025f4427ca5fe583e835d918f",
+      "clock_ns": 78097867366800,
+      "task_sha256": "8F6A45C21BBD15ACCAECEE98A0ACA967EAE49CA8BF930ABC7C69698C7C2E2CAB",
+      "id": "88572707412144a8ac99247a009aed3c",
+      "pack": "A",
+      "key": "启动计量及签批原稿回读",
+      "start_ns": 78097858400000,
+      "end_ns": 78097867362000,
+      "used_ns": 8962000,
+      "cumulative_ns": 8962000,
+      "balance_s": 1199.991038,
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: 'E:\\\\Paraxis\\\\first_stage_Spherical_5R_mechanism\\\\足轮双构型联合优化\\\\方案B\\\\第六轮_任务书待联合审核\\\\Paraxis_O7P7-N16三轮支撑跨姿态非线性降足效率与调姿成本_正式执行任务书_v1.0_三方签批与负责人执行授权关联.md'"
+    },
+    {
+      "seq": 68,
+      "event": "interrupt",
+      "session": "091a51fb61b447b5961211b2b573ec34",
+      "clock_ns": 78352991310000,
+      "task_sha256": "8F6A45C21BBD15ACCAECEE98A0ACA967EAE49CA8BF930ABC7C69698C7C2E2CAB",
+      "id": "f053177454b648b6adecc37294d015c7",
+      "start_seq": 37,
+      "parent": "57ab2b9f6ef244dbbeb73e95ea57f08b",
+      "pack": "A",
+      "category": "independent",
+      "key": "A01独立算术回读",
+      "source": "3D725254DD454F2ABAC20FF380D86A0AA815CD2F37A7CCDDEC654109D362466F",
+      "used": 1,
+      "remaining": 0,
+      "balance_s": 1199.7006188,
+      "error": "AssertionError: "
+    },
+    {
+      "seq": 69,
+      "event": "pack_interrupt",
+      "session": "091a51fb61b447b5961211b2b573ec34",
+      "clock_ns": 78352992667600,
+      "task_sha256": "8F6A45C21BBD15ACCAECEE98A0ACA967EAE49CA8BF930ABC7C69698C7C2E2CAB",
+      "id": "57ab2b9f6ef244dbbeb73e95ea57f08b",
+      "pack": "A",
+      "key": "A卡唯一配对放行与独立同点取证",
+      "start_ns": 78352907088400,
+      "end_ns": 78352992658600,
+      "used_ns": 85570200,
+      "cumulative_ns": 300733900,
+      "balance_s": 1199.6992661,
+      "error": "AssertionError: "
+    }
+  ],
+  "paired_live_intervals": 7,
+  "sources": 23,
+  "ledger_sha256": "43AD6453293D6F6C77B335E2016EEFD937D93E27C833517CDFB1A1562535E8BE",
+  "principal_report": "三方联合审核报告.md",
+  "rewind_policy": "B/C/D未启动，暂无目标号和几何/一二后端静力子账。主启动时钟没有通过估计替代。"
+}

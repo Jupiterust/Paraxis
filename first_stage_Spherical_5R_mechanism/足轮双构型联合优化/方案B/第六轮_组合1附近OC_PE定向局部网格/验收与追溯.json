@@ -1,0 +1,109 @@
+{
+  "calls": 437,
+  "cumulative": 9341,
+  "package_counts": {
+    "compat": 18,
+    "diag": 130,
+    "replay": 14,
+    "screen": 177,
+    "verify": 98
+  },
+  "package_limits": {
+    "replay": 40,
+    "screen": 360,
+    "diag": 160,
+    "compat": 112,
+    "verify": 128
+  },
+  "per_point_screen": {
+    "O2P2": 18,
+    "O2P3": 16,
+    "O2P4": 14,
+    "O3P2": 26,
+    "O3P3": 26,
+    "O3P4": 15,
+    "O4P2": 25,
+    "O4P3": 19,
+    "O4P4": 18
+  },
+  "proposal_three_party_review": true,
+  "endpoint_formal": {
+    "remaining": [
+      "O3P4",
+      "O4P3",
+      "O4P4"
+    ],
+    "ground": [
+      "O3P4",
+      "O4P3",
+      "O4P4"
+    ],
+    "air": [
+      "O3P4",
+      "O4P3",
+      "O4P4"
+    ]
+  },
+  "edges_formal": {
+    "remaining": [
+      [
+        "O3P4",
+        "O4P4"
+      ],
+      [
+        "O4P3",
+        "O4P4"
+      ]
+    ],
+    "ground": [
+      [
+        "O3P4",
+        "O4P4"
+      ],
+      [
+        "O4P3",
+        "O4P4"
+      ]
+    ],
+    "air": [
+      [
+        "O3P4",
+        "O4P4"
+      ],
+      [
+        "O4P3",
+        "O4P4"
+      ]
+    ]
+  },
+  "independent_witness_count": 54,
+  "grid_configuration_count": 9,
+  "data_row_count": 27,
+  "verified_input_hashes": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_组合1附近OC与PE定向局部网格专项_正式任务书_v1.0_待三方签批.md": "2d5edc98b3f2198f4ba746fda63bf5676fa4e44accb86fc9738aea260bbfa007",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_组合1附近OC与PE定向局部网格专项_v1.0_三方签批记录.md": "22ebb5c6e98571c4c415b32fcac514858d8aef6a1263bb98eaca599dc6f5f381",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/结项文件_SHA256.json": "240e4dfd1452b62e9e7b79d32ebe2af180007adc983ba4234a800e6c8f099237",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/专项联合结项归档记录.md": "9252b436126de471730124ec48275bdb7965647a28db2a32d4b84fbd7dcdfe2f",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/验收与追溯.json": "06291e44e84405c8e816f5703d5ed1f812c6c8e25ddcd5f8e6a81db155a417c2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/双侧独立复核汇总.json": "f2fa252fa79a77e35015242e717fd928deb9da7ea6e16537ffa7772ca8b02dcf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/D分级收纳最低采样角与配载.json": "f346bc80f0995e3fc72fcf839d283470729e696ddf01327c3f65df03db34af4f",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/D轮式兼容逐案.jsonl": "94bab34164297c6234ffa9eea66947c1b69634be86fa969bcbefab2383f905b8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/执行登记与输入指纹.json": "253bc76b3d87e09317e569dabbee0cc9dea26bd8eadd95cc042e15bc72496d1a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/CAD电机中心映射.json": "c23fa0757e6c31901e1fed32145804c586e3cfb4b79e76c56b89ba3db0bd5fde",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_search.py": "44d268195c7df12a8bbde2178d20b335d4445470ba71316852819215f066ae2d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_verify.py": "fcba6395b6a37be909084a1bc70a6d5d457c6ce83e4000dea997cd2c5ad380f8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_core.py": "b031b095ca1d08b1a55276fe484df1d2517fad8aa304ea82a9b5515ab635e52a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_wheel.py": "7c9d7afa872b9791c4a715890dd4d83d5d301f9f7ea96c75ca8f87e74ef48885",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2"
+  },
+  "runtime": {
+    "scipy": "1.16.3",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.7"
+  },
+  "native_CAD_touched": false,
+  "promoted": 0,
+  "scope": "bounded endpoint numerical and proxy evidence"
+}

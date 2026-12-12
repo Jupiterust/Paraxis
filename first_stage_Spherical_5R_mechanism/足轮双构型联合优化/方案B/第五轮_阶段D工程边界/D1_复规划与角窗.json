@@ -1,0 +1,3587 @@
+{
+  "design": "N0372",
+  "active_motor_order": [
+    "L.G1.J1",
+    "L.G1.J5",
+    "L.G2.J1",
+    "L.G2.J5",
+    "R.G1.J1",
+    "R.G1.J5",
+    "R.G2.J1",
+    "R.G2.J5"
+  ],
+  "limits_mm": [
+    [
+      -15.0,
+      15.0
+    ],
+    [
+      -18.0,
+      18.0
+    ],
+    [
+      -24.0,
+      24.0
+    ],
+    [
+      -15.0,
+      15.0
+    ]
+  ],
+  "pitch_limit_deg": [
+    -24.0,
+    24.0
+  ],
+  "pitch_deviation_limit_deg": 12.0,
+  "source_frames": 1090,
+  "search_grid_count": 81,
+  "search_grid": [
+    {
+      "parameters_mm": [
+        -15.0,
+        -18.0,
+        24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        -18.0,
+        24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        -18.0,
+        24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        0.0,
+        24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        0.0,
+        24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        0.0,
+        24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        18.0,
+        24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        18.0,
+        24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        18.0,
+        24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        -18.0,
+        24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        -18.0,
+        24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        -18.0,
+        24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        18.0,
+        24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        18.0,
+        24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        18.0,
+        24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        -18.0,
+        24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        -18.0,
+        24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        -18.0,
+        24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        0.0,
+        24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        0.0,
+        24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        0.0,
+        24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        18.0,
+        24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        18.0,
+        24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        18.0,
+        24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.195377105785525
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        -18.0,
+        0.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        -18.0,
+        0.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        0.0,
+        0.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        0.0,
+        0.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        18.0,
+        0.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        18.0,
+        0.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        18.0,
+        0.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        -18.0,
+        0.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        -18.0,
+        0.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        18.0,
+        0.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        18.0,
+        0.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        18.0,
+        0.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        -18.0,
+        0.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        -18.0,
+        0.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        0.0,
+        0.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        0.0,
+        0.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        18.0,
+        0.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        18.0,
+        0.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        18.0,
+        0.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.2104448427398
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        -18.0,
+        -24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        -18.0,
+        -24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        -18.0,
+        -24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        0.0,
+        -24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        0.0,
+        -24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        18.0,
+        -24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        18.0,
+        -24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        -15.0,
+        18.0,
+        -24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        -18.0,
+        -24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        -18.0,
+        -24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        -18.0,
+        -24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        -24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        -24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        18.0,
+        -24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        18.0,
+        -24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        18.0,
+        -24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        -18.0,
+        -24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        -18.0,
+        -24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        -18.0,
+        -24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        0.0,
+        -24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        0.0,
+        -24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        18.0,
+        -24.0,
+        -15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        18.0,
+        -24.0,
+        0.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    },
+    {
+      "parameters_mm": [
+        15.0,
+        18.0,
+        -24.0,
+        15.0
+      ],
+      "minimum_sample_window_deg": 39.29099247072536
+    }
+  ],
+  "refinements": [
+    {
+      "start_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "final_mm": [
+        14.992573252256781,
+        17.98775201201521,
+        17.095824468248647,
+        14.992573252256781
+      ],
+      "angle_deg": 39.192995564692396,
+      "nfev": 124,
+      "status": 0,
+      "message": "Optimization terminated successfully."
+    },
+    {
+      "start_mm": [
+        -15.0,
+        -18.0,
+        24.0,
+        -15.0
+      ],
+      "final_mm": [
+        14.986960699837187,
+        17.981018852633667,
+        17.62499612046594,
+        14.986960699837187
+      ],
+      "angle_deg": 39.19298587613728,
+      "nfev": 122,
+      "status": 0,
+      "message": "Optimization terminated successfully."
+    },
+    {
+      "start_mm": [
+        -15.0,
+        -18.0,
+        24.0,
+        0.0
+      ],
+      "final_mm": [
+        14.986960699837187,
+        17.981018852633667,
+        17.62499612046594,
+        14.98401820799604
+      ],
+      "angle_deg": 39.19298587613728,
+      "nfev": 122,
+      "status": 0,
+      "message": "Optimization terminated successfully."
+    },
+    {
+      "start_mm": [
+        -15.0,
+        -18.0,
+        24.0,
+        15.0
+      ],
+      "final_mm": [
+        14.986960699837187,
+        17.981018852633667,
+        17.62499612046594,
+        14.981075716659147
+      ],
+      "angle_deg": 39.19298587613728,
+      "nfev": 122,
+      "status": 0,
+      "message": "Optimization terminated successfully."
+    }
+  ],
+  "evaluated": [
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "requested_window": 35.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": false,
+      "angle_peak_deg": 39.30923995986764,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.139854017644484,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731752,
+      "min_fold_deg": [
+        26.589744037936356,
+        42.582651937597305,
+        69.91582953640324,
+        51.62567331248451
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -0.336600104941379,
+          "body_x_mm": 0.0,
+          "max_angle_deg": 39.30923995986764
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -1.8576570309702305,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 35.0
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": -1.2438999142545326,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 35.91413283283859
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": -1.3108802299636764,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 35.83645405055519
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -2.0,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041693765
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -2.0,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041693765
+        },
+        {
+          "step": 631,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 8.34885904608975,
+          "body_x_mm": -371.6017139571507,
+          "max_angle_deg": 34.98001996620363
+        },
+        {
+          "step": 632,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 8.348466925485942,
+          "body_x_mm": -371.6017139571506,
+          "max_angle_deg": 34.98041208680745
+        },
+        {
+          "step": 793,
+          "height_mm": 438.00000000000006,
+          "pitch_deg": 5.892059036722003,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 35.0
+        },
+        {
+          "step": 794,
+          "height_mm": 438.0000000000001,
+          "pitch_deg": 5.892059036722017,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 35.0
+        },
+        {
+          "step": 795,
+          "height_mm": 438.0416666666668,
+          "pitch_deg": 5.88813469394411,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 35.0
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "contact_geometry",
+      "failed_step": 614,
+      "id": "D1_方案00"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": false,
+      "angle_peak_deg": 39.29730103275135,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.91582953640324,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -0.3246611778250903,
+          "body_x_mm": 0.0,
+          "max_angle_deg": 39.29730103275135
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -2.0,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041693765
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -2.0,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041693765
+        },
+        {
+          "step": 631,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571507,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 632,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571506,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 793,
+          "height_mm": 438.00000000000006,
+          "pitch_deg": 2.892059036722003,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 38.0
+        },
+        {
+          "step": 794,
+          "height_mm": 438.0000000000001,
+          "pitch_deg": 2.892059036722017,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 38.0
+        },
+        {
+          "step": 795,
+          "height_mm": 438.0416666666668,
+          "pitch_deg": 2.88813469394411,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 38.0
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "force",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "pointwise_failed": [
+        793
+      ],
+      "id": "D1_方案01"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "requested_window": 40.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": false,
+      "angle_peak_deg": 39.892059036722024,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.91582953640325,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": 0.0,
+          "max_angle_deg": 39.44824983055334
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -2.0,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041693765
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -2.0,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041693765
+        },
+        {
+          "step": 631,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571507,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 632,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571506,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 793,
+          "height_mm": 438.00000000000006,
+          "pitch_deg": 0.9999999999999998,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.892059036722
+        },
+        {
+          "step": 794,
+          "height_mm": 438.0000000000001,
+          "pitch_deg": 0.9999999999999998,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.89205903672202
+        },
+        {
+          "step": 795,
+          "height_mm": 438.0416666666668,
+          "pitch_deg": 1.0626465321402063,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.825488161803904
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "passed_quasistatic_samples",
+      "motor_bounds": [
+        {
+          "motor": "M1",
+          "min_deg": 11.5564689521984,
+          "max_deg": 38.97263985492626,
+          "travel_deg": 27.416170902727856,
+          "interval_mid_deg": 25.26455440356233,
+          "sample_median_deg": 28.427161431180316
+        },
+        {
+          "motor": "M2",
+          "min_deg": 11.5564689521984,
+          "max_deg": 38.97263985492626,
+          "travel_deg": 27.416170902727856,
+          "interval_mid_deg": 25.26455440356233,
+          "sample_median_deg": 28.427161431180316
+        },
+        {
+          "motor": "M3",
+          "min_deg": -15.826303920523898,
+          "max_deg": 39.892059036722024,
+          "travel_deg": 55.71836295724592,
+          "interval_mid_deg": 12.032877558099063,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M4",
+          "min_deg": -15.826303920523898,
+          "max_deg": 39.892059036722024,
+          "travel_deg": 55.71836295724592,
+          "interval_mid_deg": 12.032877558099063,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M5",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.5939086106042848
+        },
+        {
+          "motor": "M6",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.5939086106042848
+        },
+        {
+          "motor": "M7",
+          "min_deg": -39.44824983055334,
+          "max_deg": 29.21262104215938,
+          "travel_deg": 68.66087087271272,
+          "interval_mid_deg": -5.117814394196978,
+          "sample_median_deg": 5.412878456752925
+        },
+        {
+          "motor": "M8",
+          "min_deg": -39.44824983055334,
+          "max_deg": 29.21262104215938,
+          "travel_deg": 68.66087087271272,
+          "interval_mid_deg": -5.117814394196978,
+          "sample_median_deg": 5.412878456752925
+        }
+      ],
+      "peak_torque_Nm": 10.80177322860498,
+      "peak_torque_step": 159,
+      "minimum_cop_mm": 4.999999999999984,
+      "peak_friction_use": 1.0000000000000004,
+      "min_geometric_support_mm": 28.336799389004778,
+      "maximum_active_step_deg": 1.2335150786571258,
+      "angle_margins": {
+        "35": -4.892059036722024,
+        "38": -1.8920590367220242,
+        "40": 0.10794096327797575
+      },
+      "start_stagger_mm": 308.42557840049255,
+      "terminal_min_sole_mm": 38.999999999999986,
+      "id": "D1_方案02"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "requested_window": null,
+      "pitch_fraction": 0.0,
+      "seam_lock": false,
+      "angle_peak_deg": 39.892059036722024,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.91582953640325,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": 0.0,
+          "max_angle_deg": 39.44824983055334
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -2.0,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041693765
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -2.0,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041693765
+        },
+        {
+          "step": 631,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571507,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 632,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571506,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 793,
+          "height_mm": 438.00000000000006,
+          "pitch_deg": 0.9999999999999998,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.892059036722
+        },
+        {
+          "step": 794,
+          "height_mm": 438.0000000000001,
+          "pitch_deg": 0.9999999999999998,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.89205903672202
+        },
+        {
+          "step": 795,
+          "height_mm": 438.0416666666668,
+          "pitch_deg": 1.0626465321402063,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.825488161803904
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "passed_quasistatic_samples",
+      "motor_bounds": [
+        {
+          "motor": "M1",
+          "min_deg": 11.5564689521984,
+          "max_deg": 38.97263985492626,
+          "travel_deg": 27.416170902727856,
+          "interval_mid_deg": 25.26455440356233,
+          "sample_median_deg": 28.427161431180316
+        },
+        {
+          "motor": "M2",
+          "min_deg": 11.5564689521984,
+          "max_deg": 38.97263985492626,
+          "travel_deg": 27.416170902727856,
+          "interval_mid_deg": 25.26455440356233,
+          "sample_median_deg": 28.427161431180316
+        },
+        {
+          "motor": "M3",
+          "min_deg": -15.826303920523898,
+          "max_deg": 39.892059036722024,
+          "travel_deg": 55.71836295724592,
+          "interval_mid_deg": 12.032877558099063,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M4",
+          "min_deg": -15.826303920523898,
+          "max_deg": 39.892059036722024,
+          "travel_deg": 55.71836295724592,
+          "interval_mid_deg": 12.032877558099063,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M5",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.5939086106042848
+        },
+        {
+          "motor": "M6",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.5939086106042848
+        },
+        {
+          "motor": "M7",
+          "min_deg": -39.44824983055334,
+          "max_deg": 29.21262104215938,
+          "travel_deg": 68.66087087271272,
+          "interval_mid_deg": -5.117814394196978,
+          "sample_median_deg": 5.412878456752925
+        },
+        {
+          "motor": "M8",
+          "min_deg": -39.44824983055334,
+          "max_deg": 29.21262104215938,
+          "travel_deg": 68.66087087271272,
+          "interval_mid_deg": -5.117814394196978,
+          "sample_median_deg": 5.412878456752925
+        }
+      ],
+      "peak_torque_Nm": 10.80177322860498,
+      "peak_torque_step": 159,
+      "minimum_cop_mm": 4.999999999999984,
+      "peak_friction_use": 1.0000000000000004,
+      "min_geometric_support_mm": 28.336799389004778,
+      "maximum_active_step_deg": 1.2335150786571258,
+      "angle_margins": {
+        "35": -4.892059036722024,
+        "38": -1.8920590367220242,
+        "40": 0.10794096327797575
+      },
+      "start_stagger_mm": 308.42557840049255,
+      "terminal_min_sole_mm": 38.999999999999986,
+      "id": "D1_方案03"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "requested_window": 35.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.88753960585534,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.139854017644484,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731752,
+      "min_fold_deg": [
+        26.589744037936356,
+        42.582651937597305,
+        69.91582953640324,
+        51.62567331248451
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -0.336600104941379,
+          "body_x_mm": 0.0,
+          "max_angle_deg": 39.30923995986764
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -1.8576570309702305,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 35.0
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": -1.2438999142545326,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 35.91413283283859
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": -1.3108802299636764,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 35.83645405055519
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571507,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 632,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571506,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 793,
+          "height_mm": 438.00000000000006,
+          "pitch_deg": 1.0045194308666736,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.88753960585532
+        },
+        {
+          "step": 794,
+          "height_mm": 438.0000000000001,
+          "pitch_deg": 1.0045194308666736,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.88753960585534
+        },
+        {
+          "step": 795,
+          "height_mm": 438.0416666666668,
+          "pitch_deg": 1.0794318105820306,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.80870288336207
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "force",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "pointwise_failed": [
+        488,
+        489
+      ],
+      "id": "D1_方案04"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.88753960585534,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.91582953640324,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -0.3246611778250903,
+          "body_x_mm": 0.0,
+          "max_angle_deg": 39.29730103275135
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571507,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 632,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571506,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 793,
+          "height_mm": 438.00000000000006,
+          "pitch_deg": 1.0045194308666736,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.88753960585532
+        },
+        {
+          "step": 794,
+          "height_mm": 438.0000000000001,
+          "pitch_deg": 1.0045194308666736,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.88753960585534
+        },
+        {
+          "step": 795,
+          "height_mm": 438.0416666666668,
+          "pitch_deg": 1.0717989996721997,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.81633569427191
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "passed_quasistatic_samples",
+      "motor_bounds": [
+        {
+          "motor": "M1",
+          "min_deg": 11.5564689521984,
+          "max_deg": 39.297301032751356,
+          "travel_deg": 27.740832080552956,
+          "interval_mid_deg": 25.42688499247488,
+          "sample_median_deg": 28.40431221747422
+        },
+        {
+          "motor": "M2",
+          "min_deg": 11.5564689521984,
+          "max_deg": 39.297301032751356,
+          "travel_deg": 27.740832080552956,
+          "interval_mid_deg": 25.42688499247488,
+          "sample_median_deg": 28.40431221747422
+        },
+        {
+          "motor": "M3",
+          "min_deg": -15.501642742698804,
+          "max_deg": 39.88753960585534,
+          "travel_deg": 55.389182348554144,
+          "interval_mid_deg": 12.192948431578266,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M4",
+          "min_deg": -15.501642742698804,
+          "max_deg": 39.88753960585534,
+          "travel_deg": 55.389182348554144,
+          "interval_mid_deg": 12.192948431578266,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M5",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.5939086106042848
+        },
+        {
+          "motor": "M6",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.5939086106042848
+        },
+        {
+          "motor": "M7",
+          "min_deg": -39.12358865272825,
+          "max_deg": 29.208101611292697,
+          "travel_deg": 68.33169026402095,
+          "interval_mid_deg": -4.957743520717777,
+          "sample_median_deg": 4.96887497493835
+        },
+        {
+          "motor": "M8",
+          "min_deg": -39.12358865272825,
+          "max_deg": 29.208101611292697,
+          "travel_deg": 68.33169026402095,
+          "interval_mid_deg": -4.957743520717777,
+          "sample_median_deg": 4.96887497493835
+        }
+      ],
+      "peak_torque_Nm": 10.801773228604988,
+      "peak_torque_step": 159,
+      "minimum_cop_mm": 4.999999999999984,
+      "peak_friction_use": 1.0000000000000004,
+      "min_geometric_support_mm": 27.96854894005374,
+      "maximum_active_step_deg": 1.2335150786571258,
+      "angle_margins": {
+        "35": -4.887539605855338,
+        "38": -1.8875396058553378,
+        "40": 0.11246039414466225
+      },
+      "start_stagger_mm": 308.4255784004928,
+      "terminal_min_sole_mm": 38.999999999999986,
+      "id": "D1_方案05"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "requested_window": 39.5,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.88753960585534,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.91582953640325,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": 0.0,
+          "max_angle_deg": 39.44824983055334
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571507,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 632,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571506,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 793,
+          "height_mm": 438.00000000000006,
+          "pitch_deg": 1.0045194308666736,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.88753960585532
+        },
+        {
+          "step": 794,
+          "height_mm": 438.0000000000001,
+          "pitch_deg": 1.0045194308666736,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.88753960585534
+        },
+        {
+          "step": 795,
+          "height_mm": 438.0416666666668,
+          "pitch_deg": 1.0679825942172843,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.820152099726826
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "passed_quasistatic_samples",
+      "motor_bounds": [
+        {
+          "motor": "M1",
+          "min_deg": 11.5564689521984,
+          "max_deg": 38.97263985492626,
+          "travel_deg": 27.416170902727856,
+          "interval_mid_deg": 25.26455440356233,
+          "sample_median_deg": 28.427161431180316
+        },
+        {
+          "motor": "M2",
+          "min_deg": 11.5564689521984,
+          "max_deg": 38.97263985492626,
+          "travel_deg": 27.416170902727856,
+          "interval_mid_deg": 25.26455440356233,
+          "sample_median_deg": 28.427161431180316
+        },
+        {
+          "motor": "M3",
+          "min_deg": -15.826303920523898,
+          "max_deg": 39.88753960585534,
+          "travel_deg": 55.713843526379236,
+          "interval_mid_deg": 12.03061784266572,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M4",
+          "min_deg": -15.826303920523898,
+          "max_deg": 39.88753960585534,
+          "travel_deg": 55.713843526379236,
+          "interval_mid_deg": 12.03061784266572,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M5",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.5939086106042848
+        },
+        {
+          "motor": "M6",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.5939086106042848
+        },
+        {
+          "motor": "M7",
+          "min_deg": -39.44824983055334,
+          "max_deg": 29.208101611292697,
+          "travel_deg": 68.65635144184603,
+          "interval_mid_deg": -5.12007410963032,
+          "sample_median_deg": 5.412878456752925
+        },
+        {
+          "motor": "M8",
+          "min_deg": -39.44824983055334,
+          "max_deg": 29.208101611292697,
+          "travel_deg": 68.65635144184603,
+          "interval_mid_deg": -5.12007410963032,
+          "sample_median_deg": 5.412878456752925
+        }
+      ],
+      "peak_torque_Nm": 10.801773228604988,
+      "peak_torque_step": 159,
+      "minimum_cop_mm": 4.999999999999984,
+      "peak_friction_use": 1.0000000000000004,
+      "min_geometric_support_mm": 28.336799389004778,
+      "maximum_active_step_deg": 1.2335150786571258,
+      "angle_margins": {
+        "35": -4.887539605855338,
+        "38": -1.8875396058553378,
+        "40": 0.11246039414466225
+      },
+      "start_stagger_mm": 308.42557840049255,
+      "terminal_min_sole_mm": 38.999999999999986,
+      "id": "D1_方案06"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "requested_window": null,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.88753960585534,
+      "pitch_min_deg": -6.9186692933071345,
+      "pitch_max_deg": 24.236342887549544,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.139854017644512,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731752,
+      "min_fold_deg": [
+        26.58974403793637,
+        42.582651937597376,
+        69.91582953640324,
+        51.625673312484565
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -0.336600104941379,
+          "body_x_mm": 0.0,
+          "max_angle_deg": 39.30923995986764
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -1.91124813650565,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 34.979933104021896
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": -1.5586169753246162,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 35.90624806126789
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": -1.5003335440517551,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 35.843198084071915
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571507,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 632,
+          "height_mm": 414.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -371.6017139571506,
+          "max_angle_deg": 37.328879012293385
+        },
+        {
+          "step": 793,
+          "height_mm": 438.00000000000006,
+          "pitch_deg": 1.0045194308666736,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.88753960585532
+        },
+        {
+          "step": 794,
+          "height_mm": 438.0000000000001,
+          "pitch_deg": 1.0045194308666736,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.88753960585534
+        },
+        {
+          "step": 795,
+          "height_mm": 438.0416666666668,
+          "pitch_deg": 1.097685707992462,
+          "body_x_mm": -392.20391420065476,
+          "max_angle_deg": 39.79044898595164
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 24.00078251166087,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 16.192278907196552
+        }
+      ],
+      "status": "contact_geometry",
+      "failed_step": 372,
+      "id": "D1_方案07"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        10.0,
+        -12.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 43.339460327230725,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.4692038551946,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -1.284843547518977,
+          "body_x_mm": 10.0,
+          "max_angle_deg": 39.28406682864926
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 402.02449336637994,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -362.4693581213784,
+          "max_angle_deg": 38.721361765071464
+        },
+        {
+          "step": 632,
+          "height_mm": 402.0,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -362.45067981871927,
+          "max_angle_deg": 38.72436642352504
+        },
+        {
+          "step": 793,
+          "height_mm": 426.00000000000006,
+          "pitch_deg": -1.2775643226322926,
+          "body_x_mm": -381.4946562629496,
+          "max_angle_deg": 43.3394603272307
+        },
+        {
+          "step": 794,
+          "height_mm": 426.0000000000001,
+          "pitch_deg": -1.2775643226322926,
+          "body_x_mm": -381.4946562629496,
+          "max_angle_deg": 43.339460327230725
+        },
+        {
+          "step": 795,
+          "height_mm": 426.05064097949594,
+          "pitch_deg": -1.2015051793239357,
+          "body_x_mm": -381.5154450903187,
+          "max_angle_deg": 43.25828008236178
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "contact_geometry",
+      "failed_step": 621,
+      "id": "D1_方案08"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        10.0,
+        -6.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 41.613223573181365,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.4692038551946,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -1.284843547518977,
+          "body_x_mm": 10.0,
+          "max_angle_deg": 39.28406682864926
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 408.01224668319,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -366.9470627321074,
+          "max_angle_deg": 38.00687738520439
+        },
+        {
+          "step": 632,
+          "height_mm": 408.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -366.9375426273372,
+          "max_angle_deg": 38.00829978431548
+        },
+        {
+          "step": 793,
+          "height_mm": 432.00000000000006,
+          "pitch_deg": -0.14666109906683955,
+          "body_x_mm": -386.7419618358296,
+          "max_angle_deg": 41.61322357318136
+        },
+        {
+          "step": 794,
+          "height_mm": 432.0000000000001,
+          "pitch_deg": -0.14666109906683955,
+          "body_x_mm": -386.7419618358296,
+          "max_angle_deg": 41.6132235731813
+        },
+        {
+          "step": 795,
+          "height_mm": 432.0461538230814,
+          "pitch_deg": -0.07499237457674733,
+          "body_x_mm": -386.752560321768,
+          "max_angle_deg": 41.53706028884925
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "passed_quasistatic_samples",
+      "motor_bounds": [
+        {
+          "motor": "M1",
+          "min_deg": 11.5564689521984,
+          "max_deg": 39.28406682864925,
+          "travel_deg": 27.72759787645085,
+          "interval_mid_deg": 25.420267890423826,
+          "sample_median_deg": 27.7775024965483
+        },
+        {
+          "motor": "M2",
+          "min_deg": 11.5564689521984,
+          "max_deg": 39.28406682864925,
+          "travel_deg": 27.72759787645085,
+          "interval_mid_deg": 25.420267890423826,
+          "sample_median_deg": 27.7775024965483
+        },
+        {
+          "motor": "M3",
+          "min_deg": -15.100811252097802,
+          "max_deg": 41.613223573181365,
+          "travel_deg": 56.71403482527917,
+          "interval_mid_deg": 13.256206160541781,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M4",
+          "min_deg": -15.100811252097802,
+          "max_deg": 41.613223573181365,
+          "travel_deg": 56.71403482527917,
+          "interval_mid_deg": 13.256206160541781,
+          "sample_median_deg": 33.883425229578435
+        },
+        {
+          "motor": "M5",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.8183052612443151
+        },
+        {
+          "motor": "M6",
+          "min_deg": -37.15803274709312,
+          "max_deg": 22.71813570571346,
+          "travel_deg": 59.87616845280658,
+          "interval_mid_deg": -7.219948520689828,
+          "sample_median_deg": -1.8183052612443151
+        },
+        {
+          "motor": "M7",
+          "min_deg": -39.10834210579654,
+          "max_deg": 30.84268311200532,
+          "travel_deg": 69.95102521780186,
+          "interval_mid_deg": -4.132829496895608,
+          "sample_median_deg": 4.96887497493835
+        },
+        {
+          "motor": "M8",
+          "min_deg": -39.10834210579654,
+          "max_deg": 30.84268311200532,
+          "travel_deg": 69.95102521780186,
+          "interval_mid_deg": -4.132829496895608,
+          "sample_median_deg": 4.96887497493835
+        }
+      ],
+      "peak_torque_Nm": 10.801773228604981,
+      "peak_torque_step": 159,
+      "minimum_cop_mm": 4.999999999999984,
+      "peak_friction_use": 1.0000000000000004,
+      "min_geometric_support_mm": 27.96854894005374,
+      "maximum_active_step_deg": 1.2335150786571258,
+      "angle_margins": {
+        "35": -6.613223573181365,
+        "38": -3.613223573181365,
+        "40": -1.6132235731813651
+      },
+      "start_stagger_mm": 308.42557840049227,
+      "terminal_min_sole_mm": 38.999999999999986,
+      "id": "D1_方案09"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        10.0,
+        4.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.28406682864926,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.4692038551946,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -1.284843547518977,
+          "body_x_mm": 10.0,
+          "max_angle_deg": 39.28406682864926
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 417.99183554454004,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -374.80700893031076,
+          "max_angle_deg": 36.89483785720134
+        },
+        {
+          "step": 632,
+          "height_mm": 418.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -374.81356468336026,
+          "max_angle_deg": 36.893963757352
+        },
+        {
+          "step": 793,
+          "height_mm": 442.00000000000006,
+          "pitch_deg": 1.7840320435261754,
+          "body_x_mm": -395.9703902123268,
+          "max_angle_deg": 38.73500897572441
+        },
+        {
+          "step": 794,
+          "height_mm": 442.0000000000001,
+          "pitch_deg": 1.7840320435261754,
+          "body_x_mm": -395.9703902123268,
+          "max_angle_deg": 38.73500897572441
+        },
+        {
+          "step": 795,
+          "height_mm": 442.03867522905705,
+          "pitch_deg": 1.8483801606917625,
+          "body_x_mm": -395.96308793177263,
+          "max_angle_deg": 38.667089393350196
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "force",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "pointwise_failed": [],
+      "id": "D1_方案10"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        10.0,
+        8.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.28406682864926,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.4692038551946,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -1.284843547518977,
+          "body_x_mm": 10.0,
+          "max_angle_deg": 39.28406682864926
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 421.9836710890801,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.0970146273128,
+          "max_angle_deg": 36.47371497801795
+        },
+        {
+          "step": 632,
+          "height_mm": 422.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.1102993912838,
+          "max_angle_deg": 36.472017285166345
+        },
+        {
+          "step": 793,
+          "height_mm": 446.00000000000006,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.5791186549998
+        },
+        {
+          "step": 794,
+          "height_mm": 446.0000000000001,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.57911865499979
+        },
+        {
+          "step": 795,
+          "height_mm": 446.0356837914473,
+          "pitch_deg": 2.6352107766461117,
+          "body_x_mm": -399.8267688449572,
+          "max_angle_deg": 37.51447267880661
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "force",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "pointwise_failed": [],
+      "id": "D1_方案11"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        10.0,
+        12.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.28406682864926,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.4692038551946,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -1.284843547518977,
+          "body_x_mm": 10.0,
+          "max_angle_deg": 39.28406682864926
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 425.9755066336201,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -381.4744636412438,
+          "max_angle_deg": 36.06437353012841
+        },
+        {
+          "step": 632,
+          "height_mm": 426.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -381.49465626294966,
+          "max_angle_deg": 36.06189600459841
+        },
+        {
+          "step": 793,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 3.3744036987331434,
+          "body_x_mm": -403.82173187577035,
+          "max_angle_deg": 36.818657720124264
+        },
+        {
+          "step": 794,
+          "height_mm": 450.0000000000001,
+          "pitch_deg": 3.3744036987331434,
+          "body_x_mm": -403.82173187577035,
+          "max_angle_deg": 36.81865772012432
+        },
+        {
+          "step": 795,
+          "height_mm": 450.0326923538376,
+          "pitch_deg": 3.4339089314316076,
+          "body_x_mm": -403.7992274671694,
+          "max_angle_deg": 36.76848496685936
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "contact_geometry",
+      "failed_step": 631,
+      "id": "D1_方案12"
+    },
+    {
+      "parameters_mm": [
+        -5.0,
+        0.0,
+        10.0,
+        8.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.28406682864926,
+      "pitch_min_deg": -4.991815959814123,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 5.219522163541393,
+      "first_touch_height_mm": 389.0,
+      "greatest_adjacent_center_jump_mm": 11.617201712312177,
+      "min_fold_deg": [
+        25.772365571003082,
+        42.069779673693944,
+        69.4692038551946,
+        51.305377896577085
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -1.284843547518977,
+          "body_x_mm": 10.0,
+          "max_angle_deg": 39.28406682864926
+        },
+        {
+          "step": 158,
+          "height_mm": 394.08450038852857,
+          "pitch_deg": -0.4564333012448598,
+          "body_x_mm": -38.965828590368936,
+          "max_angle_deg": 37.648365409316696
+        },
+        {
+          "step": 159,
+          "height_mm": 389.0,
+          "pitch_deg": -0.4313461059217474,
+          "body_x_mm": -44.87825499256293,
+          "max_angle_deg": 38.0
+        },
+        {
+          "step": 160,
+          "height_mm": 389.042,
+          "pitch_deg": -0.4206511381116087,
+          "body_x_mm": -44.906594995340996,
+          "max_angle_deg": 38.0
+        },
+        {
+          "step": 348,
+          "height_mm": 447.0637037037037,
+          "pitch_deg": -4.991815959814123,
+          "body_x_mm": -92.46359863659725,
+          "max_angle_deg": 34.509475782311256
+        },
+        {
+          "step": 349,
+          "height_mm": 447.11149519890256,
+          "pitch_deg": -4.991815959814123,
+          "body_x_mm": -94.00650769479712,
+          "max_angle_deg": 34.50591494787079
+        },
+        {
+          "step": 631,
+          "height_mm": 421.9836710890801,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.0970146273128,
+          "max_angle_deg": 36.47371497801795
+        },
+        {
+          "step": 632,
+          "height_mm": 422.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.1102993912838,
+          "max_angle_deg": 36.472017285166345
+        },
+        {
+          "step": 793,
+          "height_mm": 446.00000000000006,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.5791186549998
+        },
+        {
+          "step": 794,
+          "height_mm": 446.0000000000001,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.57911865499979
+        },
+        {
+          "step": 795,
+          "height_mm": 446.0356837914473,
+          "pitch_deg": 2.6352107766461117,
+          "body_x_mm": -399.8267688449572,
+          "max_angle_deg": 37.51447267880661
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "contact_geometry",
+      "failed_step": 349,
+      "id": "D1_方案13"
+    },
+    {
+      "parameters_mm": [
+        5.0,
+        0.0,
+        10.0,
+        8.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.28406682864926,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 9.027598934972902,
+      "first_touch_height_mm": 399.0,
+      "greatest_adjacent_center_jump_mm": 11.334718850483098,
+      "min_fold_deg": [
+        27.398980864547255,
+        43.0999392602348,
+        69.4692038551946,
+        51.95756350184525
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -1.284843547518977,
+          "body_x_mm": 10.0,
+          "max_angle_deg": 39.28406682864926
+        },
+        {
+          "step": 158,
+          "height_mm": 404.0669440559159,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -45.92121543450296,
+          "max_angle_deg": 35.32645485238635
+        },
+        {
+          "step": 159,
+          "height_mm": 399.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -51.8458744211176,
+          "max_angle_deg": 35.88397694741687
+        },
+        {
+          "step": 160,
+          "height_mm": 399.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -51.876098052426215,
+          "max_angle_deg": 35.873269412658644
+        },
+        {
+          "step": 348,
+          "height_mm": 456.93629629629623,
+          "pitch_deg": -0.9999999997253881,
+          "body_x_mm": -102.57032012299616,
+          "max_angle_deg": 29.802901243095732
+        },
+        {
+          "step": 349,
+          "height_mm": 456.8885048010973,
+          "pitch_deg": -0.9999999997253881,
+          "body_x_mm": -100.96246552080967,
+          "max_angle_deg": 29.806265689405166
+        },
+        {
+          "step": 631,
+          "height_mm": 421.9836710890801,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.0970146273128,
+          "max_angle_deg": 36.47371497801795
+        },
+        {
+          "step": 632,
+          "height_mm": 422.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.1102993912838,
+          "max_angle_deg": 36.472017285166345
+        },
+        {
+          "step": 793,
+          "height_mm": 446.00000000000006,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.5791186549998
+        },
+        {
+          "step": 794,
+          "height_mm": 446.0000000000001,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.57911865499979
+        },
+        {
+          "step": 795,
+          "height_mm": 446.0356837914473,
+          "pitch_deg": 2.6352107766461117,
+          "body_x_mm": -399.8267688449572,
+          "max_angle_deg": 37.51447267880661
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "force",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "pointwise_failed": [
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207
+      ],
+      "id": "D1_方案14"
+    },
+    {
+      "parameters_mm": [
+        14.992573252256781,
+        17.98775201201521,
+        17.095824468248647,
+        14.992573252256781
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 1.0,
+      "seam_lock": true,
+      "angle_peak_deg": 39.28186266887224,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 12.71416405149485,
+      "first_touch_height_mm": 408.9925732522568,
+      "greatest_adjacent_center_jump_mm": 11.060477179383005,
+      "min_fold_deg": [
+        28.996821104231238,
+        44.14786274867021,
+        69.13538677560457,
+        52.654129021827885
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -1.9650614800882318,
+          "body_x_mm": 17.095824468248647,
+          "max_angle_deg": 39.28186266887224
+        },
+        {
+          "step": 158,
+          "height_mm": 414.04197401420527,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -53.33341413934436,
+          "max_angle_deg": 32.82512897610404
+        },
+        {
+          "step": 159,
+          "height_mm": 408.9925732522568,
+          "pitch_deg": 0.0,
+          "body_x_mm": -59.271109114960254,
+          "max_angle_deg": 33.33280174059348
+        },
+        {
+          "step": 160,
+          "height_mm": 409.0345732522568,
+          "pitch_deg": 0.0,
+          "body_x_mm": -59.303343204456624,
+          "max_angle_deg": 33.32205842846889
+        },
+        {
+          "step": 348,
+          "height_mm": 466.80155676341315,
+          "pitch_deg": 1.0916609241433761,
+          "body_x_mm": -113.4173798685485,
+          "max_angle_deg": 27.662407751411322
+        },
+        {
+          "step": 349,
+          "height_mm": 466.6582532648923,
+          "pitch_deg": 1.0916609241433761,
+          "body_x_mm": -108.37527270814607,
+          "max_angle_deg": 27.631578707388478
+        },
+        {
+          "step": 631,
+          "height_mm": 428.9619717031197,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -384.0602079790585,
+          "max_angle_deg": 35.7651923128099
+        },
+        {
+          "step": 632,
+          "height_mm": 428.9925732522568,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -384.0856891940046,
+          "max_angle_deg": 35.7621562399746
+        },
+        {
+          "step": 793,
+          "height_mm": 452.9925732522568,
+          "pitch_deg": 3.980820419098289,
+          "body_x_mm": -406.87349673856204,
+          "max_angle_deg": 37.07783686159698
+        },
+        {
+          "step": 794,
+          "height_mm": 452.9925732522569,
+          "pitch_deg": 3.980820419098289,
+          "body_x_mm": -406.87349673856204,
+          "max_angle_deg": 37.077836861597035
+        },
+        {
+          "step": 795,
+          "height_mm": 453.0230275820502,
+          "pitch_deg": 4.040984049845352,
+          "body_x_mm": -406.8450915512977,
+          "max_angle_deg": 37.02660333783202
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "contact_geometry",
+      "failed_step": 631,
+      "id": "D1_方案15"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        0.0,
+        8.0
+      ],
+      "requested_window": 38.0,
+      "pitch_fraction": 0.5,
+      "seam_lock": true,
+      "angle_peak_deg": 39.28591924164079,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.91582953640331,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -0.16233058891254515,
+          "body_x_mm": 0.0,
+          "max_angle_deg": 39.28591924164079
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 421.9836710890801,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.0970146273128,
+          "max_angle_deg": 36.47371497801795
+        },
+        {
+          "step": 632,
+          "height_mm": 422.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.1102993912838,
+          "max_angle_deg": 36.472017285166345
+        },
+        {
+          "step": 793,
+          "height_mm": 446.00000000000006,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.5791186549998
+        },
+        {
+          "step": 794,
+          "height_mm": 446.0000000000001,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.57911865499979
+        },
+        {
+          "step": 795,
+          "height_mm": 446.0356837914473,
+          "pitch_deg": 2.6338279187648372,
+          "body_x_mm": -399.8267688449572,
+          "max_angle_deg": 37.51585553668788
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "force",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "pointwise_failed": [],
+      "id": "D1_方案16"
+    },
+    {
+      "parameters_mm": [
+        0.0,
+        0.0,
+        10.0,
+        8.0
+      ],
+      "requested_window": 39.5,
+      "pitch_fraction": 0.7,
+      "seam_lock": true,
+      "angle_peak_deg": 39.76795569599466,
+      "pitch_min_deg": -2.0859271802902586,
+      "pitch_max_deg": 19.04220125637949,
+      "geometry_failures": [],
+      "projected_proxy_min_mm": 7.13985401764454,
+      "first_touch_height_mm": 394.0,
+      "greatest_adjacent_center_jump_mm": 11.474867088731814,
+      "min_fold_deg": [
+        26.589744037936384,
+        42.58265193759736,
+        69.46920385519462,
+        51.62567331248459
+      ],
+      "at关键帧": [
+        {
+          "step": 0,
+          "height_mm": 800.0,
+          "pitch_deg": -0.6252299573208588,
+          "body_x_mm": 10.0,
+          "max_angle_deg": 39.76795569599466
+        },
+        {
+          "step": 158,
+          "height_mm": 399.0757222222222,
+          "pitch_deg": -0.282807720531232,
+          "body_x_mm": -42.38757839858487,
+          "max_angle_deg": 36.57484931043899
+        },
+        {
+          "step": 159,
+          "height_mm": 394.0,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.30602270378459,
+          "max_angle_deg": 37.15803274709312
+        },
+        {
+          "step": 160,
+          "height_mm": 394.04200000000003,
+          "pitch_deg": 0.0,
+          "body_x_mm": -48.33528966453443,
+          "max_angle_deg": 37.14733428051886
+        },
+        {
+          "step": 348,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142712,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 349,
+          "height_mm": 451.99999999999994,
+          "pitch_deg": -1.9999999998999982,
+          "body_x_mm": -97.42853840142706,
+          "max_angle_deg": 31.155187041593763
+        },
+        {
+          "step": 631,
+          "height_mm": 421.9836710890801,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.0970146273128,
+          "max_angle_deg": 36.47371497801795
+        },
+        {
+          "step": 632,
+          "height_mm": 422.00000000000006,
+          "pitch_deg": 6.000000000000001,
+          "body_x_mm": -378.1102993912838,
+          "max_angle_deg": 36.472017285166345
+        },
+        {
+          "step": 793,
+          "height_mm": 446.00000000000006,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.5791186549998
+        },
+        {
+          "step": 794,
+          "height_mm": 446.0000000000001,
+          "pitch_deg": 2.57380270823714,
+          "body_x_mm": -399.84157025404716,
+          "max_angle_deg": 37.57911865499979
+        },
+        {
+          "step": 795,
+          "height_mm": 446.0356837914473,
+          "pitch_deg": 2.6324450608835623,
+          "body_x_mm": -399.8267688449572,
+          "max_angle_deg": 37.51723839456915
+        },
+        {
+          "step": 1089,
+          "height_mm": 450.00000000000006,
+          "pitch_deg": 19.04220125637949,
+          "body_x_mm": -392.2039142006548,
+          "max_angle_deg": 21.150860162477933
+        }
+      ],
+      "status": "force",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "pointwise_failed": [],
+      "id": "D1_方案17"
+    }
+  ],
+  "fixed_windows": {
+    "35": [],
+    "38": [],
+    "40": [
+      "D1_方案02",
+      "D1_方案03",
+      "D1_方案05",
+      "D1_方案06"
+    ]
+  },
+  "best_complete": {
+    "parameters_mm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "requested_window": 38.0,
+    "pitch_fraction": 1.0,
+    "seam_lock": true,
+    "angle_peak_deg": 39.88753960585534,
+    "pitch_min_deg": -2.0859271802902586,
+    "pitch_max_deg": 19.04220125637949,
+    "geometry_failures": [],
+    "projected_proxy_min_mm": 7.13985401764454,
+    "first_touch_height_mm": 394.0,
+    "greatest_adjacent_center_jump_mm": 11.474867088731814,
+    "min_fold_deg": [
+      26.589744037936384,
+      42.58265193759736,
+      69.91582953640324,
+      51.62567331248459
+    ],
+    "at关键帧": [
+      {
+        "step": 0,
+        "height_mm": 800.0,
+        "pitch_deg": -0.3246611778250903,
+        "body_x_mm": 0.0,
+        "max_angle_deg": 39.29730103275135
+      },
+      {
+        "step": 158,
+        "height_mm": 399.0757222222222,
+        "pitch_deg": -0.282807720531232,
+        "body_x_mm": -42.38757839858487,
+        "max_angle_deg": 36.57484931043899
+      },
+      {
+        "step": 159,
+        "height_mm": 394.0,
+        "pitch_deg": 0.0,
+        "body_x_mm": -48.30602270378459,
+        "max_angle_deg": 37.15803274709312
+      },
+      {
+        "step": 160,
+        "height_mm": 394.04200000000003,
+        "pitch_deg": 0.0,
+        "body_x_mm": -48.33528966453443,
+        "max_angle_deg": 37.14733428051886
+      },
+      {
+        "step": 348,
+        "height_mm": 451.99999999999994,
+        "pitch_deg": -1.9999999998999982,
+        "body_x_mm": -97.42853840142712,
+        "max_angle_deg": 31.155187041593763
+      },
+      {
+        "step": 349,
+        "height_mm": 451.99999999999994,
+        "pitch_deg": -1.9999999998999982,
+        "body_x_mm": -97.42853840142706,
+        "max_angle_deg": 31.155187041593763
+      },
+      {
+        "step": 631,
+        "height_mm": 414.00000000000006,
+        "pitch_deg": 6.000000000000001,
+        "body_x_mm": -371.6017139571507,
+        "max_angle_deg": 37.328879012293385
+      },
+      {
+        "step": 632,
+        "height_mm": 414.00000000000006,
+        "pitch_deg": 6.000000000000001,
+        "body_x_mm": -371.6017139571506,
+        "max_angle_deg": 37.328879012293385
+      },
+      {
+        "step": 793,
+        "height_mm": 438.00000000000006,
+        "pitch_deg": 1.0045194308666736,
+        "body_x_mm": -392.20391420065476,
+        "max_angle_deg": 39.88753960585532
+      },
+      {
+        "step": 794,
+        "height_mm": 438.0000000000001,
+        "pitch_deg": 1.0045194308666736,
+        "body_x_mm": -392.20391420065476,
+        "max_angle_deg": 39.88753960585534
+      },
+      {
+        "step": 795,
+        "height_mm": 438.0416666666668,
+        "pitch_deg": 1.0717989996721997,
+        "body_x_mm": -392.20391420065476,
+        "max_angle_deg": 39.81633569427191
+      },
+      {
+        "step": 1089,
+        "height_mm": 450.00000000000006,
+        "pitch_deg": 19.04220125637949,
+        "body_x_mm": -392.2039142006548,
+        "max_angle_deg": 21.150860162477933
+      }
+    ],
+    "status": "passed_quasistatic_samples",
+    "motor_bounds": [
+      {
+        "motor": "M1",
+        "min_deg": 11.5564689521984,
+        "max_deg": 39.297301032751356,
+        "travel_deg": 27.740832080552956,
+        "interval_mid_deg": 25.42688499247488,
+        "sample_median_deg": 28.40431221747422
+      },
+      {
+        "motor": "M2",
+        "min_deg": 11.5564689521984,
+        "max_deg": 39.297301032751356,
+        "travel_deg": 27.740832080552956,
+        "interval_mid_deg": 25.42688499247488,
+        "sample_median_deg": 28.40431221747422
+      },
+      {
+        "motor": "M3",
+        "min_deg": -15.501642742698804,
+        "max_deg": 39.88753960585534,
+        "travel_deg": 55.389182348554144,
+        "interval_mid_deg": 12.192948431578266,
+        "sample_median_deg": 33.883425229578435
+      },
+      {
+        "motor": "M4",
+        "min_deg": -15.501642742698804,
+        "max_deg": 39.88753960585534,
+        "travel_deg": 55.389182348554144,
+        "interval_mid_deg": 12.192948431578266,
+        "sample_median_deg": 33.883425229578435
+      },
+      {
+        "motor": "M5",
+        "min_deg": -37.15803274709312,
+        "max_deg": 22.71813570571346,
+        "travel_deg": 59.87616845280658,
+        "interval_mid_deg": -7.219948520689828,
+        "sample_median_deg": -1.5939086106042848
+      },
+      {
+        "motor": "M6",
+        "min_deg": -37.15803274709312,
+        "max_deg": 22.71813570571346,
+        "travel_deg": 59.87616845280658,
+        "interval_mid_deg": -7.219948520689828,
+        "sample_median_deg": -1.5939086106042848
+      },
+      {
+        "motor": "M7",
+        "min_deg": -39.12358865272825,
+        "max_deg": 29.208101611292697,
+        "travel_deg": 68.33169026402095,
+        "interval_mid_deg": -4.957743520717777,
+        "sample_median_deg": 4.96887497493835
+      },
+      {
+        "motor": "M8",
+        "min_deg": -39.12358865272825,
+        "max_deg": 29.208101611292697,
+        "travel_deg": 68.33169026402095,
+        "interval_mid_deg": -4.957743520717777,
+        "sample_median_deg": 4.96887497493835
+      }
+    ],
+    "peak_torque_Nm": 10.801773228604988,
+    "peak_torque_step": 159,
+    "minimum_cop_mm": 4.999999999999984,
+    "peak_friction_use": 1.0000000000000004,
+    "min_geometric_support_mm": 27.96854894005374,
+    "maximum_active_step_deg": 1.2335150786571258,
+    "angle_margins": {
+      "35": -4.887539605855338,
+      "38": -1.8875396058553378,
+      "40": 0.11246039414466225
+    },
+    "start_stagger_mm": 308.4255784004928,
+    "terminal_min_sole_mm": 38.999999999999986,
+    "id": "D1_方案05"
+  },
+  "initial_target_height_mm": 800.0,
+  "terminal_target_height_mm": 450.0,
+  "hardware_limits": {
+    "hard": null,
+    "controller": null,
+    "encoder_zero": null
+  },
+  "original_motor_bounds": [
+    {
+      "motor": "M1",
+      "min_deg": 11.5564689521984,
+      "max_deg": 38.97263985492626,
+      "travel_deg": 27.416170902727856,
+      "interval_mid_deg": 25.26455440356233,
+      "sample_median_deg": 28.427161431180316
+    },
+    {
+      "motor": "M2",
+      "min_deg": 11.5564689521984,
+      "max_deg": 38.97263985492626,
+      "travel_deg": 27.416170902727856,
+      "interval_mid_deg": 25.26455440356233,
+      "sample_median_deg": 28.427161431180316
+    },
+    {
+      "motor": "M3",
+      "min_deg": -15.826303920523898,
+      "max_deg": 39.892059036722024,
+      "travel_deg": 55.71836295724592,
+      "interval_mid_deg": 12.032877558099063,
+      "sample_median_deg": 33.883425229578435
+    },
+    {
+      "motor": "M4",
+      "min_deg": -15.826303920523898,
+      "max_deg": 39.892059036722024,
+      "travel_deg": 55.71836295724592,
+      "interval_mid_deg": 12.032877558099063,
+      "sample_median_deg": 33.883425229578435
+    },
+    {
+      "motor": "M5",
+      "min_deg": -37.15803274709312,
+      "max_deg": 22.71813570571346,
+      "travel_deg": 59.87616845280658,
+      "interval_mid_deg": -7.219948520689828,
+      "sample_median_deg": -1.5939086106042848
+    },
+    {
+      "motor": "M6",
+      "min_deg": -37.15803274709312,
+      "max_deg": 22.71813570571346,
+      "travel_deg": 59.87616845280658,
+      "interval_mid_deg": -7.219948520689828,
+      "sample_median_deg": -1.5939086106042848
+    },
+    {
+      "motor": "M7",
+      "min_deg": -39.44824983055334,
+      "max_deg": 29.21262104215938,
+      "travel_deg": 68.66087087271272,
+      "interval_mid_deg": -5.117814394196978,
+      "sample_median_deg": 5.412878456752925
+    },
+    {
+      "motor": "M8",
+      "min_deg": -39.44824983055334,
+      "max_deg": 29.21262104215938,
+      "travel_deg": 68.66087087271272,
+      "interval_mid_deg": -5.117814394196978,
+      "sample_median_deg": 5.412878456752925
+    }
+  ],
+  "original_stagger_mm": 308.42557840049255
+}

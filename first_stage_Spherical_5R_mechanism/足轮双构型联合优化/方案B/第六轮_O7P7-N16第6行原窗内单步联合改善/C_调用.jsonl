@@ -1,0 +1,2 @@
+{"id": 1, "parent_key": "ROW6_C1_17-1024_半机身X线性步", "point_id": "ROW6_C1_17-1024_半机身X线性步", "method": "highs-ipm", "iteration_limit": 500, "package": "C", "branch": "主配载", "timestamp": "2026-12-09T10:26:35.141169+08:00"}
+{"id": 2, "parent_key": "ROW6_C1_17-1024_半机身X线性步", "point_id": "ROW6_C1_17-1024_半机身X线性步", "method": "highs-ds", "iteration_limit": 500, "package": "C", "branch": "独立复核", "timestamp": "2026-12-09T10:27:05.845878+08:00"}

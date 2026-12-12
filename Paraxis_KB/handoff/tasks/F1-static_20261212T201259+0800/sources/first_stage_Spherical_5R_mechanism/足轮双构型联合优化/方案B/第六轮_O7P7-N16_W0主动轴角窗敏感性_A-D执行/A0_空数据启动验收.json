@@ -1,0 +1,27 @@
+{
+  "pass_": true,
+  "empty_only": true,
+  "descendant": 43060,
+  "tree_result": {
+    "worker": "dummy.py",
+    "parent_id": "027dee00dc8446938e07267059890f9b",
+    "pid": 46244,
+    "code": 1,
+    "termination": {
+      "code": 0,
+      "action": "SUCCESS: The process with PID 31864 (child process of PID 43060) has been terminated.\r\nSUCCESS: The process with PID 30032 (child process of PID 46244) has been terminated.\r\nSUCCESS: The process with PID 43060 (child process of PID 46244) has been terminated.\r\nSUCCESS: The process with PID 46244 (child process of PID 4368) has been terminated.\r\n"
+    },
+    "end_ns": 121412528784600,
+    "elapsed_s": 2.802919,
+    "stdout": "071adfad29a14eb68e41feb609ca31d6.stdout.txt",
+    "stderr": "071adfad29a14eb68e41feb609ca31d6.stdout.stderr.txt"
+  },
+  "op_replayed": true,
+  "test_retries": 2,
+  "zero_and_sealed_and_wrong_group": true,
+  "tail_ns": [
+    121412534129400,
+    121412536478900
+  ],
+  "tail_sha": "FE6A0FF35E7174C2BDA9AC7284041E26838AF8A7BE2784905B6CBD764856B7D2"
+}

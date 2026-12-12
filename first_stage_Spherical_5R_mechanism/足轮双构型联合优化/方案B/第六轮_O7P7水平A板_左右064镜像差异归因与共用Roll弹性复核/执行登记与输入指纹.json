@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-12-02T13:05:25.134+08:00",
+  "task_sha256": "464b3297012741c77baa146d58ba58e9aa8493c0499f7ad69eadf8196c610d83",
+  "approval": "项目负责人在当前对话明确确认三方签齐",
+  "task_version": "v1.0",
+  "immutable_sources": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7水平A板左右064镜像差异归因与共用Roll弹性复核_正式执行任务书_v1.0_待三方签批.md": "464b3297012741c77baa146d58ba58e9aa8493c0499f7ad69eadf8196c610d83",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_左右064镜像差异归因与共用Roll弹性复核\\mirror_064.py": "8cb3afc74b6530eaaad03c4067b895a430dd08d4a2664cdcb8d6ac0d4c36a5e8",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_主动Pitch被动Roll与轻量化AA2\\专项交付_SHA256.json": "78aa8d0772145cb16f54dd73728ddc7dcb996ec978aee4a0a1421d156b824dcc",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第三阶段足踝力矩需求与被动可行性\\阶段交付_SHA256.json": "7eb0ddc88a348ef53e45306bc65232514b02c645bb5fd556dcbe3f7a8b2bd952",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\阶段交付_SHA256.json": "3b94529c5fb68e91906c7f9f0d7bd7bf074f8239ee813e6bb47f1064e6f735d5",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\结项文件_SHA256.json": "1b67f00a975ede8270b3b935060655e1d082399925b829d002013a8065d60760",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\结项文件_SHA256.json": "5a4f5045cd7c0f402387d6687840547548711d9497695025d72a281e1cb72b71",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_主动Pitch被动Roll与轻量化AA2\\roll_gate.py": "c184131e5742993793a51799fe1a9eebbd995e7324e182bcaad973494ed03c6d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第三阶段足踝力矩需求与被动可行性\\hp3.py": "45890848aec882f5d000e0fc90bac5b9fdf4bf39add2f4b09f73bb1e29f639a1",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\hp_load.py": "ad725a1cd75f282237cc4d590002716870bc1c09706c67ad1f312d7b38359237",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\jm_handoff.py": "248486329f0386088be94982c66ebfeadc32aa01dc9f66d8db77af5112d301be",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\aa2_review.py": "57c140dd2aa786a0436ab8453cf89c1670359bd153094aaf43d79c8dc042df34",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双侧单足连续卸载\\unload_model.py": "d81a0044fd5bcdd701c3a8db073075313ac1dd46dc38bc58693f8beddf057855",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_材料边界与镜像扫掠投影.geojson": "db6143ab409b65ca39ba1abd604fedd8ac83a048fe9a04933c9a0f8f3afb1d17",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\实体_路径变换同帧扳手和轮式定姿.json": "649904da03a07d69927e78d752daf6633adaf676f7f9908aaf7ed6ba4f194a32",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_主动Pitch被动Roll与轻量化AA2\\三方联合结项归档记录.md": "e83f4500cb8d269c5dbe5400299fe7c03957a82df1cbf3dbc5e32a69b49b06a5",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_主动Pitch被动Roll与轻量化AA2\\B_自由Roll与共用弹性三帧筛查.json": "fcecf48eb60198e4e76733dd93255acfc33460003cb9a973f01fda07f67d4873",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_主动Pitch被动Roll与轻量化AA2\\E_独立复配与解析下界.json": "74fabc180bdd9b3850a32427cae1236e47fa9ed6ffe4dfa1037d31d346e5eda5",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\B_L_全程定姿重配.json": "2c334f541203965e635d029d890e0ca89fed5e90cb5767cd4cf365d2cd12c501",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\B_R_全程定姿重配.json": "371de512b0198d2ff03f0d2826217cdfa5d9c385a1986ea3801b91ffcd438411",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\C_L_各权衡端点与主节点搜索.json": "55e8512055a20a9ed26a89fa817f69e0d1d5ed71604ee04890d974b468a0f1f3",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\C_R_各权衡端点与主节点搜索.json": "a89dc8f75f4357030edb3203398dd157350bc8cae8348b2a79768ad6c1476ad8",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-L-balanced-2_路径与节点.json": "0e64852599e6e75495452bca6aa9b43494966fcb00edb6b2b85be3fb521b02ac",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\D_C-R-balanced-2_路径与节点.json": "624d588ae3778d5c0294456226505229286f103e1a9decabdb0c33ad145faf66"
+  },
+  "manifests_verified": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平A板_主动Pitch被动Roll与轻量化AA2\\专项交付_SHA256.json": 22,
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第三阶段足踝力矩需求与被动可行性\\阶段交付_SHA256.json": 52,
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\阶段交付_SHA256.json": 61,
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-AA2工程裕量与实体交接\\结项文件_SHA256.json": 44,
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7原布置AA2双侧连续接续\\结项文件_SHA256.json": 39
+  },
+  "start": 11696,
+  "limits": {
+    "对侧": 8,
+    "联立": 16,
+    "独立": 8
+  },
+  "original_frames": [
+    "C-L-balanced-2/L/000",
+    "C-L-balanced-2/L/064",
+    "C-R-balanced-2/R/064"
+  ],
+  "S": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "reflection_point_world_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "axial": [
+    [
+      -1.0,
+      -0.0,
+      -0.0
+    ],
+    [
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    [
+      -0.0,
+      -0.0,
+      -1.0
+    ]
+  ],
+  "body_and_local_roll_signs": {
+    "body": [
+      1.0,
+      -1.0,
+      -1.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "left_RPY": [
+      1,
+      1,
+      1
+    ],
+    "right_RPY": [
+      -1,
+      1,
+      -1
+    ]
+  },
+  "motor_permutation_zero_based": [
+    5,
+    4,
+    7,
+    6,
+    1,
+    0,
+    3,
+    2
+  ],
+  "eps_Nm": 1e-07,
+  "max_force_error_N": 1e-05,
+  "max_net_moment_error_Nm": 1e-06,
+  "max_primal_and_dual_solver_tolerance": 1e-09,
+  "max_solver_time_s": 16,
+  "planned_runs": "2个对侧接触可行性；2个三帧精确联立；2个独立对偶单纯形固定参数复配；如精确未过再按包内额度求下界",
+  "source_provenance": "按旧 AA2、工程 B/C/D、实体交接、A 板接触/重量和上一轮 Roll 归档顺序",
+  "rounding_historical_display_only_deg": 1e-06
+}

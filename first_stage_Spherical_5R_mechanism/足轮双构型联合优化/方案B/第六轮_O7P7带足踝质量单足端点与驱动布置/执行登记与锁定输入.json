@@ -1,0 +1,673 @@
+{
+  "timestamp": "2026-12-01T20:54:41+08:00",
+  "task": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7带足踝质量的单足端点重选与驱动布置归因_正式执行任务书_v1.0_待三方签批.md",
+  "signatures": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7带足踝质量的单足端点重选与驱动布置归因_v1.0_三方签批及执行细则.md",
+  "account_start": 10632,
+  "limits": {
+    "A": 60,
+    "B": 240,
+    "C": 120,
+    "D": 240,
+    "I": 140
+  },
+  "sha": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7带足踝质量的单足端点重选与驱动布置归因_正式执行任务书_v1.0_待三方签批.md": "6a95973f1763590a6eef4810d42dc6cef48cfcf3a1b966be139b68f0a9f317c8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7带足踝质量的单足端点重选与驱动布置归因_v1.0_三方签批及执行细则.md": "5482614858dcc5baf102046029c9748ef5f8a2a7fa40bad0f4a17cff89b5540e",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/项目签批_冻结候选与运行登记.json": "a34134d13d1bf6a9baf277e3e2ff7a9f936386bd074aeb89780637286787cd03",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/结项文件_SHA256.json": "806fd5cbb8b23f122a86f16877da3e786e8c2bbd5501fec126cf74ed7708e9bf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/专项联合结项归档记录.md": "41c6df5cffbbebaf28eff641d9835e34a79ebf7e27f5f8066627da76f5859a62",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/专项验收、晋选及边界.json": "0b5724b51687dbfa40b5c22484c5b315d7d0f995ac14d5bfc79f15b02df2b8c5",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/专项统一调用账.jsonl": "eb663848b8f309df48deb122da55a05443864ced9188c300eff006cd1b6c22f6",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/II_同姿态三层逐案.jsonl": "d468105dee4c203fdc5528bed6cf4ea378a1512ce12fd12ff6410f2255dbf6af",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/II_三层同姿态配对及诊断.csv": "ade23a13173bef8883cf19f8e0f8e496240813ac756173efbe7619adfda96bc9",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/候选质量与持续容量.csv": "81d82f0df622c78c430daae2297796635c7693d405554268ce03086baa453c84",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/双侧逐件质量与局部质心.csv": "a79e0b6ebcf6fb763697d58781508678f451d308d4771aaa4f429fe37674e147",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/轴点接口与传力定义.csv": "2a1f12f6bb8155d25741792e4ddd69da1d7c7619dbe9af3a9c110da63959c2dd",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/AA2_L_归档路径逐帧.json": "984e93c68e39c429f2430e312ce935de8ee8ba6c658bf3875fe05b0f18bdd8d6",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/AA2_R_归档路径逐帧.json": "3e7ab8fa1efaff5e0338fffa6dccead9d596558cd9d18479632a9b98f7ecb796",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/结项文件_SHA256.json": "179ffa4109429123518730abd3e5afdfdb6ce06a3c89dbbdfd614ccd8f005ea0",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/L1_B17试案.json": "6da68296959657f357c979e7a79932a3c20e919a7d4ad149694ff6953f8dc84d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/L2_B17试案.json": "da90c9550503decd50669d105c4a151d82467b02fbc396fab1b82bbc2a7f2e98",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/R1_B17试案.json": "82b977092dacfed06834291caae719d45976fe5689bda4251d76db41ab88fa54",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/L2_5mm离地局部重选.json": "a1dc6a13f0fcfa7996e38a393f765bbe5aacd954edc7012ba11897cec2562783",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/R1_5mm离地局部重选.json": "565c3733e5e7dc92b12c4d706839a9c0f5c23490cb44154ac282bdc3334317d3",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/real_contact.py": "9fea902f398f666a9911cd3dd59a559fabafefbba56364d05941364f5a9c9b7e",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7真实足踝机构双侧回代/real_model.py": "283565107db5bed7feaf5c6dfdb96e21a66f0c222610d079374d2aee96e877cf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/unload_model.py": "d81a0044fd5bcdd701c3a8db073075313ac1dd46dc38bc58693f8beddf057855",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7"
+  },
+  "archived_file_count": 63,
+  "hardware": {
+    "id": "AA2",
+    "family": "C",
+    "parts": [
+      {
+        "part": "Roll_motor_stator_rotor",
+        "kg": 0.17,
+        "host": "carrier",
+        "offset_mm": [
+          0.0,
+          0.0,
+          8.0
+        ],
+        "sphere_proxy_mm": 30.0,
+        "membership": "drive housing/reaction bracket",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "Roll_reduction_housing",
+        "kg": 0.0385,
+        "host": "carrier",
+        "offset_mm": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sphere_proxy_mm": 24.0,
+        "membership": "reducer stator",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "Roll_driven_flange",
+        "kg": 0.0165,
+        "host": "sole",
+        "offset_mm": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "sphere_proxy_mm": 16.5,
+        "membership": "reducer output flange",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "Pitch_motor_stator_rotor",
+        "kg": 0.31,
+        "host": "CPE",
+        "offset_mm": [
+          0.0,
+          0.0,
+          8.0
+        ],
+        "sphere_proxy_mm": 39.0,
+        "membership": "drive housing/reaction bracket",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "Pitch_reduction_housing",
+        "kg": 0.0805,
+        "host": "CPE",
+        "offset_mm": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sphere_proxy_mm": 31.200000000000003,
+        "membership": "reducer stator",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "Pitch_driven_flange",
+        "kg": 0.0345,
+        "host": "carrier",
+        "offset_mm": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "sphere_proxy_mm": 21.450000000000003,
+        "membership": "reducer output flange",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "CPE_seat_and_axis_bearings",
+        "kg": 0.085,
+        "host": "CPE",
+        "offset_mm": [
+          0.0,
+          0.0,
+          8.0
+        ],
+        "sphere_proxy_mm": 26.0,
+        "membership": "axis bearing seats",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "Roll_Pitch_carrier_bearings",
+        "kg": 0.051000000000000004,
+        "host": "carrier",
+        "offset_mm": [
+          0.0,
+          0.0,
+          5.0
+        ],
+        "sphere_proxy_mm": 23.0,
+        "membership": "intermediate cradle",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "sole_side_seat",
+        "kg": 0.034,
+        "host": "sole",
+        "offset_mm": [
+          0.0,
+          0.0,
+          7.0
+        ],
+        "sphere_proxy_mm": 25.0,
+        "membership": "foot/axis carrier",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "Yaw_key_and_stops",
+        "kg": 0.022500000000000003,
+        "host": "CPE",
+        "offset_mm": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "sphere_proxy_mm": 16.0,
+        "membership": "locked intrinsic Yaw and mechanical stops",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      },
+      {
+        "part": "encoders_wires_fasteners",
+        "kg": 0.027500000000000004,
+        "host": "carrier",
+        "offset_mm": [
+          0.0,
+          0.0,
+          8.0
+        ],
+        "sphere_proxy_mm": 15.0,
+        "membership": "instrumentation/fastener allowance",
+        "mass_evidence": "concept estimate",
+        "cg_evidence": "concept mounting center",
+        "packaging_evidence": "proxy sphere assumption"
+      }
+    ],
+    "actives": [
+      true,
+      true
+    ],
+    "drive": [
+      {
+        "cap_Nm": [
+          -5.0,
+          5.0
+        ],
+        "axis": "Roll",
+        "reduction": 20.0,
+        "static_assumed_efficiency": 0.8,
+        "static_efficiency_sensitivity": [
+          0.7,
+          0.85
+        ],
+        "driving_efficiency_assumption": 0.8,
+        "backdriving_efficiency_assumption": 0.7,
+        "positive_continuous_motor_Nm_required": 0.3125,
+        "negative_continuous_motor_Nm_required": -0.3125,
+        "power_and_thermal": "unknown; require stationary holding and simultaneous channels at final mount; only s path",
+        "source": "historical output capacity hypothesis; ratio and efficiencies are concept assumptions",
+        "peak_or_stall_Nm": null,
+        "continuous_speed_rpm": null,
+        "actual_output_Nm": null,
+        "current_limit_A": null,
+        "thermal_limit": null,
+        "physical_evidence": "unknown"
+      },
+      {
+        "cap_Nm": [
+          -21.0,
+          21.0
+        ],
+        "axis": "Pitch",
+        "reduction": 30.0,
+        "static_assumed_efficiency": 0.8,
+        "static_efficiency_sensitivity": [
+          0.7,
+          0.85
+        ],
+        "driving_efficiency_assumption": 0.8,
+        "backdriving_efficiency_assumption": 0.7,
+        "positive_continuous_motor_Nm_required": 0.875,
+        "negative_continuous_motor_Nm_required": -0.875,
+        "power_and_thermal": "unknown; require stationary holding and simultaneous channels at final mount; only s path",
+        "source": "historical output capacity hypothesis; ratio and efficiencies are concept assumptions",
+        "peak_or_stall_Nm": null,
+        "continuous_speed_rpm": null,
+        "actual_output_Nm": null,
+        "current_limit_A": null,
+        "thermal_limit": null,
+        "physical_evidence": "unknown"
+      }
+    ],
+    "passive_coeff_B_K": [
+      [
+        0.11168716503461347,
+        1.598755935846377
+      ],
+      [
+        -3.877157212206975,
+        41.99999999999999
+      ]
+    ],
+    "ankle_kinematics": "14 mm XYZ intrinsic Roll first, Pitch second, Yaw locked",
+    "reference_angle_rad": [
+      0.0,
+      -0.07280536565114093
+    ],
+    "signed_transform": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        -1.0,
+        1.0,
+        -1.0
+      ]
+    ],
+    "pivots": {
+      "Roll": "sole+R_s*[0,0,14]mm",
+      "Pitch": "sole+R_s*(z-Rx*z)",
+      "Yaw": "same origin as Pitch",
+      "relative_geometry": "Roll leaf pair sole→intermediate, Pitch pair intermediate→CPE, keyed Yaw at CPE interface"
+    },
+    "capacity_surface": "32 sided conservative polygon inside ellipsoid for both active axes per ankle; four channels require simultaneous supply and heat removal",
+    "range_deg": [
+      30.0,
+      110.0
+    ],
+    "passive_capacity_Nm": [
+      2.5,
+      18.0
+    ],
+    "scope": "conditional mechanical hypothesis; no supplier or bench rating or CAD authority",
+    "structural_interface": "axial/radial bearing, shaft and stops provisional, internal wrench computed, allowable hardware strength unknown",
+    "stop_state": "foot mode pinned continuous engagement. No verified wheel release, re-index or latch",
+    "mass_replacements": [
+      "existing sole 0.180 kg retained",
+      "existing ankle bearing hardware has no separate mass item",
+      "all new entries counted as additive; remove identical net mass from remaining chassis at (0,0,75) mm"
+    ],
+    "historical_seed": "AA2"
+  },
+  "seeds": {
+    "R/ground": [
+      {
+        "name": "fixed_archive",
+        "pose": [
+          -0.09684638152204571,
+          0.14344833017896566,
+          -0.05906768699691267,
+          0.18413201165844395,
+          -0.11999957628324275,
+          0.86
+        ]
+      },
+      {
+        "name": "nearby_previous",
+        "pose": [
+          -0.09575875126081179,
+          0.1418373381896511,
+          -0.05840432918395906,
+          0.18206412285563917,
+          -0.11865192479178055,
+          0.859326171875
+        ]
+      },
+      {
+        "name": "mirrored_endpoint",
+        "pose": [
+          -0.09684638152204571,
+          0.14344833017896566,
+          -0.05906768699691267,
+          0.18413201165844395,
+          -0.11999957628324275,
+          0.86
+        ]
+      },
+      {
+        "name": "archived_ideal_endpoint",
+        "pose": [
+          -0.09684638152204571,
+          0.14344833017896566,
+          -0.05906768699691267,
+          0.18413201165844395,
+          -0.11999957628324275,
+          0.86
+        ]
+      },
+      {
+        "name": "from_centered_average",
+        "pose": [
+          -0.09630256639142876,
+          0.1426428341843084,
+          -0.058736008090435866,
+          0.18309806725704156,
+          -0.11932575053751165,
+          0.8596630859375001
+        ]
+      },
+      {
+        "name": "nearby_inside_domain",
+        "pose": [
+          -0.1118463815220457,
+          0.12844833017896568,
+          -0.03906768699691267,
+          0.19413201165844396,
+          -0.09999957628324274,
+          0.842
+        ]
+      },
+      {
+        "name": "complementary_inside_domain",
+        "pose": [
+          -0.08184638152204571,
+          0.15844833017896565,
+          -0.07906768699691268,
+          0.17413201165844394,
+          -0.12,
+          0.86
+        ]
+      }
+    ],
+    "R/air": [
+      {
+        "name": "fixed_archive",
+        "pose": [
+          -0.09685708236160114,
+          0.14351489114184954,
+          -0.058910721049093055,
+          0.1841330856887103,
+          -0.11999992181729019,
+          0.86
+        ]
+      },
+      {
+        "name": "nearby_previous",
+        "pose": [
+          -0.09685600076873495,
+          0.14350672803575773,
+          -0.05893018008053677,
+          0.18413271623159663,
+          -0.12,
+          0.86
+        ]
+      },
+      {
+        "name": "mirrored_endpoint",
+        "pose": [
+          -0.09685529145295332,
+          0.14351418798688972,
+          -0.05890911250848302,
+          0.18413178197272664,
+          -0.11999989977099165,
+          0.86
+        ]
+      },
+      {
+        "name": "archived_ideal_endpoint",
+        "pose": [
+          -0.09434271094838015,
+          0.15846385341671226,
+          -0.0776126081855379,
+          0.18587019827001017,
+          -0.11999999999999983,
+          0.8599999999999998
+        ]
+      },
+      {
+        "name": "from_centered_average",
+        "pose": [
+          -0.09685654156516804,
+          0.14351080958880363,
+          -0.058920450564814916,
+          0.18413290096015347,
+          -0.11999996090864509,
+          0.86
+        ]
+      },
+      {
+        "name": "nearby_inside_domain",
+        "pose": [
+          -0.11185708236160113,
+          0.12851489114184955,
+          -0.03891072104909306,
+          0.19413308568871032,
+          -0.09999992181729019,
+          0.842
+        ]
+      },
+      {
+        "name": "complementary_inside_domain",
+        "pose": [
+          -0.08185708236160114,
+          0.15851489114184952,
+          -0.07891072104909305,
+          0.1741330856887103,
+          -0.12,
+          0.86
+        ]
+      }
+    ],
+    "L/ground": [
+      {
+        "name": "fixed_archive",
+        "pose": [
+          -0.09684638152204571,
+          -0.14344833017896566,
+          0.05906768699691267,
+          0.18413201165844395,
+          0.11999957628324275,
+          0.86
+        ]
+      },
+      {
+        "name": "nearby_previous",
+        "pose": [
+          -0.09079348267691785,
+          -0.1344828095427803,
+          0.05537595655960563,
+          0.1726237609297912,
+          0.11249960276554008,
+          0.85625
+        ]
+      },
+      {
+        "name": "mirrored_endpoint",
+        "pose": [
+          -0.09684638152204571,
+          -0.14344833017896566,
+          0.05906768699691267,
+          0.18413201165844395,
+          0.11999957628324275,
+          0.86
+        ]
+      },
+      {
+        "name": "archived_ideal_endpoint",
+        "pose": [
+          -0.09684638152204571,
+          -0.14344833017896566,
+          0.05906768699691267,
+          0.18413201165844395,
+          0.11999957628324275,
+          0.86
+        ]
+      },
+      {
+        "name": "from_centered_average",
+        "pose": [
+          -0.09381993209948178,
+          -0.138965569860873,
+          0.05722182177825915,
+          0.17837788629411758,
+          0.1162495895243914,
+          0.858125
+        ]
+      },
+      {
+        "name": "nearby_inside_domain",
+        "pose": [
+          -0.1118463815220457,
+          -0.12844833017896568,
+          0.03906768699691267,
+          0.19413201165844396,
+          0.09999957628324274,
+          0.842
+        ]
+      },
+      {
+        "name": "complementary_inside_domain",
+        "pose": [
+          -0.08184638152204571,
+          -0.15844833017896565,
+          0.07906768699691268,
+          0.17413201165844394,
+          0.12,
+          0.86
+        ]
+      }
+    ],
+    "L/air": [
+      {
+        "name": "fixed_archive",
+        "pose": [
+          -0.09685529145295332,
+          -0.14351418798688972,
+          0.05890911250848302,
+          0.18413178197272664,
+          0.11999989977099165,
+          0.86
+        ]
+      },
+      {
+        "name": "nearby_previous",
+        "pose": [
+          -0.09685504142478628,
+          -0.1435067924302256,
+          0.058929892784783125,
+          0.18413182811369744,
+          0.12,
+          0.86
+        ]
+      },
+      {
+        "name": "mirrored_endpoint",
+        "pose": [
+          -0.09685708236160114,
+          -0.14351489114184954,
+          0.058910721049093055,
+          0.1841330856887103,
+          0.11999992181729019,
+          0.86
+        ]
+      },
+      {
+        "name": "archived_ideal_endpoint",
+        "pose": [
+          -0.09434271094838015,
+          -0.15846385341671226,
+          0.0776126081855379,
+          0.18587019827001017,
+          0.11999999999999983,
+          0.8599999999999998
+        ]
+      },
+      {
+        "name": "from_centered_average",
+        "pose": [
+          -0.0968551664388698,
+          -0.14351049020855766,
+          0.05891950264663307,
+          0.18413180504321203,
+          0.11999994988549582,
+          0.86
+        ]
+      },
+      {
+        "name": "nearby_inside_domain",
+        "pose": [
+          -0.11185529145295332,
+          -0.12851418798688974,
+          0.038909112508483015,
+          0.19413178197272665,
+          0.09999989977099165,
+          0.842
+        ]
+      },
+      {
+        "name": "complementary_inside_domain",
+        "pose": [
+          -0.08185529145295332,
+          -0.1585141879868897,
+          0.07890911250848302,
+          0.17413178197272663,
+          0.12,
+          0.86
+        ]
+      }
+    ]
+  },
+  "declared_domain": [
+    [
+      -0.28,
+      0.3
+    ],
+    [
+      -0.35,
+      0.35
+    ],
+    [
+      -0.52,
+      0.52
+    ],
+    [
+      -0.26,
+      0.26
+    ],
+    [
+      -0.12,
+      0.12
+    ],
+    [
+      0.64,
+      0.86
+    ]
+  ],
+  "max_iterations_per_outer": 55,
+  "primary_outer_cap_per_event": 7,
+  "inner_per_event_check_cap": 10,
+  "reference_reuse": "identical position and allocation may be reused; both sides assembled and solved independently",
+  "independent_plan": "fresh HiGHS DS with fixed separate pressure build; physical witness includes virtual work",
+  "failure": "keep failed optimizer and force model results. If contact fails, independently test additional qualifying seeds. On any failed ground endpoint, run two-leg remaining-load optimization",
+  "margin_objective": "minimize max absolute eight-axis torque subject to unchanged full contact and hardware",
+  "separate_branch": "observed light or ideal cases are diagnostic only",
+  "C_rule": "if B incomplete, fixed pose paired relocation of only both Pitch housings and stator/rotor, 0–240 mm using original CPE frame",
+  "D_rule": "start only after verified proxy benefit and a layout with two-compatible measured/modelled coordinates and same CPE support",
+  "evidence": "mathematical end events only; historical estimated hardware capacities remain assumptions"
+}

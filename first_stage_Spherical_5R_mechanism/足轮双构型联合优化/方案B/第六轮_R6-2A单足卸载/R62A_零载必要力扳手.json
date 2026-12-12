@@ -1,0 +1,362 @@
+[
+  {
+    "case_id": "C021_250_250",
+    "topology": "common_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 14.884714727097432,
+    "excess_over_continuous_Nm": 3.7247147270974317,
+    "required_motor_Nm": [
+      -4.2543982264415625,
+      -2.135814502290473,
+      1.424780311461391,
+      1.3473449272336073,
+      8.6277298705518,
+      0.013625498939967784,
+      -10.577743367777028,
+      -14.884714727097432
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        1.228949245812299
+      ],
+      [
+        5.61120447024401,
+        -1.174590662840191
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 5.61120447024401,
+    "remaining_right_foot_CoP_margin_mm": 6.8674517822357455,
+    "right_foot_required_cop_local_mm": [
+      -30.4288349383272,
+      -38.13254821776425
+    ],
+    "geometric_left_load_lower_bound_N": 0.0,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  },
+  {
+    "case_id": "C021_250_250",
+    "topology": "offset14_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 14.61643309390126,
+    "excess_over_continuous_Nm": 3.4564330939012606,
+    "required_motor_Nm": [
+      -4.899007890061874,
+      -2.336563801764907,
+      1.5319824085954115,
+      1.4102269716352647,
+      4.913555143642871,
+      -2.4766860792492285,
+      -10.624849731215962,
+      -14.61643309390126
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        1.3913783187338058
+      ],
+      [
+        5.265416970569377,
+        -1.2998736894116618
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 5.265416970569377,
+    "remaining_right_foot_CoP_margin_mm": 9.217349843225433,
+    "right_foot_required_cop_local_mm": [
+      -35.16628650346243,
+      -35.782650156774565
+    ],
+    "geometric_left_load_lower_bound_N": 0.0,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  },
+  {
+    "case_id": "C022_300_300",
+    "topology": "common_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 15.196385411929034,
+    "excess_over_continuous_Nm": 4.036385411929034,
+    "required_motor_Nm": [
+      -4.036361814753142,
+      -1.6441172642392952,
+      1.5215538952824736,
+      1.4723875635257273,
+      -2.3454410818654985,
+      -8.311171551297017,
+      -9.027466954181081,
+      -15.196385411929034
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        1.4159316512594906
+      ],
+      [
+        6.4913409034155265,
+        -1.3210737074370034
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 6.4913409034155265,
+    "remaining_right_foot_CoP_margin_mm": 0.8862323926909499,
+    "right_foot_required_cop_local_mm": [
+      -45.99967857819844,
+      -44.11376760730905
+    ],
+    "geometric_left_load_lower_bound_N": 0.0,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  },
+  {
+    "case_id": "C022_300_300",
+    "topology": "offset14_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 14.963527488807921,
+    "excess_over_continuous_Nm": 3.803527488807921,
+    "required_motor_Nm": [
+      -4.390255562356587,
+      -1.7568077505409458,
+      1.583035539522028,
+      1.5168927953584472,
+      -3.1879043603289503,
+      -8.754745290307794,
+      -8.963456312696653,
+      -14.963527488807921
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        1.515703667878683
+      ],
+      [
+        6.197364303812668,
+        -1.43262906789184
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 6.197364303812668,
+    "remaining_right_foot_CoP_margin_mm": 2.8840346326016455,
+    "right_foot_required_cop_local_mm": [
+      -49.745394090953454,
+      -42.11596536739835
+    ],
+    "geometric_left_load_lower_bound_N": 0.0,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  },
+  {
+    "case_id": "N0372_400_400",
+    "topology": "common_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 18.00485653842468,
+    "excess_over_continuous_Nm": 6.844856538424679,
+    "required_motor_Nm": [
+      -2.5931841502969064,
+      -0.9271554300015712,
+      1.3517275808437497,
+      1.4273670254132234,
+      4.567549003603052,
+      -8.549102714205157,
+      -7.735549175823458,
+      -18.00485653842468
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        0.7336955340870238
+      ],
+      [
+        10.966484874710913,
+        -0.6170393194657411
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 10.966484874710913,
+    "remaining_right_foot_CoP_margin_mm": -29.525891095554964,
+    "right_foot_required_cop_local_mm": [
+      -44.69923410867182,
+      -74.52589109555497
+    ],
+    "geometric_left_load_lower_bound_N": 10.861837186777286,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  },
+  {
+    "case_id": "N0372_400_400",
+    "topology": "offset14_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 17.389746388256405,
+    "excess_over_continuous_Nm": 6.229746388256405,
+    "required_motor_Nm": [
+      -2.6057710465417987,
+      -0.7626096613151547,
+      1.3639421569882633,
+      1.4169968500928904,
+      7.1779172265945554,
+      -6.468344067037682,
+      -7.809727128832386,
+      -17.389746388256405
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        0.7356267641705927
+      ],
+      [
+        9.971888330309927,
+        -0.6587965227445247
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 9.971888330309927,
+    "remaining_right_foot_CoP_margin_mm": -22.766825214474526,
+    "right_foot_required_cop_local_mm": [
+      -48.41862720593465,
+      -67.76682521447452
+    ],
+    "geometric_left_load_lower_bound_N": 8.37534582577482,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  },
+  {
+    "case_id": "H4008_400_400",
+    "topology": "common_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 14.993484025302259,
+    "excess_over_continuous_Nm": 3.8334840253022584,
+    "required_motor_Nm": [
+      -2.2796032649052314,
+      -0.20431800284581703,
+      0.748955309795434,
+      0.9846467501182777,
+      5.55945775021301,
+      -8.417542184624624,
+      -4.3556511777094595,
+      -14.993484025302259
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        0.364377560359345
+      ],
+      [
+        6.56086916660189,
+        -0.35068667050455016
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 6.56086916660189,
+    "remaining_right_foot_CoP_margin_mm": 0.41373315255256726,
+    "right_foot_required_cop_local_mm": [
+      -46.603427023544846,
+      -44.58626684744743
+    ],
+    "geometric_left_load_lower_bound_N": 0.0,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  },
+  {
+    "case_id": "H4008_400_400",
+    "topology": "offset14_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 15.499359191123194,
+    "excess_over_continuous_Nm": 4.339359191123194,
+    "required_motor_Nm": [
+      -2.333345208276433,
+      -0.24098931968421916,
+      0.6884139725981262,
+      0.9797611571967547,
+      5.213261381557356,
+      -8.720868169669261,
+      -3.7399722695548574,
+      -15.499359191123194
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        0.3245095047392895
+      ],
+      [
+        7.254926945152096,
+        -0.2942537494333024
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 7.254926945152096,
+    "remaining_right_foot_CoP_margin_mm": -4.302935407081862,
+    "right_foot_required_cop_local_mm": [
+      -46.5185988398222,
+      -49.30293540708186
+    ],
+    "geometric_left_load_lower_bound_N": 1.5829423628802453,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  },
+  {
+    "case_id": "C021_250_400",
+    "topology": "common_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 13.398317555221844,
+    "excess_over_continuous_Nm": 2.238317555221844,
+    "required_motor_Nm": [
+      -2.3114693954397465,
+      -0.8431480467431383,
+      0.49757675510857946,
+      1.9606212425934815,
+      -2.632177033029887,
+      -7.67245327810571,
+      -9.877821744671127,
+      -13.398317555221844
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        0.9080964263796505
+      ],
+      [
+        4.52279404180907,
+        -0.877621384598748
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 4.52279404180907,
+    "remaining_right_foot_CoP_margin_mm": 14.264056800482026,
+    "right_foot_required_cop_local_mm": [
+      -45.4810064498529,
+      -30.735943199517973
+    ],
+    "geometric_left_load_lower_bound_N": 0.0,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  },
+  {
+    "case_id": "C021_250_400",
+    "topology": "offset14_C2",
+    "path_id": "extra_free_17_nodes",
+    "step": 16,
+    "forced_single_foot_peak_Nm": 13.294665485995178,
+    "excess_over_continuous_Nm": 2.1346654859951784,
+    "required_motor_Nm": [
+      -2.245650362613711,
+      -0.7667863272632209,
+      0.4513677673906876,
+      1.9628998012541878,
+      -2.4968915773013443,
+      -7.5055855423785705,
+      -9.809167908856647,
+      -13.294665485995178
+    ],
+    "necessary_passive_axis_residual_Nm": [
+      [
+        0.0,
+        0.8785051642540784
+      ],
+      [
+        4.358561395661141,
+        -0.8930129141820693
+      ]
+    ],
+    "max_absolute_axis_residual_Nm": 4.358561395661141,
+    "remaining_right_foot_CoP_margin_mm": 15.380146818476783,
+    "right_foot_required_cop_local_mm": [
+      -46.28764481323594,
+      -29.619853181523215
+    ],
+    "geometric_left_load_lower_bound_N": 0.0,
+    "note": "Static resultant at fixed posture and zero left load; pressure-grid capacity separately checked by LP."
+  }
+]

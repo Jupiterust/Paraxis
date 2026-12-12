@@ -1,0 +1,43 @@
+{
+  "prior": 11903,
+  "cumulative": 11927,
+  "solver_used": 24,
+  "solver_limit": 48,
+  "per_solver_pack": {
+    "A": 0,
+    "B": 16,
+    "C": 4,
+    "D": 4
+  },
+  "optimization_limits": {
+    "A": 0,
+    "B": 16,
+    "C": 16,
+    "D": 16
+  },
+  "returned_status": {
+    "0": 24
+  },
+  "enclosure_evaluations": 32,
+  "enclosure_limit": 2048,
+  "enclosure_case_limit": 512,
+  "per_case_enclosure": {
+    "000_L": 4,
+    "000_R": 4,
+    "063_L": 12,
+    "063_R": 12
+  },
+  "used_depth_max": 0,
+  "permitted_depth_max": 16,
+  "used_precision_modes": [
+    53,
+    128,
+    256
+  ],
+  "archived_witnesses_replayed": 26,
+  "candidate_sample_checks": 100,
+  "independent_point_solves": 4,
+  "full_interval_certificates": 0,
+  "robot_promoted": 0,
+  "stop": "提交三方联合审核"
+}

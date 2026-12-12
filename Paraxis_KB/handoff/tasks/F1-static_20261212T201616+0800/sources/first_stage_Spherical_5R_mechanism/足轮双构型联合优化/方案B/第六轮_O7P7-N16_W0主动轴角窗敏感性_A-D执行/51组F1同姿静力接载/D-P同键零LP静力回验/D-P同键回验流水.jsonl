@@ -1,0 +1,7 @@
+{"event": "start", "monotonic_ns": 221409925385600, "LP": 0}
+{"event": "synthetic_pass", "monotonic_ns": 221409929334600, "evidence": "9E863DBC02233E17F159B57EA9B8EF1738C2294CBE78687F68C00A0301B3C43F", "LP": 0}
+{"event": "inputs_pass", "monotonic_ns": 221410133831000, "evidence": "022CCBE7D03C659FD9049C4B1893B72E2436CE06A6CFB0375137FA5A3A66CAD7", "LP": 0}
+{"event": "static_review_reserve", "monotonic_ns": 221410135593800, "id": "b2230d7698c24181976cdb936a10c5b8", "evidence": "F25A84E15DB8ECE5BFD77F86DA6FCED1CD82DCF9E3CEB708B3446C28335A1130", "LP": 0}
+{"event": "arithmetic_reserve", "monotonic_ns": 221410138404200, "id": "48a640dbe139411e92e36dcb949f1538", "attempts": 1}
+{"event": "arithmetic_return", "monotonic_ns": 221410152470900, "id": "48a640dbe139411e92e36dcb949f1538", "evidence": "A311DB6DBE980903B935AFA72FD502D89BF5515A255B870DCD045465667F6AE5"}
+{"event": "verdict", "monotonic_ns": 221410180470000, "id": "48a640dbe139411e92e36dcb949f1538", "evidence": "65B150A4E29B227927E9F909214C0AF4475BE0838A54B004595307E71A16D6B5", "passed": true}

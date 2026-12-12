@@ -1,0 +1,1921 @@
+{
+  "ledger": {
+    "D0": 173,
+    "D1": 3704,
+    "D2": 9328
+  },
+  "pairs": {
+    "D0": 109,
+    "D1": 3504,
+    "D2": 8896
+  },
+  "inner_tests_upper": {
+    "D0": 109,
+    "D1": 9168,
+    "D2": 8896
+  },
+  "units_before_selfcheck_upper": {
+    "D0": 282,
+    "D1": 12872,
+    "D2": 18224
+  },
+  "one_unassigned_selfcheck_upper": 876,
+  "per_domain_even_if_all_selfcheck_charged": {
+    "D0": 1158,
+    "D1": 13748,
+    "D2": 19100
+  },
+  "all_domains_combined_upper": 32254,
+  "rows": [
+    {
+      "domain": "D0",
+      "query": "B01",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 1,
+      "dim": 1,
+      "shared_faces_upper": 0,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B01",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 1,
+      "dim": 1,
+      "shared_faces_upper": 0,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B01",
+      "side": "out",
+      "cut": "u0+",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B01",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B01",
+      "side": "in",
+      "cut": "u0+",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B01",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B01",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B01",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B01",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B01",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B02",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B02",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B02",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B02",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B02",
+      "side": "out",
+      "cut": "u0+",
+      "pairs": 12,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B02",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 24,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B02",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B02",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B02",
+      "side": "in",
+      "cut": "u0+",
+      "pairs": 12,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B02",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 24,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B02",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B02",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B02",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B02",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B02",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B02",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B02",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B02",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B02",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B02",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B03",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B03",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B03",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B03",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "out",
+      "cut": "u0+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "out",
+      "cut": "u0-",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 96,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "in",
+      "cut": "u0+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "in",
+      "cut": "u0-",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 96,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B03",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D2",
+      "query": "B03",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 256,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B03",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 192,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B03",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B03",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B03",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 256,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B03",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 192,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B03",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B03",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B04",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B04",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B04",
+      "side": "out",
+      "cut": "signed_yaw",
+      "pairs": 3,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B04",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B04",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B04",
+      "side": "in",
+      "cut": "signed_yaw",
+      "pairs": 3,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "out",
+      "cut": "u0+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "out",
+      "cut": "u0-",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 96,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "out",
+      "cut": "signed_yaw",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 5,
+      "inner_combinations_per_pair_upper": 10
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "in",
+      "cut": "u0+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "in",
+      "cut": "u0-",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 96,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B04",
+      "side": "in",
+      "cut": "signed_yaw",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 5,
+      "inner_combinations_per_pair_upper": 10
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 256,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 192,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "out",
+      "cut": "signed_yaw",
+      "pairs": 128,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 256,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 192,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B04",
+      "side": "in",
+      "cut": "signed_yaw",
+      "pairs": 128,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B05",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B05",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B05",
+      "side": "out",
+      "cut": "signed_yaw",
+      "pairs": 3,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B05",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B05",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "out",
+      "cut": "u0+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "out",
+      "cut": "u0-",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 96,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "out",
+      "cut": "signed_yaw",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 5,
+      "inner_combinations_per_pair_upper": 10
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "in",
+      "cut": "u0+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "in",
+      "cut": "u0-",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 96,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B05",
+      "side": "in",
+      "cut": "signed_yaw",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 5,
+      "inner_combinations_per_pair_upper": 10
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 256,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 192,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "out",
+      "cut": "signed_yaw",
+      "pairs": 128,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 256,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 192,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B05",
+      "side": "in",
+      "cut": "signed_yaw",
+      "pairs": 128,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B06",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B06",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B06",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B06",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B06",
+      "side": "out",
+      "cut": "u0+",
+      "pairs": 12,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B06",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 24,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B06",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B06",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B06",
+      "side": "in",
+      "cut": "u0+",
+      "pairs": 12,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B06",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 24,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B06",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B06",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B06",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B06",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B06",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B06",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B06",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B06",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B06",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B06",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B07",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B07",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B07",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B07",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B07",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B07",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B07",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B07",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B08",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B08",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B08",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B08",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 4,
+      "dim": 2,
+      "shared_faces_upper": 1,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "out",
+      "cut": "u0+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "out",
+      "cut": "u0-",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 96,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "out",
+      "cut": "rho_min",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 5,
+      "inner_combinations_per_pair_upper": 10
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "in",
+      "cut": "u0+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "in",
+      "cut": "u0-",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 96,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 4
+    },
+    {
+      "domain": "D1",
+      "query": "B08",
+      "side": "in",
+      "cut": "rho_min",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 5,
+      "inner_combinations_per_pair_upper": 10
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 256,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 192,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "out",
+      "cut": "rho_min",
+      "pairs": 80,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 256,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 192,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 144,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B08",
+      "side": "in",
+      "cut": "rho_min",
+      "pairs": 80,
+      "dim": 5,
+      "shared_faces_upper": 4,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B09",
+      "side": "out",
+      "cut": "u0+",
+      "pairs": 12,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B09",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 24,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B09",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B09",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B09",
+      "side": "in",
+      "cut": "u0+",
+      "pairs": 12,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B09",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 24,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B09",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B09",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B09",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B09",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B09",
+      "side": "out",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B09",
+      "side": "out",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B09",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B09",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B09",
+      "side": "in",
+      "cut": "roll+",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B09",
+      "side": "in",
+      "cut": "roll-",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B10",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 1,
+      "dim": 1,
+      "shared_faces_upper": 0,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D0",
+      "query": "B10",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 1,
+      "dim": 1,
+      "shared_faces_upper": 0,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B10",
+      "side": "out",
+      "cut": "u0+",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B10",
+      "side": "out",
+      "cut": "u0-",
+      "pairs": 12,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B10",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 24,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B10",
+      "side": "in",
+      "cut": "u0+",
+      "pairs": 16,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B10",
+      "side": "in",
+      "cut": "u0-",
+      "pairs": 12,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D1",
+      "query": "B10",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 24,
+      "dim": 3,
+      "shared_faces_upper": 2,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B10",
+      "side": "out",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B10",
+      "side": "out",
+      "cut": "rL",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B10",
+      "side": "in",
+      "cut": "rB",
+      "pairs": 64,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    },
+    {
+      "domain": "D2",
+      "query": "B10",
+      "side": "in",
+      "cut": "rL",
+      "pairs": 48,
+      "dim": 4,
+      "shared_faces_upper": 3,
+      "inner_combinations_per_pair_upper": 1
+    }
+  ]
+}

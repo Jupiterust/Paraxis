@@ -1,0 +1,19 @@
+{
+  "physical_key": "A/F1/+16mm/W0/51",
+  "derived_limits_from_decimal_row_coefficients": {
+    "14": 0.4368318108510832,
+    "77": 0.7280053956822297
+  },
+  "most_limiting": "left working upper bound original 14",
+  "both_ratios_compared_to_unchanged_tolerance": 1e-07,
+  "discrete_inventory": {
+    "work_lower": 4321,
+    "work_upper": 4321,
+    "work_rows": 11553
+  },
+  "right_normal_at_CZ_N": 0.0,
+  "diagnostic_right_endpoint_N": 0.99999998,
+  "LP": 0,
+  "new_candidate": 0,
+  "applied_corrections": 0
+}

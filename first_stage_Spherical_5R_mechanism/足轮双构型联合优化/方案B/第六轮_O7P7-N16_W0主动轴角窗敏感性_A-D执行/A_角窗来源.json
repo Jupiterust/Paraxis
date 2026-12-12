@@ -1,0 +1,12 @@
+{
+  "why49": [
+    "S18：旧数学±50°",
+    "S19：双端各留1°",
+    "S20：不含N16曲柄的八腿轴绝对窗"
+  ],
+  "raw": "paraxis_round4_lateral.spherical/geometry中reg是闭合判别，error第一组theta、第二组drive判退，独立于原始角。",
+  "early": "single_core.geometry_margin.active_deg；由unload_model.geom在active49前调用。",
+  "combined": "r62_detailed.clean_geometry可能合并数学主动窗与theta，禁止把通用错误自动移除。",
+  "late": "phase3_route.controls leg_margin_deg，原±49°；51组仅调整该已分离数学裁定。",
+  "mechanisms": "机械止挡、实物干涉、控制器限位分别待核，不将角区间代作实机可用。"
+}

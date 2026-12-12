@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "fsync_readback": true,
+  "parent_child": true,
+  "prior_reservation": true,
+  "time_resolution_s": 1e-07,
+  "independent_package_clock": true,
+  "outer_watchdog": true,
+  "zero_quota_experiments": 8,
+  "exhaustion_probe": 1,
+  "physical_started": 0
+}

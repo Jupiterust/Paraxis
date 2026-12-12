@@ -1,0 +1,156 @@
+{
+  "archived_each_kg": 0.78,
+  "eight_kg": 6.24,
+  "original_mass_report": "user-provided single motor measurement",
+  "lower_level_calibration": {
+    "total_kg": 15,
+    "joint_motor_each_kg": 0.78,
+    "joint_motors": 8,
+    "main_wheel_each_kg": 1,
+    "aux_wheel_each_kg": 0.23,
+    "foot_each_kg": 0.18,
+    "lumped_rod_kg_per_m": {
+      "OC": 0.52,
+      "OD": 0.52,
+      "CPE": 0.4,
+      "DP": 0.48
+    },
+    "motor_centers": "at left/right O in legacy origin; symmetric global offsets cancel under this approximation; measured centroids and inertia pending",
+    "remainder": "15 kg minus the explicitly itemized components, CG [0,0,0.075] m in body frame, transformed with body pose. Pose-dependent rods at segment midpoints, wheel at W or A, foot mass with its applicable rotation and offset.",
+    "fixed_components_case": "keep N0372 chassis remainder and specified parts fixed, recompute total mass and CG with candidate geometry",
+    "aux_for_planar_split": "same total mass; legacy zero offset from A for rigid band replay",
+    "pose_specific_foot_CG": "original C² and horizontal use archived sole CG per path; spatial E3 uses [-0.025,0,-0.025] m in sole frame."
+  },
+  "check_status": "no audited weighing record found documenting adapters, output flange, retention and fasteners",
+  "included_output_adapter": null,
+  "included_mount_fasteners": null,
+  "included_output_fasteners": null,
+  "motor_assembly_actual_external_dimensions_mm": null,
+  "legacy_cad_envelope_cylinder_mm": [
+    106,
+    40
+  ],
+  "legacy_cad_interface_rows": [
+    {
+      "对象": "J1",
+      "基准或表面": "电机侧主动法兰安装肩面中心",
+      "X_mm": "-55.9999532631",
+      "Y_mm": "0.0",
+      "Z_mm": "0.0",
+      "ux": "1.0",
+      "uy": "-0.0",
+      "uz": "-0.0",
+      "到O_mm": "55.99995326312435",
+      "O到所列轴线_mm": "0.0",
+      "来源": "M1 的外向安装面"
+    },
+    {
+      "对象": "J5",
+      "基准或表面": "电机侧主动法兰安装肩面中心",
+      "X_mm": "55.9999532631",
+      "Y_mm": "0.0",
+      "Z_mm": "0.0",
+      "ux": "1.0",
+      "uy": "-0.0",
+      "uz": "-0.0",
+      "到O_mm": "55.99995326312432",
+      "O到所列轴线_mm": "0.0",
+      "来源": "M2 的外向安装面"
+    },
+    {
+      "对象": "M3",
+      "基准或表面": "端面1",
+      "X_mm": "-114.9999532631",
+      "Y_mm": "0.0",
+      "Z_mm": "0.0",
+      "ux": "1.0",
+      "uy": "-0.0",
+      "uz": "-0.0",
+      "到O_mm": "114.99995326312451",
+      "O到所列轴线_mm": "0.0",
+      "来源": "电机实体两端面，+X 为表中方向"
+    },
+    {
+      "对象": "M3",
+      "基准或表面": "端面2",
+      "X_mm": "-74.9999532631",
+      "Y_mm": "0.0",
+      "Z_mm": "0.0",
+      "ux": "1.0",
+      "uy": "-0.0",
+      "uz": "-0.0",
+      "到O_mm": "74.9999532631245",
+      "O到所列轴线_mm": "0.0",
+      "来源": "电机实体两端面，+X 为表中方向"
+    },
+    {
+      "对象": "M3",
+      "基准或表面": "靠第一组端面接口圆心",
+      "X_mm": "-74.9999532631",
+      "Y_mm": "0.0",
+      "Z_mm": "0.0",
+      "ux": "1.0",
+      "uy": "-0.0",
+      "uz": "-0.0",
+      "到O_mm": "74.9999532631245",
+      "O到所列轴线_mm": "0.0",
+      "来源": "现有两只外侧电机实体的内侧端面，连接对象未标定"
+    },
+    {
+      "对象": "M4",
+      "基准或表面": "端面1",
+      "X_mm": "74.9999532631",
+      "Y_mm": "0.0",
+      "Z_mm": "-0.0",
+      "ux": "1.0",
+      "uy": "-0.0",
+      "uz": "-0.0",
+      "到O_mm": "74.99995326312447",
+      "O到所列轴线_mm": "5.551115123125783e-14",
+      "来源": "电机实体两端面，+X 为表中方向"
+    },
+    {
+      "对象": "M4",
+      "基准或表面": "端面2",
+      "X_mm": "114.9999532631",
+      "Y_mm": "0.0",
+      "Z_mm": "-0.0",
+      "ux": "1.0",
+      "uy": "-0.0",
+      "uz": "-0.0",
+      "到O_mm": "114.99995326312448",
+      "O到所列轴线_mm": "5.551115123125783e-14",
+      "来源": "电机实体两端面，+X 为表中方向"
+    },
+    {
+      "对象": "M4",
+      "基准或表面": "靠第一组端面接口圆心",
+      "X_mm": "74.9999532631",
+      "Y_mm": "0.0",
+      "Z_mm": "-0.0",
+      "ux": "1.0",
+      "uy": "-0.0",
+      "uz": "-0.0",
+      "到O_mm": "74.99995326312447",
+      "O到所列轴线_mm": "5.551115123125783e-14",
+      "来源": "现有两只外侧电机实体的内侧端面，连接对象未标定"
+    }
+  ],
+  "references": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-1基线回归\\R6-1_统一验收配置.json": "2e61c54941935ee9342d16f0443b6763bf9d12a1c4b6d0af97c6c4b755234f0d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P0_02_关节安装面与质量.json": "a64bea30fc75b1a19e58e3c266d7d6319359d948b24d503d6cf8581b4657ce6e",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\SolidWorks\\P0_02_质量惯量.csv": "24013766c2bbf0254d1d7a0505d4f9d68b7d323ea91d4c5c1da107e0c709128c",
+    "E:\\solidwork_project\\11_26_2026_motify\\B_Theta90_Phi20_行程验证\\轴向配合与优化约束\\B_简化几何尺寸表.csv": "da6225c256d6ca3b67888eb25e597535d1fb5faff721cf8b1faa34511084dbbc",
+    "E:\\solidwork_project\\11_26_2026_motify\\B_Theta90_Phi20_行程验证\\轴向配合与优化约束\\B_统一坐标_轴线肩面安装面.csv": "1ea45fdcffa0da71b768b3fc157e6320bb142db3537811111bd7e9c7bb753b6c"
+  },
+  "proposed_measurement": {
+    "torque_point": "output shaft or foot-interface brake after reduction with traceable reaction torque transducer",
+    "conditions": "separate positive/negative torque and joint positions; log output speed, repeated dual-axis load and both mount orientations",
+    "speed_measurement": "output rpm and sign; include zero-speed holding after the drive reaches its current control mode",
+    "duration": "retain imposed hold time and time to thermal equilibrium or protection threshold; no substitute peak, stall or current-limit torque",
+    "thermal": "record voltage, RMS phase current and winding/case temperature, ambient temperature, mounting material and heat sink/airflow",
+    "parts": "weigh a complete installed joint and the motor/adapter/output flange/bolts/brackets separately; document calibrated balance and CG location"
+  },
+  "actual_ankle_sustained_rating_status": "unknown, 2/5 and 16/21 N m are mathematical capacity hypotheses",
+  "actual_output_axis": "native ankle coordinate dictionary, Roll-first with 14 mm offset; detailed bracket, shaft, and mounting section undefined"
+}

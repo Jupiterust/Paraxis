@@ -1,0 +1,52 @@
+{
+  "versions": {
+    "supervise_reduction.py": "92365726816BD8E03FFD75B5C270431E0336AE323EF0843110BE75A1BE1DAC22",
+    "reduction_entry.py": "04F4912ABEED4E82864DF444C2164846D52A93046ADDC57766F9525DC099B2DA",
+    "meter_lp.py": "BB3A995D8DAED3AE6D96E9B696FBC0BE1247B0329D277949AFDB5CE406D85BCD",
+    "normal_cz.py": "090ACD9AF9CDF773137BB0BFF458508E91E052A1061674C67C5D619AB12E867C",
+    "mechanics.py": "0B371A27E1AC907AD8A380BD370B48DFB8FDC42E304F9CF06D0EBF58C310762F",
+    "static_lp_candidate.py": "BA36A69BB0B6E3DC0078E75321DDD45407207518394CE93B200FC8D365FD005E",
+    "synthetic_checks.py": "190B0FCBE3D1B3CAB0D151F24E2CD6938D12DBBD55B5FE5C22CBF966BDD550C5"
+  },
+  "synthetic_only": true,
+  "cases": [
+    {
+      "case": "normal",
+      "evidence": "CD13BCF9FA5E72305E6552B25C7F24FC0CADF24FEA0CADD8E32B0DF4A732C9F3",
+      "input": "8CF11AEEF28A391CA89869C95AD11593F7433B64F6B901D05ED513C498FFC062",
+      "pass_expected": true,
+      "stage": "合成_normal_验收.json"
+    },
+    {
+      "case": "balance",
+      "evidence": "7AA280DFFB1940F3D945F7E8810DB06611D18016B981C89B7D8A121FBEC71F64",
+      "input": "9BBFBAB0A0D94FF20917747D275A1008249AFEFF86676AF9803BDFEAC0BBB50A",
+      "pass_expected": false,
+      "stage": "合成_balance_验收.json"
+    },
+    {
+      "case": "pressure",
+      "evidence": "CAE10ED1CED05B71F035D915221EC5E5200DFAA7787CEEC1A6E60B9A8CA39906",
+      "input": "BCCEB087D202A3D1EFA8677454051EF05746BF0B5B44A2B8CBEF56F2463DADD6",
+      "pass_expected": false,
+      "stage": "合成_pressure_验收.json"
+    },
+    {
+      "case": "error",
+      "evidence": "8C16D875071A5ACBEF949EA9995BF5300E9D63B1EDC9B129E0BF9B70E01F4702",
+      "input": "46B3CC6831F96AC7E30BB54B558E1E3360C73FA980B25C3AF13EEB60810FD9CB",
+      "pass_expected": false,
+      "stage": "合成_error_验收.json"
+    }
+  ],
+  "full_to_reduced_nominal_smoke": {
+    "wrench": 0.0,
+    "torque": 2.2947742718407203e-20,
+    "objective": 0.0
+  },
+  "nonzero_mz_rejected": "Fx/Fy/Mz must be structural zeros of the normal problem",
+  "noncoplanar_rejected": "nominal left grid is not exactly horizontal and coplanar",
+  "F1_solve_calls": 0,
+  "geometry_passed": false,
+  "may_open_downstream": false
+}

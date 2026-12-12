@@ -1,0 +1,156 @@
+{
+  "time": "2026-12-01T18:17:46+08:00",
+  "budgets": {
+    "A": 80,
+    "B": 480,
+    "C": 300,
+    "diagnostic": 140
+  },
+  "prior_calls": 10039,
+  "geometry": {
+    "id": "O7P7",
+    "modifications": {
+      "OC": -0.07,
+      "PE": -0.07
+    },
+    "independent_mm": {
+      "OC": 381.29542519976195,
+      "OD": 150.0,
+      "DP": 418.5042041589329,
+      "CP": 200.54955038444356,
+      "PE": 333.3082165154095
+    },
+    "source_record": {
+      "id": "C021",
+      "params": [
+        381.29542519976195,
+        150.0,
+        533.8577668998531,
+        418.5042041589329,
+        0.37566101463513,
+        83.50718781016766,
+        0.634776673335582,
+        -32.292219968885185,
+        64.16565212421119,
+        -41.74367609363725
+      ],
+      "track": 0.25,
+      "stratum": "compact",
+      "compact": true,
+      "anchor_id": "N0006"
+    }
+  },
+  "old_hash_entries": 41,
+  "sources": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7双侧单足连续卸载及足踝沿途需求专项_正式任务书_v1.0_待三方签批.md": "64fbae7b9738483afbaf6205d00ea3b4edbcb5fd051c237ef0d7b72095fcfcea",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7双侧单足连续卸载及足踝沿途需求专项_v1.0_三方签批记录.md": "ea91f54c5161391189c625fed15abc381e8f63346893dcf6a03b9f51031fd468",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/结项文件_SHA256.json": "e061f2353f5da7a472c870f47d92e366df2b6d57570d17b74d39b44e2d5d80b9",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/左右四工况独立压力虚功复核.json": "98fa39f451b73c8f0a5f5de9ed2ca4fa0bc0af3508cfb0bb2c076671b8740eeb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/800毫米中立与质量.jsonl": "8851da5c66aef18d4bb5bf5e07f9a6624391df14a0c7539d071b482b00e5e656",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/临界容量与正腿矩裕量复核.json": "68c6a5afd51d8743db7250fb1186d69521390e4a6bdc3c1d22e7c3442543f61d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/执行登记与输入指纹.json": "b0f635d83d743fb7471e068d4458b2be2ba9cb98b40fa76f80305b8a754e3eba",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/验收与追溯.json": "7d4178982c793fed8f750f0d372b170b519a0404944c8aabb93ec51f6d7b5460",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/合并调用账.jsonl": "854d59fb4789c98e61a34bca6be487152b6c29cf1abfed78549de4aaa1ca2d7a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/专项联合结项归档记录.md": "3e45afb9b3942dd78b139b8f05641edf501ba5414a203caac671ce634d7d113d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/CAD电机中心映射.json": "c23fa0757e6c31901e1fed32145804c586e3cfb4b79e76c56b89ba3db0bd5fde",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/tail_core.py": "1e7e97d4db5d0b8044ba3da4e076e685777b9aa80f83304796922f77abb39d50",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_core.py": "b031b095ca1d08b1a55276fe484df1d2517fad8aa304ea82a9b5515ab635e52a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_detailed.py": "c797ce8f5ae32d8a57c3cda466731d630c30cf91f5a9ea72b66ce9b8b9a1304a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_model.py": "62caafd99e79a91d8e459c78d3f193141620e03f4cf3f99bf28aed3870c21daa",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_geometry.py": "3bda0d2732aa02a558e481e0c1c8b8b07852f90384729dfe1eaad0a01ffaa15c",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f"
+  },
+  "E0": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.8
+  ],
+  "endpoints": {
+    "R/ground": [
+      -0.09684638152204571,
+      0.14344833017896566,
+      -0.05906768699691267,
+      0.18413201165844395,
+      -0.11999957628324275,
+      0.86
+    ],
+    "L/ground": [
+      -0.09684638152204571,
+      -0.14344833017896566,
+      0.05906768699691267,
+      0.18413201165844395,
+      0.11999957628324275,
+      0.86
+    ],
+    "R/air": [
+      -0.09434271094838015,
+      0.15846385341671226,
+      -0.0776126081855379,
+      0.18587019827001017,
+      -0.11999999999999983,
+      0.8599999999999998
+    ],
+    "L/air": [
+      -0.09434271094838015,
+      -0.15846385341671226,
+      0.0776126081855379,
+      0.18587019827001017,
+      0.11999999999999983,
+      0.8599999999999998
+    ]
+  },
+  "B_seeds": [
+    "same smooth interpolation E0 to archived ground",
+    "same linear and staged-height variants",
+    "bounded repair with equal trial opportunities; mirror only as seed"
+  ],
+  "attempted_paths_per_side": 6,
+  "nonlinear_maxiter": 55,
+  "posture_bounds": [
+    [
+      -0.28,
+      0.3
+    ],
+    [
+      -0.35,
+      0.35
+    ],
+    [
+      -0.52,
+      0.52
+    ],
+    [
+      -0.26,
+      0.26
+    ],
+    [
+      -0.12,
+      0.12
+    ],
+    [
+      0.64,
+      0.86
+    ]
+  ],
+  "contact": "80 kPa, 0.45 inscribed octagon, 5 mm pressure cells and 5 mm CoP inset at each load-bearing foot",
+  "tolerances": {
+    "position_m": 5e-05,
+    "force_N": 1e-05,
+    "moment_Nm": 1e-06,
+    "lp": 1e-07
+  },
+  "pair_tolerances": {
+    "both_near_deg": 0.5,
+    "exact_deg": 1e-06,
+    "min_load_difference_N": 10.0
+  },
+  "first_pass": "17 nodes per side, same geometry rules and solver limits; 33 grid preserves 17 nodes",
+  "interpolation": "body path from seeded knots; fixed sole frames before terminal. Cell forces continued from prior solution; exact LP at sampled poses. Extra checks compare individual persistent cell loads.",
+  "budget_rule": "each external optimizer or LP logged before invocation, even failure. Analytical roots and algebraic inverse calculations separate from numerical optimizer invocations"
+}

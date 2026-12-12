@@ -1,0 +1,626 @@
+{
+  "P1": {
+    "R": {
+      "side": "R",
+      "candidate": "P1",
+      "path_id": "R1",
+      "new_path_id": "fixed",
+      "main_ok_frames": 0,
+      "main_pass": false,
+      "last_main_node": null,
+      "last_unload_N": null,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "LP_2",
+      "first_failed_phase": "B17",
+      "first_failed_node": 0,
+      "first_failed_position": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8
+      ],
+      "blocking": null,
+      "max_peak_Nm": null,
+      "min_active_angle_deg": null,
+      "min_passive_margin_Nm": null
+    },
+    "L": {
+      "side": "L",
+      "candidate": "P1",
+      "path_id": "L2",
+      "new_path_id": "fixed",
+      "main_ok_frames": 0,
+      "main_pass": false,
+      "last_main_node": null,
+      "last_unload_N": null,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "LP_2",
+      "first_failed_phase": "B17",
+      "first_failed_node": 0,
+      "first_failed_position": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8
+      ],
+      "blocking": null,
+      "max_peak_Nm": null,
+      "min_active_angle_deg": null,
+      "min_passive_margin_Nm": null
+    }
+  },
+  "P2": {
+    "R": {
+      "side": "R",
+      "candidate": "P2",
+      "path_id": "R1",
+      "new_path_id": "fixed",
+      "main_ok_frames": 0,
+      "main_pass": false,
+      "last_main_node": null,
+      "last_unload_N": null,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "LP_2",
+      "first_failed_phase": "B17",
+      "first_failed_node": 0,
+      "first_failed_position": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8
+      ],
+      "blocking": null,
+      "max_peak_Nm": null,
+      "min_active_angle_deg": null,
+      "min_passive_margin_Nm": null
+    },
+    "L": {
+      "side": "L",
+      "candidate": "P2",
+      "path_id": "L2",
+      "new_path_id": "fixed",
+      "main_ok_frames": 0,
+      "main_pass": false,
+      "last_main_node": null,
+      "last_unload_N": null,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "LP_2",
+      "first_failed_phase": "B17",
+      "first_failed_node": 0,
+      "first_failed_position": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8
+      ],
+      "blocking": null,
+      "max_peak_Nm": null,
+      "min_active_angle_deg": null,
+      "min_passive_margin_Nm": null
+    }
+  },
+  "AP1": {
+    "R": {
+      "side": "R",
+      "candidate": "AP1",
+      "path_id": "R1",
+      "new_path_id": "fixed",
+      "main_ok_frames": 6,
+      "main_pass": false,
+      "last_main_node": 5,
+      "last_unload_N": 64.13419716960813,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "full_residual_or_component_limit",
+      "first_failed_phase": "B17",
+      "first_failed_node": 6,
+      "first_failed_position": [
+        -0.030642800403459774,
+        0.045387948220688354,
+        -0.0186893853388669,
+        0.058260519313804535,
+        -0.037968615933369775,
+        0.818984375
+      ],
+      "blocking": null,
+      "max_peak_Nm": 9.360953694768646,
+      "min_active_angle_deg": 16.57889987817638,
+      "min_passive_margin_Nm": -1.0009354456386177e-14
+    },
+    "L": {
+      "side": "L",
+      "candidate": "AP1",
+      "path_id": "L2",
+      "new_path_id": "fixed",
+      "main_ok_frames": 5,
+      "main_pass": false,
+      "last_main_node": 4,
+      "last_unload_N": 63.40353860265344,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "full_residual_or_component_limit",
+      "first_failed_phase": "B17",
+      "first_failed_node": 5,
+      "first_failed_position": [
+        -0.030264494225639284,
+        -0.04482760318092677,
+        0.01845865218653521,
+        0.057541253643263734,
+        0.037499867588513355,
+        0.81875
+      ],
+      "blocking": null,
+      "max_peak_Nm": 9.480027822516066,
+      "min_active_angle_deg": 16.28662094001149,
+      "min_passive_margin_Nm": -5.3464177529605195e-15
+    }
+  },
+  "AP2-CAM": {
+    "R": {
+      "side": "R",
+      "candidate": "AP2-CAM",
+      "path_id": "R1",
+      "new_path_id": "fixed",
+      "main_ok_frames": 11,
+      "main_pass": false,
+      "last_main_node": 10,
+      "last_unload_N": 23.39112734036599,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "full_residual_or_component_limit",
+      "first_failed_phase": "B17",
+      "first_failed_node": 11,
+      "first_failed_position": [
+        -0.07438445221395405,
+        0.11017784344312158,
+        -0.04536790607721857,
+        0.14142561247008414,
+        -0.092167643307393,
+        0.846083984375
+      ],
+      "blocking": null,
+      "max_peak_Nm": 9.61095181229889,
+      "min_active_angle_deg": 7.3863705294854896,
+      "min_passive_margin_Nm": -3.1259717037102064e-15
+    },
+    "L": {
+      "side": "L",
+      "candidate": "AP2-CAM",
+      "path_id": "L2",
+      "new_path_id": "fixed",
+      "main_ok_frames": 12,
+      "main_pass": false,
+      "last_main_node": 11,
+      "last_unload_N": 23.084309803502098,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "full_residual_or_component_limit",
+      "first_failed_phase": "B17",
+      "first_failed_node": 12,
+      "first_failed_position": [
+        -0.07263478614153428,
+        -0.10758624763422425,
+        0.044300765247684504,
+        0.13809900874383296,
+        0.08999968221243206,
+        0.845
+      ],
+      "blocking": null,
+      "max_peak_Nm": 9.703356768582807,
+      "min_active_angle_deg": 7.299722068945059,
+      "min_passive_margin_Nm": -8.010953012060895e-15
+    }
+  },
+  "AA1": {
+    "R": {
+      "side": "R",
+      "candidate": "AA1",
+      "path_id": "R1",
+      "new_path_id": "fixed",
+      "main_ok_frames": 16,
+      "main_pass": false,
+      "last_main_node": 15,
+      "last_unload_N": 10.707890833928484,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "LP_2",
+      "first_failed_phase": "B17",
+      "first_failed_node": 16,
+      "first_failed_position": [
+        -0.09684638152204571,
+        0.14344833017896566,
+        -0.05906768699691267,
+        0.18413201165844395,
+        -0.11999957628324275,
+        0.86
+      ],
+      "blocking": {
+        "motors_Nm": [
+          -1.5653834161227982,
+          -0.6248664629675122,
+          1.1303276283641637,
+          2.1285296659543036,
+          10.925571223865253,
+          4.051533081791022,
+          -4.147342271931948,
+          -11.47825974744653
+        ],
+        "ankle_Nm": [
+          [
+            -0.0,
+            0.04344545572275912,
+            0.007939965887068556
+          ],
+          [
+            2.995535563132707,
+            -13.82216175230232,
+            -2.459000312943128
+          ]
+        ],
+        "force_N": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            147.15
+          ]
+        ],
+        "leg_gap_Nm": 0.31825974744653074,
+        "net_pitch_gap_Nm": -2.1778382476976805,
+        "signed_passive_gap_Nm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "passive_excess_Nm": -0.02,
+        "active_individual_gap_Nm": [
+          [
+            -2.0,
+            -15.95655454427724
+          ],
+          [
+            0.995535563132707,
+            -2.1778382476976805
+          ]
+        ],
+        "combination_excess": 0.7290476598251041,
+        "foot_mode_travel_deg": [
+          [
+            19.786381040080077,
+            109.20938788800412
+          ],
+          [
+            19.782163490994005,
+            109.29949003434406
+          ]
+        ]
+      },
+      "max_peak_Nm": 9.623872524296626,
+      "min_active_angle_deg": 0.277565076421844,
+      "min_passive_margin_Nm": 0.02
+    },
+    "L": {
+      "side": "L",
+      "candidate": "AA1",
+      "path_id": "L2",
+      "new_path_id": "fixed",
+      "main_ok_frames": 16,
+      "main_pass": false,
+      "last_main_node": 15,
+      "last_unload_N": 13.118401829812177,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "LP_2",
+      "first_failed_phase": "B17",
+      "first_failed_node": 16,
+      "first_failed_position": [
+        -0.09684638152204571,
+        -0.14344833017896566,
+        0.05906768699691267,
+        0.18413201165844395,
+        0.11999957628324275,
+        0.86
+      ],
+      "blocking": {
+        "motors_Nm": [
+          4.051533079489626,
+          10.925571226087474,
+          -11.47825974216533,
+          -4.147342277130725,
+          -0.624866463864627,
+          -1.5653834151761135,
+          2.128529665951148,
+          1.130327628367286
+        ],
+        "ankle_Nm": [
+          [
+            -2.995535563132711,
+            -13.822161752302318,
+            2.4590003129431266
+          ],
+          [
+            -0.0,
+            0.04344545572275912,
+            -0.007939965887068547
+          ]
+        ],
+        "force_N": [
+          [
+            0.0,
+            0.0,
+            147.15
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "leg_gap_Nm": 0.3182597421653295,
+        "net_pitch_gap_Nm": -2.1778382476976823,
+        "signed_passive_gap_Nm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "passive_excess_Nm": -0.02,
+        "active_individual_gap_Nm": [
+          [
+            0.995535563132711,
+            -2.1778382476976823
+          ],
+          [
+            -2.0,
+            -15.95655454427724
+          ]
+        ],
+        "combination_excess": 0.7290476598251057,
+        "foot_mode_travel_deg": [
+          [
+            19.78216349099401,
+            109.29949003434406
+          ],
+          [
+            19.786381040080084,
+            109.20938788800413
+          ]
+        ]
+      },
+      "max_peak_Nm": 9.630850968544033,
+      "min_active_angle_deg": 1.5261614669958448,
+      "min_passive_margin_Nm": 0.02
+    }
+  },
+  "AA2": {
+    "R": {
+      "side": "R",
+      "candidate": "AA2",
+      "path_id": "R1",
+      "new_path_id": "fixed",
+      "main_ok_frames": 16,
+      "main_pass": false,
+      "last_main_node": 15,
+      "last_unload_N": 12.572053326983156,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "LP_2",
+      "first_failed_phase": "B17",
+      "first_failed_node": 16,
+      "first_failed_position": [
+        -0.09684638152204571,
+        0.14344833017896566,
+        -0.05906768699691267,
+        0.18413201165844395,
+        -0.11999957628324275,
+        0.86
+      ],
+      "blocking": {
+        "motors_Nm": [
+          -1.6445214005531636,
+          -0.6433225449197806,
+          1.2336586149438284,
+          2.3212955886470485,
+          10.876618315103585,
+          3.862963050353228,
+          -4.081968809657203,
+          -11.545026378483291
+        ],
+        "ankle_Nm": [
+          [
+            -0.0,
+            0.04344545572275912,
+            0.007947754591675158
+          ],
+          [
+            3.440585185318134,
+            -13.492508050350963,
+            -2.3941367031985252
+          ]
+        ],
+        "force_N": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            147.15
+          ]
+        ],
+        "leg_gap_Nm": 0.3850263784832908,
+        "net_pitch_gap_Nm": -2.5074919496490367,
+        "signed_passive_gap_Nm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "passive_excess_Nm": -0.02,
+        "active_individual_gap_Nm": [
+          [
+            -5.0,
+            -20.956554544277243
+          ],
+          [
+            -1.5594148146818658,
+            -7.507491949649037
+          ]
+        ],
+        "combination_excess": -0.05855865859726517,
+        "foot_mode_travel_deg": [
+          [
+            19.786381040080077,
+            109.20938788800412
+          ],
+          [
+            19.782163490994005,
+            109.29949003434406
+          ]
+        ]
+      },
+      "max_peak_Nm": 9.34342024767052,
+      "min_active_angle_deg": 0.277565076421844,
+      "min_passive_margin_Nm": 0.02
+    },
+    "L": {
+      "side": "L",
+      "candidate": "AA2",
+      "path_id": "L2",
+      "new_path_id": "fixed",
+      "main_ok_frames": 16,
+      "main_pass": false,
+      "last_main_node": 15,
+      "last_unload_N": 14.885273082257388,
+      "lift_frames": 0,
+      "lift_pass": false,
+      "max_lift_mm": null,
+      "issue": "LP_2",
+      "first_failed_phase": "B17",
+      "first_failed_node": 16,
+      "first_failed_position": [
+        -0.09684638152204571,
+        -0.14344833017896566,
+        0.05906768699691267,
+        0.18413201165844395,
+        0.11999957628324275,
+        0.86
+      ],
+      "blocking": {
+        "motors_Nm": [
+          3.8629630480595507,
+          10.876618317315264,
+          -11.545026373255903,
+          -4.081968814802491,
+          -0.6433225458827745,
+          -1.6445213995365315,
+          2.321295588643656,
+          1.2336586149471653
+        ],
+        "ankle_Nm": [
+          [
+            -3.440585185318138,
+            -13.492508050350962,
+            2.3941367031985243
+          ],
+          [
+            -0.0,
+            0.04344545572275912,
+            -0.007947754591675151
+          ]
+        ],
+        "force_N": [
+          [
+            0.0,
+            0.0,
+            147.15
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "leg_gap_Nm": 0.3850263732559025,
+        "net_pitch_gap_Nm": -2.5074919496490384,
+        "signed_passive_gap_Nm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "passive_excess_Nm": -0.02,
+        "active_individual_gap_Nm": [
+          [
+            -1.5594148146818618,
+            -7.507491949649038
+          ],
+          [
+            -5.0,
+            -20.956554544277243
+          ]
+        ],
+        "combination_excess": -0.05855865859726472,
+        "foot_mode_travel_deg": [
+          [
+            19.78216349099401,
+            109.29949003434406
+          ],
+          [
+            19.786381040080084,
+            109.20938788800413
+          ]
+        ]
+      },
+      "max_peak_Nm": 9.35275013247843,
+      "min_active_angle_deg": 1.5261614669958448,
+      "min_passive_margin_Nm": 0.02
+    }
+  }
+}

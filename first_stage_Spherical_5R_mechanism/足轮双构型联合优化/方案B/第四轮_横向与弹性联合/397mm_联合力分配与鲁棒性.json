@@ -1,0 +1,219 @@
+{
+  "cases": {
+    "base": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.768246248736748,
+      "elastic_peak": 16.594837091942907,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.0000000000000009,
+      "min_terminal_aux_N": 10.0
+    },
+    "cop5": {
+      "status": "force",
+      "pointwise_failed": 2,
+      "first_failed_frame": [
+        80,
+        81
+      ]
+    },
+    "mu45": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.836115301136825,
+      "elastic_peak": 16.594837091942907,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.0000000000000007,
+      "min_terminal_aux_N": 10.0
+    },
+    "mu40": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.949565092170042,
+      "elastic_peak": 16.594837091942907,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.0000000000000009,
+      "min_terminal_aux_N": 10.0
+    },
+    "mu42": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.90481341984291,
+      "elastic_peak": 16.594837091942907,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 2.999999999999829,
+      "friction_peak": 1.0000000000000004,
+      "min_terminal_aux_N": 10.0
+    },
+    "lower_motor": {
+      "status": "force",
+      "pointwise_failed": 8,
+      "first_failed_frame": [
+        80,
+        81,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348
+      ]
+    },
+    "mass12": {
+      "status": "force",
+      "pointwise_failed": 73,
+      "first_failed_frame": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ]
+    },
+    "mass14": {
+      "status": "force",
+      "pointwise_failed": 17,
+      "first_failed_frame": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        101,
+        102
+      ]
+    },
+    "mass16": {
+      "status": "force",
+      "pointwise_failed": 1,
+      "first_failed_frame": [
+        80
+      ]
+    },
+    "mass18": {
+      "status": "force",
+      "pointwise_failed": 83,
+      "first_failed_frame": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "mass20": {
+      "status": "force",
+      "pointwise_failed": 146,
+      "first_failed_frame": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "back_com": {
+      "status": "geometry",
+      "frame": 176
+    },
+    "front_com": {
+      "status": "geometry",
+      "frame": 176
+    },
+    "stiff_plus7": {
+      "status": "geometry",
+      "frame": 176
+    },
+    "stiff_minus7": {
+      "status": "geometry",
+      "frame": 176
+    },
+    "preload_plus3deg": {
+      "status": "geometry",
+      "frame": 176
+    },
+    "preload_minus3deg": {
+      "status": "geometry",
+      "frame": 176
+    },
+    "phase_plus1deg": {
+      "status": "geometry",
+      "frame": 176
+    },
+    "phase_minus1deg": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.76824624873675,
+      "elastic_peak": 16.583505488162878,
+      "stop_peak": 6.1640982060772265,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.000000000000001,
+      "min_terminal_aux_N": 10.0
+    },
+    "wider_15pct": {
+      "status": "geometry",
+      "frame": 176
+    },
+    "common_left_right": {
+      "status": "force",
+      "pointwise_failed": 1,
+      "first_failed_frame": [
+        400
+      ]
+    },
+    "sole_width110_CoP5": {
+      "status": "force",
+      "pointwise_failed": 1,
+      "first_failed_frame": [
+        80
+      ]
+    },
+    "sole_heel100_CoP5": {
+      "status": "geometry",
+      "frame": 318
+    },
+    "sole_width110_heel100_joint": {
+      "status": "geometry",
+      "frame": 318
+    },
+    "dense": {
+      "status": "pass",
+      "frames": 1090,
+      "joint_peak": 10.768246248736741,
+      "elastic_peak": 16.594837091942907,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 2.999999999999975,
+      "friction_peak": 1.0000000000000009,
+      "min_terminal_aux_N": 10.0
+    }
+  },
+  "original_sha256": {
+    "397mm_错步站姿到首轮承载.csv": "d6b6815186c355c67389095d2a83b37a84eef7d7333d8658747a0d3fb004c119",
+    "397mm_OC_同落点卸载.csv": "bc21038872fb99368d84c46f1a08a241c6613bbd98c4bee07f6a142c3fcdbba3",
+    "397mm_左脚离地到辅助轮.csv": "3ac5efec94bc92ad554ee27274fd86f6671b57d342204f421f1829156a1d45a2",
+    "397mm_右主轮首触.csv": "caedd66ad9b84fa148bfd308837c3f47f9de144f173e023f6417f9a555ad6733",
+    "397mm_异相参考_右脚零载卸载.csv": "62be771f3f7306f29e0b26917e53c5730e37e7469dbbe0b532bee83e8d70e12d",
+    "397mm_双轮至四点轮式_39mm.csv": "5ec68ff643715009945a6f4b3188b6028218229c38752be0d384c3dd49c26b1d"
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "original": {
+    "free_terminal_mm": [
+      -6.300436381416155,
+      25.755498208263756
+    ],
+    "natural20_over_wheel_segment": false,
+    "natural39_at_terminal": false,
+    "worst_step": 545,
+    "worst_leg": "L",
+    "worst_scheduled_deficit_mm": 45.300436381416155,
+    "stable_min_Nm_per_rad": 4.066452398812965,
+    "largest_holding_moment_Nm": 3.2126519502404403,
+    "laws": [
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.2027419032110385,
+        "schedule_start": -2.5240400466616544,
+        "schedule_width": 0.21431354490937643,
+        "schedule_source": "OC",
+        "stow_gain": -0.22,
+        "stow_start": -0.177738062566221,
+        "stow_width": 0.2,
+        "trigger_world": false
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.202741902904147,
+        "schedule_start": -2.5761190383922847,
+        "schedule_width": 0.16560957701649848,
+        "schedule_source": "OC",
+        "stow_gain": 0.0,
+        "stow_start": -0.21265,
+        "stow_width": 0.2027,
+        "trigger_world": false
+      }
+    ],
+    "peak_OC_reference_slope": [
+      8.418100011268237,
+      10.893771283387132
+    ]
+  },
+  "CE": {
+    "free_terminal_mm": [
+      -2.8527133964365845,
+      -2.8527133964365845
+    ],
+    "natural20_over_wheel_segment": false,
+    "natural39_at_terminal": false,
+    "worst_step": 545,
+    "worst_leg": "L",
+    "worst_scheduled_deficit_mm": 41.852713396436585,
+    "stable_min_Nm_per_rad": 3.9742628217371463,
+    "largest_holding_moment_Nm": 6.460686483376551,
+    "laws": [
+      {
+        "stiffness": 4.02,
+        "rest": -1.4054726368159207,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": 0.0,
+        "schedule_start": -0.2,
+        "schedule_width": 0.17,
+        "schedule_source": "CE",
+        "stow_gain": 0.0,
+        "stow_start": -0.21265,
+        "stow_width": 0.2027,
+        "trigger_world": true
+      }
+    ],
+    "peak_OC_reference_slope": [
+      0.0
+    ],
+    "fixed_path_contact": {
+      "status": "geometry",
+      "frame": 176
+    }
+  },
+  "body": {
+    "free_terminal_mm": [
+      15.860855081659151,
+      15.860855081659151
+    ],
+    "natural20_over_wheel_segment": false,
+    "natural39_at_terminal": false,
+    "worst_step": 545,
+    "worst_leg": "L",
+    "worst_scheduled_deficit_mm": 23.139144918340847,
+    "stable_min_Nm_per_rad": 1.0445337821760408,
+    "largest_holding_moment_Nm": 0.3145565218759772,
+    "laws": [
+      {
+        "stiffness": 1.0,
+        "rest": 0.0,
+        "ce": 0.0,
+        "oc": 0.0,
+        "body": 1.0,
+        "schedule_gain": 0.0,
+        "schedule_start": -0.2,
+        "schedule_width": 0.17,
+        "schedule_source": "CE",
+        "stow_gain": 0.0,
+        "stow_start": -0.21265,
+        "stow_width": 0.2027,
+        "trigger_world": true
+      }
+    ],
+    "peak_OC_reference_slope": [
+      0.0
+    ]
+  },
+  "mirror": {
+    "free_terminal_mm": [
+      -6.300436381416155,
+      26.37729460704527
+    ],
+    "natural20_over_wheel_segment": false,
+    "natural39_at_terminal": false,
+    "worst_step": 545,
+    "worst_leg": "L",
+    "worst_scheduled_deficit_mm": 45.300436381416155,
+    "stable_min_Nm_per_rad": 4.066452398799564,
+    "largest_holding_moment_Nm": 3.2126519502404403,
+    "laws": [
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.2027419032110385,
+        "schedule_start": -2.5240400466616544,
+        "schedule_width": 0.21431354490937643,
+        "schedule_source": "OC",
+        "stow_gain": -0.22,
+        "stow_start": -0.177738062566221,
+        "stow_width": 0.2,
+        "trigger_world": false
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.2027419032110385,
+        "schedule_start": -2.6248230062851627,
+        "schedule_width": 0.21431354490937643,
+        "schedule_source": "OC",
+        "stow_gain": -0.22,
+        "stow_start": -0.177738062566221,
+        "stow_width": 0.2,
+        "trigger_world": false
+      }
+    ],
+    "peak_OC_reference_slope": [
+      8.418100011268237,
+      8.418100011268237
+    ],
+    "fixed_path_contact": {
+      "status": "pass",
+      "frames": 554,
+      "joint_peak": 10.768246248736741,
+      "elastic_peak": 12.920643812989201,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.0000000000000009,
+      "min_terminal_aux_N": 10.0
+    },
+    "dense_mu50": {
+      "status": "pass",
+      "frames": 1090,
+      "joint_peak": 10.768246248736741,
+      "elastic_peak": 12.920643812989201,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.000000000000001,
+      "min_terminal_aux_N": 10.0
+    },
+    "dense_mu40": {
+      "status": "pass",
+      "frames": 1090,
+      "joint_peak": 10.768246248736766,
+      "elastic_peak": 12.920643812989201,
+      "stop_peak": 7.5490893333396984,
+      "CoP_min_mm": 2.999999999999982,
+      "friction_peak": 1.000000000000001,
+      "min_terminal_aux_N": 10.0
+    }
+  },
+  "mirror_wide": {
+    "free_terminal_mm": [
+      -0.4134266844394302,
+      26.716287954885388
+    ],
+    "natural20_over_wheel_segment": false,
+    "natural39_at_terminal": false,
+    "worst_step": 545,
+    "worst_leg": "L",
+    "worst_scheduled_deficit_mm": 39.41342668443943,
+    "stable_min_Nm_per_rad": 4.066452398799564,
+    "largest_holding_moment_Nm": 2.4474999932233157,
+    "laws": [
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.2027419032110385,
+        "schedule_start": -2.5776184328889986,
+        "schedule_width": 0.26789193113672055,
+        "schedule_source": "OC",
+        "stow_gain": -0.22,
+        "stow_start": -0.177738062566221,
+        "stow_width": 0.2,
+        "trigger_world": false
+      },
+      {
+        "stiffness": 4.0223073988129645,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.2027419032110385,
+        "schedule_start": -2.678401392512507,
+        "schedule_width": 0.26789193113672055,
+        "schedule_source": "OC",
+        "stow_gain": -0.22,
+        "stow_start": -0.177738062566221,
+        "stow_width": 0.2,
+        "trigger_world": false
+      }
+    ],
+    "peak_OC_reference_slope": [
+      6.7344800090145895,
+      6.7344800090145895
+    ],
+    "fixed_path_contact": {
+      "status": "force",
+      "pointwise_failed": 0,
+      "first_failed_frame": []
+    }
+  },
+  "mirror_wide_low_k": {
+    "free_terminal_mm": [
+      -0.42711714852615434,
+      26.601955519279826
+    ],
+    "natural20_over_wheel_segment": false,
+    "natural39_at_terminal": false,
+    "worst_step": 545,
+    "worst_leg": "L",
+    "worst_scheduled_deficit_mm": 39.42711714852616,
+    "stable_min_Nm_per_rad": 3.463190616148312,
+    "largest_holding_moment_Nm": 2.0865930417815197,
+    "laws": [
+      {
+        "stiffness": 3.41896128899102,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.2027419032110385,
+        "schedule_start": -2.5776184328889986,
+        "schedule_width": 0.26789193113672055,
+        "schedule_source": "OC",
+        "stow_gain": -0.22,
+        "stow_start": -0.177738062566221,
+        "stow_width": 0.2,
+        "trigger_world": false
+      },
+      {
+        "stiffness": 3.41896128899102,
+        "rest": 1.4044115066801814,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.2027419032110385,
+        "schedule_start": -2.678401392512507,
+        "schedule_width": 0.26789193113672055,
+        "schedule_source": "OC",
+        "stow_gain": -0.22,
+        "stow_start": -0.177738062566221,
+        "stow_width": 0.2,
+        "trigger_world": false
+      }
+    ],
+    "peak_OC_reference_slope": [
+      6.7344800090145895,
+      6.7344800090145895
+    ],
+    "fixed_path_contact": {
+      "status": "geometry",
+      "frame": 176
+    }
+  },
+  "mirror_wide_less_gain": {
+    "free_terminal_mm": [
+      -4.197209447726793,
+      15.66005035003945
+    ],
+    "natural20_over_wheel_segment": false,
+    "natural39_at_terminal": false,
+    "worst_step": 545,
+    "worst_leg": "L",
+    "worst_scheduled_deficit_mm": 43.19720944772679,
+    "stable_min_Nm_per_rad": 3.6704847142175083,
+    "largest_holding_moment_Nm": 2.600066702902535,
+    "laws": [
+      {
+        "stiffness": 3.620076658931668,
+        "rest": 1.439318091720068,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.0824677128899347,
+        "schedule_start": -2.5776184328889986,
+        "schedule_width": 0.26789193113672055,
+        "schedule_source": "OC",
+        "stow_gain": -0.22,
+        "stow_start": -0.177738062566221,
+        "stow_width": 0.2,
+        "trigger_world": false
+      },
+      {
+        "stiffness": 3.620076658931668,
+        "rest": 1.439318091720068,
+        "ce": 1.0,
+        "oc": 0.0,
+        "body": 0.0,
+        "schedule_gain": -1.0824677128899347,
+        "schedule_start": -2.678401392512507,
+        "schedule_width": 0.26789193113672055,
+        "schedule_source": "OC",
+        "stow_gain": -0.22,
+        "stow_start": -0.177738062566221,
+        "stow_width": 0.2,
+        "trigger_world": false
+      }
+    ],
+    "peak_OC_reference_slope": [
+      6.061032008113131,
+      6.061032008113131
+    ],
+    "fixed_path_contact": {
+      "status": "geometry",
+      "frame": 176
+    }
+  }
+}

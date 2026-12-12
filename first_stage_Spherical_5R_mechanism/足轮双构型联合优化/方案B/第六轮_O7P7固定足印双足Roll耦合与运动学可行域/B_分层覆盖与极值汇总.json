@@ -1,0 +1,694 @@
+{
+  "L": {
+    "total": 128,
+    "old_first_stop": {
+      "None": 34,
+      "active49": 26,
+      "active_deg": 28,
+      "球面倾转": 40
+    },
+    "layer_status_same_point": {
+      "closure_layer": {
+        "通过": 128
+      },
+      "motion_layer": {
+        "通过": 34,
+        "受阻": 94
+      },
+      "actuator_layer": {
+        "通过": 38,
+        "受阻": 90
+      },
+      "contact_layer": {
+        "通过": 128
+      }
+    },
+    "parallel_block_counts": {
+      "active49_deg": 94,
+      "leg_margin_Nm": 72,
+      "active_deg": 66,
+      "pitch_margin_Nm": 36,
+      "theta_deg": 40
+    },
+    "kinematic_actuator_individual_blocks": {
+      "leg_margin_Nm": 28,
+      "pitch_margin_Nm": 2
+    },
+    "kinematic_actuator_both_block": 2,
+    "closed": {
+      "n": 128,
+      "D_deg": {
+        "min": -0.3462490185366352,
+        "min_id": "L-L-041",
+        "max": 0.23600980059912702,
+        "max_id": "L-L-105"
+      },
+      "abs_Q_Nm": {
+        "min": 0.9332145694366022,
+        "min_id": "L-L-033",
+        "max": 5.264282193804753,
+        "max_id": "L-R-010"
+      },
+      "leg_margin_Nm": {
+        "min": -2.4886940812684504,
+        "min_id": "L-R-018",
+        "max": 1.1563158742502857,
+        "max_id": "L-L-099"
+      },
+      "pitch_margin_Nm": {
+        "min": -1.2331253125157176,
+        "min_id": "L-L-029",
+        "max": 1.555894853949967,
+        "max_id": "L-R-006"
+      },
+      "active_margin_deg": {
+        "min": -8.607995852213179,
+        "min_id": "L-R-080",
+        "max": 2.3495974982417778,
+        "max_id": "L-L-037"
+      },
+      "theta_margin_deg": {
+        "min": -5.408981828549443,
+        "min_id": "L-L-041",
+        "max": 5.695220197927583,
+        "max_id": "L-L-091"
+      },
+      "cop_margin_mm": {
+        "min": 9.22506154397042,
+        "min_id": "L-R-010",
+        "max": 37.43241062654268,
+        "max_id": "L-R-106"
+      },
+      "pressure_centroid_margin_mm": {
+        "min": 3.7744588949285562,
+        "min_id": "L-L-009",
+        "max": 31.001595571185465,
+        "max_id": "L-L-105"
+      },
+      "q_LR_deg": [
+        [
+          -11.90689139865811,
+          -11.90689139865811
+        ],
+        [
+          11.962880979904046,
+          11.962880979904046
+        ]
+      ],
+      "q_LR_deg_minmax_ids": [
+        [
+          "L-R-034",
+          "L-L-033"
+        ],
+        [
+          "L-L-033",
+          "L-R-034"
+        ]
+      ]
+    },
+    "kinematic": {
+      "n": 34,
+      "D_deg": {
+        "min": -0.022434434340241546,
+        "min_id": "L-L-073",
+        "max": 0.0931266334965026,
+        "max_id": "L-L-015"
+      },
+      "abs_Q_Nm": {
+        "min": 2.9284702647632495,
+        "min_id": "L-L-113",
+        "max": 5.264282193804753,
+        "max_id": "L-R-010"
+      },
+      "leg_margin_Nm": {
+        "min": -1.6421706726659107,
+        "min_id": "L-R-062",
+        "max": 0.16773300453379036,
+        "max_id": "L-R-002"
+      },
+      "pitch_margin_Nm": {
+        "min": -0.04592497177771904,
+        "min_id": "L-L-037",
+        "max": 1.2707465593565317,
+        "max_id": "L-L-113"
+      },
+      "active_margin_deg": {
+        "min": 0.1567012112858137,
+        "min_id": "L-R-004",
+        "max": 2.3495974982417778,
+        "max_id": "L-L-037"
+      },
+      "theta_margin_deg": {
+        "min": 0.6310601027200846,
+        "min_id": "L-R-038",
+        "max": 3.583015788287412,
+        "max_id": "L-R-062"
+      },
+      "cop_margin_mm": {
+        "min": 9.22506154397042,
+        "min_id": "L-R-010",
+        "max": 25.098740980202184,
+        "max_id": "L-L-113"
+      },
+      "pressure_centroid_margin_mm": {
+        "min": 3.7744588949285562,
+        "min_id": "L-L-009",
+        "max": 21.081755577686344,
+        "max_id": "L-L-113"
+      },
+      "q_LR_deg": [
+        [
+          -10.642888817918411,
+          -10.642888817918411
+        ],
+        [
+          10.691658461898777,
+          10.691658461898777
+        ]
+      ],
+      "q_LR_deg_minmax_ids": [
+        [
+          "L-R-038",
+          "L-L-113"
+        ],
+        [
+          "L-L-037",
+          "L-R-114"
+        ]
+      ]
+    },
+    "actuator_after_kinematic": {
+      "n": 6,
+      "D_deg": {
+        "min": 0.017809392084614305,
+        "min_id": "L-L-245",
+        "max": 0.023982594536189995,
+        "max_id": "L-L-001"
+      },
+      "abs_Q_Nm": {
+        "min": 3.0952767956266234,
+        "min_id": "L-R-004",
+        "max": 3.5113668136917235,
+        "max_id": "L-L-245"
+      },
+      "leg_margin_Nm": {
+        "min": 0.023354048180321385,
+        "min_id": "L-R-004",
+        "max": 0.16773300453379036,
+        "max_id": "L-R-002"
+      },
+      "pitch_margin_Nm": {
+        "min": 0.13283991789056415,
+        "min_id": "L-L-245",
+        "max": 0.657164247380754,
+        "max_id": "L-L-003"
+      },
+      "active_margin_deg": {
+        "min": 0.1567012112858137,
+        "min_id": "L-R-004",
+        "max": 0.7151743828211252,
+        "max_id": "L-L-245"
+      },
+      "theta_margin_deg": {
+        "min": 0.9203648758335419,
+        "min_id": "L-L-003",
+        "max": 1.201793641157579,
+        "max_id": "L-L-245"
+      },
+      "cop_margin_mm": {
+        "min": 21.13750041663797,
+        "min_id": "L-L-245",
+        "max": 23.965159390916597,
+        "max_id": "L-R-004"
+      },
+      "pressure_centroid_margin_mm": {
+        "min": 15.2867052623831,
+        "min_id": "L-L-245",
+        "max": 19.005421150092282,
+        "max_id": "L-L-003"
+      },
+      "q_LR_deg": [
+        [
+          -10.46096370788616,
+          -10.46096370788616
+        ],
+        [
+          10.48494630242235,
+          10.48494630242235
+        ]
+      ],
+      "q_LR_deg_minmax_ids": [
+        [
+          "L-R-002",
+          "L-L-001"
+        ],
+        [
+          "L-L-001",
+          "L-R-002"
+        ]
+      ]
+    },
+    "contact_after_actuator": {
+      "n": 6,
+      "D_deg": {
+        "min": 0.017809392084614305,
+        "min_id": "L-L-245",
+        "max": 0.023982594536189995,
+        "max_id": "L-L-001"
+      },
+      "abs_Q_Nm": {
+        "min": 3.0952767956266234,
+        "min_id": "L-R-004",
+        "max": 3.5113668136917235,
+        "max_id": "L-L-245"
+      },
+      "leg_margin_Nm": {
+        "min": 0.023354048180321385,
+        "min_id": "L-R-004",
+        "max": 0.16773300453379036,
+        "max_id": "L-R-002"
+      },
+      "pitch_margin_Nm": {
+        "min": 0.13283991789056415,
+        "min_id": "L-L-245",
+        "max": 0.657164247380754,
+        "max_id": "L-L-003"
+      },
+      "active_margin_deg": {
+        "min": 0.1567012112858137,
+        "min_id": "L-R-004",
+        "max": 0.7151743828211252,
+        "max_id": "L-L-245"
+      },
+      "theta_margin_deg": {
+        "min": 0.9203648758335419,
+        "min_id": "L-L-003",
+        "max": 1.201793641157579,
+        "max_id": "L-L-245"
+      },
+      "cop_margin_mm": {
+        "min": 21.13750041663797,
+        "min_id": "L-L-245",
+        "max": 23.965159390916597,
+        "max_id": "L-R-004"
+      },
+      "pressure_centroid_margin_mm": {
+        "min": 15.2867052623831,
+        "min_id": "L-L-245",
+        "max": 19.005421150092282,
+        "max_id": "L-L-003"
+      },
+      "q_LR_deg": [
+        [
+          -10.46096370788616,
+          -10.46096370788616
+        ],
+        [
+          10.48494630242235,
+          10.48494630242235
+        ]
+      ],
+      "q_LR_deg_minmax_ids": [
+        [
+          "L-R-002",
+          "L-L-001"
+        ],
+        [
+          "L-L-001",
+          "L-R-002"
+        ]
+      ]
+    },
+    "kinematic_negative_D_count": 12,
+    "kinematic_negative_D_best_leg": {
+      "row_id": "L-L-253",
+      "source_delta_mm_deg": [
+        0.0,
+        19.0,
+        1.0,
+        -0.4,
+        0.0,
+        0.0
+      ],
+      "D_deg": -0.017094335187578184,
+      "leg_margin_Nm": -0.1610849064954465,
+      "pitch_margin_Nm": 0.05600472193932582,
+      "abs_Q_support_Nm": 5.07219290805201
+    },
+    "retained_smallest_gap_bound": {
+      "row_id": "L-R-004",
+      "spring_bound_angle_rad": 0.00041857523782731776,
+      "spring_bound_increment_Nm": 0.005026187951985104,
+      "strong_gap_bound_Nm": 3.0902506076746383,
+      "both_feet_max_error_lower_Nm": 1.5451253038373192
+    },
+    "complete_archived_contact": 2,
+    "source_physical_pose_count": 128
+  },
+  "R": {
+    "total": 128,
+    "old_first_stop": {
+      "None": 34,
+      "active49": 24,
+      "球面倾转": 32,
+      "active_deg": 38
+    },
+    "layer_status_same_point": {
+      "closure_layer": {
+        "通过": 128
+      },
+      "motion_layer": {
+        "通过": 34,
+        "受阻": 94
+      },
+      "actuator_layer": {
+        "通过": 38,
+        "受阻": 90
+      },
+      "contact_layer": {
+        "通过": 128
+      }
+    },
+    "parallel_block_counts": {
+      "active49_deg": 94,
+      "leg_margin_Nm": 74,
+      "active_deg": 64,
+      "theta_deg": 32,
+      "pitch_margin_Nm": 38
+    },
+    "kinematic_actuator_individual_blocks": {
+      "leg_margin_Nm": 28,
+      "pitch_margin_Nm": 8
+    },
+    "kinematic_actuator_both_block": 8,
+    "closed": {
+      "n": 128,
+      "D_deg": {
+        "min": -0.3462723208969585,
+        "min_id": "R-R-139",
+        "max": 0.19651939815489303,
+        "max_id": "R-R-243"
+      },
+      "abs_Q_Nm": {
+        "min": 0.9328927335363558,
+        "min_id": "R-R-131",
+        "max": 5.263961961733143,
+        "max_id": "R-L-156"
+      },
+      "leg_margin_Nm": {
+        "min": -2.5218004717847684,
+        "min_id": "R-L-216",
+        "max": 0.8694360983578733,
+        "max_id": "R-L-182"
+      },
+      "pitch_margin_Nm": {
+        "min": -1.232475514905854,
+        "min_id": "R-R-151",
+        "max": 1.5565429486758955,
+        "max_id": "R-R-127"
+      },
+      "active_margin_deg": {
+        "min": -10.098506620329452,
+        "min_id": "R-R-241",
+        "max": 2.4614429663780797,
+        "max_id": "R-R-233"
+      },
+      "theta_margin_deg": {
+        "min": -5.40934187991472,
+        "min_id": "R-R-139",
+        "max": 5.997749523067711,
+        "max_id": "R-R-215"
+      },
+      "cop_margin_mm": {
+        "min": 9.227237772795498,
+        "min_id": "R-L-156",
+        "max": 35.73268635793296,
+        "max_id": "R-L-132"
+      },
+      "pressure_centroid_margin_mm": {
+        "min": 3.77770410077094,
+        "min_id": "R-L-156",
+        "max": 28.93749683340216,
+        "max_id": "R-R-219"
+      },
+      "q_LR_deg": [
+        [
+          -11.906923477404462,
+          -11.906923477404462
+        ],
+        [
+          11.962896128686163,
+          11.962896128686163
+        ]
+      ],
+      "q_LR_deg_minmax_ids": [
+        [
+          "R-R-131",
+          "R-L-132"
+        ],
+        [
+          "R-L-132",
+          "R-R-131"
+        ]
+      ]
+    },
+    "kinematic": {
+      "n": 34,
+      "D_deg": {
+        "min": -0.020317908307925663,
+        "min_id": "R-R-179",
+        "max": 0.09311877793184084,
+        "max_id": "R-R-161"
+      },
+      "abs_Q_Nm": {
+        "min": 2.683786098804071,
+        "min_id": "R-R-205",
+        "max": 5.263961961733143,
+        "max_id": "R-L-156"
+      },
+      "leg_margin_Nm": {
+        "min": -1.2998622795643069,
+        "min_id": "R-R-233",
+        "max": 0.16841355182557827,
+        "max_id": "R-R-123"
+      },
+      "pitch_margin_Nm": {
+        "min": -0.9986485866641424,
+        "min_id": "R-R-205",
+        "max": 1.2534463322262024,
+        "max_id": "R-L-236"
+      },
+      "active_margin_deg": {
+        "min": 0.15138125231626276,
+        "min_id": "R-R-125",
+        "max": 2.4614429663780797,
+        "max_id": "R-R-233"
+      },
+      "theta_margin_deg": {
+        "min": 0.6307930649800255,
+        "min_id": "R-R-159",
+        "max": 3.102392746468979,
+        "max_id": "R-R-161"
+      },
+      "cop_margin_mm": {
+        "min": 9.227237772795498,
+        "min_id": "R-L-156",
+        "max": 26.761562359469448,
+        "max_id": "R-R-205"
+      },
+      "pressure_centroid_margin_mm": {
+        "min": 3.77770410077094,
+        "min_id": "R-L-156",
+        "max": 19.00869953713563,
+        "max_id": "R-L-126"
+      },
+      "q_LR_deg": [
+        [
+          -10.734760349576957,
+          -10.734760349576957
+        ],
+        [
+          10.792627435428132,
+          10.792627435428132
+        ]
+      ],
+      "q_LR_deg_minmax_ids": [
+        [
+          "R-R-205",
+          "R-L-206"
+        ],
+        [
+          "R-L-206",
+          "R-R-205"
+        ]
+      ]
+    },
+    "actuator_after_kinematic": {
+      "n": 6,
+      "D_deg": {
+        "min": 0.017797444256949832,
+        "min_id": "R-R-255",
+        "max": 0.023969838980979593,
+        "max_id": "R-R-123"
+      },
+      "abs_Q_Nm": {
+        "min": 3.094956061574472,
+        "min_id": "R-L-126",
+        "max": 3.511045940650231,
+        "max_id": "R-R-255"
+      },
+      "leg_margin_Nm": {
+        "min": 0.02379310260599965,
+        "min_id": "R-L-126",
+        "max": 0.16841355182557827,
+        "max_id": "R-R-123"
+      },
+      "pitch_margin_Nm": {
+        "min": 0.1334885012898468,
+        "min_id": "R-R-255",
+        "max": 0.6578127961476721,
+        "max_id": "R-L-126"
+      },
+      "active_margin_deg": {
+        "min": 0.15138125231626276,
+        "min_id": "R-R-125",
+        "max": 0.714109549543231,
+        "max_id": "R-R-255"
+      },
+      "theta_margin_deg": {
+        "min": 0.9201112654566259,
+        "min_id": "R-R-125",
+        "max": 1.2015388221117007,
+        "max_id": "R-R-255"
+      },
+      "cop_margin_mm": {
+        "min": 21.13968100135759,
+        "min_id": "R-R-255",
+        "max": 23.967339031094316,
+        "max_id": "R-L-126"
+      },
+      "pressure_centroid_margin_mm": {
+        "min": 15.290184989223452,
+        "min_id": "R-L-256",
+        "max": 19.00869953713563,
+        "max_id": "R-L-126"
+      },
+      "q_LR_deg": [
+        [
+          -10.461018701997649,
+          -10.461018701997649
+        ],
+        [
+          10.484988540978629,
+          10.484988540978629
+        ]
+      ],
+      "q_LR_deg_minmax_ids": [
+        [
+          "R-R-123",
+          "R-L-124"
+        ],
+        [
+          "R-L-124",
+          "R-R-123"
+        ]
+      ]
+    },
+    "contact_after_actuator": {
+      "n": 6,
+      "D_deg": {
+        "min": 0.017797444256949832,
+        "min_id": "R-R-255",
+        "max": 0.023969838980979593,
+        "max_id": "R-R-123"
+      },
+      "abs_Q_Nm": {
+        "min": 3.094956061574472,
+        "min_id": "R-L-126",
+        "max": 3.511045940650231,
+        "max_id": "R-R-255"
+      },
+      "leg_margin_Nm": {
+        "min": 0.02379310260599965,
+        "min_id": "R-L-126",
+        "max": 0.16841355182557827,
+        "max_id": "R-R-123"
+      },
+      "pitch_margin_Nm": {
+        "min": 0.1334885012898468,
+        "min_id": "R-R-255",
+        "max": 0.6578127961476721,
+        "max_id": "R-L-126"
+      },
+      "active_margin_deg": {
+        "min": 0.15138125231626276,
+        "min_id": "R-R-125",
+        "max": 0.714109549543231,
+        "max_id": "R-R-255"
+      },
+      "theta_margin_deg": {
+        "min": 0.9201112654566259,
+        "min_id": "R-R-125",
+        "max": 1.2015388221117007,
+        "max_id": "R-R-255"
+      },
+      "cop_margin_mm": {
+        "min": 21.13968100135759,
+        "min_id": "R-R-255",
+        "max": 23.967339031094316,
+        "max_id": "R-L-126"
+      },
+      "pressure_centroid_margin_mm": {
+        "min": 15.290184989223452,
+        "min_id": "R-L-256",
+        "max": 19.00869953713563,
+        "max_id": "R-L-126"
+      },
+      "q_LR_deg": [
+        [
+          -10.461018701997649,
+          -10.461018701997649
+        ],
+        [
+          10.484988540978629,
+          10.484988540978629
+        ]
+      ],
+      "q_LR_deg_minmax_ids": [
+        [
+          "R-R-123",
+          "R-L-124"
+        ],
+        [
+          "R-L-124",
+          "R-R-123"
+        ]
+      ]
+    },
+    "kinematic_negative_D_count": 10,
+    "kinematic_negative_D_best_leg": {
+      "row_id": "R-R-263",
+      "source_delta_mm_deg": [
+        0.0,
+        -19.0,
+        1.0,
+        0.4,
+        0.0,
+        0.0
+      ],
+      "D_deg": -0.01710401169305439,
+      "leg_margin_Nm": -0.1603891112120106,
+      "pitch_margin_Nm": 0.05665357823205497,
+      "abs_Q_support_Nm": 5.07187255206819
+    },
+    "retained_smallest_gap_bound": {
+      "row_id": "R-L-126",
+      "spring_bound_angle_rad": 0.00041835261139097635,
+      "spring_bound_increment_Nm": 0.005023512941206547,
+      "strong_gap_bound_Nm": 3.0899325486332656,
+      "both_feet_max_error_lower_Nm": 1.5449662743166328
+    },
+    "complete_archived_contact": 2,
+    "source_physical_pose_count": 128
+  }
+}

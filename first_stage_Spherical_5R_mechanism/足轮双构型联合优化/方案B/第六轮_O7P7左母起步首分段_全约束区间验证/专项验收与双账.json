@@ -1,0 +1,30 @@
+{
+  "optimization_calls": 0,
+  "prior_optimization": 11931,
+  "cumulative_optimization": 11931,
+  "optimization_limit": 24000,
+  "interval_total": 31,
+  "interval_total_limit": 256,
+  "by_package": {
+    "A": 2,
+    "B": 1,
+    "C": 15,
+    "D": 13
+  },
+  "package_caps": {
+    "A": 64,
+    "B": 80,
+    "C": 80,
+    "D": 32
+  },
+  "max_depth": 3,
+  "precision_bits": [
+    128,
+    256
+  ],
+  "sealed_scope": "000_L 起步第 0 段 t∈[0,1/2]",
+  "full_interval_pass": true,
+  "unresolved_intervals": [],
+  "robot_promoted": 0,
+  "stop": "提交三方联合审核"
+}

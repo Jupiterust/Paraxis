@@ -1,0 +1,43 @@
+{
+  "stage0_cases": [
+    "B-explicit-0226",
+    "B-explicit-0227",
+    "B-explicit-0230",
+    "B-explicit-0231",
+    "B-explicit-0232",
+    "B-explicit-0233",
+    "B-explicit-0234",
+    "B-explicit-0235"
+  ],
+  "by_group": {
+    "foot": 260,
+    "grid": 162,
+    "stow": 34,
+    "wheel": 2,
+    "lift": 2
+  },
+  "loaded_by_group": {
+    "foot": 260,
+    "wheel": 2,
+    "lift": 2
+  },
+  "source_postprocess": 460,
+  "independent": 20,
+  "counted_failed": 0,
+  "cached_upstream_records": 16,
+  "zero_input_source_filled": 0,
+  "new_root": 0,
+  "new_explicit": 0,
+  "new_box": 0,
+  "new_pose": 0,
+  "new_load": 0,
+  "mass_replay": 0,
+  "cad": 0,
+  "procurement": 0,
+  "measured": 0,
+  "before_global": 12018,
+  "after_global": 12018,
+  "certificates": 1,
+  "promotions": 0,
+  "stop": "提交联合审核"
+}

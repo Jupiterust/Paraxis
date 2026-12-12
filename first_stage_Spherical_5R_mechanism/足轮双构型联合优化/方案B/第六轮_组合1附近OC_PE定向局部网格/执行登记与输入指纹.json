@@ -1,0 +1,522 @@
+{
+  "study": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_组合1附近OC与PE定向局部网格专项_正式任务书_v1.0_待三方签批.md",
+  "approval": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_组合1附近OC与PE定向局部网格专项_v1.0_三方签批记录.md",
+  "sha": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_组合1附近OC与PE定向局部网格专项_正式任务书_v1.0_待三方签批.md": "2d5edc98b3f2198f4ba746fda63bf5676fa4e44accb86fc9738aea260bbfa007",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_组合1附近OC与PE定向局部网格专项_v1.0_三方签批记录.md": "22ebb5c6e98571c4c415b32fcac514858d8aef6a1263bb98eaca599dc6f5f381",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/结项文件_SHA256.json": "240e4dfd1452b62e9e7b79d32ebe2af180007adc983ba4234a800e6c8f099237",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/专项联合结项归档记录.md": "9252b436126de471730124ec48275bdb7965647a28db2a32d4b84fbd7dcdfe2f",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/验收与追溯.json": "06291e44e84405c8e816f5703d5ed1f812c6c8e25ddcd5f8e6a81db155a417c2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/双侧独立复核汇总.json": "f2fa252fa79a77e35015242e717fd928deb9da7ea6e16537ffa7772ca8b02dcf",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/D分级收纳最低采样角与配载.json": "f346bc80f0995e3fc72fcf839d283470729e696ddf01327c3f65df03db34af4f",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/D轮式兼容逐案.jsonl": "94bab34164297c6234ffa9eea66947c1b69634be86fa969bcbefab2383f905b8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/执行登记与输入指纹.json": "253bc76b3d87e09317e569dabbee0cc9dea26bd8eadd95cc042e15bc72496d1a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/CAD电机中心映射.json": "c23fa0757e6c31901e1fed32145804c586e3cfb4b79e76c56b89ba3db0bd5fde",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_search.py": "44d268195c7df12a8bbde2178d20b335d4445470ba71316852819215f066ae2d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_verify.py": "fcba6395b6a37be909084a1bc70a6d5d457c6ce83e4000dea997cd2c5ad380f8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_core.py": "b031b095ca1d08b1a55276fe484df1d2517fad8aa304ea82a9b5515ab635e52a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_wheel.py": "7c9d7afa872b9791c4a715890dd4d83d5d301f9f7ea96c75ca8f87e74ef48885",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2"
+  },
+  "locked_history_size": 52,
+  "previous": 8904,
+  "limits": {
+    "replay": 40,
+    "screen": 360,
+    "diag": 160,
+    "compat": 112,
+    "verify": 128
+  },
+  "screen_per_point": 40,
+  "configurations": [
+    {
+      "id": "O2P2",
+      "modifications": {
+        "OC": -0.02,
+        "PE": -0.02
+      },
+      "independent_mm": {
+        "OC": 401.7951792427599,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 351.2280131022595
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          401.7951792427599,
+          150.0,
+          551.7775634867031,
+          418.5042041589329,
+          0.3634608647679754,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O2P3",
+      "modifications": {
+        "OC": -0.02,
+        "PE": -0.03
+      },
+      "independent_mm": {
+        "OC": 401.7951792427599,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 347.6440537848895
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          401.7951792427599,
+          150.0,
+          548.1936041693331,
+          418.5042041589329,
+          0.3658370854003894,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O2P4",
+      "modifications": {
+        "OC": -0.02,
+        "PE": -0.04
+      },
+      "independent_mm": {
+        "OC": 401.7951792427599,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 344.0600944675195
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          401.7951792427599,
+          150.0,
+          544.609644851963,
+          418.5042041589329,
+          0.36824458082992156,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O3P2",
+      "modifications": {
+        "OC": -0.03,
+        "PE": -0.02
+      },
+      "independent_mm": {
+        "OC": 397.6952284341603,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 351.2280131022595
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          397.6952284341603,
+          150.0,
+          551.7775634867031,
+          418.5042041589329,
+          0.3634608647679754,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O3P3",
+      "modifications": {
+        "OC": -0.03,
+        "PE": -0.03
+      },
+      "independent_mm": {
+        "OC": 397.6952284341603,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 347.6440537848895
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          397.6952284341603,
+          150.0,
+          548.1936041693331,
+          418.5042041589329,
+          0.3658370854003894,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O3P4",
+      "modifications": {
+        "OC": -0.03,
+        "PE": -0.04
+      },
+      "independent_mm": {
+        "OC": 397.6952284341603,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 344.0600944675195
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          397.6952284341603,
+          150.0,
+          544.609644851963,
+          418.5042041589329,
+          0.36824458082992156,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O4P2",
+      "modifications": {
+        "OC": -0.04,
+        "PE": -0.02
+      },
+      "independent_mm": {
+        "OC": 393.5952776255607,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 351.2280131022595
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          393.5952776255607,
+          150.0,
+          551.7775634867031,
+          418.5042041589329,
+          0.3634608647679754,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O4P3",
+      "modifications": {
+        "OC": -0.04,
+        "PE": -0.03
+      },
+      "independent_mm": {
+        "OC": 393.5952776255607,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 347.6440537848895
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          393.5952776255607,
+          150.0,
+          548.1936041693331,
+          418.5042041589329,
+          0.3658370854003894,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    },
+    {
+      "id": "O4P4",
+      "modifications": {
+        "OC": -0.04,
+        "PE": -0.04
+      },
+      "independent_mm": {
+        "OC": 393.5952776255607,
+        "OD": 150.0,
+        "DP": 418.5042041589329,
+        "CP": 200.54955038444356,
+        "PE": 344.0600944675195
+      },
+      "source_record": {
+        "id": "C021",
+        "params": [
+          393.5952776255607,
+          150.0,
+          544.609644851963,
+          418.5042041589329,
+          0.36824458082992156,
+          83.50718781016766,
+          0.634776673335582,
+          -32.292219968885185,
+          64.16565212421119,
+          -41.74367609363725
+        ],
+        "track": 0.25,
+        "stratum": "compact",
+        "compact": true,
+        "anchor_id": "N0006"
+      }
+    }
+  ],
+  "legacy": {
+    "id": "C021",
+    "modifications": {},
+    "independent_mm": {
+      "OC": 409.9950808599591,
+      "OD": 150.0,
+      "DP": 418.5042041589329,
+      "CP": 200.54955038444356,
+      "PE": 358.3959317369995
+    },
+    "source_record": {
+      "id": "C021",
+      "params": [
+        409.9950808599591,
+        150.0,
+        558.9454821214431,
+        418.5042041589329,
+        0.3587998414859176,
+        83.50718781016766,
+        0.634776673335582,
+        -32.292219968885185,
+        64.16565212421119,
+        -41.74367609363725
+      ],
+      "track": 0.25,
+      "stratum": "compact",
+      "compact": true,
+      "anchor_id": "N0006"
+    }
+  },
+  "seeds": {
+    "E0": {
+      "pose": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8
+      ],
+      "lift": 0.0,
+      "source": "审计后关口记录"
+    },
+    "partial": {
+      "pose": [
+        -0.13647647934057464,
+        0.1533985825520895,
+        -0.08324356591710302,
+        0.16612761658721814,
+        -0.11999990239125416,
+        0.8599999055174996
+      ],
+      "lift": 0.0,
+      "source": "组合1独立右支撑见证"
+    },
+    "ground": {
+      "pose": [
+        -0.1371453800899733,
+        0.1568321740882077,
+        -0.08879298158659678,
+        0.16156086994036076,
+        -0.12,
+        0.8599999999999997
+      ],
+      "lift": 0.0,
+      "source": "组合1独立右支撑见证"
+    },
+    "air": {
+      "pose": [
+        -0.13302875823004792,
+        0.16301387119104715,
+        -0.1251525376145059,
+        0.14329730478477093,
+        -0.11999999999999968,
+        0.8599999999999993
+      ],
+      "lift": 0.005,
+      "source": "审计后关口记录"
+    },
+    "air_refined": {
+      "pose": [
+        -0.136444978701135,
+        0.16117427414349988,
+        -0.09383468247371486,
+        0.1595193597871577,
+        -0.11999702935600431,
+        0.86
+      ],
+      "lift": 0.005,
+      "source": "组合1独立右支撑见证"
+    }
+  },
+  "representative_seeds": {
+    "remaining": {
+      "pose": [
+        -0.13647647934057464,
+        0.1533985825520895,
+        -0.08324356591710302,
+        0.16612761658721814,
+        -0.11999990239125416,
+        0.8599999055174996
+      ],
+      "lift": 0.0,
+      "source": "组合1独立右支撑见证"
+    },
+    "ground": {
+      "pose": [
+        -0.1371453800899733,
+        0.1568321740882077,
+        -0.08879298158659678,
+        0.16156086994036076,
+        -0.12,
+        0.8599999999999997
+      ],
+      "lift": 0.0,
+      "source": "组合1独立右支撑见证"
+    },
+    "air": {
+      "pose": [
+        -0.136444978701135,
+        0.16117427414349988,
+        -0.09383468247371486,
+        0.1595193597871577,
+        -0.11999702935600431,
+        0.86
+      ],
+      "lift": 0.005,
+      "source": "组合1独立右支撑见证"
+    },
+    "E0": {
+      "pose": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8
+      ],
+      "lift": 0.0,
+      "source": "审计后关口记录"
+    }
+  },
+  "planned_oscillation": "none; all % refer to original C021",
+  "per_event_iterations": {
+    "remaining": 52,
+    "ground": 48,
+    "air": 48
+  },
+  "initial_order": [
+    "ground archived",
+    "historical +5mm",
+    "center +5mm",
+    "center remainder",
+    "ground local",
+    "air local",
+    "remainder local"
+  ],
+  "priority": [
+    "replay A",
+    "E0 and matched screen",
+    "independent dual side",
+    "register up to two reps",
+    "diagnostic",
+    "wheel"
+  ],
+  "diagnostic_fixed": [
+    "80kPa",
+    "49deg",
+    "pitch21",
+    "pitch16",
+    "pitch12",
+    "pitch8",
+    "joint80_49_pitch21"
+  ],
+  "diagnostic_optimized_maxiter": 38,
+  "diagnostic_budget_plan": "126 fixed calls before topology/angle pruning; 34 held for bounded follow-ups",
+  "active_limits_deg": [
+    -50,
+    50
+  ],
+  "theta_limits_deg": [
+    80,
+    100
+  ],
+  "wheel_scan_deg": [
+    -100,
+    100,
+    2
+  ],
+  "geometry_constraints": "premapped 14 mm Roll-first; fixed C/D/P/E branch and directed n; y=0 body mass"
+}

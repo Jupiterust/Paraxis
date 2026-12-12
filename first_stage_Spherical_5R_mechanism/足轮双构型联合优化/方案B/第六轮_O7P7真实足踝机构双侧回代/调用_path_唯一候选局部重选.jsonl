@@ -1,0 +1,14 @@
+{"package": "path", "call": 1, "method": "SLSQP_local_frozen_mechanical_law", "case": "AP2-CAM/R/repair_11/0/posture", "at": "2026-12-01T20:16:52+08:00"}
+{"package": "path", "call": 2, "method": "highs-ipm", "case": "AP2-CAM/R/repair_11/0/actual", "at": "2026-12-01T20:16:53+08:00"}
+{"package": "path", "call": 3, "method": "SLSQP_local_frozen_mechanical_law", "case": "AP2-CAM/R/repair_12/0/posture", "at": "2026-12-01T20:16:55+08:00"}
+{"package": "path", "call": 4, "method": "highs-ipm", "case": "AP2-CAM/R/repair_12/0/actual", "at": "2026-12-01T20:16:56+08:00"}
+{"package": "path", "call": 5, "method": "SLSQP_local_frozen_mechanical_law", "case": "AP2-CAM/R/repair_13/0/posture", "at": "2026-12-01T20:16:58+08:00"}
+{"package": "path", "call": 6, "method": "SLSQP_local_frozen_mechanical_law", "case": "AP2-CAM/R/repair_13/1/posture", "at": "2026-12-01T20:16:59+08:00"}
+{"package": "path", "call": 7, "method": "SLSQP_local_frozen_mechanical_law", "case": "AP2-CAM/L/repair_12/0/posture", "at": "2026-12-01T20:17:04+08:00"}
+{"package": "path", "call": 8, "method": "highs-ipm", "case": "AP2-CAM/L/repair_12/0/actual", "at": "2026-12-01T20:17:05+08:00"}
+{"package": "path", "call": 9, "method": "SLSQP_local_frozen_mechanical_law", "case": "AP2-CAM/L/repair_13/0/posture", "at": "2026-12-01T20:17:07+08:00"}
+{"package": "path", "call": 10, "method": "highs-ipm", "case": "AP2-CAM/L/repair_13/0/actual", "at": "2026-12-01T20:17:08+08:00"}
+{"package": "path", "call": 11, "method": "SLSQP_local_frozen_mechanical_law", "case": "AP2-CAM/L/repair_14/0/posture", "at": "2026-12-01T20:17:10+08:00"}
+{"package": "path", "call": 12, "method": "highs-ipm", "case": "AP2-CAM/L/repair_14/0/actual", "at": "2026-12-01T20:17:11+08:00"}
+{"package": "path", "call": 13, "method": "SLSQP_local_frozen_mechanical_law", "case": "AP2-CAM/L/repair_15/0/posture", "at": "2026-12-01T20:17:13+08:00"}
+{"package": "path", "call": 14, "method": "SLSQP_local_frozen_mechanical_law", "case": "AP2-CAM/L/repair_15/1/posture", "at": "2026-12-01T20:17:16+08:00"}

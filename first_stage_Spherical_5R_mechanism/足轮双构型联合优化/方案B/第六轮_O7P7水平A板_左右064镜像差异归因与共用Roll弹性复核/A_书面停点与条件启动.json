@@ -1,0 +1,16 @@
+{
+  "gate1_calls": 0,
+  "status": "关口一通过；原始组缺矩复现",
+  "first_material_difference": "工程裕量 C 包独立局部锚点；该层开始出现足以改变共同 Roll 方程的位姿差异",
+  "model_conflict": false,
+  "critical_missing_sources": false,
+  "remaining_question": "同一母帧镜像后，真实对侧分支、质量及独立接触复配能否在冻结条件下同时通过",
+  "activate_gate2": true,
+  "reason": "已测的是分别优化的原端点；仅镜像旧逐格力不能验证真实对侧模型的平衡和净 Pitch 容量",
+  "timestamp": "2026-12-02T13:05:30.940+08:00",
+  "gate2_budgets": {
+    "对侧": 8,
+    "联立": 16,
+    "独立": 8
+  }
+}

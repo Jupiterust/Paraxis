@@ -1,0 +1,40 @@
+{
+  "standard_records": 456,
+  "archive_categories": [
+    {
+      "category": "260足式",
+      "external_load": true,
+      "n": 260
+    },
+    {
+      "category": "162复合角",
+      "external_load": false,
+      "n": 162
+    },
+    {
+      "category": "34内部收纳",
+      "external_load": false,
+      "n": 34
+    }
+  ],
+  "priority_records": 16,
+  "priority_same_standard": 12,
+  "per_combo": {
+    "T04": {
+      "B": "四个物理足侧控制样点",
+      "C": "未进入",
+      "C_standard_checks": 0,
+      "C_extra_checks": 0,
+      "C_independent_checks": 0
+    },
+    "T05": {
+      "B": "四个物理足侧控制样点",
+      "C": "未进入",
+      "C_standard_checks": 0,
+      "C_extra_checks": 0,
+      "C_independent_checks": 0
+    }
+  },
+  "B_checks": "同次用原方向重建偏摆，自由转角用消投影式；分别以眼心力与平移公式重建扳手，再对两站合力、合矩闭合。",
+  "unmet": "任何档均缺共同可比较的材料/混载杆端/支承组件能力与实装局部外形。"
+}

@@ -1,0 +1,331 @@
+﻿step,variant,pair_a,pair_b,volume_mm3,classification
+158,base,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+158,base,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+158,base,R.CPE,R.main_wheel,29666.608297259445,新增不允许交体
+158,base,L.CPE,L.main_wheel,29666.587935794,新增不允许交体
+158,base,R.CPE,R.main_hub,11647.935616175058,新增不允许交体
+158,base,L.CPE,L.main_hub,11647.921000374128,新增不允许交体
+158,base,L.C_envelope,L.aux_wheel,1907.7379106385436,新增不允许交体
+158,base,R.C_envelope,R.aux_wheel,1907.737910638535,新增不允许交体
+158,base,R.CPE,R.P_envelope,1419.8252974870436,预期占位共体
+158,base,L.CPE,L.P_envelope,1419.8069701434174,预期占位共体
+158,base,R.input2,R.DP,510.16662108402517,新增不允许交体
+158,base,L.E_envelope,L.ankle_offset,425.5773269297142,预期占位共体
+158,base,R.E_envelope,R.ankle_offset,425.5773269297122,预期占位共体
+158,base,L.input2,L.DP,291.37912781936916,新增不允许交体
+158,base,R.input1,R.CPE,83.15949318195716,新增不允许交体
+158,base,L.input1,L.CPE,44.316141429538064,新增不允许交体
+158,base,R.CPE,R.DP,13.844753346279258,新增不允许交体
+158,base,L.CPE,L.DP,5.381088551387178,新增不允许交体
+158,base,L.L2,L.J2_pin,0.0008963680306685802,B 历史轴向交体
+158,base,R.L2,R.J2_pin,0.0008963680213470614,B 历史轴向交体
+158,base,L.L3,L.J4_shim,0.00046765918585229177,B 历史轴向交体
+158,base,R.L3,R.J4_shim,0.000467659183354176,B 历史轴向交体
+159,aux,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+159,aux,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+159,aux,R.CPE,R.main_wheel,29666.608297259474,新增不允许交体
+159,aux,L.CPE,L.main_wheel,29666.587934361174,新增不允许交体
+159,aux,R.CPE,R.main_hub,11647.935616174995,新增不允许交体
+159,aux,L.CPE,L.main_hub,11647.920995539413,新增不允许交体
+159,aux,R.aux_tire,R.aux_axle_space,10178.760197630927,预期占位共体
+159,aux,L.aux_tire,L.aux_axle_space,10178.760197630927,预期占位共体
+159,aux,R.CPE,R.P_envelope,1419.8295634191725,预期占位共体
+159,aux,L.CPE,L.P_envelope,1419.7921916060336,预期占位共体
+159,aux,R.input2,R.DP,590.9120201399558,新增不允许交体
+159,aux,L.E_envelope,L.ankle_offset,425.57732692971416,预期占位共体
+159,aux,R.E_envelope,R.ankle_offset,425.57732692971115,预期占位共体
+159,aux,L.input2,L.DP,301.5602336678255,新增不允许交体
+159,aux,R.input1,R.CPE,95.72942529381717,新增不允许交体
+159,aux,L.input1,L.CPE,46.26305228837987,新增不允许交体
+159,aux,R.CPE,R.DP,16.532195576139518,新增不允许交体
+159,aux,L.CPE,L.DP,5.789342335386947,新增不允许交体
+159,aux,L.L2,L.J2_pin,0.0008963680365385891,B 历史轴向交体
+159,aux,R.L2,R.J2_pin,0.0008963680239966035,B 历史轴向交体
+159,aux,L.L3,L.J4_shim,0.0004676591898405262,B 历史轴向交体
+159,aux,R.L3,R.J4_shim,0.0004676591880011717,B 历史轴向交体
+159,base,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+159,base,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+159,base,R.CPE,R.main_wheel,29666.608297259474,新增不允许交体
+159,base,L.CPE,L.main_wheel,29666.587934361174,新增不允许交体
+159,base,R.CPE,R.main_hub,11647.935616174995,新增不允许交体
+159,base,L.CPE,L.main_hub,11647.920995539413,新增不允许交体
+159,base,R.C_envelope,R.aux_wheel,1907.7379106385329,新增不允许交体
+159,base,L.C_envelope,L.aux_wheel,1907.7379106385251,新增不允许交体
+159,base,R.CPE,R.P_envelope,1419.8295634191725,预期占位共体
+159,base,L.CPE,L.P_envelope,1419.7921916060336,预期占位共体
+159,base,R.input2,R.DP,590.9120201399558,新增不允许交体
+159,base,L.E_envelope,L.ankle_offset,425.57732692971416,预期占位共体
+159,base,R.E_envelope,R.ankle_offset,425.57732692971115,预期占位共体
+159,base,L.input2,L.DP,301.5602336678255,新增不允许交体
+159,base,R.input1,R.CPE,95.72942529381717,新增不允许交体
+159,base,L.input1,L.CPE,46.26305228837987,新增不允许交体
+159,base,R.CPE,R.DP,16.532195576139518,新增不允许交体
+159,base,L.CPE,L.DP,5.789342335386947,新增不允许交体
+159,base,L.L2,L.J2_pin,0.0008963680406711595,B 历史轴向交体
+159,base,R.L2,R.J2_pin,0.0008963680239966035,B 历史轴向交体
+159,base,L.L3,L.J4_shim,0.0004676591907437693,B 历史轴向交体
+159,base,R.L3,R.J4_shim,0.0004676591829539262,B 历史轴向交体
+159,fold,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+159,fold,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+159,fold,R.aux_tire,R.aux_axle_space,10178.760197630927,预期占位共体
+159,fold,L.aux_tire,L.aux_axle_space,10178.760197630927,预期占位共体
+159,fold,R.P_envelope,R.CPE,1419.7434078985852,预期占位共体
+159,fold,L.P_envelope,L.CPE,1419.7399960767395,预期占位共体
+159,fold,L.CPE,L.hub_support_B,1073.2176207074235,预期占位共体
+159,fold,R.CPE,R.hub_support_B,1073.2176207074226,预期占位共体
+159,fold,L.CPE,L.hub_support_A,1073.2009344839455,预期占位共体
+159,fold,R.CPE,R.hub_support_A,1073.1548397466024,预期占位共体
+159,fold,L.CPE,L.aux_carrier,1023.9699943641145,预期占位共体
+159,fold,R.CPE,R.aux_carrier,1023.9699943641074,预期占位共体
+159,fold,R.DP,R.CPE,444.5911027201011,新增不允许交体
+159,fold,R.input2,R.DP,443.3198652141553,新增不允许交体
+159,fold,L.E_envelope,L.ankle_offset,425.57732692971416,预期占位共体
+159,fold,R.E_envelope,R.ankle_offset,425.57732692971115,预期占位共体
+159,fold,L.DP,L.CPE,404.71511246107184,新增不允许交体
+159,fold,L.input2,L.DP,314.2222385866254,新增不允许交体
+159,fold,R.input1,R.CPE,193.24716179159552,新增不允许交体
+159,fold,L.D_envelope,L.DP,131.01826711373718,预期占位共体
+159,fold,L.P_envelope,L.DP,131.01427602656025,预期占位共体
+159,fold,R.D_envelope,R.DP,131.01193752230606,预期占位共体
+159,fold,R.P_envelope,R.DP,131.00961362101376,预期占位共体
+159,fold,L.input1,L.CPE,122.42584842187158,新增不允许交体
+159,fold,L.L2,L.J2_pin,0.0008963680401429683,B 历史轴向交体
+159,fold,R.L2,R.J2_pin,0.0008963680256949644,B 历史轴向交体
+159,fold,L.L3,L.J4_shim,0.0004676591836743417,B 历史轴向交体
+159,fold,R.L3,R.J4_shim,0.0004676591816286596,B 历史轴向交体
+160,base,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+160,base,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+160,base,R.CPE,R.main_wheel,29666.60829725935,新增不允许交体
+160,base,L.CPE,L.main_wheel,29666.58793436121,新增不允许交体
+160,base,R.CPE,R.main_hub,11647.935616175055,新增不允许交体
+160,base,L.CPE,L.main_hub,11647.920995539364,新增不允许交体
+160,base,R.C_envelope,R.aux_wheel,1907.7379106385354,新增不允许交体
+160,base,L.C_envelope,L.aux_wheel,1907.73791063853,新增不允许交体
+160,base,R.CPE,R.P_envelope,1419.8295295410517,预期占位共体
+160,base,L.CPE,L.P_envelope,1419.7921916060386,预期占位共体
+160,base,R.input2,R.DP,590.5134639888737,新增不允许交体
+160,base,L.E_envelope,L.ankle_offset,425.57732692971445,预期占位共体
+160,base,R.E_envelope,R.ankle_offset,425.5773269297128,预期占位共体
+160,base,L.input2,L.DP,301.2331304769794,新增不允许交体
+160,base,R.input1,R.CPE,95.66968545982925,新增不允许交体
+160,base,L.input1,L.CPE,46.20059782857851,新增不允许交体
+160,base,R.CPE,R.DP,16.51965637734873,新增不允许交体
+160,base,L.CPE,L.DP,5.776177187882451,新增不允许交体
+160,base,L.L2,L.J2_pin,0.0008963680324807975,B 历史轴向交体
+160,base,R.L2,R.J2_pin,0.0008963680239216139,B 历史轴向交体
+160,base,L.L3,L.J4_shim,0.00046765918616389196,B 历史轴向交体
+160,base,R.L3,R.J4_shim,0.0004676591827575357,B 历史轴向交体
+793,base,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+793,base,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+793,base,R.CPE,R.main_wheel,29666.587934361232,新增不允许交体
+793,base,L.CPE,L.main_wheel,29666.587918195873,新增不允许交体
+793,base,R.CPE,R.main_hub,11647.920995539458,新增不允许交体
+793,base,L.CPE,L.main_hub,11647.920962253502,新增不允许交体
+793,base,R.C_envelope,R.aux_wheel,1907.7379106385358,新增不允许交体
+793,base,L.C_envelope,L.aux_wheel,1907.7379106385313,新增不允许交体
+793,base,R.CPE,R.P_envelope,1419.792191606029,预期占位共体
+793,base,L.CPE,L.P_envelope,1419.7538066620687,预期占位共体
+793,base,R.E_envelope,R.ankle_offset,425.5773269297134,预期占位共体
+793,base,L.E_envelope,L.ankle_offset,425.57636971077375,预期占位共体
+793,base,R.input2,R.DP,81.39511171965029,新增不允许交体
+793,base,L.input2,L.DP,49.73825468000127,新增不允许交体
+793,base,R.input1,R.CPE,4.95691516851713,新增不允许交体
+793,base,body_track,L.G2_L1,1.4180502109491517,跨腿或机身干涉
+793,base,L.input1,L.CPE,1.1593448140401672,新增不允许交体
+793,base,R.L2,R.J2_pin,0.0008963680355517918,B 历史轴向交体
+793,base,L.L2,L.J2_pin,0.0008963680301418821,B 历史轴向交体
+793,base,L.L3,L.J4_shim,0.00046765918498253487,B 历史轴向交体
+793,base,R.L3,R.J4_shim,0.0004676591822408902,B 历史轴向交体
+793,fold,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+793,fold,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+793,fold,L.aux_tire,L.aux_axle_space,10178.760197630927,预期占位共体
+793,fold,R.aux_tire,R.aux_axle_space,10178.760197630927,预期占位共体
+793,fold,L.P_envelope,L.CPE,1419.74696268825,预期占位共体
+793,fold,R.P_envelope,R.CPE,1419.739996076639,预期占位共体
+793,fold,R.CPE,R.hub_support_B,1073.2176207074149,预期占位共体
+793,fold,L.CPE,L.hub_support_B,1073.2176207074137,预期占位共体
+793,fold,L.CPE,L.hub_support_A,1073.2049750909296,预期占位共体
+793,fold,R.CPE,R.hub_support_A,1073.2009344839244,预期占位共体
+793,fold,L.CPE,L.aux_carrier,1023.9699943641266,预期占位共体
+793,fold,R.CPE,R.aux_carrier,1023.9699943641167,预期占位共体
+793,fold,R.E_envelope,R.ankle_offset,425.5773269297134,预期占位共体
+793,fold,L.E_envelope,L.ankle_offset,425.57636971077375,预期占位共体
+793,fold,R.DP,R.CPE,336.6969427616516,新增不允许交体
+793,fold,L.DP,L.CPE,318.54474821259726,新增不允许交体
+793,fold,R.input2,R.DP,151.93243277306667,新增不允许交体
+793,fold,R.D_envelope,R.DP,131.01820691419078,预期占位共体
+793,fold,L.D_envelope,L.DP,131.0166065594756,预期占位共体
+793,fold,R.P_envelope,R.DP,131.0142200006465,预期占位共体
+793,fold,L.P_envelope,L.DP,131.01302837604285,预期占位共体
+793,fold,L.input2,L.DP,116.93760578102811,新增不允许交体
+793,fold,R.input1,R.CPE,43.32347286050718,新增不允许交体
+793,fold,L.input1,L.CPE,28.634658385041114,新增不允许交体
+793,fold,body_track,L.G2_L1,1.4180502109491517,跨腿或机身干涉
+793,fold,R.L2,R.J2_pin,0.0008963680327695486,B 历史轴向交体
+793,fold,L.L2,L.J2_pin,0.0008963680282462687,B 历史轴向交体
+793,fold,L.L3,L.J4_shim,0.0004676591841966217,B 历史轴向交体
+793,fold,R.L3,R.J4_shim,0.0004676591841268579,B 历史轴向交体
+794,base,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+794,base,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+794,base,R.CPE,R.main_wheel,29666.587934361196,新增不允许交体
+794,base,L.CPE,L.main_wheel,29666.58791819567,新增不允许交体
+794,base,R.CPE,R.main_hub,11647.920995539407,新增不允许交体
+794,base,L.CPE,L.main_hub,11647.920962253438,新增不允许交体
+794,base,L.C_envelope,L.aux_wheel,1907.7379106385476,新增不允许交体
+794,base,R.C_envelope,R.aux_wheel,1907.7379106385265,新增不允许交体
+794,base,R.CPE,R.P_envelope,1419.7921916060336,预期占位共体
+794,base,L.CPE,L.P_envelope,1419.7538066620675,预期占位共体
+794,base,R.E_envelope,R.ankle_offset,425.57732692971365,预期占位共体
+794,base,L.E_envelope,L.ankle_offset,425.5763697107713,预期占位共体
+794,base,R.input2,R.DP,81.39511171965133,新增不允许交体
+794,base,L.input2,L.DP,49.73825468000046,新增不允许交体
+794,base,R.input1,R.CPE,4.9569151685166135,新增不允许交体
+794,base,body_track,L.G2_L1,1.4180502109495126,跨腿或机身干涉
+794,base,L.input1,L.CPE,1.1593448140397566,新增不允许交体
+794,base,R.L2,R.J2_pin,0.0008963680386616444,B 历史轴向交体
+794,base,L.L2,L.J2_pin,0.0008963680354455102,B 历史轴向交体
+794,base,L.L3,L.J4_shim,0.00046765918648380175,B 历史轴向交体
+794,base,R.L3,R.J4_shim,0.00046765917915808826,B 历史轴向交体
+794,fold,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+794,fold,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+794,fold,R.aux_tire,R.aux_axle_space,10178.760197630927,预期占位共体
+794,fold,L.aux_tire,L.aux_axle_space,10178.760197630927,预期占位共体
+794,fold,L.P_envelope,L.CPE,1419.7469626882505,预期占位共体
+794,fold,R.P_envelope,R.CPE,1419.739996076649,预期占位共体
+794,fold,R.CPE,R.hub_support_B,1073.2176207074222,预期占位共体
+794,fold,L.CPE,L.hub_support_B,1073.217620707414,预期占位共体
+794,fold,L.CPE,L.hub_support_A,1073.2049750909266,预期占位共体
+794,fold,R.CPE,R.hub_support_A,1073.2009344839214,预期占位共体
+794,fold,L.CPE,L.aux_carrier,1023.969994364127,预期占位共体
+794,fold,R.CPE,R.aux_carrier,1023.969994364119,预期占位共体
+794,fold,R.E_envelope,R.ankle_offset,425.57732692971365,预期占位共体
+794,fold,L.E_envelope,L.ankle_offset,425.5763697107713,预期占位共体
+794,fold,R.DP,R.CPE,336.6969427616489,新增不允许交体
+794,fold,L.DP,L.CPE,318.54474821260845,新增不允许交体
+794,fold,R.input2,R.DP,151.9324327730788,新增不允许交体
+794,fold,R.D_envelope,R.DP,131.01820691419428,预期占位共体
+794,fold,L.D_envelope,L.DP,131.01660655946858,预期占位共体
+794,fold,R.P_envelope,R.DP,131.01422000064636,预期占位共体
+794,fold,L.P_envelope,L.DP,131.01302837604692,预期占位共体
+794,fold,L.input2,L.DP,116.93760578102551,新增不允许交体
+794,fold,R.input1,R.CPE,43.3234728605008,新增不允许交体
+794,fold,L.input1,L.CPE,28.63465838503782,新增不允许交体
+794,fold,body_track,L.G2_L1,1.4180502109495126,跨腿或机身干涉
+794,fold,R.L2,R.J2_pin,0.0008963680392438135,B 历史轴向交体
+794,fold,L.L2,L.J2_pin,0.0008963680354455102,B 历史轴向交体
+794,fold,L.L3,L.J4_shim,0.00046765918648380175,B 历史轴向交体
+794,fold,R.L3,R.J4_shim,0.00046765917915808826,B 历史轴向交体
+795,base,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+795,base,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+795,base,R.CPE,R.main_wheel,29666.58793430957,新增不允许交体
+795,base,L.CPE,L.main_wheel,29666.58791819567,新增不允许交体
+795,base,R.CPE,R.main_hub,11647.920995371673,新增不允许交体
+795,base,L.CPE,L.main_hub,11647.920962253493,新增不允许交体
+795,base,R.C_envelope,R.aux_wheel,1907.737910638532,新增不允许交体
+795,base,L.C_envelope,L.aux_wheel,1907.73791063853,新增不允许交体
+795,base,R.CPE,R.P_envelope,1419.7922023682347,预期占位共体
+795,base,L.CPE,L.P_envelope,1419.7538066620634,预期占位共体
+795,base,R.E_envelope,R.ankle_offset,425.5772128263011,预期占位共体
+795,base,L.E_envelope,L.ankle_offset,425.57607327230716,预期占位共体
+795,base,R.input2,R.DP,81.24338397676374,新增不允许交体
+795,base,L.input2,L.DP,49.620160563044465,新增不允许交体
+795,base,R.input1,R.CPE,4.934843793490819,新增不允许交体
+795,base,L.input1,L.CPE,1.149098926747412,新增不允许交体
+795,base,body_track,L.G2_L1,0.922789295219496,跨腿或机身干涉
+795,base,L.L2,L.J2_pin,0.0008963680365051284,B 历史轴向交体
+795,base,R.L2,R.J2_pin,0.0008963680333652508,B 历史轴向交体
+795,base,L.L3,L.J4_shim,0.0004676591842183363,B 历史轴向交体
+795,base,R.L3,R.J4_shim,0.0004676591819631799,B 历史轴向交体
+795,fold,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+795,fold,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+795,fold,R.aux_tire,R.aux_axle_space,10178.760197630927,预期占位共体
+795,fold,L.aux_tire,L.aux_axle_space,10178.760197630927,预期占位共体
+795,fold,L.P_envelope,L.CPE,1419.746962688246,预期占位共体
+795,fold,R.P_envelope,R.CPE,1419.740237747774,预期占位共体
+795,fold,L.CPE,L.hub_support_B,1073.217620707412,预期占位共体
+795,fold,R.CPE,R.hub_support_B,1073.21762070741,预期占位共体
+795,fold,L.CPE,L.hub_support_A,1073.204975090929,预期占位共体
+795,fold,R.CPE,R.hub_support_A,1073.201019361573,预期占位共体
+795,fold,L.CPE,L.aux_carrier,1023.969994364131,预期占位共体
+795,fold,R.CPE,R.aux_carrier,1023.9699943641162,预期占位共体
+795,fold,R.E_envelope,R.ankle_offset,425.5772128263011,预期占位共体
+795,fold,L.E_envelope,L.ankle_offset,425.57607327230716,预期占位共体
+795,fold,R.DP,R.CPE,336.6203659635426,新增不允许交体
+795,fold,L.DP,L.CPE,318.4667860079684,新增不允许交体
+795,fold,R.input2,R.DP,151.77818845415132,新增不允许交体
+795,fold,R.D_envelope,R.DP,131.01820470254353,预期占位共体
+795,fold,L.D_envelope,L.DP,131.01660487639987,预期占位共体
+795,fold,R.P_envelope,R.DP,131.014218292966,预期占位共体
+795,fold,L.P_envelope,L.DP,131.01302713509384,预期占位共体
+795,fold,L.input2,L.DP,116.79407192025329,新增不允许交体
+795,fold,R.input1,R.CPE,43.255929404184954,新增不允许交体
+795,fold,L.input1,L.CPE,28.576557828074634,新增不允许交体
+795,fold,body_track,L.G2_L1,0.922789295219496,跨腿或机身干涉
+795,fold,R.L2,R.J2_pin,0.0008963680371550473,B 历史轴向交体
+795,fold,L.L2,L.J2_pin,0.0008963680369642898,B 历史轴向交体
+795,fold,L.L3,L.J4_shim,0.0004676591842183363,B 历史轴向交体
+795,fold,R.L3,R.J4_shim,0.0004676591819631799,B 历史轴向交体
+1089,aux,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+1089,aux,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+1089,aux,R.CPE,R.main_wheel,29666.58791819567,新增不允许交体
+1089,aux,L.CPE,L.main_wheel,29666.587918195524,新增不允许交体
+1089,aux,L.CPE,L.main_hub,11647.920962253469,新增不允许交体
+1089,aux,R.CPE,R.main_hub,11647.920962253436,新增不允许交体
+1089,aux,L.aux_tire,L.aux_axle_space,10178.760197630927,预期占位共体
+1089,aux,R.aux_tire,R.aux_axle_space,10178.760197630927,预期占位共体
+1089,aux,L.CPE,L.P_envelope,1419.7538066620632,预期占位共体
+1089,aux,R.CPE,R.P_envelope,1419.753806662063,预期占位共体
+1089,aux,L.E_envelope,L.ankle_offset,425.6188537090154,预期占位共体
+1089,aux,R.E_envelope,R.ankle_offset,425.61885370901484,预期占位共体
+1089,aux,R.input2,R.DP,21.88012909035986,新增不允许交体
+1089,aux,L.input2,L.DP,21.880129090358384,新增不允许交体
+1089,aux,R.L2,R.J2_pin,0.0008963680434508105,B 历史轴向交体
+1089,aux,L.L2,L.J2_pin,0.0008963680402600501,B 历史轴向交体
+1089,aux,R.L3,R.J4_shim,0.00046765918795192826,B 历史轴向交体
+1089,aux,L.L3,L.J4_shim,0.00046765918437910247,B 历史轴向交体
+1089,base,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+1089,base,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+1089,base,R.CPE,R.main_wheel,29666.58791819567,新增不允许交体
+1089,base,L.CPE,L.main_wheel,29666.587918195524,新增不允许交体
+1089,base,L.CPE,L.main_hub,11647.920962253469,新增不允许交体
+1089,base,R.CPE,R.main_hub,11647.920962253436,新增不允许交体
+1089,base,R.C_envelope,R.aux_wheel,1907.7379106385476,新增不允许交体
+1089,base,L.C_envelope,L.aux_wheel,1907.7379106385467,新增不允许交体
+1089,base,L.CPE,L.P_envelope,1419.7538066620632,预期占位共体
+1089,base,R.CPE,R.P_envelope,1419.753806662063,预期占位共体
+1089,base,L.E_envelope,L.ankle_offset,425.6188537090154,预期占位共体
+1089,base,R.E_envelope,R.ankle_offset,425.61885370901484,预期占位共体
+1089,base,R.input2,R.DP,21.88012909035986,新增不允许交体
+1089,base,L.input2,L.DP,21.880129090358384,新增不允许交体
+1089,base,L.L2,L.J2_pin,0.0008963680342023068,B 历史轴向交体
+1089,base,R.L2,R.J2_pin,0.0008963680326719178,B 历史轴向交体
+1089,base,R.L3,R.J4_shim,0.0004676591882886854,B 历史轴向交体
+1089,base,L.L3,L.J4_shim,0.00046765918757035366,B 历史轴向交体
+1089,fold,L.main_wheel,L.main_hub,127020.8741699425,预期占位共体
+1089,fold,R.main_wheel,R.main_hub,127020.8741699425,预期占位共体
+1089,fold,R.aux_tire,R.aux_axle_space,10178.760197630927,预期占位共体
+1089,fold,L.aux_tire,L.aux_axle_space,10178.760197630927,预期占位共体
+1089,fold,L.P_envelope,L.CPE,1419.746962688252,预期占位共体
+1089,fold,R.P_envelope,R.CPE,1419.7469626882462,预期占位共体
+1089,fold,R.CPE,R.hub_support_B,1073.2176207074235,预期占位共体
+1089,fold,L.CPE,L.hub_support_B,1073.2176207074103,预期占位共体
+1089,fold,L.CPE,L.hub_support_A,1073.2049750909302,预期占位共体
+1089,fold,R.CPE,R.hub_support_A,1073.2049750909227,预期占位共体
+1089,fold,R.CPE,R.aux_carrier,1023.9699943641202,预期占位共体
+1089,fold,L.CPE,L.aux_carrier,1023.969994364118,预期占位共体
+1089,fold,L.E_envelope,L.ankle_offset,425.6188537090154,预期占位共体
+1089,fold,R.E_envelope,R.ankle_offset,425.61885370901484,预期占位共体
+1089,fold,R.DP,R.CPE,296.323103885898,新增不允许交体
+1089,fold,L.DP,L.CPE,296.3231038858966,新增不允许交体
+1089,fold,L.D_envelope,L.DP,131.01606192075778,预期占位共体
+1089,fold,R.D_envelope,R.DP,131.01606192075764,预期占位共体
+1089,fold,R.P_envelope,R.DP,131.01262736591804,预期占位共体
+1089,fold,L.P_envelope,L.DP,131.012627365916,预期占位共体
+1089,fold,L.input2,L.DP,78.38385562366511,新增不允许交体
+1089,fold,R.input2,R.DP,78.383855623662,新增不允许交体
+1089,fold,R.input1,R.CPE,14.056719299066279,新增不允许交体
+1089,fold,L.input1,L.CPE,14.056719299063591,新增不允许交体
+1089,fold,R.L2,R.J2_pin,0.0008963680387059377,B 历史轴向交体
+1089,fold,L.L2,L.J2_pin,0.0008963680340736908,B 历史轴向交体
+1089,fold,R.L3,R.J4_shim,0.00046765918795192826,B 历史轴向交体
+1089,fold,L.L3,L.J4_shim,0.00046765918437910247,B 历史轴向交体

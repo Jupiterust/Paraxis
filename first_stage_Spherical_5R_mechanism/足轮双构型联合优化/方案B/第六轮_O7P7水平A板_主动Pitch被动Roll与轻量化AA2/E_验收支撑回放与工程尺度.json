@@ -1,0 +1,60 @@
+{
+  "archive_support_max_error_Nm": 1.7763568394002505e-15,
+  "frames": [
+    {
+      "frame_id": "C-L-balanced-2/L/000",
+      "proved_affine_dimension": 1,
+      "min_mirror_L_R_Nm": [
+        -4.918715979673143,
+        -4.918715979673158
+      ],
+      "max_mirror_L_R_Nm": [
+        4.91871597967316,
+        4.918715979673144
+      ]
+    },
+    {
+      "frame_id": "C-L-balanced-2/L/064",
+      "proved_affine_dimension": 0,
+      "min_mirror_L_R_Nm": [
+        -3.0988909349666693,
+        0.0
+      ],
+      "max_mirror_L_R_Nm": [
+        -3.0988909349666667,
+        0.0
+      ]
+    },
+    {
+      "frame_id": "C-R-balanced-2/R/064",
+      "proved_affine_dimension": 0,
+      "min_mirror_L_R_Nm": [
+        0.0,
+        -3.098569909734299
+      ],
+      "max_mirror_L_R_Nm": [
+        0.0,
+        -3.0985699097342962
+      ]
+    }
+  ],
+  "shared_direct": [
+    -1.5476715804364927,
+    8.475861651460791,
+    0.000163636831408917
+  ],
+  "signed_roll_residual_Nm": [
+    0.00016363683140907526,
+    -0.0001636368314088532,
+    -0.00015550145228782064,
+    -0.00016363683140863117
+  ],
+  "uncertainty_scales": {
+    "gap_over_roll_tol": 1636.3683140891699,
+    "gap_over_archive_moment_tol": 163.636831408917,
+    "representative_equivalent_roll_angle_change_deg": 0.0011061648004847809,
+    "diameter_agnostic_equivalent_lever_change_mm": 0.0011120409881679714,
+    "max_1e_minus_6_deg_roundoff_torque_Nm": 1.4793169276151486e-07
+  },
+  "interpretation": "数学停止按签批冻结输入和原数值容差；角度等效和力臂等效用于识别实际公差敏感性，非实机误差预算"
+}

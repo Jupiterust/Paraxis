@@ -1,0 +1,33 @@
+{
+  "event": "D_close",
+  "UTC": "2026-12-10T11:27:06.311822+00:00",
+  "end_tick": 974532611710,
+  "start_tick": 967849974328,
+  "frequency": 10000000,
+  "elapsed_seconds": 668.2637382,
+  "kernel": 992,
+  "pairs": 88,
+  "retries": 4,
+  "geometric_rows": 2388,
+  "pass_geometry": 2388,
+  "axis": 132,
+  "max_angle_error": 3.161915174132446e-13,
+  "max_repeat_angle": 9.480679233560257e-14,
+  "max_pair_offset": 0.0,
+  "manifest_files": 90,
+  "references": 89,
+  "master_hash": "7EFB45B0F049261AF1ABA9C4339D91DE132005DD9F2B8C2CFF382FA74F426D33",
+  "zip_bytes": 10426987,
+  "zip_sha256": "C1F09BC8DDC451DDD80E5C3EC7EDDA22C3BC74CAF79DFA841ED40898C81C5D15",
+  "nominal_solved_new_math": 0,
+  "new_research_poses": 0,
+  "budget_seconds": 14400,
+  "all_open_rebuild_status": 1,
+  "explicit_post_open_confirmed": [
+    "E0",
+    "I_L_080",
+    "Wheel_450",
+    "Q1_K012"
+  ],
+  "ledger_sha256": "8A4568D41A09A5BD40F41A252DC7C6926576471D409DA4E2806AE0B15B799B26"
+}

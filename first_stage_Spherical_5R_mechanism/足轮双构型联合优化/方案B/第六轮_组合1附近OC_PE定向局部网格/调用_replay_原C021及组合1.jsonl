@@ -1,0 +1,14 @@
+{"call": 1, "package": "replay", "point": null, "key": "C021/E0", "solver": "highs-ipm", "status": 0, "iterations": 12, "time": "2026-12-01T14:03:28+08:00"}
+{"call": 2, "package": "replay", "point": null, "key": "C021/remaining/R/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 4027, "time": "2026-12-01T14:03:29+08:00"}
+{"call": 3, "package": "replay", "point": null, "key": "C021/remaining/L/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 6121, "time": "2026-12-01T14:03:30+08:00"}
+{"call": 4, "package": "replay", "point": null, "key": "C021/ground/R/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 22, "time": "2026-12-01T14:03:31+08:00"}
+{"call": 5, "package": "replay", "point": null, "key": "C021/ground/L/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 12, "time": "2026-12-01T14:03:31+08:00"}
+{"call": 6, "package": "replay", "point": null, "key": "C021/air/R/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 21, "time": "2026-12-01T14:03:31+08:00"}
+{"call": 7, "package": "replay", "point": null, "key": "C021/air/L/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 15, "time": "2026-12-01T14:03:31+08:00"}
+{"call": 8, "package": "replay", "point": null, "key": "O3P3/E0", "solver": "highs-ipm", "status": 0, "iterations": 14, "time": "2026-12-01T14:03:35+08:00"}
+{"call": 9, "package": "replay", "point": null, "key": "O3P3/remaining/R/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 4481, "time": "2026-12-01T14:03:36+08:00"}
+{"call": 10, "package": "replay", "point": null, "key": "O3P3/remaining/L/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 4672, "time": "2026-12-01T14:03:37+08:00"}
+{"call": 11, "package": "replay", "point": null, "key": "O3P3/ground/R/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 24, "time": "2026-12-01T14:03:37+08:00"}
+{"call": 12, "package": "replay", "point": null, "key": "O3P3/ground/L/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 14, "time": "2026-12-01T14:03:37+08:00"}
+{"call": 13, "package": "replay", "point": null, "key": "O3P3/air/R/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 12, "time": "2026-12-01T14:03:37+08:00"}
+{"call": 14, "package": "replay", "point": null, "key": "O3P3/air/L/history_same_pose", "solver": "highs-ds", "status": 0, "iterations": 25, "time": "2026-12-01T14:03:37+08:00"}

@@ -1,0 +1,5677 @@
+{
+ "config": "II_R_080",
+ "source": "II/C_R_080_初筛_x",
+ "native_hashes": {
+  "native_transforms": "C_逐实例实测_II_R_080.json",
+  "native_extreme": "C_足轮材料最低点_II_R_080.json"
+ },
+ "rows": [
+  {
+   "key": "II_R_080",
+   "role": "Body.hip_reference",
+   "item": "实例原点",
+   "actual": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "target": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "Body.hip_reference",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L1",
+   "item": "实例原点",
+   "actual": [
+    -125.0281042167081,
+    84.78132466251459,
+    863.8641254214068
+   ],
+   "target": [
+    -125.0281042167081,
+    84.78132466251459,
+    863.8641254214068
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L1",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.M3",
+   "item": "实例原点",
+   "actual": [
+    -117.89207441308695,
+    137.16862017147727,
+    860.1697583716314
+   ],
+   "target": [
+    -117.89207441308695,
+    137.16862017147727,
+    860.1697583716314
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.M3",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.M2",
+   "item": "实例原点",
+   "actual": [
+    -135.53017322898998,
+    7.683133099079809,
+    869.3011119224673
+   ],
+   "target": [
+    -135.53017322898998,
+    7.683133099079809,
+    869.3011119224673
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.M2",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L2",
+   "item": "实例原点",
+   "actual": [
+    -98.26288783390196,
+    65.66177879108714,
+    856.9919802542619
+   ],
+   "target": [
+    -98.26288783390196,
+    65.66177879108714,
+    856.9919802542619
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L2",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L4",
+   "item": "实例原点",
+   "actual": [
+    -141.72372053894458,
+    -37.78517380326595,
+    872.5075499184958
+   ],
+   "target": [
+    -141.72372053894458,
+    -37.78517380326595,
+    872.5075499184958
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L4",
+   "item": "实例旋转",
+   "actual": 5.986871647637072e-15,
+   "target": 0.0,
+   "error": 5.986871647637072e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.M1",
+   "item": "实例原点",
+   "actual": [
+    -125.83595664730643,
+    78.8506874350849,
+    864.2823556534574
+   ],
+   "target": [
+    -125.83595664730643,
+    78.8506874350849,
+    864.2823556534574
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.M1",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.M4",
+   "item": "实例原点",
+   "actual": [
+    -143.47405546320945,
+    -50.634799637312575,
+    873.4137092042934
+   ],
+   "target": [
+    -143.47405546320945,
+    -50.634799637312575,
+    873.4137092042934
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.M4",
+   "item": "实例旋转",
+   "actual": 4.433815949367668e-15,
+   "target": 0.0,
+   "error": 4.433815949367668e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L3",
+   "item": "实例原点",
+   "actual": [
+    -94.7563379812677,
+    -16.949957059631167,
+    871.098088483189
+   ],
+   "target": [
+    -94.7563379812677,
+    -16.949957059631167,
+    871.098088483189
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L3",
+   "item": "实例旋转",
+   "actual": 1.0773795984251032e-14,
+   "target": 0.0,
+   "error": 1.0773795984251032e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L2",
+   "item": "实例原点",
+   "actual": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "target": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L2",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L1",
+   "item": "实例原点",
+   "actual": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "target": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L1",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L4",
+   "item": "实例原点",
+   "actual": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "target": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L4",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L3",
+   "item": "实例原点",
+   "actual": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "target": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L3",
+   "item": "实例旋转",
+   "actual": 7.543463847236062e-15,
+   "target": 0.0,
+   "error": 7.543463847236062e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.footplate",
+   "item": "实例原点",
+   "actual": [
+    -3.8799594425325605e-17,
+    -124.99999999999999,
+    55.0
+   ],
+   "target": [
+    -3.8799594425325605e-17,
+    -124.99999999999999,
+    55.0
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.footplate",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.sole_pedestal",
+   "item": "实例原点",
+   "actual": [
+    -3.8799594425325605e-17,
+    -124.99999999999999,
+    55.0
+   ],
+   "target": [
+    -3.8799594425325605e-17,
+    -124.99999999999999,
+    55.0
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.sole_pedestal",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.carrier",
+   "item": "实例原点",
+   "actual": [
+    0.0,
+    -127.557587323438,
+    55.23559855703891
+   ],
+   "target": [
+    0.0,
+    -127.557587323438,
+    55.23559855703891
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.carrier",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.CPE_seat",
+   "item": "实例原点",
+   "actual": [
+    5.551115123125783e-17,
+    -127.557587323438,
+    55.2355985570389
+   ],
+   "target": [
+    5.551115123125783e-17,
+    -127.557587323438,
+    55.2355985570389
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.CPE_seat",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Roll_axis",
+   "item": "实例原点",
+   "actual": [
+    -3.879959442532561e-17,
+    -124.99999999999999,
+    68.99999999999999
+   ],
+   "target": [
+    -3.879959442532561e-17,
+    -124.99999999999999,
+    68.99999999999999
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Roll_axis",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Pitch_axis",
+   "item": "实例原点",
+   "actual": [
+    0.0,
+    -127.557587323438,
+    55.23559855703891
+   ],
+   "target": [
+    0.0,
+    -127.557587323438,
+    55.23559855703891
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Pitch_axis",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Roll_bearing_positive",
+   "item": "实例原点",
+   "actual": [
+    24.0,
+    -124.99999999999999,
+    68.99999999999999
+   ],
+   "target": [
+    24.0,
+    -124.99999999999999,
+    68.99999999999999
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Roll_bearing_positive",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Pitch_bearing_positive",
+   "item": "实例原点",
+   "actual": [
+    0.0,
+    -96.09609831095553,
+    49.38968467489488
+   ],
+   "target": [
+    0.0,
+    -96.09609831095553,
+    49.38968467489488
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Pitch_bearing_positive",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.wheel",
+   "item": "实例原点",
+   "actual": [
+    -94.57825051734362,
+    -96.40936895154245,
+    222.8688120840204
+   ],
+   "target": [
+    -94.57825051734362,
+    -96.40936895154245,
+    222.8688120840204
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.wheel",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.aux_wheel",
+   "item": "实例原点",
+   "actual": [
+    -311.12787918598156,
+    -40.81254083220377,
+    522.0793431094853
+   ],
+   "target": [
+    -311.12787918598156,
+    -40.81254083220377,
+    522.0793431094853
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.aux_wheel",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.aux_axle",
+   "item": "实例原点",
+   "actual": [
+    -311.12787918598156,
+    -40.81254083220377,
+    522.0793431094853
+   ],
+   "target": [
+    -311.12787918598156,
+    -40.81254083220377,
+    522.0793431094853
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.aux_axle",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.C",
+   "item": "实例原点",
+   "actual": [
+    -258.9600488586699,
+    -42.2721849468375,
+    514.2238429771705
+   ],
+   "target": [
+    -258.9600488586699,
+    -42.2721849468375,
+    514.2238429771705
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.C",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.CPE",
+   "item": "实例原点",
+   "actual": [
+    -258.9600488586699,
+    -42.2721849468375,
+    514.2238429771705
+   ],
+   "target": [
+    -258.9600488586699,
+    -42.2721849468375,
+    514.2238429771705
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.CPE",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.DP",
+   "item": "实例原点",
+   "actual": [
+    -58.30118497680621,
+    -0.22544695377973012,
+    740.5105487716938
+   ],
+   "target": [
+    -58.30118497680621,
+    -0.22544695377973012,
+    740.5105487716938
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.DP",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.OC",
+   "item": "实例原点",
+   "actual": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "target": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.OC",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.OD",
+   "item": "实例原点",
+   "actual": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "target": [
+    -133.37590637347685,
+    23.498119508983265,
+    868.1858345614627
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.OD",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.clamp1",
+   "item": "实例原点",
+   "actual": [
+    -147.878305994826,
+    -78.85563161589238,
+    317.3393645840193
+   ],
+   "target": [
+    -147.878305994826,
+    -78.85563161589238,
+    317.3393645840193
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.clamp1",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.clamp2",
+   "item": "实例原点",
+   "actual": [
+    -147.878305994826,
+    -78.85563161589238,
+    317.3393645840193
+   ],
+   "target": [
+    -147.878305994826,
+    -78.85563161589238,
+    317.3393645840193
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.clamp2",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.bridge",
+   "item": "实例原点",
+   "actual": [
+    -154.87409478569256,
+    -79.56455552709379,
+    313.52408398074607
+   ],
+   "target": [
+    -154.87409478569256,
+    -79.56455552709379,
+    313.52408398074607
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.bridge",
+   "item": "实例旋转",
+   "actual": 1.2981447512193759e-14,
+   "target": 0.0,
+   "error": 1.2981447512193759e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.bridge_cross",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742567,
+    -21.992111451091994,
+    294.93243424517965
+   ],
+   "target": [
+    -168.86567236742567,
+    -21.992111451091994,
+    294.93243424517965
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.bridge_cross",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_case",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742567,
+    -37.72285595733323,
+    297.85539118625167
+   ],
+   "target": [
+    -168.86567236742567,
+    -37.72285595733323,
+    297.85539118625167
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_case",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_shaft",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742567,
+    -31.823826767492772,
+    296.75928233334963
+   ],
+   "target": [
+    -168.86567236742567,
+    -31.823826767492772,
+    296.75928233334963
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_shaft",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_crank",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742565,
+    -21.992111451091994,
+    294.9324342451796
+   ],
+   "target": [
+    -168.86567236742565,
+    -21.992111451091994,
+    294.9324342451796
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_crank",
+   "item": "实例旋转",
+   "actual": 1.406324918868583e-14,
+   "target": 0.0,
+   "error": 1.406324918868583e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_rod",
+   "item": "实例原点",
+   "actual": [
+    -144.88147839065604,
+    -21.833014138050377,
+    295.78866279508406
+   ],
+   "target": [
+    -144.88147839065604,
+    -21.833014138050377,
+    295.78866279508406
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_rod",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_Ueye",
+   "item": "实例原点",
+   "actual": [
+    -144.88147839065604,
+    -21.833014138050373,
+    295.78866279508406
+   ],
+   "target": [
+    -144.88147839065604,
+    -21.833014138050373,
+    295.78866279508406
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_Ueye",
+   "item": "实例旋转",
+   "actual": 9.006352785896954e-16,
+   "target": 0.0,
+   "error": 9.006352785896954e-16,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_Upin",
+   "item": "实例原点",
+   "actual": [
+    -144.88147839065604,
+    -27.73204332789085,
+    296.8847716479861
+   ],
+   "target": [
+    -144.88147839065604,
+    -27.73204332789085,
+    296.8847716479861
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_Upin",
+   "item": "实例旋转",
+   "actual": 8.919318646337423e-16,
+   "target": 0.0,
+   "error": 8.919318646337423e-16,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_Veye",
+   "item": "实例原点",
+   "actual": [
+    -3.883706181086254e-17,
+    -94.99999999999999,
+    25.000000000000004
+   ],
+   "target": [
+    -3.883706181086254e-17,
+    -94.99999999999999,
+    25.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_Veye",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_Vpin",
+   "item": "实例原点",
+   "actual": [
+    -3.883706181086254e-17,
+    -100.99999999999999,
+    25.000000000000004
+   ],
+   "target": [
+    -3.883706181086254e-17,
+    -100.99999999999999,
+    25.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_Vpin",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_case",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742567,
+    -124.24195074166005,
+    313.9316543621477
+   ],
+   "target": [
+    -168.86567236742567,
+    -124.24195074166005,
+    313.9316543621477
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_case",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_shaft",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742567,
+    -130.14097993150054,
+    315.02776321504973
+   ],
+   "target": [
+    -168.86567236742567,
+    -130.14097993150054,
+    315.02776321504973
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_shaft",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_crank",
+   "item": "实例原点",
+   "actual": [
+    -168.8656723674257,
+    -139.97269524790133,
+    316.8546113032197
+   ],
+   "target": [
+    -168.8656723674257,
+    -139.97269524790133,
+    316.8546113032197
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_crank",
+   "item": "实例旋转",
+   "actual": 1.2328120261089438e-14,
+   "target": 0.0,
+   "error": 1.2328120261089438e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_rod",
+   "item": "实例原点",
+   "actual": [
+    -149.66229489380913,
+    -142.6025336096428,
+    302.7013698442143
+   ],
+   "target": [
+    -149.66229489380913,
+    -142.6025336096428,
+    302.7013698442143
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_rod",
+   "item": "实例旋转",
+   "actual": 1.3460922944257877e-15,
+   "target": 0.0,
+   "error": 1.3460922944257877e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_Ueye",
+   "item": "实例原点",
+   "actual": [
+    -149.66229489380916,
+    -142.60253360964285,
+    302.7013698442143
+   ],
+   "target": [
+    -149.66229489380916,
+    -142.60253360964285,
+    302.7013698442143
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_Ueye",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_Upin",
+   "item": "实例原点",
+   "actual": [
+    -149.66229489380916,
+    -136.70350441980239,
+    301.6052609913123
+   ],
+   "target": [
+    -149.66229489380916,
+    -136.70350441980239,
+    301.6052609913123
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_Upin",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_Veye",
+   "item": "实例原点",
+   "actual": [
+    -3.883706181086254e-17,
+    -155.0,
+    25.000000000000004
+   ],
+   "target": [
+    -3.883706181086254e-17,
+    -155.0,
+    25.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_Veye",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_Vpin",
+   "item": "实例原点",
+   "actual": [
+    -3.883706181086254e-17,
+    -149.0,
+    25.000000000000004
+   ],
+   "target": [
+    -3.883706181086254e-17,
+    -149.0,
+    25.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_Vpin",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L1",
+   "item": "实例原点",
+   "actual": [
+    -91.36758627510018,
+    331.8912091387529,
+    846.4378657526523
+   ],
+   "target": [
+    -91.36758627510018,
+    331.8912091387529,
+    846.4378657526523
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L1",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.M3",
+   "item": "实例原点",
+   "actual": [
+    -84.23155647147897,
+    384.2785046477155,
+    842.7434987028769
+   ],
+   "target": [
+    -84.23155647147897,
+    384.2785046477155,
+    842.7434987028769
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.M3",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.M2",
+   "item": "实例原点",
+   "actual": [
+    -101.86965528738205,
+    254.79301757531815,
+    851.8748522537128
+   ],
+   "target": [
+    -101.86965528738205,
+    254.79301757531815,
+    851.8748522537128
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.M2",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L2",
+   "item": "实例原点",
+   "actual": [
+    -65.99914124247175,
+    313.04782954228625,
+    836.6856098715031
+   ],
+   "target": [
+    -65.99914124247175,
+    313.04782954228625,
+    836.6856098715031
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L2",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L4",
+   "item": "实例原点",
+   "actual": [
+    -108.06320259733666,
+    209.32471067297234,
+    855.0812902497413
+   ],
+   "target": [
+    -108.06320259733666,
+    209.32471067297234,
+    855.0812902497413
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L4",
+   "item": "实例旋转",
+   "actual": 7.803425116595219e-15,
+   "target": 0.0,
+   "error": 7.803425116595219e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.M1",
+   "item": "实例原点",
+   "actual": [
+    -92.17543870569847,
+    325.9605719113232,
+    846.856095984703
+   ],
+   "target": [
+    -92.17543870569847,
+    325.9605719113232,
+    846.856095984703
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.M1",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.M4",
+   "item": "实例原点",
+   "actual": [
+    -109.8135375216015,
+    196.47508483892574,
+    855.9874495355389
+   ],
+   "target": [
+    -109.8135375216015,
+    196.47508483892574,
+    855.9874495355389
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.M4",
+   "item": "实例旋转",
+   "actual": 4.433815949367668e-15,
+   "target": 0.0,
+   "error": 4.433815949367668e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L3",
+   "item": "实例原点",
+   "actual": [
+    -61.00336292855542,
+    230.15720163795692,
+    849.7056039732984
+   ],
+   "target": [
+    -61.00336292855542,
+    230.15720163795692,
+    849.7056039732984
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L3",
+   "item": "实例旋转",
+   "actual": 7.528608475544515e-15,
+   "target": 0.0,
+   "error": 7.528608475544515e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L2",
+   "item": "实例原点",
+   "actual": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "target": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L2",
+   "item": "实例旋转",
+   "actual": 5.631125792531939e-15,
+   "target": 0.0,
+   "error": 5.631125792531939e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L1",
+   "item": "实例原点",
+   "actual": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "target": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L1",
+   "item": "实例旋转",
+   "actual": 2.8906622035388284e-15,
+   "target": 0.0,
+   "error": 2.8906622035388284e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L4",
+   "item": "实例原点",
+   "actual": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "target": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L4",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L3",
+   "item": "实例原点",
+   "actual": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "target": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L3",
+   "item": "实例旋转",
+   "actual": 1.0841440028694248e-14,
+   "target": 0.0,
+   "error": 1.0841440028694248e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.footplate",
+   "item": "实例原点",
+   "actual": [
+    1.8142177119040042e-18,
+    125.00000000000003,
+    50.0
+   ],
+   "target": [
+    1.8142177119040042e-18,
+    125.00000000000003,
+    50.0
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.footplate",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.sole_pedestal",
+   "item": "实例原点",
+   "actual": [
+    1.8142177119040042e-18,
+    125.00000000000003,
+    50.0
+   ],
+   "target": [
+    1.8142177119040042e-18,
+    125.00000000000003,
+    50.0
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.sole_pedestal",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.carrier",
+   "item": "实例原点",
+   "actual": [
+    0.0,
+    122.45224292020585,
+    50.23377561339498
+   ],
+   "target": [
+    0.0,
+    122.45224292020585,
+    50.23377561339498
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.carrier",
+   "item": "实例旋转",
+   "actual": 5.927479721147691e-16,
+   "target": 0.0,
+   "error": 5.927479721147691e-16,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.CPE_seat",
+   "item": "实例原点",
+   "actual": [
+    0.0,
+    122.45224292020585,
+    50.23377561339498
+   ],
+   "target": [
+    0.0,
+    122.45224292020585,
+    50.23377561339498
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.CPE_seat",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Roll_axis",
+   "item": "实例原点",
+   "actual": [
+    1.8142177119040042e-18,
+    125.00000000000003,
+    64.0
+   ],
+   "target": [
+    1.8142177119040042e-18,
+    125.00000000000003,
+    64.0
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Roll_axis",
+   "item": "实例旋转",
+   "actual": 1.1579516835805398e-15,
+   "target": 0.0,
+   "error": 1.1579516835805398e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Pitch_axis",
+   "item": "实例原点",
+   "actual": [
+    0.0,
+    122.45224292020585,
+    50.23377561339498
+   ],
+   "target": [
+    0.0,
+    122.45224292020585,
+    50.23377561339498
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Pitch_axis",
+   "item": "实例旋转",
+   "actual": 3.7679693260912553e-16,
+   "target": 0.0,
+   "error": 3.7679693260912553e-16,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Roll_bearing_positive",
+   "item": "实例原点",
+   "actual": [
+    24.000000000000007,
+    125.00000000000003,
+    64.0
+   ],
+   "target": [
+    24.000000000000007,
+    125.00000000000003,
+    64.0
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Roll_bearing_positive",
+   "item": "实例旋转",
+   "actual": 1.1579516835805398e-15,
+   "target": 0.0,
+   "error": 1.1579516835805398e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Pitch_bearing_positive",
+   "item": "实例原点",
+   "actual": [
+    0.0,
+    153.91789866101732,
+    44.41033085957976
+   ],
+   "target": [
+    0.0,
+    153.91789866101732,
+    44.41033085957976
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Pitch_bearing_positive",
+   "item": "实例旋转",
+   "actual": 3.7679693260912553e-16,
+   "target": 0.0,
+   "error": 3.7679693260912553e-16,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.wheel",
+   "item": "实例原点",
+   "actual": [
+    -94.280071878163,
+    153.51077925316844,
+    218.05149405679933
+   ],
+   "target": [
+    -94.280071878163,
+    153.51077925316844,
+    218.05149405679933
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.wheel",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.aux_wheel",
+   "item": "实例原点",
+   "actual": [
+    -310.2974049952165,
+    208.96271763212502,
+    517.6733977504534
+   ],
+   "target": [
+    -310.2974049952165,
+    208.96271763212502,
+    517.6733977504534
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.aux_wheel",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.aux_axle",
+   "item": "实例原点",
+   "actual": [
+    -310.2974049952165,
+    208.96271763212502,
+    517.6733977504534
+   ],
+   "target": [
+    -310.2974049952165,
+    208.96271763212502,
+    517.6733977504534
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.aux_axle",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.C",
+   "item": "实例原点",
+   "actual": [
+    -258.1436206148776,
+    207.49209132370157,
+    509.7272038565532
+   ],
+   "target": [
+    -258.1436206148776,
+    207.49209132370157,
+    509.7272038565532
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.C",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.CPE",
+   "item": "实例原点",
+   "actual": [
+    -258.1436206148776,
+    207.49209132370157,
+    509.7272038565532
+   ],
+   "target": [
+    -258.1436206148776,
+    207.49209132370157,
+    509.7272038565532
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.CPE",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.DP",
+   "item": "实例原点",
+   "actual": [
+    -21.360274628149398,
+    247.33095337592553,
+    724.9873400563246
+   ],
+   "target": [
+    -21.360274628149398,
+    247.33095337592553,
+    724.9873400563246
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.DP",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.OC",
+   "item": "实例原点",
+   "actual": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "target": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.OC",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.OD",
+   "item": "实例原点",
+   "actual": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "target": [
+    -99.71538843186889,
+    270.60800398522156,
+    850.7595748927083
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.OD",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.clamp1",
+   "item": "实例原点",
+   "actual": [
+    -147.41208726266848,
+    171.01397581835255,
+    312.6260252435196
+   ],
+   "target": [
+    -147.41208726266848,
+    171.01397581835255,
+    312.6260252435196
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.clamp1",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.clamp2",
+   "item": "实例原点",
+   "actual": [
+    -147.41208726266848,
+    171.01397581835255,
+    312.6260252435196
+   ],
+   "target": [
+    -147.41208726266848,
+    171.01397581835255,
+    312.6260252435196
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.clamp2",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.bridge",
+   "item": "实例原点",
+   "actual": [
+    -154.41464853200753,
+    170.31000314697502,
+    308.8222694486367
+   ],
+   "target": [
+    -154.41464853200753,
+    170.31000314697502,
+    308.8222694486367
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.bridge",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.bridge_cross",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    109.9039532901984,
+    312.1337167722742
+   ],
+   "target": [
+    -168.4197710706857,
+    109.9039532901984,
+    312.1337167722742
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.bridge_cross",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_case",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    125.63678116060414,
+    309.2219943953666
+   ],
+   "target": [
+    -168.4197710706857,
+    125.63678116060414,
+    309.2219943953666
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_case",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_shaft",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    119.73697070920197,
+    310.31389028670696
+   ],
+   "target": [
+    -168.4197710706857,
+    119.73697070920197,
+    310.31389028670696
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_shaft",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_crank",
+   "item": "实例原点",
+   "actual": [
+    -168.41977107068573,
+    109.90395329019842,
+    312.1337167722742
+   ],
+   "target": [
+    -168.41977107068573,
+    109.90395329019842,
+    312.1337167722742
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_crank",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_rod",
+   "item": "实例原点",
+   "actual": [
+    -149.25779115352705,
+    107.27420310730534,
+    297.9244613508954
+   ],
+   "target": [
+    -149.25779115352705,
+    107.27420310730534,
+    297.9244613508954
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_rod",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_Ueye",
+   "item": "实例原点",
+   "actual": [
+    -149.25779115352708,
+    107.27420310730535,
+    297.9244613508954
+   ],
+   "target": [
+    -149.25779115352708,
+    107.27420310730535,
+    297.9244613508954
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_Ueye",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_Upin",
+   "item": "实例原点",
+   "actual": [
+    -149.25779115352708,
+    113.1740135587075,
+    296.83256545955504
+   ],
+   "target": [
+    -149.25779115352708,
+    113.1740135587075,
+    296.83256545955504
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_Upin",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_Veye",
+   "item": "实例原点",
+   "actual": [
+    1.7767503263670698e-18,
+    95.00000000000001,
+    20.000000000000004
+   ],
+   "target": [
+    1.7767503263670698e-18,
+    95.00000000000001,
+    20.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_Veye",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_Vpin",
+   "item": "实例原点",
+   "actual": [
+    1.7767503263670698e-18,
+    101.00000000000001,
+    20.000000000000004
+   ],
+   "target": [
+    1.7767503263670698e-18,
+    101.00000000000001,
+    20.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_Vpin",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_case",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    212.16733444783569,
+    293.20752132237476
+   ],
+   "target": [
+    -168.4197710706857,
+    212.16733444783569,
+    293.20752132237476
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_case",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_shaft",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    218.06714489923786,
+    292.1156254310344
+   ],
+   "target": [
+    -168.4197710706857,
+    218.06714489923786,
+    292.1156254310344
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_shaft",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_crank",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    227.90016231824143,
+    290.29579894546714
+   ],
+   "target": [
+    -168.4197710706857,
+    227.90016231824143,
+    290.29579894546714
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_crank",
+   "item": "实例旋转",
+   "actual": 1.3786316056275738e-14,
+   "target": 0.0,
+   "error": 1.3786316056275738e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_rod",
+   "item": "实例原点",
+   "actual": [
+    -144.43242890102445,
+    228.04199390606433,
+    291.0621535867957
+   ],
+   "target": [
+    -144.43242890102445,
+    228.04199390606433,
+    291.0621535867957
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_rod",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_Ueye",
+   "item": "实例原点",
+   "actual": [
+    -144.43242890102445,
+    228.04199390606428,
+    291.0621535867958
+   ],
+   "target": [
+    -144.43242890102445,
+    228.04199390606428,
+    291.0621535867958
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_Ueye",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_Upin",
+   "item": "实例原点",
+   "actual": [
+    -144.43242890102445,
+    222.14218345466213,
+    292.15404947813613
+   ],
+   "target": [
+    -144.43242890102445,
+    222.14218345466213,
+    292.15404947813613
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_Upin",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_Veye",
+   "item": "实例原点",
+   "actual": [
+    1.7767503263670698e-18,
+    155.0,
+    20.000000000000004
+   ],
+   "target": [
+    1.7767503263670698e-18,
+    155.0,
+    20.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_Veye",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_Vpin",
+   "item": "实例原点",
+   "actual": [
+    1.7767503263670698e-18,
+    149.0,
+    20.000000000000004
+   ],
+   "target": [
+    1.7767503263670698e-18,
+    149.0,
+    20.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_Vpin",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_near",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742567,
+    -13.1435676663313,
+    293.2882709658266
+   ],
+   "target": [
+    -168.86567236742567,
+    -13.1435676663313,
+    293.2882709658266
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_near",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_far",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742567,
+    4.553519903190093,
+    289.9999444071206
+   ],
+   "target": [
+    -168.86567236742567,
+    4.553519903190093,
+    289.9999444071206
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_far",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_near",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742567,
+    -148.821239032662,
+    318.49877458257276
+   ],
+   "target": [
+    -168.86567236742567,
+    -148.821239032662,
+    318.49877458257276
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_near",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_far",
+   "item": "实例原点",
+   "actual": [
+    -168.86567236742567,
+    -166.51832660218338,
+    321.78710114127875
+   ],
+   "target": [
+    -168.86567236742567,
+    -166.51832660218338,
+    321.78710114127875
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_far",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.hub",
+   "item": "实例原点",
+   "actual": [
+    -94.57825051734362,
+    -96.40936895154245,
+    222.8688120840204
+   ],
+   "target": [
+    -94.57825051734362,
+    -96.40936895154245,
+    222.8688120840204
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.hub",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.yaw_key",
+   "item": "实例原点",
+   "actual": [
+    -3.8799594425325605e-17,
+    -124.99999999999999,
+    55.0
+   ],
+   "target": [
+    -3.8799594425325605e-17,
+    -124.99999999999999,
+    55.0
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.yaw_key",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.P",
+   "item": "实例原点",
+   "actual": [
+    -161.6788541544591,
+    -74.31058573719653,
+    341.7998533727068
+   ],
+   "target": [
+    -161.6788541544591,
+    -74.31058573719653,
+    341.7998533727068
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.P",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_near",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    101.05423761309517,
+    313.77156060928473
+   ],
+   "target": [
+    -168.4197710706857,
+    101.05423761309517,
+    313.77156060928473
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_near",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_far",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    83.35480625888871,
+    317.0472482833058
+   ],
+   "target": [
+    -168.4197710706857,
+    83.35480625888871,
+    317.0472482833058
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_far",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_near",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    236.74987799534466,
+    288.6579551084566
+   ],
+   "target": [
+    -168.4197710706857,
+    236.74987799534466,
+    288.6579551084566
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_near",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_far",
+   "item": "实例原点",
+   "actual": [
+    -168.4197710706857,
+    254.44930934955107,
+    285.38226743443556
+   ],
+   "target": [
+    -168.4197710706857,
+    254.44930934955107,
+    285.38226743443556
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_far",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.hub",
+   "item": "实例原点",
+   "actual": [
+    -94.280071878163,
+    153.51077925316844,
+    218.05149405679933
+   ],
+   "target": [
+    -94.280071878163,
+    153.51077925316844,
+    218.05149405679933
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.hub",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.yaw_key",
+   "item": "实例原点",
+   "actual": [
+    1.8142177119040042e-18,
+    125.00000000000003,
+    50.0
+   ],
+   "target": [
+    1.8142177119040042e-18,
+    125.00000000000003,
+    50.0
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.yaw_key",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.P",
+   "item": "实例原点",
+   "actual": [
+    -161.16912617310658,
+    175.5459355880268,
+    337.11343638455406
+   ],
+   "target": [
+    -161.16912617310658,
+    175.5459355880268,
+    337.11343638455406
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.P",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.CPE_other",
+   "item": "实例原点",
+   "actual": [
+    -258.9600488586699,
+    -42.2721849468375,
+    514.2238429771705
+   ],
+   "target": [
+    -258.9600488586699,
+    -42.2721849468375,
+    514.2238429771705
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.CPE_other",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.CPE_other",
+   "item": "实例原点",
+   "actual": [
+    -258.1436206148776,
+    207.49209132370157,
+    509.7272038565532
+   ],
+   "target": [
+    -258.1436206148776,
+    207.49209132370157,
+    509.7272038565532
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "SolidWorks 主装配指定配置的 GetTotalTransform 与冻结实例注册链",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.CPE_other",
+   "item": "实例旋转",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "实际实例三轴的相对旋转",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "Body.hip_reference",
+   "item": "机身刚体朝向",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "真实髋参考轴实例零位回读",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.C",
+   "item": "原生铰心",
+   "actual": [
+    -258.9600488586699,
+    -42.2721849468375,
+    514.2238429771705
+   ],
+   "target": [
+    -258.9600488586699,
+    -42.2721849468375,
+    514.2238429771705
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "同侧实体既有中心基准及本配置实际实例变换",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.P",
+   "item": "原生铰心",
+   "actual": [
+    -161.6788541544591,
+    -74.31058573719653,
+    341.7998533727068
+   ],
+   "target": [
+    -161.6788541544591,
+    -74.31058573719653,
+    341.7998533727068
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "同侧实体既有中心基准及本配置实际实例变换",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.DP",
+   "item": "原生D端定位基准",
+   "actual": [
+    -58.30118497680621,
+    -0.22544695377973012,
+    740.5105487716938
+   ],
+   "target": [
+    -58.30118497680627,
+    -0.22544695377970925,
+    740.5105487716938
+   ],
+   "error": 6.055429549333034e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "同侧实体既有中心基准及本配置实际实例变换",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.clamp1",
+   "item": "安装带两边",
+   "actual": [
+    223.99999999999994,
+    227.99999999999991
+   ],
+   "target": [
+    224.0,
+    228.0
+   ],
+   "error": 1.0247593068766006e-13,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 3 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.clamp1",
+   "item": "对Ø12宿主轴横向偏移",
+   "actual": 9.057678187205882e-14,
+   "target": 0.0,
+   "error": 9.057678187205882e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 3 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.clamp2",
+   "item": "安装带两边",
+   "actual": [
+    229.99999999999994,
+    233.99999999999997
+   ],
+   "target": [
+    230.0,
+    234.0
+   ],
+   "error": 6.355287432313019e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 3 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.clamp2",
+   "item": "对Ø12宿主轴横向偏移",
+   "actual": 3.972054645195637e-14,
+   "target": 0.0,
+   "error": 3.972054645195637e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 3 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.clamps",
+   "item": "F",
+   "actual": [
+    -147.878305994826,
+    -78.85563161589238,
+    317.3393645840193
+   ],
+   "target": [
+    -147.878305994826,
+    -78.85563161589238,
+    317.3393645840193
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "两夹持环圆柱及端面所定的中点",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.footplate",
+   "item": "足板姿态",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "同配置原生足板主轴",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.footplate",
+   "item": "足板原点",
+   "actual": [
+    -3.8799594425325605e-17,
+    -124.99999999999999,
+    55.0
+   ],
+   "target": [
+    -3.8799594425325605e-17,
+    -124.99999999999999,
+    55.0
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "足板局部原点",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.footplate",
+   "item": "全板实际最低点",
+   "actual": 4.999999999999997,
+   "target": 4.999999999999997,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "真实足板体 GetExtremePoint 世界−Z",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.footplate",
+   "item": "四个下表面材料角点",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "六个实际平面交点及当前真实实例变换",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Roll_axis",
+   "item": "销轴有向角",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Roll_axis",
+   "item": "销轴中心",
+   "actual": [
+    0.0,
+    -124.99999999999999,
+    68.99999999999999
+   ],
+   "target": [
+    -3.8799594425325605e-17,
+    -124.99999999999999,
+    69.0
+   ],
+   "error": 1.4210907681957073e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Roll_axis",
+   "item": "轴线横向偏移",
+   "actual": 1.4210854715202004e-14,
+   "target": 0.0,
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Pitch_axis",
+   "item": "销轴有向角",
+   "actual": 5.4567764611004085e-19,
+   "target": 0.0,
+   "error": 5.4567764611004085e-19,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Pitch_axis",
+   "item": "销轴中心",
+   "actual": [
+    2.31617513152799e-34,
+    -127.55758732343799,
+    55.23559855703891
+   ],
+   "target": [
+    0.0,
+    -127.557587323438,
+    55.23559855703891
+   ],
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.Pitch_axis",
+   "item": "轴线横向偏移",
+   "actual": 2.5961072767728533e-15,
+   "target": 0.0,
+   "error": 2.5961072767728533e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.carrier",
+   "item": "Pitch→Roll有向偏置",
+   "actual": 13.999999999999986,
+   "target": 14.0,
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "两轴中面及冻结支承链局部方向",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_",
+   "item": "O眼心或轴心",
+   "actual": [
+    -168.86567236742567,
+    -21.992111451091994,
+    294.93243424517965
+   ],
+   "target": [
+    -168.86567236742567,
+    -21.992111451091994,
+    294.93243424517965
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_",
+   "item": "U眼心或轴心",
+   "actual": [
+    -144.88147839065604,
+    -21.833014138050373,
+    295.78866279508406
+   ],
+   "target": [
+    -144.88147839065607,
+    -21.833014138050373,
+    295.78866279508406
+   ],
+   "error": 2.842170943040401e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_",
+   "item": "V眼心或轴心",
+   "actual": [
+    -3.883706181086254e-17,
+    -94.99999999999999,
+    25.000000000000004
+   ],
+   "target": [
+    -3.883706181086254e-17,
+    -94.99999999999999,
+    25.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_",
+   "item": "物理外向轴角",
+   "actual": 5.456776461100405e-19,
+   "target": 0.0,
+   "error": 5.456776461100405e-19,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1] 与壳体中面定向",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_",
+   "item": "定长杆两眼距",
+   "actual": 315.70643088023184,
+   "target": 315.70643088023195,
+   "error": 1.1368683772161603e-13,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] / cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_",
+   "item": "曲柄半径",
+   "actual": 24.000000000000025,
+   "target": 24.0,
+   "error": 2.4868995751603507e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] / cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N1_",
+   "item": "L_N16_1",
+   "actual": -18.0622767293854,
+   "target": -18.0622767293855,
+   "error": 9.947598300641403e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "由真实曲柄眼与固定在CPE上的零位方向恢复有向外向角",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_",
+   "item": "O眼心或轴心",
+   "actual": [
+    -168.86567236742567,
+    -139.9726952479013,
+    316.8546113032197
+   ],
+   "target": [
+    -168.86567236742567,
+    -139.9726952479013,
+    316.8546113032197
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_",
+   "item": "U眼心或轴心",
+   "actual": [
+    -149.66229489380916,
+    -142.60253360964285,
+    302.7013698442143
+   ],
+   "target": [
+    -149.66229489380913,
+    -142.60253360964282,
+    302.7013698442143
+   ],
+   "error": 4.0194366942304644e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_",
+   "item": "V眼心或轴心",
+   "actual": [
+    -3.883706181086254e-17,
+    -155.0,
+    25.000000000000004
+   ],
+   "target": [
+    -3.883706181086254e-17,
+    -155.0,
+    25.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_",
+   "item": "物理外向轴角",
+   "actual": 5.456776461100405e-19,
+   "target": 0.0,
+   "error": 5.456776461100405e-19,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1] 与壳体中面定向",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_",
+   "item": "定长杆两眼距",
+   "actual": 315.7064308802319,
+   "target": 315.70643088023195,
+   "error": 5.684341886080802e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] / cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_",
+   "item": "曲柄半径",
+   "actual": 23.999999999999986,
+   "target": 24.0,
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] / cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.N2_",
+   "item": "L_N16_2",
+   "actual": -20.873719683559614,
+   "target": -20.873719683559543,
+   "error": 7.105427357601002e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "由真实曲柄眼与固定在CPE上的零位方向恢复有向外向角",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.outputs",
+   "item": "输出中心距",
+   "actual": 119.99999999999999,
+   "target": 120.0,
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "两实测轴站位的距离",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.outputs",
+   "item": "输出法向偏置",
+   "actual": 23.999999999999982,
+   "target": 24.0,
+   "error": 1.7763568394002505e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "两实测轴中点到 F",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.wheel",
+   "item": "轮轴有向角",
+   "actual": 4.448256281464831e-32,
+   "target": 0.0,
+   "error": 4.448256281464831e-32,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.wheel",
+   "item": "轮心",
+   "actual": [
+    -94.57825051734362,
+    -96.40936895154243,
+    222.8688120840204
+   ],
+   "target": [
+    -94.57825051734362,
+    -96.40936895154245,
+    222.8688120840204
+   ],
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.wheel",
+   "item": "实际胎面最低点",
+   "actual": 138.2093350183043,
+   "target": 138.20933501830422,
+   "error": 8.526512829121202e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "真实轮体全体 GetExtremePoint 世界−Z",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.wheel",
+   "item": "胎面材料点至归档材料点最大差",
+   "actual": 1.4210854715202004e-14,
+   "target": 0.0,
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "由胎冠半径、实际有向轮轴与胎面带宽定义",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.aux_wheel",
+   "item": "轮轴有向角",
+   "actual": 4.448256281464831e-32,
+   "target": 0.0,
+   "error": 4.448256281464831e-32,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [1, 3, 4, 6]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.aux_wheel",
+   "item": "轮心",
+   "actual": [
+    -311.12787918598156,
+    -40.812540832203766,
+    522.0793431094853
+   ],
+   "target": [
+    -311.12787918598156,
+    -40.81254083220377,
+    522.0793431094853
+   ],
+   "error": 7.105427357601002e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [1, 3, 4, 6]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.aux_wheel",
+   "item": "实际胎面最低点",
+   "actual": 455.33980445550026,
+   "target": 455.33980445550026,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "真实轮体全体 GetExtremePoint 世界−Z",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.aux_wheel",
+   "item": "胎面材料点至归档材料点最大差",
+   "actual": 1.1457157353758233e-13,
+   "target": 0.0,
+   "error": 1.1457157353758233e-13,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "由胎冠半径、实际有向轮轴与胎面带宽定义",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L1",
+   "item": "L_M1",
+   "actual": 28.48581162767045,
+   "target": 28.485811627670447,
+   "error": 3.552713678800501e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "原生相邻柱面 [1, 10, 15, 16, 18, 21, 24, 28, 33] 在实测机身基准内绕固定驱动轴的有向变化",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.L4",
+   "item": "L_M2",
+   "actual": 48.25609334571284,
+   "target": 48.256093345712834,
+   "error": 7.105427357601002e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "原生相邻柱面 [1, 10, 16, 17, 19, 22, 25, 26, 29, 31, 33] 在实测机身基准内绕固定驱动轴的有向变化",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L1",
+   "item": "L_M3",
+   "actual": -48.448979899255974,
+   "target": -48.448979899255974,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "原生相邻柱面 [6] 在实测机身基准内绕固定驱动轴的有向变化",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "L.G2_L4",
+   "item": "L_M4",
+   "actual": -44.21141280908834,
+   "target": -44.21141280908833,
+   "error": 7.105427357601002e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "原生相邻柱面 [6] 在实测机身基准内绕固定驱动轴的有向变化",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.C",
+   "item": "原生铰心",
+   "actual": [
+    -258.1436206148776,
+    207.49209132370157,
+    509.7272038565532
+   ],
+   "target": [
+    -258.1436206148776,
+    207.49209132370157,
+    509.7272038565532
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "同侧实体既有中心基准及本配置实际实例变换",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.P",
+   "item": "原生铰心",
+   "actual": [
+    -161.16912617310658,
+    175.5459355880268,
+    337.11343638455406
+   ],
+   "target": [
+    -161.16912617310658,
+    175.5459355880268,
+    337.11343638455406
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "同侧实体既有中心基准及本配置实际实例变换",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.DP",
+   "item": "原生D端定位基准",
+   "actual": [
+    -21.360274628149398,
+    247.33095337592553,
+    724.9873400563246
+   ],
+   "target": [
+    -21.360274628149497,
+    247.3309533759255,
+    724.9873400563245
+   ],
+   "error": 1.537138960314901e-13,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "同侧实体既有中心基准及本配置实际实例变换",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.clamp1",
+   "item": "安装带两边",
+   "actual": [
+    223.9999999999999,
+    227.9999999999999
+   ],
+   "target": [
+    224.0,
+    228.0
+   ],
+   "error": 1.6077746776921858e-13,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 3 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.clamp1",
+   "item": "对Ø12宿主轴横向偏移",
+   "actual": 7.991631803749039e-14,
+   "target": 0.0,
+   "error": 7.991631803749039e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 3 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.clamp2",
+   "item": "安装带两边",
+   "actual": [
+    229.9999999999999,
+    233.9999999999999
+   ],
+   "target": [
+    230.0,
+    234.0
+   ],
+   "error": 1.6077746776921858e-13,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 3 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.clamp2",
+   "item": "对Ø12宿主轴横向偏移",
+   "actual": 9.690510933769655e-14,
+   "target": 0.0,
+   "error": 9.690510933769655e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 3 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.clamps",
+   "item": "F",
+   "actual": [
+    -147.41208726266848,
+    171.01397581835255,
+    312.6260252435196
+   ],
+   "target": [
+    -147.41208726266848,
+    171.01397581835255,
+    312.6260252435196
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "两夹持环圆柱及端面所定的中点",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.footplate",
+   "item": "足板姿态",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "同配置原生足板主轴",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.footplate",
+   "item": "足板原点",
+   "actual": [
+    1.8142177119040042e-18,
+    125.00000000000003,
+    50.0
+   ],
+   "target": [
+    1.8142177119040042e-18,
+    125.00000000000001,
+    50.0
+   ],
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "足板局部原点",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.footplate",
+   "item": "全板实际最低点",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "真实足板体 GetExtremePoint 世界−Z",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.footplate",
+   "item": "四个下表面材料角点",
+   "actual": 2.842170943040401e-14,
+   "target": 0.0,
+   "error": 2.842170943040401e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "六个实际平面交点及当前真实实例变换",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Roll_axis",
+   "item": "销轴有向角",
+   "actual": 5.613013406546281e-17,
+   "target": 0.0,
+   "error": 5.613013406546281e-17,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Roll_axis",
+   "item": "销轴中心",
+   "actual": [
+    0.0,
+    125.00000000000003,
+    64.0
+   ],
+   "target": [
+    1.8142177119040042e-18,
+    125.00000000000001,
+    64.0
+   ],
+   "error": 1.421085483100735e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Roll_axis",
+   "item": "轴线横向偏移",
+   "actual": 1.4210854715202004e-14,
+   "target": 0.0,
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Pitch_axis",
+   "item": "销轴有向角",
+   "actual": 7.522677189265657e-18,
+   "target": 0.0,
+   "error": 7.522677189265657e-18,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Pitch_axis",
+   "item": "销轴中心",
+   "actual": [
+    -2.311115933264683e-33,
+    122.45224292020583,
+    50.23377561339498
+   ],
+   "target": [
+    0.0,
+    122.45224292020585,
+    50.23377561339498
+   ],
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.Pitch_axis",
+   "item": "轴线横向偏移",
+   "actual": 2.5861289793272956e-15,
+   "target": 0.0,
+   "error": 2.5861289793272956e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.carrier",
+   "item": "Pitch→Roll有向偏置",
+   "actual": 14.000000000000004,
+   "target": 14.0,
+   "error": 3.552713678800501e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "两轴中面及冻结支承链局部方向",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_",
+   "item": "O眼心或轴心",
+   "actual": [
+    -168.4197710706857,
+    109.90395329019842,
+    312.1337167722742
+   ],
+   "target": [
+    -168.4197710706857,
+    109.9039532901984,
+    312.1337167722742
+   ],
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_",
+   "item": "U眼心或轴心",
+   "actual": [
+    -149.25779115352708,
+    107.27420310730535,
+    297.9244613508954
+   ],
+   "target": [
+    -149.25779115352708,
+    107.27420310730534,
+    297.9244613508954
+   ],
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_",
+   "item": "V眼心或轴心",
+   "actual": [
+    1.7767503263670698e-18,
+    95.00000000000001,
+    20.000000000000004
+   ],
+   "target": [
+    1.7767503263670698e-18,
+    95.00000000000001,
+    20.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_",
+   "item": "物理外向轴角",
+   "actual": 3.463912357761981e-19,
+   "target": 0.0,
+   "error": 3.463912357761981e-19,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1] 与壳体中面定向",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_",
+   "item": "定长杆两眼距",
+   "actual": 315.7064308802319,
+   "target": 315.70643088023195,
+   "error": 5.684341886080802e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] / cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_",
+   "item": "曲柄半径",
+   "actual": 23.999999999999996,
+   "target": 24.0,
+   "error": 3.552713678800501e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] / cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N1_",
+   "item": "R_N16_1",
+   "actual": -20.938020610370057,
+   "target": -20.938020610369996,
+   "error": 6.039613253960852e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "由真实曲柄眼与固定在CPE上的零位方向恢复有向外向角",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_",
+   "item": "O眼心或轴心",
+   "actual": [
+    -168.4197710706857,
+    227.90016231824143,
+    290.2957989454672
+   ],
+   "target": [
+    -168.4197710706857,
+    227.90016231824143,
+    290.29579894546714
+   ],
+   "error": 5.684341886080802e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_",
+   "item": "U眼心或轴心",
+   "actual": [
+    -144.43242890102445,
+    228.04199390606428,
+    291.0621535867958
+   ],
+   "target": [
+    -144.43242890102442,
+    228.0419939060643,
+    291.0621535867957
+   ],
+   "error": 6.961868572213853e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_",
+   "item": "V眼心或轴心",
+   "actual": [
+    1.7767503263670698e-18,
+    155.0,
+    20.000000000000004
+   ],
+   "target": [
+    1.7767503263670698e-18,
+    155.0,
+    20.000000000000004
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1] + cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_",
+   "item": "物理外向轴角",
+   "actual": 3.463912357761981e-19,
+   "target": 0.0,
+   "error": 3.463912357761981e-19,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1] 与壳体中面定向",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_",
+   "item": "定长杆两眼距",
+   "actual": 315.70643088023195,
+   "target": 315.70643088023195,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] / cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_",
+   "item": "曲柄半径",
+   "actual": 23.99999999999998,
+   "target": 24.0,
+   "error": 2.1316282072803006e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1] / cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.N2_",
+   "item": "R_N16_2",
+   "actual": -17.94382195541834,
+   "target": -17.943821955418446,
+   "error": 1.0658141036401503e-13,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "由真实曲柄眼与固定在CPE上的零位方向恢复有向外向角",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.outputs",
+   "item": "输出中心距",
+   "actual": 119.99999999999997,
+   "target": 120.0,
+   "error": 2.842170943040401e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "两实测轴站位的距离",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.outputs",
+   "item": "输出法向偏置",
+   "actual": 23.999999999999975,
+   "target": 24.0,
+   "error": 2.4868995751603507e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "两实测轴中点到 F",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.wheel",
+   "item": "轮轴有向角",
+   "actual": 4.549750472109957e-32,
+   "target": 0.0,
+   "error": 4.549750472109957e-32,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.wheel",
+   "item": "轮心",
+   "actual": [
+    -94.280071878163,
+    153.51077925316844,
+    218.05149405679933
+   ],
+   "target": [
+    -94.280071878163,
+    153.51077925316844,
+    218.05149405679933
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [0, 1]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.wheel",
+   "item": "实际胎面最低点",
+   "actual": 133.39097374206696,
+   "target": 133.39097374206693,
+   "error": 2.842170943040401e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "真实轮体全体 GetExtremePoint 世界−Z",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.wheel",
+   "item": "胎面材料点至归档材料点最大差",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "由胎冠半径、实际有向轮轴与胎面带宽定义",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.aux_wheel",
+   "item": "轮轴有向角",
+   "actual": 4.549750472109957e-32,
+   "target": 0.0,
+   "error": 4.549750472109957e-32,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "cyl 2 / planes [1, 3, 4, 6]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.aux_wheel",
+   "item": "轮心",
+   "actual": [
+    -310.2974049952165,
+    208.96271763212502,
+    517.6733977504534
+   ],
+   "target": [
+    -310.2974049952165,
+    208.96271763212502,
+    517.6733977504534
+   ],
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "cyl 2 / planes [1, 3, 4, 6]",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.aux_wheel",
+   "item": "实际胎面最低点",
+   "actual": 450.93954727540955,
+   "target": 450.9395472754096,
+   "error": 5.684341886080802e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "mm",
+   "method": "真实轮体全体 GetExtremePoint 世界−Z",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.aux_wheel",
+   "item": "胎面材料点至归档材料点最大差",
+   "actual": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.05,
+   "unit": "mm",
+   "method": "由胎冠半径、实际有向轮轴与胎面带宽定义",
+   "status": "通过",
+   "type": ""
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L1",
+   "item": "R_M1",
+   "actual": 22.47120806773595,
+   "target": 22.471208067735944,
+   "error": 7.105427357601002e-15,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "原生相邻柱面 [1, 10, 15, 16, 18, 21, 24, 28, 33] 在实测机身基准内绕固定驱动轴的有向变化",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.L4",
+   "item": "R_M2",
+   "actual": 43.25358177989908,
+   "target": 43.253581779899065,
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "原生相邻柱面 [1, 10, 16, 17, 19, 22, 25, 26, 29, 31, 33] 在实测机身基准内绕固定驱动轴的有向变化",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L1",
+   "item": "R_M3",
+   "actual": -46.64472060115736,
+   "target": -46.644720601157374,
+   "error": 1.4210854715202004e-14,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "原生相邻柱面 [6] 在实测机身基准内绕固定驱动轴的有向变化",
+   "status": "通过",
+   "type": "active"
+  },
+  {
+   "key": "II_R_080",
+   "role": "R.G2_L4",
+   "item": "R_M4",
+   "actual": -43.12449146566216,
+   "target": -43.12449146566216,
+   "error": 0.0,
+   "reserve": 1e-06,
+   "tolerance": 0.02,
+   "unit": "deg",
+   "method": "原生相邻柱面 [6] 在实测机身基准内绕固定驱动轴的有向变化",
+   "status": "通过",
+   "type": "active"
+  }
+ ],
+ "pair_slot_count": 36,
+ "physical_contact_role": "R足承载，对侧全板离地5mm",
+ "counts": {
+  "通过": 321
+ }
+}

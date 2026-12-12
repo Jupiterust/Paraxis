@@ -1,0 +1,14 @@
+E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\base.py:30: RuntimeWarning: divide by zero encountered in divide
+  k=14+3*i;b2=B[k:k+2];pairs=[(abs(b2[0,a]*b2[1,b]-b2[1,a]*b2[0,b]),a,b) for a in range(6) for b in range(a+1,6)];_,i1,i2=max(pairs);z=b2[:,[i1,i2]];inv=a([[z[1,1],-z[0,1]],[-z[1,0],z[0,0]]])/(z[0,0]*z[1,1]-z[0,1]*z[1,0]);M[8+2*i:10+2*i,k:k+2]=M0[8+2*i:10+2*i][:,[i1,i2]]@inv
+E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\base.py:30: RuntimeWarning: invalid value encountered in divide
+  k=14+3*i;b2=B[k:k+2];pairs=[(abs(b2[0,a]*b2[1,b]-b2[1,a]*b2[0,b]),a,b) for a in range(6) for b in range(a+1,6)];_,i1,i2=max(pairs);z=b2[:,[i1,i2]];inv=a([[z[1,1],-z[0,1]],[-z[1,0],z[0,0]]])/(z[0,0]*z[1,1]-z[0,1]*z[1,0]);M[8+2*i:10+2*i,k:k+2]=M0[8+2*i:10+2*i][:,[i1,i2]]@inv
+E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\base.py:30: RuntimeWarning: invalid value encountered in matmul
+  k=14+3*i;b2=B[k:k+2];pairs=[(abs(b2[0,a]*b2[1,b]-b2[1,a]*b2[0,b]),a,b) for a in range(6) for b in range(a+1,6)];_,i1,i2=max(pairs);z=b2[:,[i1,i2]];inv=a([[z[1,1],-z[0,1]],[-z[1,0],z[0,0]]])/(z[0,0]*z[1,1]-z[0,1]*z[1,0]);M[8+2*i:10+2*i,k:k+2]=M0[8+2*i:10+2*i][:,[i1,i2]]@inv
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\B_02.py", line 9, in <module>
+    os_,rows,GG,MM,MT=raw('B',w,v);old=a(w['rank']['physical_constraint']);out['matrix_diff']=float(np.max(abs(old-GG)))
+                      ^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16辅助轮参数化机构联合优化_A至G执行\base.py", line 31, in raw
+    inv=a(w['inverse_map']);met=dict(a=-1000*obj[0]['S'][2],b=1000*(obj[0]['S'][0]-obj[1]['S'][0]),rL=1000*obj[0]['S'][0],rB=-inv[0],k=a(w['metric_coeff']['k'])@inv,roll=a(w['metric_coeff']['roll'])@inv);return obj,rows,G,M,met
+                                                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 7 is different from 6)

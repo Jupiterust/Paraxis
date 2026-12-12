@@ -1,0 +1,32 @@
+{
+  "prior": 11651,
+  "used": 45,
+  "total_budget": 480,
+  "cumulative": 11696,
+  "R6_limit": 24000,
+  "per_pack": {
+    "A": 0,
+    "B": 30,
+    "C": 0,
+    "D": 0,
+    "E": 15
+  },
+  "status": {
+    "0": 37,
+    "2": 8
+  },
+  "free_by_frame": {
+    "C-L-balanced-2/L/000": 0,
+    "C-L-balanced-2/L/064": 2,
+    "C-R-balanced-2/R/064": 2
+  },
+  "roll_exact_status": 2,
+  "roll_in_tolerance_status": 2,
+  "minimum_max_gap_Nm": 0.00016363683140863117,
+  "fixed_wrench_lower_bound_Nm": 0.000163636831408917,
+  "C_started": false,
+  "D_started": false,
+  "E_only_independent_failed_gates": true,
+  "promoted_robot": 0,
+  "stop": "两种共用Roll均未通过，停在首道三帧筛查"
+}

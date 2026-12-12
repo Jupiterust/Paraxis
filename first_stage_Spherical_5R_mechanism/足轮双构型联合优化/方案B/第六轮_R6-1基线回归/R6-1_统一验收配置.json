@@ -1,0 +1,165 @@
+{
+  "schema": "paraxis.r6.1.comparison-lock.v1",
+  "stage": "R6-1",
+  "project_owner_approval": "2026-12-01 current Codex message explicitly approving R6-1",
+  "later_stage_status": "proposal pending separate joint review",
+  "coordinates": {
+    "position": "right-handed x forward, y lateral, z upward; SI solver, archived CSV often mm",
+    "angle": "degrees in exchange, radians in solver; explicit theta_deg and phi_deg. Retain archived relative motor zeros and paired native pose",
+    "feet": "separate left and right, no world horizontal foot assumption in passive cases"
+  },
+  "fixed_geometry": {
+    "candidate": "N0372",
+    "source": "paraxis_stage_d_common.DESIGN and paraxis_contact_model.TRACK",
+    "lock": [
+      "OC",
+      "OD",
+      "CP",
+      "PE",
+      "CE",
+      "DP",
+      "W/A centers",
+      "W/A radii and installation",
+      "400 mm ball-center track",
+      "G1/G2 installation and assembly branches"
+    ],
+    "g1_alpha_beta_deg": [
+      60,
+      50
+    ],
+    "g2_alpha_beta_deg": [
+      65,
+      45
+    ],
+    "hardware_axis_window": "unknown"
+  },
+  "model_mass": {
+    "total_kg": 15,
+    "joint_motor_each_kg": 0.78,
+    "joint_motors": 8,
+    "main_wheel_each_kg": 1,
+    "aux_wheel_each_kg": 0.23,
+    "foot_each_kg": 0.18,
+    "lumped_rod_kg_per_m": {
+      "OC": 0.52,
+      "OD": 0.52,
+      "CPE": 0.4,
+      "DP": 0.48
+    },
+    "motor_centers": "at left/right O in legacy origin; symmetric global offsets cancel under this approximation; measured centroids and inertia pending",
+    "remainder": "15 kg minus the explicitly itemized components, CG [0,0,0.075] m in body frame, transformed with body pose. Pose-dependent rods at segment midpoints, wheel at W or A, foot mass with its applicable rotation and offset.",
+    "fixed_components_case": "keep N0372 chassis remainder and specified parts fixed, recompute total mass and CG with candidate geometry",
+    "aux_for_planar_split": "same total mass; legacy zero offset from A for rigid band replay",
+    "pose_specific_foot_CG": "original C² and horizontal use archived sole CG per path; spatial E3 uses [-0.025,0,-0.025] m in sole frame."
+  },
+  "contact": {
+    "gravity_m_s2": 9.81,
+    "baseline_mu": 0.45,
+    "old_case_mu_values": [
+      0.45,
+      0.5
+    ],
+    "CoP_inset_mm": 5,
+    "friction_model": "eight-sided inscribed cone; compression only. Fixed contacts no artificial sliding. Treat point/corner and band sample assumptions separately from material pressure.",
+    "main_wheel_numeric_cap_Nm": {
+      "drive": 4,
+      "brake": 4
+    },
+    "main_wheel_limit_status": "symmetric old mathematical sample cap, braking torque and real drive torque vs speed unverified",
+    "auxiliary": "rolling-direction traction zero; lateral locked to zero in main conservative rigid-band replay, permit friction-bounded lateral sensitivity only",
+    "band_axial_intervals_mm": [
+      [
+        -20,
+        -12
+      ],
+      [
+        12,
+        20
+      ]
+    ],
+    "end_caster_each_min_N": 10,
+    "first_aux_event_proposed_positive_N": 5,
+    "first_aux_event_note": "R6-2 proposal pending stage approval. Two times the historical 2.5 N step comparator as a detectable preload reference and far above the numerical force tolerance. Record zero-load first touch separately. This threshold is not a measured support capability.",
+    "pressure": {
+      "grid_mm": 5,
+      "assumed_max_pressure_kPa": [
+        20,
+        40,
+        100
+      ],
+      "retained_areas": [
+        "rectangular",
+        "center notch 32 mm wide x 20 mm deep",
+        "center notch 36 mm wide x 22 mm deep"
+      ],
+      "tag": "pressure-grid sensitivity from retained material; four-corner path examples do not certify distributed pressure"
+    },
+    "gap_model_legacy_mm": 0.0003,
+    "fallback_spatial_contact_gap_mm": 0.05,
+    "report_residual_units": [
+      "m",
+      "N",
+      "N*m"
+    ]
+  },
+  "passive_ankle": {
+    "potential": "0.5 k(delta - delta0)^2, reference and ankle derivatives included",
+    "axis_models": [
+      "ideal-level control",
+      "coincident Roll-first",
+      "14 mm Roll-first"
+    ],
+    "native_evidence": "E5_脚掌轴序与OC_CE安装候选.json",
+    "free_axis_target_Nm": 0,
+    "spatial_regression_band_Nm": 0.02,
+    "native_planar_supported_roll_target_tolerance": "equality to solver feasibility, fixed sampled planes only",
+    "stop_rule": "one-sided reaction only at active angle constraint with resisting sign; planned numerical stow remains tagged and requires real stop/link evidence. No torque source on an unloaded free joint.",
+    "roll_stiffness": "zero for free Roll, stage B 9 N*m/rad CE comparison is a historical analytical trial only",
+    "yaw": "original locked or 0.05 degree geometrical residual in compared topologies; no arbitrary free-axis torque",
+    "pitching_reference": "C² replay preserves each leg's original anchoring law, not a designed mechanical transmission"
+  },
+  "execution": {
+    "continuous_hold_ref_Nm": 11.16,
+    "short_numeric_exploration_cap_Nm": 30.47,
+    "continuous_examples": [
+      "stationary stance",
+      "sustained single foot",
+      "stationary load brace",
+      "stationary final wheeled support"
+    ],
+    "time_model_status": "quasi-static parameter is dimensionless. Future candidates declare segment durations, hold durations, time-dependent torque and speed. Cooling, torque-speed and duty curve remain unverified."
+  },
+  "events": {
+    "stand_O_mm": 800,
+    "standing_E_mm": 50,
+    "wheel_end_O_mm": 450,
+    "flight_clearance_mm": {
+      "transition": "starts at zero and grows",
+      "safe_stow_and_wheel": 20,
+      "stretch": 39
+    },
+    "legacy_554_tread_delta_N": 2.5,
+    "legacy_554_A_roll_delta_Nm": 0.05,
+    "new_path_resampling_pending_review": {
+      "stages": [
+        81,
+        161,
+        321
+      ],
+      "preserve_exact_events": true,
+      "compare": [
+        "contact feasibility signs",
+        "worst pressure/friction/CoP margin",
+        "free axis residual",
+        "peak torque and load changes on a declared time-scale"
+      ]
+    }
+  },
+  "archive_permissions": {
+    "allow_new_rod_samples": false,
+    "allow_new_cad": false,
+    "allow_path_replanning": false,
+    "allow_R6_2": false,
+    "allow_R6_3": false
+  }
+}

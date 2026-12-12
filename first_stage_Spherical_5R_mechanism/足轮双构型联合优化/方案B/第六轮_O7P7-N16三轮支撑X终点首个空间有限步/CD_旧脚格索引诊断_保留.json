@@ -1,0 +1,32 @@
+[
+  {
+    "pack": "C",
+    "source_original_vector": "C_同点原始向量.npz",
+    "historical_contact_checks_nonzero": [
+      [
+        1439,
+        [
+          0.0,
+          0.0,
+          46.30575675705337
+        ]
+      ]
+    ],
+    "actual_physical_foot_force_all_zero": true
+  },
+  {
+    "pack": "D",
+    "source_original_vector": "D_同点原始向量.npz",
+    "historical_contact_checks_nonzero": [
+      [
+        1439,
+        [
+          0.0,
+          0.0,
+          46.30575675705337
+        ]
+      ]
+    ],
+    "actual_physical_foot_force_all_zero": true
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "frames_directions": [
+    [
+      "C-L-balanced-2/L/000",
+      24
+    ],
+    [
+      "C-L-balanced-2/L/064",
+      24
+    ],
+    [
+      "C-R-balanced-2/R/064",
+      24
+    ],
+    [
+      "C-L-balanced-2/L/080",
+      24
+    ],
+    [
+      "C-R-balanced-2/R/080",
+      24
+    ],
+    [
+      "C-L-balanced-2/L/062",
+      24
+    ],
+    [
+      "C-L-balanced-2/L/070-mid",
+      24
+    ],
+    [
+      "C-R-balanced-2/R/063",
+      24
+    ],
+    [
+      "C-R-balanced-2/R/070",
+      24
+    ],
+    [
+      "O7P7-AA2-JM-v1.0/wheel/0",
+      24
+    ]
+  ],
+  "total_supports": 240,
+  "inner": "各可行力矩向量的凸包",
+  "outer": "每个求得的支持平面之交；完整四维问题为同一配载 x 下 Q=a+T x",
+  "exact": "单侧二维图仅是关于该脚的投影；另一脚分量来自同一LP",
+  "AA2_support_sample_combo_bound": []
+}

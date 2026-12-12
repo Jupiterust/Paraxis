@@ -1,0 +1,11 @@
+part	E5_sole_rear150_front30
++	box	0	0	0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	180	100	8
+part	E5_P_sole_rear150_front30_with_post
++	box	-60	0	-50	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	180	100	8
++	cyl	0	0	-43	0.0	0.0	1.0	6	30
+part	E5_P_axis_probe
++	cyl	0	0	0	0.0	0.0	1.0	0.65	36
+part	E5_P_reference_station
++	cyl	0	0	0	0.0	0.0	1.0	5	6
+part	E5_P_reference_lever
++	cyl	0	0	0	0.0	0.0	1.0	3	34

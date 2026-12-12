@@ -1,0 +1,42 @@
+{
+  "existing": true,
+  "unload_nodes": 50,
+  "geometry_feasible": 64,
+  "minimum_left_foot_N": 0.0,
+  "first_connected": true,
+  "unload": {
+    "samples": 101,
+    "max_motor_Nm": 8.29741053720481,
+    "peak_friction": 0.9999999999999998,
+    "min_CoP_mm": 22.528509594116294,
+    "min_foot_gap_mm": -5.689893001203927e-13
+  },
+  "left_caster_gap_at_zero_foot_N_mm": 73.39902617629573,
+  "coupled_friction_sweep": {
+    "0.5": {
+      "pass": true,
+      "peak_Nm": 8.336385858639593
+    },
+    "0.55": {
+      "pass": true,
+      "peak_Nm": 8.297410537204811
+    },
+    "0.6": {
+      "pass": true,
+      "peak_Nm": 8.265028871675657
+    }
+  },
+  "LA_nodes": 0,
+  "bridge_to_397": {
+    "tested_snapshots": 405,
+    "geometry_pass_paths": 5,
+    "joint_connected": false,
+    "initial_aux_gap_mm": 73.39902617629573,
+    "last_local_only_candidate": {
+      "match_sample": 216,
+      "max_pitch_deg": 2.0
+    }
+  },
+  "level_450_wheel_min_angle_window_deg": 40.1930614188575,
+  "level_450_endpoint_valid": false
+}

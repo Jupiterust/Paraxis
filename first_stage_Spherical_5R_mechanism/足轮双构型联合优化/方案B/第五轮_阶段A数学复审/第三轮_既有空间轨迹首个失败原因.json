@@ -1,0 +1,67 @@
+{
+  "N0524": {
+    "reasons": {
+      "passed": 52,
+      "theta": 34,
+      "drive": 162,
+      "theta_and_drive": 9
+    },
+    "projected_first_flags": {}
+  },
+  "N0372": {
+    "reasons": {
+      "passed": 89,
+      "theta": 58,
+      "drive": 86,
+      "lower_circle_closure": 8,
+      "theta_and_drive": 16
+    },
+    "projected_first_flags": {}
+  },
+  "B3": {
+    "reasons": {
+      "passed": 23,
+      "lower_circle_closure": 53,
+      "drive": 146,
+      "theta_and_drive": 11,
+      "theta": 23,
+      "projected_clearance": 1
+    },
+    "projected_first_flags": {
+      "mainwheel_DP": 1
+    }
+  },
+  "N0049": {
+    "reasons": {
+      "passed": 5,
+      "lower_circle_closure": 41,
+      "drive": 199,
+      "theta_and_drive": 7,
+      "theta": 5
+    },
+    "projected_first_flags": {}
+  },
+  "B2": {
+    "reasons": {
+      "passed": 61,
+      "drive": 188,
+      "projected_clearance": 4,
+      "theta_and_drive": 1,
+      "theta": 3
+    },
+    "projected_first_flags": {
+      "mainwheel_DP": 4
+    }
+  },
+  "B5": {
+    "reasons": {
+      "passed": 58,
+      "drive": 192,
+      "theta_and_drive": 1,
+      "projected_clearance": 6
+    },
+    "projected_first_flags": {
+      "mainwheel_DP": 6
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "used": 245,
+  "cumulative": 10039,
+  "packages": {
+    "compat": 16,
+    "replay": 10,
+    "search": 133,
+    "tier": 40,
+    "verify": 46
+  },
+  "budgets": {
+    "replay": 24,
+    "search": 176,
+    "tier": 80,
+    "compat": 48,
+    "verify": 72
+  },
+  "n_geometries": 4,
+  "n_independent": 16,
+  "common": [
+    {
+      "id": "O6P6",
+      "t": 16.91056625467574,
+      "passes_16": false
+    },
+    {
+      "id": "O7P6",
+      "t": 16.07277990586462,
+      "passes_16": false
+    },
+    {
+      "id": "O6P7",
+      "t": 16.21125893431392,
+      "passes_16": false
+    },
+    {
+      "id": "O7P7",
+      "t": 15.395327346001833,
+      "passes_16": true
+    }
+  ],
+  "references": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_OC与PE收尾扩展及足踝最低力矩需求专项_正式任务书_v1.0_待三方签批.md": "d0ceed7e8e5bfada0a8e08df064f7e0624e53fa8c22ce38de86ea0a34d5c8a1e",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_OC与PE收尾扩展及足踝最低力矩需求专项_v1.0_三方签批记录.md": "d015155c070875b8538d521aabd7d64092e7768d7758fcb873e44df9ab70c9b5",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/结项文件_SHA256.json": "640d004a922e031650ac893aefb68897c84344e7d34b541d1273281ad51b2282",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/专项联合结项归档记录.md": "8e647b4317280fe49f7a51882503e3df2a0b3a39a80ea4d6d7305fcdd7883b1d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/验收与追溯.json": "f3a3f4e18f318b3534e5bced4a167354bb8dcd042ff206e1052f265cc957b6c8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/合并调用账.jsonl": "3534b5f1a27c52bee3b0dde60caa2ca9a32ee1248c084d7e5dbc1b65504d96a9",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/代表点临界档独立压力及虚功复核.json": "589e10c26a249ff824a1f2181fe0402fd5d26afdcc483fad2041b44fdc632e12",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/最佳代表16档限幅余载重选.json": "d04049f5c1b303fc80ba2954606e62a3cf449eea2c3c35bbebd51269bb0f4633",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/九点正式独立验收.json": "427c92a8b59f9eeb0ec1f69b6ff5f005fde7e360e6b41878a7920d8b98539124",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/450四轮及双脚收纳见证.jsonl": "a2cb73b1844de790b9ff5d122e8d8e20e855ef6d21b5d300d07931d3009f3bab",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/R6-2_详细候选输入.json": "53cedf162f336bac31845de74d4b2d37665dd9ddf6c1c4b737bd46917c5afdeb",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/CAD电机中心映射.json": "c23fa0757e6c31901e1fed32145804c586e3cfb4b79e76c56b89ba3db0bd5fde",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/x_core.py": "9479e4a2dc8ff1cca680117220ee47bad3642968d3d660cbb7f60cbbfc585e9c",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE有限扩展网格与足踝联合裕量/x_diag.py": "3b8547fa0ef5f8ca6b70c8d33c720fd837323566d146989596cc441e7200666d",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_core.py": "b031b095ca1d08b1a55276fe484df1d2517fad8aa304ea82a9b5515ab635e52a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_verify.py": "fcba6395b6a37be909084a1bc70a6d5d457c6ce83e4000dea997cd2c5ad380f8",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_wheel.py": "7c9d7afa872b9791c4a715890dd4d83d5d301f9f7ea96c75ca8f87e74ef48885",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_search.py": "44d268195c7df12a8bbde2178d20b335d4445470ba71316852819215f066ae2d"
+  },
+  "runtime": {
+    "python": "3.12.6",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7"
+  },
+  "recommendations": [
+    {
+      "id": "O7P7",
+      "role": "承载优先对照",
+      "all_pass_16": true,
+      "logic": "最小共同 Pitch 容量及两类双侧端点证据"
+    },
+    {
+      "id": "O7P6",
+      "role": "轮式收纳对照",
+      "all_pass_16": false,
+      "logic": "共同 Pitch 需求接近，且水平足板代理重叠较小"
+    }
+  ],
+  "robot_promoted": 0
+}

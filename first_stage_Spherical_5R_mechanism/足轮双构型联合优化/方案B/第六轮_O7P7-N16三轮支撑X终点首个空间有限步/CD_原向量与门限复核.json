@@ -1,0 +1,20 @@
+[
+  {
+    "pack": "C",
+    "raw": "C_同点原始向量.npz",
+    "method": "highs-ipm",
+    "solver_residual_eq": 3.552713678800501e-15,
+    "solver_residual_ineq": 0.0,
+    "solver_residual_box": 0.0,
+    "torque_raw_readback_Nm": 0.0
+  },
+  {
+    "pack": "D",
+    "raw": "D_同点原始向量.npz",
+    "method": "highs-ds",
+    "solver_residual_eq": 3.552713678800501e-15,
+    "solver_residual_ineq": 0.0,
+    "solver_residual_box": 0.0,
+    "torque_raw_readback_Nm": 0.0
+  }
+]
