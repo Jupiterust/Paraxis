@@ -100,4 +100,17 @@ python -B -X utf8 Paraxis_KB/tools/kb.py handoff --task F1-static
 python -B -X utf8 Paraxis_KB/tools/backup.py
 ```
 
-dual-deps 的 346 个键中 75 个以 E:/Paraxis 为根，另 271 个以 51组F1同姿静力接载 为根。工具 mapped_source 在当前副本中重定位，两种键均保留原件原字节。恢复时遇到其他盘根或越界路径停止并检查。 
+dual-deps 的 346 个键中 75 个以 E:/Paraxis 为根，另 271 个以 51组F1同姿静力接载 为根。工具 mapped_source 在当前副本中重定位，两种键均保留原件原字节。恢复时遇到其他盘根或越界路径停止并检查。
+
+## Git 阶段提交与备份 · 2026-12-13 起
+
+JP 指定在任分析 Agent 1 为根仓库发布和备份负责人。每次重要研究阶段结束、技术停点、正式签批或勘误、冻结变化、治理发布或交接时，负责合并增量、提交和异盘备份。由当前维护会话执行。未设置无人值守监听或定时上传。各 Agent 保留原件并提供最小回执，独立审核和 JP 裁定按既定流程进行。
+
+1. 从工程根查 `git rev-parse --show-toplevel`、`git status --short --untracked-files=all`、`git log -1` 和 `git remote get-url --push origin`。核实根、main、JP 指定目的地和上次回执。不要在 plan 等旧仓库内部提交主工程。
+2. 等待阶段文件稳定，核对实际交付清单、来源摘要、原生流水、失败及封存记录。把实案执行、验收、独立审核及授权分列。更新入口和 events.jsonl，注明截止和未决。避免把历史交接包当作新调用。已发布清单按原版本解读。
+3. 运行 `python -B -X utf8 Paraxis_KB/tools/kb.py check`。重要 F1 更新按上节重新导出 F1-static 包并运行包内 verify.py，其他专项另核其必要依赖。复核 `.writing` 是否为历史证据。按明确路径 `git add -- <路径>`，检查 `git diff --cached --name-status`、提交范围与敏感信息，再提交并核对 `git rev-parse HEAD`。只提交该阶段稳定成果，保留其他工作原样。
+4. 有适用发布授权时将提交推至 `https://github.com/Jupiterust/Paraxis.git` 的 main，使用普通 `git push -u origin main`，以 `git ls-remote origin refs/heads/main` 和本地完整提交号一致为准。首次推送时仓库公开，发布前先检查可见性、凭据、个人资料、第三方限制和未放行资料。新目的地或超出原范围的对外披露须 JP 决定。远端分叉或意外变更时暂停同步，保留双方历史，不强推。仅当本机旧代理失效且 JP 指定地址可直连时，可对单条 Git 命令加 `-c http.proxy=`，不改全局配置。
+5. 在 E 盘正式工程的稳定窗口运行 `python -B -X utf8 Paraxis_KB/tools/stage_backup.py "阶段标识" --check-remote`。需本地归档或网络不可用时省略远端检查，回执显示 unchecked，单列待同步。脚本不提交、不推送。在干净 main 上生成根仓库及现存旧仓库的独立 bundle，核对 HEAD、完整性、字节和 SHA-256，再调用 backup.py 做三层文件备份和 A+B 恢复。工作树有并行改动时先另存已提交版本的 bundle，在稳定窗口补做文件快照。严禁为通过检查清掉他人修改。
+6. 每次核读 D:/Paraxis_Backups/git_时间_提交号_随机串/receipt.json、关联快照 backup_summary.json 和 restore_test/restore_test.json。检查对应提交号及各层结果。只见 started、半写或失败记录时保留现场并重试新目录。将提交号、远端回读、备份路径及缺口交给 JP。回执保存在版本库外，避免记录自身导致递归提交。迁机或定期全恢复按 backup/PLAN.md 执行。
+
+初次迁机可用根 Paraxis.bundle 克隆主工程，必要时另行恢复 plan.bundle 和 example.bundle 的独立历史。文件层恢复不含 .git。新的维护者从本节与 GIT_SCOPE.md 接手，核对工作目录及工具环境后继续。

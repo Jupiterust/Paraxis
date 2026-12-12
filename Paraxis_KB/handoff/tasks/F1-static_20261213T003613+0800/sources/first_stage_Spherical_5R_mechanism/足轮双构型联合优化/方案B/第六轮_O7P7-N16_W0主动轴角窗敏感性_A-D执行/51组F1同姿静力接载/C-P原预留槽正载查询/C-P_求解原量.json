@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "status": 1,
+  "message": "Iteration limit reached. (HiGHS Status 14: model_status is Iteration limit reached; primal_status is None)",
+  "iterations": 500,
+  "crossover_iterations": 0,
+  "physical_key": "A/F1/+16mm/W0/51",
+  "call_id": "f29b7cbd5c174a54b0a629154f866d2f",
+  "matrix_sha256": "6992D66F6C98CAB91630B81E3AC8073C63B1B10A83264BA8F56F883D9CDAE915"
+}

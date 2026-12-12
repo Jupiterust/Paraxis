@@ -1,0 +1,11 @@
+{
+  "rejected_cases": [
+    "missing_final_summary",
+    "nonzero_simplex",
+    "postsolve_simplex_phase",
+    "crossover_was_run"
+  ],
+  "count": 4,
+  "original_console_unchanged": true,
+  "LP": 0
+}

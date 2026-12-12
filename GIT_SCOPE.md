@@ -20,3 +20,7 @@
 ## 迁移
 
 为长中文路径选择短的目标根目录。Windows 初次克隆可使用 `git clone -c core.longpaths=true <仓库或主工程.bundle> <新目录>`。保留独立备份及原件 SHA-256 清单，迁机后按知识库规程核查环境和路径。现有 KB 分层备份排除 `.git`，后续版本变更后须另存更新的 Git 历史。初始化时根仓库未设远程，未上传。提交不会改变技术验收、研究授权或数学计量。
+
+## 2026-12-13 起的维护约定
+
+JP 指定 GitHub 远端 [Jupiterust/Paraxis](https://github.com/Jupiterust/Paraxis)，主分支 main。首次推送时仓库公开。维护者为在任分析 Agent 1，按 [阶段提交和备份规程](Paraxis_KB/WORKFLOW.md) 在重要阶段归档稳定文件、核对发布版本并独立备份。D 盘回执关联根提交与两套旧历史。旧快照的 SHA256SUMS.txt 只对应其发布时点。请勿把历史清单用于判断后续合法修改是否损坏。

@@ -483,6 +483,11 @@ def task_sources():
     a_release = index["evidence:A-release"]
     for name,r in json.loads(a_release.read_text("utf-8-sig")).items():
         register(a_release.parent/name,r)
+    for letter in "BCD":
+        delivery = index.get(f"evidence:dual-{letter}-delivery")
+        if delivery:
+            for name, r in json.loads(delivery.read_text("utf-8-sig")).items():
+                register(mapped_source(name, delivery.parent), r)
     for r in json.loads(frozen.read_text("utf-8-sig"))["files"].values():
         register(mapped_source(r["path"],ROOT),r)
     return sorted(paths),expected
