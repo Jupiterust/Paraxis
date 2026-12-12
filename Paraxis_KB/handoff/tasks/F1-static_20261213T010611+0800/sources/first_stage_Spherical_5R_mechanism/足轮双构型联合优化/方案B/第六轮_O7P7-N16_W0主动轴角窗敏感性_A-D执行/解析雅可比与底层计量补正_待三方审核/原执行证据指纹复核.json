@@ -1,0 +1,733 @@
+{
+  "signed_file": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md",
+  "signed_file_observed": {
+    "bytes": 32610,
+    "sha256": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF"
+  },
+  "separate_immutable_files": {
+    "执行持久流水.jsonl": {
+      "expected_sha256": "C5B15BEFF12EF734956976E52DBFC292E6DFB76E976164D17E4902594BFBAD87",
+      "observed": {
+        "bytes": 125870,
+        "sha256": "C5B15BEFF12EF734956976E52DBFC292E6DFB76E976164D17E4902594BFBAD87"
+      }
+    },
+    "落点名义诊断.csv": {
+      "expected_sha256": "29FB88195768D6400819C21784552BA666FF8980A878D00FEA07C803852A61AB",
+      "observed": {
+        "bytes": 1105,
+        "sha256": "29FB88195768D6400819C21784552BA666FF8980A878D00FEA07C803852A61AB"
+      }
+    },
+    "交付指纹.json": {
+      "expected_sha256": "B218F64756B479D3C03303811819551A5A933AA42736FA510C1E2BA20490CA09",
+      "observed": {
+        "bytes": 8683,
+        "sha256": "B218F64756B479D3C03303811819551A5A933AA42736FA510C1E2BA20490CA09"
+      }
+    }
+  },
+  "old_manifest_entries": {
+    "071adfad29a14eb68e41feb609ca31d6.stdout.stderr.txt": {
+      "expected": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "observed": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "matches": true
+    },
+    "071adfad29a14eb68e41feb609ca31d6.stdout.txt": {
+      "expected": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "observed": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "matches": true
+    },
+    "14a15a4ae4c0489ca82044d805df95a3.stdout.stderr.txt": {
+      "expected": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "observed": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "matches": true
+    },
+    "14a15a4ae4c0489ca82044d805df95a3.stdout.txt": {
+      "expected": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "observed": {
+        "bytes": 133,
+        "sha256": "2CB9286CE3A36B1980B245C5C44C14CEAA1D7E5CBA8897042138BB82D4E2CA42"
+      },
+      "matches": false
+    },
+    "3770633e0fce419492e96ed5bb35529f.stdout.stderr.txt": {
+      "expected": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "observed": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "matches": true
+    },
+    "3770633e0fce419492e96ed5bb35529f.stdout.txt": {
+      "expected": {
+        "bytes": 2030,
+        "sha256": "F340D08F6C4B2114037AFB3F36795C6E7D6A85E3E0018B19D0EA6FC50A8F1CEE"
+      },
+      "observed": {
+        "bytes": 2030,
+        "sha256": "F340D08F6C4B2114037AFB3F36795C6E7D6A85E3E0018B19D0EA6FC50A8F1CEE"
+      },
+      "matches": true
+    },
+    "7145e1ac6f4741e6826eb58474ec762a.stdout.stderr.txt": {
+      "expected": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "observed": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "matches": true
+    },
+    "7145e1ac6f4741e6826eb58474ec762a.stdout.txt": {
+      "expected": {
+        "bytes": 11174,
+        "sha256": "10AC0F2877144A2F1115E9EC48976E853EFFB0F09F2328F428E9EF8ED8F115BD"
+      },
+      "observed": {
+        "bytes": 11174,
+        "sha256": "10AC0F2877144A2F1115E9EC48976E853EFFB0F09F2328F428E9EF8ED8F115BD"
+      },
+      "matches": true
+    },
+    "74610200d5b5495d8101c7d2c9088d35.stdout.stderr.txt": {
+      "expected": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "observed": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "matches": true
+    },
+    "74610200d5b5495d8101c7d2c9088d35.stdout.txt": {
+      "expected": {
+        "bytes": 2290,
+        "sha256": "922675D7C1DA51C3389F7B09717F9C8BB8C8D8786CAA5CA2CEE44F1F06890E48"
+      },
+      "observed": {
+        "bytes": 2290,
+        "sha256": "922675D7C1DA51C3389F7B09717F9C8BB8C8D8786CAA5CA2CEE44F1F06890E48"
+      },
+      "matches": true
+    },
+    "A0_空数据启动验收.json": {
+      "expected": {
+        "bytes": 1036,
+        "sha256": "B2BE474D6992EDE1202F3C99FE42449B3E8D5B406CC387679E7D85F6EA9A4841"
+      },
+      "observed": {
+        "bytes": 1036,
+        "sha256": "B2BE474D6992EDE1202F3C99FE42449B3E8D5B406CC387679E7D85F6EA9A4841"
+      },
+      "matches": true
+    },
+    "A_允许依赖预期索引.json": {
+      "expected": {
+        "bytes": 440272,
+        "sha256": "A90F9E551A0B16AE6BFD3FCB0421C327A874504313D261282EABB29F4ED8192B"
+      },
+      "observed": {
+        "bytes": 440272,
+        "sha256": "A90F9E551A0B16AE6BFD3FCB0421C327A874504313D261282EABB29F4ED8192B"
+      },
+      "matches": true
+    },
+    "A_冻结直接原件.json": {
+      "expected": {
+        "bytes": 37007,
+        "sha256": "210B65DBD6810730A3A6C5CA3DF34A2C6C0772CD58BB4201F197E7CAAACB8192"
+      },
+      "observed": {
+        "bytes": 37007,
+        "sha256": "210B65DBD6810730A3A6C5CA3DF34A2C6C0772CD58BB4201F197E7CAAACB8192"
+      },
+      "matches": true
+    },
+    "A_物理键与窗口.json": {
+      "expected": {
+        "bytes": 4979,
+        "sha256": "31C4C0652B7106ABED328D8E8F50FCD3F5CC2AFEB91D959D9CA1CB58E12D8B38"
+      },
+      "observed": {
+        "bytes": 4979,
+        "sha256": "31C4C0652B7106ABED328D8E8F50FCD3F5CC2AFEB91D959D9CA1CB58E12D8B38"
+      },
+      "matches": true
+    },
+    "A_角窗来源.json": {
+      "expected": {
+        "bytes": 712,
+        "sha256": "4C6B07D784A6F6895DB9DB7E77889A4BDFA5782D3F6715217950DD747054C883"
+      },
+      "observed": {
+        "bytes": 712,
+        "sha256": "4C6B07D784A6F6895DB9DB7E77889A4BDFA5782D3F6715217950DD747054C883"
+      },
+      "matches": true
+    },
+    "active_dummy.py": {
+      "expected": {
+        "bytes": 356,
+        "sha256": "1EAE83757ED6D42D468E65B9C402994F62419DCEB7977D3CB62748B674BB525B"
+      },
+      "observed": {
+        "bytes": 356,
+        "sha256": "1EAE83757ED6D42D468E65B9C402994F62419DCEB7977D3CB62748B674BB525B"
+      },
+      "matches": true
+    },
+    "B_49-0_主几何.json": {
+      "expected": {
+        "bytes": 47731,
+        "sha256": "26DA7D868E6689327EFC900831C7A52D21BD69D95E9DE46AC19A8CDAD863C52B"
+      },
+      "observed": {
+        "bytes": 47731,
+        "sha256": "26DA7D868E6689327EFC900831C7A52D21BD69D95E9DE46AC19A8CDAD863C52B"
+      },
+      "matches": true
+    },
+    "B_49-0_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "62195FF1E99034DD78ECB241A024EF5CC7B022020BC1656753F87F114C35E303"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "62195FF1E99034DD78ECB241A024EF5CC7B022020BC1656753F87F114C35E303"
+      },
+      "matches": true
+    },
+    "B_49-1_主几何.json": {
+      "expected": {
+        "bytes": 47968,
+        "sha256": "84EB1A789DD434A9EE8CC0FF486A5F4BFA164E7E98B7D51B17450A19FE87400F"
+      },
+      "observed": {
+        "bytes": 47968,
+        "sha256": "84EB1A789DD434A9EE8CC0FF486A5F4BFA164E7E98B7D51B17450A19FE87400F"
+      },
+      "matches": true
+    },
+    "B_49-1_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "CF68D3834C3944A1E456CDCCCB24C76092DCA064FEBD3F5B37B937A642A6B655"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "CF68D3834C3944A1E456CDCCCB24C76092DCA064FEBD3F5B37B937A642A6B655"
+      },
+      "matches": true
+    },
+    "B_49-2_主几何.json": {
+      "expected": {
+        "bytes": 47943,
+        "sha256": "464A2F73DA1E6D59D06A4DFF3ECABACA01E07AC5D2E1E804551E0802D01E8A2D"
+      },
+      "observed": {
+        "bytes": 47943,
+        "sha256": "464A2F73DA1E6D59D06A4DFF3ECABACA01E07AC5D2E1E804551E0802D01E8A2D"
+      },
+      "matches": true
+    },
+    "B_49-2_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "89B68555342E6A02AB76DFB7936F983B9A5954B6FEE33FC1E00890CCE7DEEBF3"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "89B68555342E6A02AB76DFB7936F983B9A5954B6FEE33FC1E00890CCE7DEEBF3"
+      },
+      "matches": true
+    },
+    "B_49-3_主几何.json": {
+      "expected": {
+        "bytes": 47932,
+        "sha256": "D489CA58484E344B52D86B20428F333D59A2C07438ADB8DB755A18894594E862"
+      },
+      "observed": {
+        "bytes": 47932,
+        "sha256": "D489CA58484E344B52D86B20428F333D59A2C07438ADB8DB755A18894594E862"
+      },
+      "matches": true
+    },
+    "B_49-3_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "9E63F128AD6BECA973981EA5CE1291C8AF96F1A1B22D8021A7721AF3178CCDB0"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "9E63F128AD6BECA973981EA5CE1291C8AF96F1A1B22D8021A7721AF3178CCDB0"
+      },
+      "matches": true
+    },
+    "B_49-4_主几何.json": {
+      "expected": {
+        "bytes": 47912,
+        "sha256": "6D307D3DC4DCFE448E90831B072609C66C1092677AF19B0D9BE98A75982C2C06"
+      },
+      "observed": {
+        "bytes": 47912,
+        "sha256": "6D307D3DC4DCFE448E90831B072609C66C1092677AF19B0D9BE98A75982C2C06"
+      },
+      "matches": true
+    },
+    "B_49-4_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "C0697EFC08826AA9F1557469B37FDE592B5BA8209BEF9C244D492EBCF3549B75"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "C0697EFC08826AA9F1557469B37FDE592B5BA8209BEF9C244D492EBCF3549B75"
+      },
+      "matches": true
+    },
+    "B_49-5_主几何.json": {
+      "expected": {
+        "bytes": 47993,
+        "sha256": "D49565C307C7B988B206C2CB22518D44C5014401090FCF99EFE49F0CAB78F029"
+      },
+      "observed": {
+        "bytes": 47993,
+        "sha256": "D49565C307C7B988B206C2CB22518D44C5014401090FCF99EFE49F0CAB78F029"
+      },
+      "matches": true
+    },
+    "B_49-5_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "A503E66DF002BAF0026C9B300B0CF372F1ED353AB8B48E614E69479F2478BB12"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "A503E66DF002BAF0026C9B300B0CF372F1ED353AB8B48E614E69479F2478BB12"
+      },
+      "matches": true
+    },
+    "B_49-6_主几何.json": {
+      "expected": {
+        "bytes": 47969,
+        "sha256": "C42456A5C0BF46CF9BCD04D76D0CF9D94301BB980F2A8254EC0BA6A5BE1584C6"
+      },
+      "observed": {
+        "bytes": 47969,
+        "sha256": "C42456A5C0BF46CF9BCD04D76D0CF9D94301BB980F2A8254EC0BA6A5BE1584C6"
+      },
+      "matches": true
+    },
+    "B_49-6_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "4C184D39DBCDB978789F8554D0AF6D17AEC02DE82F6DAFEB4CEEFA532726E85B"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "4C184D39DBCDB978789F8554D0AF6D17AEC02DE82F6DAFEB4CEEFA532726E85B"
+      },
+      "matches": true
+    },
+    "B_49-7_主几何.json": {
+      "expected": {
+        "bytes": 47990,
+        "sha256": "E14114117B5141377E489EFD304AEA1927885AF209F35DB68D40F063C9FF84EA"
+      },
+      "observed": {
+        "bytes": 47990,
+        "sha256": "E14114117B5141377E489EFD304AEA1927885AF209F35DB68D40F063C9FF84EA"
+      },
+      "matches": true
+    },
+    "B_49-7_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "8B50F78FE2E06A19DFAF892EB2BA356729C7F87F55F1C5648F15455CE915DD90"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "8B50F78FE2E06A19DFAF892EB2BA356729C7F87F55F1C5648F15455CE915DD90"
+      },
+      "matches": true
+    },
+    "B_49-8_主几何.json": {
+      "expected": {
+        "bytes": 47953,
+        "sha256": "7F8FCF81CC35CAA98101AF3F8B40AAFC121FF10CC854BE273D4D0F5D5C2FD980"
+      },
+      "observed": {
+        "bytes": 47953,
+        "sha256": "7F8FCF81CC35CAA98101AF3F8B40AAFC121FF10CC854BE273D4D0F5D5C2FD980"
+      },
+      "matches": true
+    },
+    "B_49-8_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "CE3D57014821504598681420D733407CE9D8F762692268BBB074CD66338D44E8"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "CE3D57014821504598681420D733407CE9D8F762692268BBB074CD66338D44E8"
+      },
+      "matches": true
+    },
+    "B_49_网格排名及八区段.json": {
+      "expected": {
+        "bytes": 3049,
+        "sha256": "2635A8F8BD4C3005F459D494F3B244C692472FFF4E5316D440FAB1B020904C4A"
+      },
+      "observed": {
+        "bytes": 3049,
+        "sha256": "2635A8F8BD4C3005F459D494F3B244C692472FFF4E5316D440FAB1B020904C4A"
+      },
+      "matches": true
+    },
+    "B_E0_只读接口.json": {
+      "expected": {
+        "bytes": 85,
+        "sha256": "5A870B0C450A24D53AF48D452B3E9079933370B1A34CD19DB6F543915B8C7724"
+      },
+      "observed": {
+        "bytes": 85,
+        "sha256": "5A870B0C450A24D53AF48D452B3E9079933370B1A34CD19DB6F543915B8C7724"
+      },
+      "matches": true
+    },
+    "B_F0_主几何.json": {
+      "expected": {
+        "bytes": 47811,
+        "sha256": "4C76603A04688FDE3D0FFDC8C957CF080E23C08DD52F29ED9942EB6D879B1639"
+      },
+      "observed": {
+        "bytes": 47811,
+        "sha256": "4C76603A04688FDE3D0FFDC8C957CF080E23C08DD52F29ED9942EB6D879B1639"
+      },
+      "matches": true
+    },
+    "B_F0_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "4100AC24B3EA121C829DDD27191F160619ABAC74DA847E81D3B7F6988FD6B9A9"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "4100AC24B3EA121C829DDD27191F160619ABAC74DA847E81D3B7F6988FD6B9A9"
+      },
+      "matches": true
+    },
+    "B_F1_主几何.json": {
+      "expected": {
+        "bytes": 47759,
+        "sha256": "ABD0CEF4C503ABCFC18F14644BF11E1D9B86514E20D02E2623C0D68B11842394"
+      },
+      "observed": {
+        "bytes": 47759,
+        "sha256": "ABD0CEF4C503ABCFC18F14644BF11E1D9B86514E20D02E2623C0D68B11842394"
+      },
+      "matches": true
+    },
+    "B_F1_同姿几何缓存.pkl": {
+      "expected": {
+        "bytes": 30498,
+        "sha256": "2D2307A56624710F3E722013DEB624FD509FFC8772B660F730B47001C9D3A5E5"
+      },
+      "observed": {
+        "bytes": 30498,
+        "sha256": "2D2307A56624710F3E722013DEB624FD509FFC8772B660F730B47001C9D3A5E5"
+      },
+      "matches": true
+    },
+    "B_主几何实际输入.json": {
+      "expected": {
+        "bytes": 60083,
+        "sha256": "CF40F4FC2A79E103E6DD46DFE603E6CDF33C3E51F9BB7B875454A69DAD378B42"
+      },
+      "observed": {
+        "bytes": 60083,
+        "sha256": "CF40F4FC2A79E103E6DD46DFE603E6CDF33C3E51F9BB7B875454A69DAD378B42"
+      },
+      "matches": true
+    },
+    "ca5f0a9e8c924442bd4402b50dc6438d.stdout.stderr.txt": {
+      "expected": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "observed": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "matches": true
+    },
+    "ca5f0a9e8c924442bd4402b50dc6438d.stdout.txt": {
+      "expected": {
+        "bytes": 11543,
+        "sha256": "1DC85D36D72DD72AD0FD6AC661C618FAC97EDDC02A9DCB3E56EC5A6D4736EA6A"
+      },
+      "observed": {
+        "bytes": 11543,
+        "sha256": "1DC85D36D72DD72AD0FD6AC661C618FAC97EDDC02A9DCB3E56EC5A6D4736EA6A"
+      },
+      "matches": true
+    },
+    "deliver.py": {
+      "expected": {
+        "bytes": 8022,
+        "sha256": "6113E62B8DF70C2F204B578342AC8FEA95D45754C83A5DFE8C73930DA4BA7836"
+      },
+      "observed": {
+        "bytes": 8022,
+        "sha256": "6113E62B8DF70C2F204B578342AC8FEA95D45754C83A5DFE8C73930DA4BA7836"
+      },
+      "matches": true
+    },
+    "dummy.py": {
+      "expected": {
+        "bytes": 236,
+        "sha256": "713380E3E15FF7345B3C68C6D4DCF439D2BECEBAAC8EC6174E846C49718DB101"
+      },
+      "observed": {
+        "bytes": 236,
+        "sha256": "713380E3E15FF7345B3C68C6D4DCF439D2BECEBAAC8EC6174E846C49718DB101"
+      },
+      "matches": true
+    },
+    "fd6e58d812fb42adb6e93eff7f6281ca.stdout.stderr.txt": {
+      "expected": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "observed": {
+        "bytes": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "matches": true
+    },
+    "fd6e58d812fb42adb6e93eff7f6281ca.stdout.txt": {
+      "expected": {
+        "bytes": 40,
+        "sha256": "B21A5B525340D2B6D0725495BEA8199AE80FB904BDAD4983D750F162017446CF"
+      },
+      "observed": {
+        "bytes": 40,
+        "sha256": "B21A5B525340D2B6D0725495BEA8199AE80FB904BDAD4983D750F162017446CF"
+      },
+      "matches": true
+    },
+    "formula_read.py": {
+      "expected": {
+        "bytes": 855,
+        "sha256": "DCD220C4347FE392047B1B39A6F78E0D60ADBED53752AF3B83A0B33CA8BF3781"
+      },
+      "observed": {
+        "bytes": 855,
+        "sha256": "DCD220C4347FE392047B1B39A6F78E0D60ADBED53752AF3B83A0B33CA8BF3781"
+      },
+      "matches": true
+    },
+    "geom_common.py": {
+      "expected": {
+        "bytes": 5970,
+        "sha256": "30458C8D4A757976A3FA2BF270C68B2157385F76AE66AEAE87A02B2BD654AEDB"
+      },
+      "observed": {
+        "bytes": 5970,
+        "sha256": "30458C8D4A757976A3FA2BF270C68B2157385F76AE66AEAE87A02B2BD654AEDB"
+      },
+      "matches": true
+    },
+    "inspect.py.txt": {
+      "expected": {
+        "bytes": 1103,
+        "sha256": "6DB9B0277681065BAD97C2B0FB20AD265DC84C4401C5D2441568423BEFAE6C09"
+      },
+      "observed": {
+        "bytes": 1103,
+        "sha256": "6DB9B0277681065BAD97C2B0FB20AD265DC84C4401C5D2441568423BEFAE6C09"
+      },
+      "matches": true
+    },
+    "legacy.py": {
+      "expected": {
+        "bytes": 2303,
+        "sha256": "FAFE1FBF8DBCC8974A5ACB8C971DB400855AE011CB63EBE85E0719F26EAFF2D8"
+      },
+      "observed": {
+        "bytes": 2303,
+        "sha256": "FAFE1FBF8DBCC8974A5ACB8C971DB400855AE011CB63EBE85E0719F26EAFF2D8"
+      },
+      "matches": true
+    },
+    "meter.py": {
+      "expected": {
+        "bytes": 2002,
+        "sha256": "E753ABF202483BCEAE6355F5C755EC33417B42B9859FB66968DE9AC4F68610E1"
+      },
+      "observed": {
+        "bytes": 2002,
+        "sha256": "E753ABF202483BCEAE6355F5C755EC33417B42B9859FB66968DE9AC4F68610E1"
+      },
+      "matches": true
+    },
+    "preflight.py": {
+      "expected": {
+        "bytes": 1516,
+        "sha256": "50282B754AFAAADDAFB46C5A66E865E78E911F9F402A5F11E6CD0A02100DEE11"
+      },
+      "observed": {
+        "bytes": 1516,
+        "sha256": "50282B754AFAAADDAFB46C5A66E865E78E911F9F402A5F11E6CD0A02100DEE11"
+      },
+      "matches": true
+    },
+    "register.py": {
+      "expected": {
+        "bytes": 5899,
+        "sha256": "117B00F0B58ACC3D0DD9A0A978BFED049F3E530547BCEFFC2C443C3F2BE02178"
+      },
+      "observed": {
+        "bytes": 5899,
+        "sha256": "117B00F0B58ACC3D0DD9A0A978BFED049F3E530547BCEFFC2C443C3F2BE02178"
+      },
+      "matches": true
+    },
+    "run_b.py": {
+      "expected": {
+        "bytes": 2231,
+        "sha256": "A0AB10A098276D067FB1D0BF600757E374E4BBC5D521D83C9CC4AC703BDCCAD1"
+      },
+      "observed": {
+        "bytes": 2231,
+        "sha256": "A0AB10A098276D067FB1D0BF600757E374E4BBC5D521D83C9CC4AC703BDCCAD1"
+      },
+      "matches": true
+    },
+    "supervisor.py": {
+      "expected": {
+        "bytes": 4772,
+        "sha256": "B4099835215FFCB17E3F1398EE44704259D7D2C94684AF06884AB39B96BE727C"
+      },
+      "observed": {
+        "bytes": 4772,
+        "sha256": "B4099835215FFCB17E3F1398EE44704259D7D2C94684AF06884AB39B96BE727C"
+      },
+      "matches": true
+    },
+    "停点_调用链与账.json": {
+      "expected": {
+        "bytes": 2233,
+        "sha256": "D6E07E1B9DC36D11D627495A78B4B5922CE3C7730D1BFCD90DDE980144BD6875"
+      },
+      "observed": {
+        "bytes": 2233,
+        "sha256": "D6E07E1B9DC36D11D627495A78B4B5922CE3C7730D1BFCD90DDE980144BD6875"
+      },
+      "matches": true
+    },
+    "冻结输入终检.json": {
+      "expected": {
+        "bytes": 64899,
+        "sha256": "2C95DD05A07B41162EAEBC27E5C7C4FBC9AABE42080224769E021AFB2BE626EC"
+      },
+      "observed": {
+        "bytes": 64899,
+        "sha256": "2C95DD05A07B41162EAEBC27E5C7C4FBC9AABE42080224769E021AFB2BE626EC"
+      },
+      "matches": true
+    },
+    "空数据后代PID.txt": {
+      "expected": {
+        "bytes": 5,
+        "sha256": "50A7EB92D658A7EB5137A53069B10EE56C6A9622938986110625888104DD76E6"
+      },
+      "observed": {
+        "bytes": 5,
+        "sha256": "50A7EB92D658A7EB5137A53069B10EE56C6A9622938986110625888104DD76E6"
+      },
+      "matches": true
+    },
+    "空数据尾段回执.json": {
+      "expected": {
+        "bytes": 135,
+        "sha256": "FE6A0FF35E7174C2BDA9AC7284041E26838AF8A7BE2784905B6CBD764856B7D2"
+      },
+      "observed": {
+        "bytes": 135,
+        "sha256": "FE6A0FF35E7174C2BDA9AC7284041E26838AF8A7BE2784905B6CBD764856B7D2"
+      },
+      "matches": true
+    },
+    "联合审核报告.md": {
+      "expected": {
+        "bytes": 4159,
+        "sha256": "B52F60212E0DEFF6CF3751B0D30F34FB47205348F4485F8CEE19F50E0D7853F6"
+      },
+      "observed": {
+        "bytes": 4159,
+        "sha256": "B52F60212E0DEFF6CF3751B0D30F34FB47205348F4485F8CEE19F50E0D7853F6"
+      },
+      "matches": true
+    },
+    "落点名义诊断.csv": {
+      "expected": {
+        "bytes": 1105,
+        "sha256": "29FB88195768D6400819C21784552BA666FF8980A878D00FEA07C803852A61AB"
+      },
+      "observed": {
+        "bytes": 1105,
+        "sha256": "29FB88195768D6400819C21784552BA666FF8980A878D00FEA07C803852A61AB"
+      },
+      "matches": true
+    }
+  },
+  "old_tail_receipt": {
+    "bytes": 385,
+    "sha256": "48AB46E5DCADE04F43BA3FE2311C7B4468B7818220A408A9B4DFDB34E7E66C50"
+  },
+  "old_tail_prefix_observed": "49613817C48D3E484197682512B13AC91599C06D3700900F74FFD098FFDF1C5F",
+  "old_tail_prefix_expected": "49613817C48D3E484197682512B13AC91599C06D3700900F74FFD098FFDF1C5F",
+  "old_tail_prefix_verified": true,
+  "old_operation_counts": {
+    "A/arithmetic": 2,
+    "A/test": 2,
+    "A/read": 2,
+    "B/read": 1,
+    "B/geom": 11,
+    "D/read": 1,
+    "D/report": 1
+  },
+  "new_research_calls": 0,
+  "round_solve_used": 12523,
+  "round_solve_remaining": 11477
+}

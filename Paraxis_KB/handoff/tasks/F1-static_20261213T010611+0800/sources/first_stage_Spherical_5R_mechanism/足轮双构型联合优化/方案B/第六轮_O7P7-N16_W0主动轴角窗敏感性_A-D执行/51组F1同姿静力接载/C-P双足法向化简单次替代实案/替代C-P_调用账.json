@@ -1,0 +1,36 @@
+{
+  "physical_key": "A/F1/+16mm/W0/51",
+  "single_replacement_calls": 1,
+  "reserved": [
+    {
+      "event": "reserve",
+      "monotonic_ns": 173385832866300,
+      "id": "83ecee35e45f439c980a534305cc9390",
+      "run": "eebebed6f656443b924d69a3fd6dfea6",
+      "key": "C-P-replacement-normal",
+      "physical_key": "A/F1/+16mm/W0/51",
+      "replaces": "f29b7cbd5c174a54b0a629154f866d2f",
+      "original_work_matrix_sha256": "6992D66F6C98CAB91630B81E3AC8073C63B1B10A83264BA8F56F883D9CDAE915",
+      "reduced_matrix_sha256": "526AE1BB833864AE61F87E3F1433400CCDF4EE6F3273AE1ECCE25695D5A0754D",
+      "method": "highs-ds",
+      "maxiter": 500,
+      "solver_time_limit_s": 20.868577499999997,
+      "deadline_ns": 173409301417400,
+      "nominal_query_N": 1.0
+    }
+  ],
+  "arithmetic_attempts": 1,
+  "c_p_positive_pass": false,
+  "at_least_1_N": false,
+  "right_accepted_interval_N": null,
+  "right_candidate_interval_N": [
+    0.9999999799999929,
+    0.9999999800000071
+  ],
+  "cumulative": 12529,
+  "remaining": 11471,
+  "old_C_P_failure_preserved": true,
+  "sealed": [
+    "D-P"
+  ]
+}

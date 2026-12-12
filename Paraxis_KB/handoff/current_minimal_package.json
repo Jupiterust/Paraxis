@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-12T20:16:16+08:00",
+  "created": "2026-12-13T01:06:11+08:00",
   "root_mapping": {
     "package_root": "Paraxis_KB",
     "project_root": "E:\\Paraxis"
@@ -14,7 +14,7 @@
     {
       "path": "Paraxis_KB/tools/kb.py",
       "exists": true,
-      "bytes": 29963
+      "bytes": 30220
     },
     {
       "path": "Paraxis_KB/tools/verify.py",
@@ -34,12 +34,12 @@
     {
       "path": "Paraxis_KB/backup/PLAN.md",
       "exists": true,
-      "bytes": 3840
+      "bytes": 4254
     },
     {
       "path": "Paraxis_KB/START_HERE.md",
       "exists": true,
-      "bytes": 3176
+      "bytes": 3541
     },
     {
       "path": "Paraxis_KB/BASELINE.md",
@@ -49,12 +49,12 @@
     {
       "path": "Paraxis_KB/CURRENT_STATE.md",
       "exists": true,
-      "bytes": 6297
+      "bytes": 8710
     },
     {
       "path": "Paraxis_KB/WORKFLOW.md",
       "exists": true,
-      "bytes": 5448
+      "bytes": 8779
     },
     {
       "path": "Paraxis_KB/index/SCHEMA.md",
@@ -64,22 +64,22 @@
     {
       "path": "Paraxis_KB/index/evidence.jsonl",
       "exists": true,
-      "bytes": 22392
+      "bytes": 29240
     },
     {
       "path": "Paraxis_KB/index/study_index.jsonl",
       "exists": true,
-      "bytes": 3545
+      "bytes": 3790
     },
     {
       "path": "Paraxis_KB/index/events.jsonl",
       "exists": true,
-      "bytes": 7263
+      "bytes": 10151
     },
     {
       "path": "Paraxis_KB/index/authorizations.jsonl",
       "exists": true,
-      "bytes": 3457
+      "bytes": 6752
     },
     {
       "path": "Paraxis_KB/index/scan.json",

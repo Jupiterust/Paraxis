@@ -1,6 +1,6 @@
 # Paraxis_KB 治理状态 · V1.1
 
-2026-12-13 已纳入 Git 版本管理。B、C、D 的归档和后续分析分开登记。监督角色为分析 Agent 2，未代签。下表中 A1 指分析 Agent 1。治理状态与 [数学状态](CURRENT_STATE.md) 分账。
+2026-12-13 已纳入 Git 版本管理。F1 专项结项与后续计划分开登记。监督角色为分析 Agent 2，未代签。下表中 A1 指分析 Agent 1。治理状态与 [数学状态](CURRENT_STATE.md) 分账。
 
 |事项|优先级、负责人、版本|已完成与依据|余项及下一步|JP 授权|
 |---|---|---|---|---|
@@ -11,7 +11,7 @@
 |独立备份|P0 A1 V1.1|D 盘 Disk 0，与 E Disk 1 分离，backup/PLAN.md、backup_200607.json|每次重要发布检查 D 容量及新成功摘要，未做异地备份|D 已授权，新云端需 JP|
 |恢复|P0 A1 V1.1|backup/restore_AB.json、restore_AC.json，A+B 及 A+C 文件级通过|迁机时重核环境及 CAD 外链|本地已授权，实案另批|
 |工具与测试|P1 A1 V1.1|tools/kb.py、backup.py、verify.py、restore.py，tests/behavior_tests.json 六项通过|更新工具后重测，单发布者操作|已授权|
-|F1-static|P1 A1 V1.1|[A 包历史目录](handoff/tasks/F1-static_20261212T201616+0800/manifest.json)，tests/package_portable.json|用包内 verify.py 核验，签批到件后换新时间戳|本地已授权|
+|F1-static|P1 A1 V1.1|[A 包历史目录](handoff/tasks/F1-static_20261212T201616+0800/manifest.json)，tests/package_portable.json|结项版查 handoff/tasks 下含 evidence:dual-final 的 F1-static 清单，用包内 verify.py 核验|本地已授权|
 |扫描历史|P1 A1 V1.1|index/scan_history.jsonl 和 scan.json，快照恢复对见 snapshots|仅元数据，移动及内容变化数未知。若扫描半写，先保留现场再按上一个匹配对恢复|已授权|
 |历史全审及工程验证|P2 各交付方 原版本|index/study_index.jsonl 可定位|按后续研究需要核原件，未全面重审或复开 CAD|新研究按原流程|
 
