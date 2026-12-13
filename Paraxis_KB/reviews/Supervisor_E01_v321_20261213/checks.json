@@ -1,0 +1,158 @@
+{
+  "scope": "offline only, no subject execution",
+  "identities": {
+    "19_首批正式执行任务书_V1.1.md": "E200418DF91B546256BDF4FB82BFACA9B0E36598C5101B76D0F9EB265347395C",
+    "20_规范附件指纹.csv": "9F07E45C8C180431627CDBA517B3104A4ED667721278EC02D9F0558CFD6CF59A",
+    "04_program.json": "7010DFD4A48C4DF8A2275E8928B948F5AD1A6CC3974E91C5704DDA1A899041A8",
+    "08_launch.ps1": "FEA4F2D72EE2F4C84D208D7A253D3B3709537088477AA34D28FD39274A600CC3",
+    "Paraxis_E0E1_v3.2.1_首批任务书V1.1_独立复审.zip": "DF47AE53D3783E8045EAF9CAE74F41E15E45D3AB214263EB5A322D838C506FAC",
+    "Paraxis_E0E1_v3.2.1_首批任务书V1.1_包外回执.json": "83AD6ACF7599FD91C4A0DDCEE46564EE9DC9BD39B86BA18C7E1E76A0D22B9656"
+  },
+  "zip_files": 73,
+  "norm": 34,
+  "sources": 24,
+  "local_source_matches": 24,
+  "basis": 3,
+  "dependency_bytes_matched": 425,
+  "shell_hash_match": true,
+  "workspace_copies": 2,
+  "python_sources": 13,
+  "AST_calls": 2038,
+  "mapped_signature_rebind": 827,
+  "partial": [
+    [
+      "protocol",
+      119
+    ]
+  ],
+  "dynamic_rows": 43,
+  "reported_checks_only": 168,
+  "P01": {
+    "ordered_requests": 192,
+    "classes": {
+      "lower_closed": 8,
+      "planar_inverse": 8,
+      "proxy_from_points": 8,
+      "analytic_state": 1,
+      "n16_inverse": 2,
+      "n16_proxy": 2,
+      "assemble": 1,
+      "bound": 1
+    },
+    "expected_entries": 31,
+    "actual": null,
+    "journal_expected": 813,
+    "profile_expected": 33,
+    "design_only_order_digest": "D01F72B7E078D1993B0D15BFE69B418071367E0ABC9DBDE96BD994C91BDC1906"
+  },
+  "P02": {
+    "ordered_requests": 193,
+    "classes": {
+      "lower_closed": 8,
+      "planar_inverse": 8,
+      "proxy_from_points": 8,
+      "analytic_state": 1,
+      "n16_inverse": 2,
+      "n16_proxy": 2,
+      "assemble": 1,
+      "bound": 1
+    },
+    "expected_entries": 31,
+    "actual": null,
+    "journal_expected": 818,
+    "profile_expected": 34,
+    "design_only_order_digest": "E52F1F17A79C01ABB454C224129B9854D513B17E20C217C8CACBD19838E34467"
+  },
+  "full_units": 78,
+  "planned_trees": 65,
+  "conditional_units": 8,
+  "unit_seconds": [
+    0,
+    76,
+    510,
+    418,
+    500,
+    220,
+    108,
+    0
+  ],
+  "stage_seconds": [
+    120,
+    120,
+    570,
+    500,
+    570,
+    270,
+    180,
+    120
+  ],
+  "planning_sum_s": 2450,
+  "offline_ns": 560849147200,
+  "offline_cumulative_ns": 3395528056100,
+  "reported_engineering": {
+    "approved_seconds": 0,
+    "batch_proposed_s": 240,
+    "planned_s": 2450,
+    "roots": 0,
+    "tests": 0,
+    "trees": 0,
+    "empty": 0,
+    "debug": 0,
+    "injection": 0,
+    "reservation": 0,
+    "formal_clock": 0
+  },
+  "reported_math": {
+    "total": 24000,
+    "used": 12530,
+    "remaining": 11470,
+    "dispatch_g0_s": 0,
+    "G1": 0,
+    "operations": 0,
+    "actual_case_calls": 0,
+    "promoted": 0
+  },
+  "anchor_checks": [
+    90,
+    91,
+    92,
+    97,
+    101,
+    103,
+    104,
+    105,
+    111,
+    113,
+    127,
+    128,
+    129,
+    134
+  ],
+  "prefix_dual": [
+    "E0.confirm",
+    "E0.json",
+    "E0.seal",
+    "P01.audit",
+    "P01.boss",
+    "P01.clock",
+    "P01.close",
+    "P01.outer",
+    "P01.redeemed",
+    "P01.root",
+    "authority.json"
+  ],
+  "changed_in_04": [
+    "03_program/authority.py",
+    "03_program/evidence.py",
+    "03_program/runner.py",
+    "08_launch.ps1",
+    "08_environment.json",
+    "05_static.py"
+  ],
+  "old_D1_counterexample_ms": {
+    "delta": 20,
+    "late": 5,
+    "old_accepts": true,
+    "new_accepts": false
+  }
+}

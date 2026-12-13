@@ -1,0 +1,130 @@
+{
+  "version": "G0 v3",
+  "zip": "B2C4DEBEE305BA37E95D0C9638D6E059D5074458BB3008216DF8AC3ABB641AC1",
+  "receipt": "B9B7018CC84C253F676EC87B15EAB5E11CF66AF55C6C6762076C3EC5D9D2C57D",
+  "manifest": "7808B1468F64106D3BD02808C573797809C99B92DCF232EBF613C79B2DE153D0",
+  "registered": 92,
+  "orig": 59,
+  "history": {
+    "01/run01": {
+      "lines": 4,
+      "head": "1e941767b7457650641302bde6044e79f36a7a276d068088a34255c88826f246"
+    },
+    "02/run02": {
+      "lines": 25,
+      "head": "099d04648cce6ec446d994e0c30e01aed92967ca6014221c874bef5313d14dc5"
+    },
+    "03/v1/debug01": {
+      "lines": 293,
+      "head": "9473ece13048d2548476d4aa7abce9a8f4b71e6234c5ddda1727be2bb1073e87"
+    },
+    "03/v2/debug02": {
+      "lines": 418,
+      "head": "8ee4e784de7e40df8ee0d19e55bdfa43c15b432f67d760cba343785048ca02e0"
+    },
+    "03/formal": {
+      "lines": 419,
+      "head": "5eb92ab12e581438d686399258edccfae24ae30f4922f3952f0407f18bf296af"
+    }
+  },
+  "times_ns": {
+    "raw_events": 1159,
+    "links": 1413,
+    "timed": 1405,
+    "parts": [
+      378032000,
+      464903730300,
+      201832500,
+      244434359000,
+      1412442000,
+      17701331200,
+      120932033700,
+      5555462100,
+      120463441100,
+      48674400000
+    ],
+    "old06_segmented": 404739110100,
+    "old06_continuous": 1024657063900,
+    "late": 75979190800,
+    "gap": 1461459545600,
+    "work": 748119136900,
+    "continuous": 3234235746400,
+    "min_if_work_charged": 1152858247000,
+    "min_g0_over_if_work_charged": 252858247000,
+    "continuous_total_over": 534235746400
+  },
+  "batches": [
+    {
+      "n": 20,
+      "sum_s": 252,
+      "cap_s": 285,
+      "overhead_s": 33,
+      "max_room_after_ns_before_tails": 210260889900
+    },
+    {
+      "n": 11,
+      "sum_s": 136,
+      "cap_s": 166,
+      "overhead_s": 30,
+      "max_room_after_ns_before_tails": 329260889900
+    },
+    {
+      "n": 13,
+      "sum_s": 269,
+      "cap_s": 300,
+      "overhead_s": 31,
+      "max_room_after_ns_before_tails": 195260889900
+    }
+  ],
+  "protected": [
+    [
+      "geometry_ops",
+      "planar_inverse",
+      "planar_inverse"
+    ],
+    [
+      "geometry_ops",
+      "lower_closed",
+      "lower_closed"
+    ],
+    [
+      "geometry_ops",
+      "analytic_state",
+      "analytic_state"
+    ],
+    [
+      "legacy_terms",
+      "inverse",
+      "n16_inverse"
+    ],
+    [
+      "legacy_terms",
+      "geometry",
+      "n16_proxy"
+    ],
+    [
+      "legacy_terms",
+      "distance_components_from_points",
+      "proxy_from_points"
+    ],
+    [
+      "proof",
+      "assemble",
+      "assemble"
+    ],
+    [
+      "proof",
+      "bound",
+      "bound"
+    ]
+  ],
+  "parsed": 13,
+  "arity_issues": [
+    {
+      "call": "g.arm(due)",
+      "line": 54,
+      "formal": "self",
+      "definition": 57
+    }
+  ]
+}

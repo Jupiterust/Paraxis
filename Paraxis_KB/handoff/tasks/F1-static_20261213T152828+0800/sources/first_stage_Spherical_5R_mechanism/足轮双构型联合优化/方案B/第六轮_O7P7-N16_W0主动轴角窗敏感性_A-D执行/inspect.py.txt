@@ -1,0 +1,20 @@
+from meter import *
+d=read('A_冻结直接原件.json')['direct'];i=read('A_允许依赖预期索引.json')
+with op('read','公式与原扭簧、独立载荷入口审计'):
+ for k in ('S09','T04','T14','T17','T18'):
+    p=Path(d[k]);print(k,p.name)
+    t=p.read_text('utf8').splitlines()
+    if k=='S09':print('\n'.join(t))
+    elif k=='T04':print('\n'.join(t[:60]))
+    elif k=='T14':
+        for j,l in enumerate(t):
+            if l.startswith(('def circle','def inverse')):print('\n'.join(t[j:j+48]))
+    elif k=='T17':
+        for j,l in enumerate(t):
+            if l.startswith(('def independent_wrench_map','def conservative_band')):print('\n'.join(t[j:j+30]))
+    else:
+        print([(j+1,l) for j,l in enumerate(t) if l.startswith('def ')])
+ for k in ('S06','S13'):
+    j=obj(Path(d[k]));print(k,list(j))
+    if k=='S06':print('theta',j['info']['theta'],'n16',[f['angle'] for f in j['info']['foot']],'issues',j['issues'],'detail',j['details'].keys(),'root',j['details']['local_root'])
+    else:print('angles',j['result']['axes_deg'],j['result']['N16_deg'],'f0 points',j['geometry']['theta'])

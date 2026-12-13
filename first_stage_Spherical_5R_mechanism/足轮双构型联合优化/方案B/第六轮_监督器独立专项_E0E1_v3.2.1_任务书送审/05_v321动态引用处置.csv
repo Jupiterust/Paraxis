@@ -1,0 +1,44 @@
+﻿模块,行,调用,推定,静态处置，运行待验
+jobguard,54,self.errors.append,jobguard.Guard.errors.append,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,70,self.timer.start,jobguard.Guard.timer.start,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,82,self.stop.set,jobguard.Guard.stop.set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,134,self.stop.is_set,jobguard.Guard.stop.is_set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,165,self.done.set,jobguard.Guard.done.set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,174,self.members.items,jobguard.Guard.members.items,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,67,self.done.wait,jobguard.Guard.done.wait,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,76,self.receipts.append,jobguard.Guard.receipts.append,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,90,self.members.items,jobguard.Guard.members.items,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,102,self.stop.is_set,jobguard.Guard.stop.is_set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,126,op,op,OpenProcess 需实测权限
+jobguard,129,self.stop.is_set,jobguard.Guard.stop.is_set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,140,self.members.items,jobguard.Guard.members.items,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,190,self.stop.is_set,jobguard.Guard.stop.is_set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,56,self.stop.is_set,jobguard.Guard.stop.is_set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,87,self.receipts.append,jobguard.Guard.receipts.append,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,120,resume,resume,NtResumeProcess 需动态验证
+jobguard,146,self.exits.append,jobguard.Guard.exits.append,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,168,self.timer.join,jobguard.Guard.timer.join,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,171,self.p.wait,jobguard.Guard.p.wait,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,183,self.p._handle.Close,jobguard.Guard.p._handle.Close,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,168,self.timer.is_alive,jobguard.Guard.timer.is_alive,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+jobguard,155,self.members.values,jobguard.Guard.members.values,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+ports,79,self.stack.append,ports.Session.stack.append,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+ports,89,self.stack.pop,ports.Session.stack.pop,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+ports,134,protected,protected,native 闭包转发 _v3_permit
+ports,29,session.reported.is_set,ports.Session.reported.is_set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+ports,30,session.reported.set,ports.Session.reported.set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+ports,98,marker[5],marker[5],Session._invoke.fingerprint 零参
+ports,106,marker[5],marker[5],Session._invoke.fingerprint 零参
+protocol,109,self.faults.append,protocol.Kernel.faults.append,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+protocol,185,self.stack.pop,protocol.Kernel.stack.pop,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+protocol,111,self.faults.append,protocol.Kernel.faults.append,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+protocol,115,self.faults.append,protocol.Kernel.faults.append,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+protocol,165,self.stack.append,protocol.Kernel.stack.append,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+protocol,60,self.path.open,protocol.Journal.path.open,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+protocol,215,self.nodes.values,protocol.Kernel.nodes.values,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+runner,24,exec,exec,指纹白名单编译字节，待验实际装载
+supervisor,17,approve,approve,authority.approve(spec)
+supervisor,165,g.stop.is_set,jobguard.Guard.stop.is_set,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+supervisor,76,claim,claim,"authority.claim(ident,spec_sha,D)"
+supervisor,159,k.nodes.items,protocol.Kernel.nodes.items,容器、文件、线程或 Popen 对象成员，标准库及句柄运行待验
+worker,71,exec,exec,指纹白名单编译字节，待验实际装载

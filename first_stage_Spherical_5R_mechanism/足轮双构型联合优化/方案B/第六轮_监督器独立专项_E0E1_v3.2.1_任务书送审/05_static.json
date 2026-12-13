@@ -1,0 +1,9289 @@
+{
+ "files": {
+  "authority": "bd569d58acdcf643e6f2a9f15c3859708944e5f4a37f30f923e00479a4b3092c",
+  "empty/geometry_ops": "b1e0d3b9efc8331636902bb2c5aab950acf590ec0020cb98682311becd638c8e",
+  "empty/legacy_terms": "afc3432bdcf5332822d63f56241f5a5b1ae8cd165daa52993df444c72a0eb3ba",
+  "empty/proof": "7822d64626e6234209ccfa4bb338bcacca94fa3eaa83a11e379d895c3bc03449",
+  "evidence": "bf26a6de3c4d2f3a8ef816bb749ddbf6fa12bc712f808b56be7a838361f5c5a5",
+  "jobguard": "8482b720d4e13201fb37f853eb2a78d91dda80f99a0faf43b7fd3e4995d3f65e",
+  "payload": "33e1f111b7eb82c15e88c4e42b524135271c80688be31f05c773298cb8bb21ae",
+  "ports": "6219e008b8dc666bd03dac89645604b6f1ff5ff70f86a91bbce2ac7f583f6cac",
+  "protocol": "1577376cd902b92eca22010ec84bc1cf62525ea8bf48ea48cd90dcfbbda87f70",
+  "runner": "f657322aace077c0dfa43e717fac494ee324e808650cb7b1901e032233eb48eb",
+  "supervisor": "fe41ad349f004ee3cb6119b666e961e210cb265a5e35d8ae354e59fc2d5f124f",
+  "winwatch": "8a1132681316b124ec087b319524ce0b6feb3e8808eff84dddb0632938690a13",
+  "worker": "cb75cfc8c2414f57205b57bc7f8ab0d0a23c362f86464e41c5db7ba484463b55"
+ },
+ "calls": [
+  [
+   "authority",
+   17,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "authority",
+   28,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   31,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   32,
+   "strict",
+   "authority.strict",
+   18,
+   "已静态确认",
+   "(raw)",
+   "raw"
+  ],
+  [
+   "authority",
+   35,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   49,
+   "read",
+   "authority.read",
+   16,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   50,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   56,
+   "read",
+   "authority.read",
+   16,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   57,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   59,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   60,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   63,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   68,
+   "read",
+   "authority.read",
+   16,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   73,
+   "read",
+   "authority.read",
+   16,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   73,
+   "read",
+   "authority.read",
+   16,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   86,
+   "read",
+   "authority.read",
+   16,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   90,
+   "paths",
+   "authority.paths",
+   85,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "authority",
+   92,
+   "paths",
+   "authority.paths",
+   85,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "authority",
+   93,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   94,
+   "strict",
+   "authority.strict",
+   18,
+   "已静态确认",
+   "(raw)",
+   "raw"
+  ],
+  [
+   "authority",
+   99,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   100,
+   "both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "authority",
+   101,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   109,
+   "paths",
+   "authority.paths",
+   85,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "authority",
+   109,
+   "read",
+   "authority.read",
+   16,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   109,
+   "read",
+   "authority.read",
+   16,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   121,
+   "grant",
+   "authority.grant",
+   27,
+   "已静态确认",
+   "(pin)",
+   "pin"
+  ],
+  [
+   "authority",
+   121,
+   "verify_sources",
+   "authority.verify_sources",
+   41,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "authority",
+   122,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   126,
+   "both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "authority",
+   127,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   129,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   130,
+   "pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "authority",
+   38,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   39,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   46,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   48,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   51,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   53,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   62,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   66,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   90,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "authority",
+   100,
+   "both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "authority",
+   103,
+   "both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "authority",
+   104,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   105,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   107,
+   "both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "authority",
+   108,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   31,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "authority",
+   33,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   33,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   34,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   34,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   34,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   70,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   71,
+   "winwatch.domain",
+   "winwatch.domain",
+   26,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "authority",
+   71,
+   "loaded",
+   "authority.loaded",
+   72,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "authority",
+   90,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "authority",
+   114,
+   "child_command",
+   "authority.child_command",
+   95,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "authority",
+   118,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "authority",
+   123,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "authority",
+   123,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "authority",
+   35,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "authority",
+   35,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "authority",
+   58,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   82,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "authority",
+   118,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "authority",
+   122,
+   "winwatch.domain",
+   "winwatch.domain",
+   26,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "authority",
+   123,
+   "make_spec",
+   "authority.make_spec",
+   98,
+   "已静态确认",
+   "(slot, anchor, pin)",
+   "slot, anchor, pin"
+  ],
+  [
+   "authority",
+   123,
+   "deadline",
+   "authority.deadline",
+   119,
+   "已静态确认",
+   "(s)",
+   "s"
+  ],
+  [
+   "authority",
+   127,
+   "deadline",
+   "authority.deadline",
+   119,
+   "已静态确认",
+   "(s)",
+   "s"
+  ],
+  [
+   "authority",
+   127,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "authority",
+   48,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   51,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   70,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   122,
+   "both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "authority",
+   122,
+   "both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "authority",
+   127,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "authority",
+   118,
+   "both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "authority",
+   82,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   104,
+   "paths",
+   "authority.paths",
+   85,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "authority",
+   106,
+   "digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "authority",
+   106,
+   "paths",
+   "authority.paths",
+   85,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "empty/geometry_ops",
+   3,
+   "native",
+   "ports.native",
+   110,
+   "已静态确认",
+   "(kind)",
+   "kind"
+  ],
+  [
+   "empty/geometry_ops",
+   7,
+   "native",
+   "ports.native",
+   110,
+   "已静态确认",
+   "(kind)",
+   "kind"
+  ],
+  [
+   "empty/geometry_ops",
+   11,
+   "native",
+   "ports.native",
+   110,
+   "已静态确认",
+   "(kind)",
+   "kind"
+  ],
+  [
+   "empty/geometry_ops",
+   5,
+   "consume",
+   "ports.consume",
+   91,
+   "已静态确认",
+   "(kind, entry, marker)",
+   "kind, entry, marker"
+  ],
+  [
+   "empty/geometry_ops",
+   6,
+   "synthetic",
+   "payload.synthetic",
+   4,
+   "已静态确认",
+   "(kind, marker)",
+   "kind, marker"
+  ],
+  [
+   "empty/geometry_ops",
+   9,
+   "consume",
+   "ports.consume",
+   91,
+   "已静态确认",
+   "(kind, entry, marker)",
+   "kind, entry, marker"
+  ],
+  [
+   "empty/geometry_ops",
+   10,
+   "synthetic",
+   "payload.synthetic",
+   4,
+   "已静态确认",
+   "(kind, marker)",
+   "kind, marker"
+  ],
+  [
+   "empty/geometry_ops",
+   13,
+   "consume",
+   "ports.consume",
+   91,
+   "已静态确认",
+   "(kind, entry, marker)",
+   "kind, entry, marker"
+  ],
+  [
+   "empty/geometry_ops",
+   14,
+   "synthetic",
+   "payload.synthetic",
+   4,
+   "已静态确认",
+   "(kind, marker)",
+   "kind, marker"
+  ],
+  [
+   "empty/legacy_terms",
+   3,
+   "native",
+   "ports.native",
+   110,
+   "已静态确认",
+   "(kind)",
+   "kind"
+  ],
+  [
+   "empty/legacy_terms",
+   7,
+   "native",
+   "ports.native",
+   110,
+   "已静态确认",
+   "(kind)",
+   "kind"
+  ],
+  [
+   "empty/legacy_terms",
+   11,
+   "native",
+   "ports.native",
+   110,
+   "已静态确认",
+   "(kind)",
+   "kind"
+  ],
+  [
+   "empty/legacy_terms",
+   5,
+   "consume",
+   "ports.consume",
+   91,
+   "已静态确认",
+   "(kind, entry, marker)",
+   "kind, entry, marker"
+  ],
+  [
+   "empty/legacy_terms",
+   6,
+   "synthetic",
+   "payload.synthetic",
+   4,
+   "已静态确认",
+   "(kind, marker)",
+   "kind, marker"
+  ],
+  [
+   "empty/legacy_terms",
+   9,
+   "consume",
+   "ports.consume",
+   91,
+   "已静态确认",
+   "(kind, entry, marker)",
+   "kind, entry, marker"
+  ],
+  [
+   "empty/legacy_terms",
+   10,
+   "synthetic",
+   "payload.synthetic",
+   4,
+   "已静态确认",
+   "(kind, marker)",
+   "kind, marker"
+  ],
+  [
+   "empty/legacy_terms",
+   13,
+   "consume",
+   "ports.consume",
+   91,
+   "已静态确认",
+   "(kind, entry, marker)",
+   "kind, entry, marker"
+  ],
+  [
+   "empty/legacy_terms",
+   14,
+   "synthetic",
+   "payload.synthetic",
+   4,
+   "已静态确认",
+   "(kind, marker)",
+   "kind, marker"
+  ],
+  [
+   "empty/proof",
+   3,
+   "native",
+   "ports.native",
+   110,
+   "已静态确认",
+   "(kind)",
+   "kind"
+  ],
+  [
+   "empty/proof",
+   7,
+   "native",
+   "ports.native",
+   110,
+   "已静态确认",
+   "(kind)",
+   "kind"
+  ],
+  [
+   "empty/proof",
+   5,
+   "consume",
+   "ports.consume",
+   91,
+   "已静态确认",
+   "(kind, entry, marker)",
+   "kind, entry, marker"
+  ],
+  [
+   "empty/proof",
+   6,
+   "synthetic",
+   "payload.synthetic",
+   4,
+   "已静态确认",
+   "(kind, marker)",
+   "kind, marker"
+  ],
+  [
+   "empty/proof",
+   9,
+   "consume",
+   "ports.consume",
+   91,
+   "已静态确认",
+   "(kind, entry, marker)",
+   "kind, entry, marker"
+  ],
+  [
+   "empty/proof",
+   10,
+   "synthetic",
+   "payload.synthetic",
+   4,
+   "已静态确认",
+   "(kind, marker)",
+   "kind, marker"
+  ],
+  [
+   "evidence",
+   17,
+   "strict",
+   "evidence.strict",
+   8,
+   "已静态确认",
+   "(raw)",
+   "raw"
+  ],
+  [
+   "evidence",
+   38,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   40,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   41,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   41,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   43,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   44,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   44,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   45,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   52,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   54,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   56,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   58,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   59,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   60,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   61,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   62,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   63,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   67,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   68,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   78,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   88,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   91,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   93,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   94,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   96,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   97,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   98,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   99,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   103,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   105,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   106,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   112,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   113,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   114,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   118,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   121,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   128,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   195,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   197,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   198,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   200,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   202,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   212,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   214,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   215,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   220,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   229,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   235,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   237,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   239,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   265,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   271,
+   "batch",
+   "evidence.batch",
+   205,
+   "已静态确认",
+   "(home, backup, doc, pin, prefix_only=None)",
+   "home, backup, doc, pin, prefix_only=False"
+  ],
+  [
+   "evidence",
+   274,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   275,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   275,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   276,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   277,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   278,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   287,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   293,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   295,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   298,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   300,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   301,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   34,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   36,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   71,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   76,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   81,
+   "strict",
+   "evidence.strict",
+   8,
+   "已静态确认",
+   "(raw)",
+   "raw"
+  ],
+  [
+   "evidence",
+   82,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   84,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   90,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   102,
+   "strict",
+   "evidence.strict",
+   8,
+   "已静态确认",
+   "(raw)",
+   "raw"
+  ],
+  [
+   "evidence",
+   109,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   117,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   131,
+   "strict",
+   "evidence.strict",
+   8,
+   "已静态确认",
+   "(raw)",
+   "raw"
+  ],
+  [
+   "evidence",
+   133,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   208,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   209,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   210,
+   "strict",
+   "evidence.strict",
+   8,
+   "已静态确认",
+   "(raw)",
+   "raw"
+  ],
+  [
+   "evidence",
+   211,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   224,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   232,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   248,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   251,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   253,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   254,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   256,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   257,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   258,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   259,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   261,
+   "unit",
+   "evidence.unit",
+   37,
+   "已静态确认",
+   "(home, doc, slot)",
+   "home, doc, slot"
+  ],
+  [
+   "evidence",
+   262,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   263,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   264,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   273,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   279,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   280,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   290,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   34,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   73,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   74,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   136,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   139,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   142,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   143,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   145,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   146,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   148,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   149,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   153,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   203,
+   "inventory",
+   "evidence.inventory",
+   35,
+   "已静态确认",
+   "(folder)",
+   "folder"
+  ],
+  [
+   "evidence",
+   214,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   228,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   244,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   274,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   34,
+   "stored",
+   "evidence.stored",
+   18,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "evidence",
+   40,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   58,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   90,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   95,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   155,
+   "fixture",
+   "evidence.fixture",
+   22,
+   "已静态确认",
+   "(row)",
+   "row"
+  ],
+  [
+   "evidence",
+   156,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   158,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   160,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   162,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   220,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   220,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   220,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   220,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   229,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   232,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   253,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   295,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   298,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   301,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   301,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   302,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   19,
+   "stored",
+   "evidence.stored",
+   18,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "evidence",
+   40,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   133,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   165,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   167,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   168,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   169,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   172,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   176,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   178,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   179,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   180,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   184,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   190,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   194,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   262,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   262,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   136,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   139,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   139,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   151,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   186,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   192,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   193,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   228,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   251,
+   "read",
+   "evidence.read",
+   17,
+   "已静态确认",
+   "(p)",
+   "p"
+  ],
+  [
+   "evidence",
+   55,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   151,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   167,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   188,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   189,
+   "check",
+   "evidence.check",
+   4,
+   "已静态确认",
+   "(value, label)",
+   "value, label"
+  ],
+  [
+   "evidence",
+   165,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   165,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   173,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   176,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   176,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   177,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   184,
+   "E",
+   "evidence.E",
+   7,
+   "已静态确认",
+   "(d)",
+   "d"
+  ],
+  [
+   "evidence",
+   184,
+   "H",
+   "evidence.H",
+   6,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "evidence",
+   176,
+   "stored",
+   "evidence.stored",
+   18,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "jobguard",
+   10,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   11,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   12,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   13,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   14,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   15,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   16,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   17,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   18,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   19,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   20,
+   "api",
+   "jobguard.api",
+   8,
+   "已静态确认",
+   "(name, ret, *args)",
+   "name, ret, *args"
+  ],
+  [
+   "jobguard",
+   34,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   39,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   44,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   56,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   58,
+   "self.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   59,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   60,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   62,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   64,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   65,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   71,
+   "self.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "jobguard",
+   95,
+   "self.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   105,
+   "self.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "jobguard",
+   111,
+   "self.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "jobguard",
+   111,
+   "self.verify",
+   "jobguard.Guard.verify",
+   113,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   114,
+   "count",
+   "jobguard.count",
+   32,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "jobguard",
+   114,
+   "members",
+   "jobguard.members",
+   37,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "jobguard",
+   115,
+   "self.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "jobguard",
+   116,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   122,
+   "self.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "jobguard",
+   131,
+   "self.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "jobguard",
+   131,
+   "self.verify",
+   "jobguard.Guard.verify",
+   113,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   103,
+   "birth",
+   "jobguard.birth",
+   42,
+   "已静态确认",
+   "(h)",
+   "h"
+  ],
+  [
+   "jobguard",
+   104,
+   "self.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   107,
+   "self.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   108,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   110,
+   "self.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   119,
+   "self.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   119,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   120,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   121,
+   "self.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   125,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   126,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   128,
+   "birth",
+   "jobguard.birth",
+   42,
+   "已静态确认",
+   "(h)",
+   "h"
+  ],
+  [
+   "jobguard",
+   130,
+   "self.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "jobguard",
+   134,
+   "self.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "jobguard",
+   136,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   138,
+   "self.direct",
+   "jobguard.Guard.direct",
+   72,
+   "已静态确认",
+   "(pid, h)",
+   "self, pid, h"
+  ],
+  [
+   "jobguard",
+   71,
+   "count",
+   "jobguard.count",
+   32,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "jobguard",
+   78,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   91,
+   "self.direct",
+   "jobguard.Guard.direct",
+   72,
+   "已静态确认",
+   "(pid, h)",
+   "self, pid, h"
+  ],
+  [
+   "jobguard",
+   93,
+   "self.direct",
+   "jobguard.Guard.direct",
+   72,
+   "已静态确认",
+   "(pid, h)",
+   "self, pid, h"
+  ],
+  [
+   "jobguard",
+   102,
+   "self.direct",
+   "jobguard.Guard.direct",
+   72,
+   "已静态确认",
+   "(pid, h)",
+   "self, pid, h"
+  ],
+  [
+   "jobguard",
+   129,
+   "self.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "jobguard",
+   69,
+   "self.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "jobguard",
+   145,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   145,
+   "birth",
+   "jobguard.birth",
+   42,
+   "已静态确认",
+   "(h)",
+   "h"
+  ],
+  [
+   "jobguard",
+   147,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   161,
+   "self.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "jobguard",
+   168,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   179,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   89,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   125,
+   "members",
+   "jobguard.members",
+   37,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "jobguard",
+   143,
+   "self.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "jobguard",
+   143,
+   "self.direct",
+   "jobguard.Guard.direct",
+   72,
+   "已静态确认",
+   "(pid, h)",
+   "self, pid, h"
+  ],
+  [
+   "jobguard",
+   144,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "jobguard",
+   149,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   149,
+   "self.direct",
+   "jobguard.Guard.direct",
+   72,
+   "已静态确认",
+   "(pid, h)",
+   "self, pid, h"
+  ],
+  [
+   "jobguard",
+   149,
+   "self.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "jobguard",
+   154,
+   "members",
+   "jobguard.members",
+   37,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "jobguard",
+   154,
+   "count",
+   "jobguard.count",
+   32,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "jobguard",
+   162,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   169,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   172,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   172,
+   "self.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "jobguard",
+   176,
+   "ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "jobguard",
+   180,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   184,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   158,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "jobguard",
+   158,
+   "self.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "jobguard",
+   177,
+   "self.note",
+   "jobguard.Guard.note",
+   53,
+   "已静态确认",
+   "(category, exc)",
+   "self, category, exc"
+  ],
+  [
+   "payload",
+   5,
+   "ports.body_entered",
+   "ports.body_entered",
+   101,
+   "已静态确认",
+   "(marker)",
+   "marker"
+  ],
+  [
+   "payload",
+   13,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "payload",
+   23,
+   "go.analytic_state",
+   "empty/geometry_ops.analytic_state",
+   4,
+   "已静态确认",
+   "(v, R, orig, par)",
+   "v, R, orig, par, *, _v3_permit"
+  ],
+  [
+   "payload",
+   28,
+   "ports.save",
+   "ports.save",
+   33,
+   "已静态确认",
+   "(name, value)",
+   "name, value"
+  ],
+  [
+   "payload",
+   29,
+   "proof.assemble",
+   "empty/proof.assemble",
+   8,
+   "已静态确认",
+   "(z, raw)",
+   "z, raw, *, _v3_permit"
+  ],
+  [
+   "payload",
+   30,
+   "ports.save",
+   "ports.save",
+   33,
+   "已静态确认",
+   "(name, value)",
+   "name, value"
+  ],
+  [
+   "payload",
+   31,
+   "proof.bound",
+   "empty/proof.bound",
+   4,
+   "已静态确认",
+   "(z, w, report)",
+   "z, w, report, *, _v3_permit"
+  ],
+  [
+   "payload",
+   32,
+   "ports.save",
+   "ports.save",
+   33,
+   "已静态确认",
+   "(name, value)",
+   "name, value"
+  ],
+  [
+   "payload",
+   33,
+   "ports.save",
+   "ports.save",
+   33,
+   "已静态确认",
+   "(name, value)",
+   "name, value"
+  ],
+  [
+   "payload",
+   9,
+   "geometry_ops.planar_inverse",
+   "empty/geometry_ops.planar_inverse",
+   12,
+   "已静态确认",
+   "(rel, normals, par)",
+   "rel, normals, par, *, _v3_permit"
+  ],
+  [
+   "payload",
+   10,
+   "legacy_terms.distance_components_from_points",
+   "empty/legacy_terms.distance_components_from_points",
+   4,
+   "已静态确认",
+   "(design, world, hip)",
+   "design, world, hip, *, _v3_permit"
+  ],
+  [
+   "payload",
+   17,
+   "digest",
+   "protocol.digest",
+   28,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "payload",
+   24,
+   "lt.inverse",
+   "empty/legacy_terms.inverse",
+   12,
+   "已静态确认",
+   "(g, q, load=None)",
+   "g, q, load=None, *, _v3_permit"
+  ],
+  [
+   "payload",
+   25,
+   "lt.geometry",
+   "empty/legacy_terms.geometry",
+   8,
+   "已静态确认",
+   "(g, f, k, peer, n=None)",
+   "g, f, k, peer, n=1025, *, _v3_permit"
+  ],
+  [
+   "payload",
+   28,
+   "capsule",
+   "protocol.capsule",
+   81,
+   "已静态确认",
+   "(key, hashes)",
+   "key, hashes"
+  ],
+  [
+   "payload",
+   20,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "payload",
+   21,
+   "alias",
+   "empty/geometry_ops.lower_closed",
+   8,
+   "已静态确认",
+   "(target, idx, orig, R, par, psi)",
+   "target, idx, orig, R, par, psi, *, _v3_permit"
+  ],
+  [
+   "payload",
+   22,
+   "go.lower_closed",
+   "empty/geometry_ops.lower_closed",
+   8,
+   "已静态确认",
+   "(target, idx, orig, R, par, psi)",
+   "target, idx, orig, R, par, psi, *, _v3_permit"
+  ],
+  [
+   "ports",
+   10,
+   "session.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   14,
+   "request",
+   "protocol.request",
+   71,
+   "已静态确认",
+   "(msg)",
+   "msg"
+  ],
+  [
+   "ports",
+   14,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "ports",
+   15,
+   "session.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   17,
+   "session.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   19,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   21,
+   "response",
+   "protocol.response",
+   76,
+   "已静态确认",
+   "(op, v)",
+   "op, v"
+  ],
+  [
+   "ports",
+   21,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "ports",
+   22,
+   "session.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   35,
+   "ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "ports",
+   35,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   43,
+   "plan",
+   "protocol.plan",
+   29,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "ports",
+   45,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   46,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   53,
+   "self.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   54,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   55,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   57,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   58,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   74,
+   "ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "ports",
+   75,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   76,
+   "self.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   76,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   77,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   78,
+   "self.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   78,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   81,
+   "self.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   82,
+   "self.body",
+   "ports.dispatch",
+   129,
+   "已静态确认",
+   "(protected, args, kw, marker, tag)",
+   "protected, args, kw, marker, tag"
+  ],
+  [
+   "ports",
+   83,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   84,
+   "freeze",
+   "protocol.freeze",
+   11,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "ports",
+   84,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "ports",
+   85,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   86,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   88,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   89,
+   "self.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   93,
+   "session.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   94,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   98,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   99,
+   "session.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   103,
+   "session.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   104,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   105,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   106,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   107,
+   "session.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   113,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   117,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   131,
+   "session.check",
+   "ports.Session.check",
+   44,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "ports",
+   132,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   133,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   24,
+   "poison",
+   "ports.poison",
+   25,
+   "已静态确认",
+   "(exc)",
+   "exc"
+  ],
+  [
+   "ports",
+   36,
+   "poison",
+   "ports.poison",
+   25,
+   "已静态确认",
+   "(exc)",
+   "exc"
+  ],
+  [
+   "ports",
+   49,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   50,
+   "self._invoke",
+   "ports.Session._invoke",
+   52,
+   "已静态确认",
+   "(kind, entry, sig, protected, args, kw)",
+   "self, kind, entry, sig, protected, args, kw"
+  ],
+  [
+   "ports",
+   62,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   64,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   67,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   70,
+   "digest",
+   "protocol.digest",
+   28,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "ports",
+   84,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "ports",
+   88,
+   "ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "ports",
+   100,
+   "poison",
+   "ports.poison",
+   25,
+   "已静态确认",
+   "(exc)",
+   "exc"
+  ],
+  [
+   "ports",
+   105,
+   "ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "ports",
+   108,
+   "poison",
+   "ports.poison",
+   25,
+   "已静态确认",
+   "(exc)",
+   "exc"
+  ],
+  [
+   "ports",
+   135,
+   "poison",
+   "ports.poison",
+   25,
+   "已静态确认",
+   "(exc)",
+   "exc"
+  ],
+  [
+   "ports",
+   35,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "ports",
+   51,
+   "poison",
+   "ports.poison",
+   25,
+   "已静态确认",
+   "(exc)",
+   "exc"
+  ],
+  [
+   "ports",
+   65,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   77,
+   "ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "ports",
+   85,
+   "ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "ports",
+   86,
+   "ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "ports",
+   120,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   122,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "ports",
+   123,
+   "session.invoke",
+   "ports.Session.invoke",
+   47,
+   "已静态确认",
+   "(kind, entry, sig, protected, args, kw)",
+   "self, kind, entry, sig, protected, args, kw"
+  ],
+  [
+   "ports",
+   20,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "ports",
+   35,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "ports",
+   124,
+   "poison",
+   "ports.poison",
+   25,
+   "已静态确认",
+   "(exc)",
+   "exc"
+  ],
+  [
+   "ports",
+   31,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "ports",
+   62,
+   "digest",
+   "protocol.digest",
+   28,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   28,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "protocol",
+   44,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   73,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   74,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   96,
+   "digest",
+   "protocol.digest",
+   28,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   15,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   20,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   25,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   28,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   43,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   50,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "protocol",
+   78,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   100,
+   "plan",
+   "protocol.plan",
+   29,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "protocol",
+   104,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   105,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   117,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   119,
+   "self.j.emit",
+   "protocol.Journal.emit",
+   51,
+   "部分静态确认",
+   "dynamic unpack",
+   "self, event, **kw"
+  ],
+  [
+   "protocol",
+   121,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   124,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   126,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   131,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   133,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   140,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   190,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   190,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   192,
+   "self.j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "protocol",
+   192,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   193,
+   "self.j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "protocol",
+   193,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   195,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   197,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   198,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   199,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   208,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   208,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   209,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "protocol",
+   210,
+   "self.j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "protocol",
+   210,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "protocol",
+   210,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   211,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "protocol",
+   213,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   214,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   215,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   216,
+   "self.j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "protocol",
+   18,
+   "freeze",
+   "protocol.freeze",
+   11,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   28,
+   "freeze",
+   "protocol.freeze",
+   11,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   53,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   79,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   80,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   110,
+   "self.abort",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "protocol",
+   113,
+   "self.j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "protocol",
+   136,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   139,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   143,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   144,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   145,
+   "self.binding",
+   "protocol.Kernel.binding",
+   123,
+   "已静态确认",
+   "(i, h)",
+   "self, i, h"
+  ],
+  [
+   "protocol",
+   146,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   156,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   167,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   177,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   183,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   184,
+   "self.commit",
+   "protocol.Kernel.commit",
+   116,
+   "已静态确认",
+   "(n, event, **kw)",
+   "self, n, event, **kw"
+  ],
+  [
+   "protocol",
+   185,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   205,
+   "capsule",
+   "protocol.capsule",
+   81,
+   "已静态确认",
+   "(key, hashes)",
+   "key, hashes"
+  ],
+  [
+   "protocol",
+   17,
+   "freeze",
+   "protocol.freeze",
+   11,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   63,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "protocol",
+   133,
+   "self.top",
+   "protocol.Kernel.top",
+   122,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   148,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   149,
+   "self.sequence",
+   "protocol.Kernel.sequence",
+   130,
+   "已静态确认",
+   "(i)",
+   "self, i"
+  ],
+  [
+   "protocol",
+   149,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   152,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "protocol",
+   154,
+   "self.commit",
+   "protocol.Kernel.commit",
+   116,
+   "已静态确认",
+   "(n, event, **kw)",
+   "self, n, event, **kw"
+  ],
+  [
+   "protocol",
+   158,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   159,
+   "self.sequence",
+   "protocol.Kernel.sequence",
+   130,
+   "已静态确认",
+   "(i)",
+   "self, i"
+  ],
+  [
+   "protocol",
+   159,
+   "self.check",
+   "protocol.Kernel.check",
+   103,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   164,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   165,
+   "self.commit",
+   "protocol.Kernel.commit",
+   116,
+   "已静态确认",
+   "(n, event, **kw)",
+   "self, n, event, **kw"
+  ],
+  [
+   "protocol",
+   169,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   170,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   172,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   172,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "protocol",
+   173,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   174,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "protocol",
+   175,
+   "self.commit",
+   "protocol.Kernel.commit",
+   116,
+   "已静态确认",
+   "(n, event, **kw)",
+   "self, n, event, **kw"
+  ],
+  [
+   "protocol",
+   179,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   180,
+   "self.commit",
+   "protocol.Kernel.commit",
+   116,
+   "已静态确认",
+   "(n, event, **kw)",
+   "self, n, event, **kw"
+  ],
+  [
+   "protocol",
+   181,
+   "self.commit",
+   "protocol.Kernel.commit",
+   116,
+   "已静态确认",
+   "(n, event, **kw)",
+   "self, n, event, **kw"
+  ],
+  [
+   "protocol",
+   188,
+   "self.fail",
+   "protocol.Kernel.fail",
+   106,
+   "已静态确认",
+   "(why)",
+   "self, why"
+  ],
+  [
+   "protocol",
+   203,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "protocol",
+   204,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   208,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   210,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "protocol",
+   21,
+   "freeze",
+   "protocol.freeze",
+   11,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   59,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   61,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   62,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   126,
+   "fixture_input",
+   "protocol.fixture_input",
+   84,
+   "已静态确认",
+   "(row)",
+   "row"
+  ],
+  [
+   "protocol",
+   146,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   146,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   152,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   161,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "protocol",
+   162,
+   "self.commit",
+   "protocol.Kernel.commit",
+   116,
+   "已静态确认",
+   "(n, event, **kw)",
+   "self, n, event, **kw"
+  ],
+  [
+   "protocol",
+   154,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "protocol",
+   156,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   156,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   167,
+   "self.top",
+   "protocol.Kernel.top",
+   122,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "protocol",
+   173,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "protocol",
+   173,
+   "freeze",
+   "protocol.freeze",
+   11,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "runner",
+   28,
+   "a.paths",
+   "authority.paths",
+   85,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "runner",
+   29,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   70,
+   "a.paths",
+   "authority.paths",
+   85,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "runner",
+   71,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   72,
+   "a.grant",
+   "authority.grant",
+   27,
+   "已静态确认",
+   "(pin)",
+   "pin"
+  ],
+  [
+   "runner",
+   73,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   75,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   31,
+   "a.both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "runner",
+   32,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   33,
+   "a.environment",
+   "authority.environment",
+   55,
+   "已静态确认",
+   "(full)",
+   "full"
+  ],
+  [
+   "runner",
+   34,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   35,
+   "s.serve",
+   "supervisor.serve",
+   8,
+   "已静态确认",
+   "(spec, approve, claim)",
+   "spec, approve, claim"
+  ],
+  [
+   "runner",
+   36,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   79,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   81,
+   "a.verify_sources",
+   "authority.verify_sources",
+   41,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "runner",
+   82,
+   "a.read",
+   "authority.read",
+   16,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "runner",
+   84,
+   "a.environment",
+   "authority.environment",
+   55,
+   "已静态确认",
+   "(full)",
+   "full"
+  ],
+  [
+   "runner",
+   87,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   88,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   90,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   91,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   93,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   95,
+   "ceiling.change",
+   "runner.Ceiling.change",
+   45,
+   "已静态确认",
+   "(label, deadline)",
+   "self, label, deadline"
+  ],
+  [
+   "runner",
+   96,
+   "announce",
+   "runner.announce",
+   62,
+   "已静态确认",
+   "(label, deadline)",
+   "label, deadline"
+  ],
+  [
+   "runner",
+   97,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   137,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   138,
+   "evidence.batch",
+   "evidence.batch",
+   205,
+   "已静态确认",
+   "(home, backup, doc, pin, prefix_only=None)",
+   "home, backup, doc, pin, prefix_only=False"
+  ],
+  [
+   "runner",
+   139,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   140,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   143,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   144,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   145,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   147,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   149,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   160,
+   "bootstrap",
+   "runner.bootstrap",
+   8,
+   "已静态确认",
+   "(pin)",
+   "pin"
+  ],
+  [
+   "runner",
+   160,
+   "boss",
+   "runner.boss",
+   25,
+   "已静态确认",
+   "(slot, pin)",
+   "slot, pin"
+  ],
+  [
+   "runner",
+   169,
+   "Ceiling",
+   "runner.Ceiling.__init__",
+   41,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "runner",
+   38,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   86,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   107,
+   "ceiling.change",
+   "runner.Ceiling.change",
+   45,
+   "已静态确认",
+   "(label, deadline)",
+   "self, label, deadline"
+  ],
+  [
+   "runner",
+   108,
+   "announce",
+   "runner.announce",
+   62,
+   "已静态确认",
+   "(label, deadline)",
+   "label, deadline"
+  ],
+  [
+   "runner",
+   109,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   110,
+   "a.make_spec",
+   "authority.make_spec",
+   98,
+   "已静态确认",
+   "(slot, anchor, pin)",
+   "slot, anchor, pin"
+  ],
+  [
+   "runner",
+   110,
+   "a.deadline",
+   "authority.deadline",
+   119,
+   "已静态确认",
+   "(s)",
+   "s"
+  ],
+  [
+   "runner",
+   111,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   112,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   113,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   118,
+   "winwatch.watch",
+   "winwatch.watch",
+   60,
+   "已静态确认",
+   "(base, argv, childcmd, worker, deadline, lead, events)",
+   "base, argv, childcmd, worker, deadline, lead, events"
+  ],
+  [
+   "runner",
+   119,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   120,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "runner",
+   121,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   122,
+   "evidence.unit",
+   "evidence.unit",
+   37,
+   "已静态确认",
+   "(home, doc, slot)",
+   "home, doc, slot"
+  ],
+  [
+   "runner",
+   123,
+   "a.both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "runner",
+   124,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   125,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   127,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   128,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   130,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   132,
+   "ceiling.change",
+   "runner.Ceiling.change",
+   45,
+   "已静态确认",
+   "(label, deadline)",
+   "self, label, deadline"
+  ],
+  [
+   "runner",
+   133,
+   "announce",
+   "runner.announce",
+   62,
+   "已静态确认",
+   "(label, deadline)",
+   "label, deadline"
+  ],
+  [
+   "runner",
+   134,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   171,
+   "announce",
+   "runner.announce",
+   62,
+   "已静态确认",
+   "(label, deadline)",
+   "label, deadline"
+  ],
+  [
+   "runner",
+   172,
+   "bootstrap",
+   "runner.bootstrap",
+   8,
+   "已静态确认",
+   "(pin)",
+   "pin"
+  ],
+  [
+   "runner",
+   172,
+   "active",
+   "runner.active",
+   66,
+   "已静态确认",
+   "(pin, prog, ceiling, bridge)",
+   "pin, prog, ceiling, bridge"
+  ],
+  [
+   "runner",
+   173,
+   "ceiling.stop",
+   "runner.Ceiling.stop",
+   49,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "runner",
+   89,
+   "a.digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "runner",
+   91,
+   "a.both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "runner",
+   101,
+   "evidence.batch",
+   "evidence.batch",
+   205,
+   "已静态确认",
+   "(home, backup, doc, pin, prefix_only=None)",
+   "home, backup, doc, pin, prefix_only=False"
+  ],
+  [
+   "runner",
+   103,
+   "a.pair",
+   "authority.pair",
+   88,
+   "已静态确认",
+   "(name, data)",
+   "name, data"
+  ],
+  [
+   "runner",
+   104,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "runner",
+   120,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "runner",
+   137,
+   "a.verify_sources",
+   "authority.verify_sources",
+   41,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "runner",
+   145,
+   "a.digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "runner",
+   34,
+   "a.both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "runner",
+   36,
+   "a.loaded",
+   "authority.loaded",
+   72,
+   "已静态确认",
+   "()",
+   ""
+  ],
+  [
+   "runner",
+   97,
+   "a.digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "runner",
+   111,
+   "a.approve",
+   "authority.approve",
+   120,
+   "已静态确认",
+   "(spec)",
+   "spec"
+  ],
+  [
+   "runner",
+   126,
+   "a.digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "runner",
+   128,
+   "a.both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "runner",
+   137,
+   "a.grant",
+   "authority.grant",
+   27,
+   "已静态确认",
+   "(pin)",
+   "pin"
+  ],
+  [
+   "runner",
+   140,
+   "a.digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "runner",
+   144,
+   "a.digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "runner",
+   145,
+   "a.both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "runner",
+   153,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "runner",
+   88,
+   "a.both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "runner",
+   113,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "runner",
+   135,
+   "a.digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "runner",
+   148,
+   "a.digest",
+   "authority.digest",
+   17,
+   "已静态确认",
+   "(path)",
+   "path"
+  ],
+  [
+   "runner",
+   153,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "runner",
+   104,
+   "a.both",
+   "authority.both",
+   91,
+   "已静态确认",
+   "(name)",
+   "name"
+  ],
+  [
+   "runner",
+   113,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   10,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   13,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   14,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   15,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   16,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   17,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   19,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   23,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   26,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   27,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   33,
+   "Journal",
+   "protocol.Journal.__init__",
+   46,
+   "已静态确认",
+   "(folder, identity, deadline, previous=None)",
+   "self, folder, identity, deadline, previous='0' * 64"
+  ],
+  [
+   "supervisor",
+   34,
+   "Guard",
+   "jobguard.Guard.__init__",
+   48,
+   "已静态确认",
+   "(deadline, emit, lead=None)",
+   "self, deadline, emit, lead=GUARD"
+  ],
+  [
+   "supervisor",
+   39,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   30,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   32,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   43,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "supervisor",
+   48,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   49,
+   "g.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   50,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   52,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   53,
+   "g.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   58,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "supervisor",
+   62,
+   "g.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   63,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   65,
+   "g.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   68,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   76,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   77,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   78,
+   "g.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   80,
+   "g.arm",
+   "jobguard.Guard.arm",
+   57,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   81,
+   "g.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   82,
+   "g.spawn",
+   "jobguard.Guard.spawn",
+   94,
+   "已静态确认",
+   "(worker, err)",
+   "self, worker, err"
+  ],
+  [
+   "supervisor",
+   84,
+   "g.launch",
+   "jobguard.Guard.launch",
+   117,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   86,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   87,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   89,
+   "Kernel",
+   "protocol.Kernel.__init__",
+   98,
+   "已静态确认",
+   "(j, identity, abort, guard, rootquota)",
+   "self, j, identity, abort, guard, rootquota"
+  ],
+  [
+   "supervisor",
+   90,
+   "k.begin",
+   "protocol.Kernel.begin",
+   189,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   128,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   131,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   132,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   133,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   173,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   174,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   175,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   176,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "supervisor",
+   177,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   27,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   42,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   45,
+   "g.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   46,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   54,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   58,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   61,
+   "g.check",
+   "jobguard.Guard.check",
+   55,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   99,
+   "request",
+   "protocol.request",
+   71,
+   "已静态确认",
+   "(msg)",
+   "msg"
+  ],
+  [
+   "supervisor",
+   100,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   101,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   102,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   103,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "supervisor",
+   104,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   124,
+   "response",
+   "protocol.response",
+   76,
+   "已静态确认",
+   "(op, v)",
+   "op, v"
+  ],
+  [
+   "supervisor",
+   139,
+   "g.finish",
+   "jobguard.Guard.finish",
+   132,
+   "已静态确认",
+   "(abnormal)",
+   "self, abnormal"
+  ],
+  [
+   "supervisor",
+   156,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   162,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "supervisor",
+   163,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   176,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   10,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   33,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   48,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   52,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   63,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   98,
+   "g.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "supervisor",
+   98,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   102,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   103,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   108,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   109,
+   "j.emit",
+   "protocol.Journal.emit",
+   51,
+   "已静态确认",
+   "(event, **kw)",
+   "self, event, **kw"
+  ],
+  [
+   "supervisor",
+   153,
+   "k.fail",
+   "protocol.Kernel.fail",
+   106,
+   "已静态确认",
+   "(why)",
+   "self, why"
+  ],
+  [
+   "supervisor",
+   162,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   166,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "supervisor",
+   181,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "supervisor",
+   30,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   33,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   76,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   111,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   112,
+   "g.child",
+   "jobguard.Guard.child",
+   123,
+   "已静态确认",
+   "(pid, parent)",
+   "self, pid, parent"
+  ],
+  [
+   "supervisor",
+   116,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   142,
+   "g.fire",
+   "jobguard.Guard.fire",
+   79,
+   "已静态确认",
+   "(reason)",
+   "self, reason"
+  ],
+  [
+   "supervisor",
+   163,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   166,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   181,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   76,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   117,
+   "k.save",
+   "protocol.Kernel.save",
+   194,
+   "已静态确认",
+   "(name, data)",
+   "self, name, data"
+  ],
+  [
+   "supervisor",
+   163,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   119,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   120,
+   "k.complete",
+   "protocol.Kernel.complete",
+   212,
+   "已静态确认",
+   "()",
+   "self"
+  ],
+  [
+   "supervisor",
+   122,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "supervisor",
+   123,
+   "k.transition",
+   "protocol.Kernel.transition",
+   141,
+   "已静态确认",
+   "(op, b, ticket=None, data=None)",
+   "self, op, b, ticket=None, data=None"
+  ],
+  [
+   "supervisor",
+   166,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   181,
+   "sha",
+   "protocol.sha",
+   10,
+   "已静态确认",
+   "(b)",
+   "b"
+  ],
+  [
+   "supervisor",
+   166,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "supervisor",
+   181,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "winwatch",
+   27,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   29,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   30,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   31,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   34,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   34,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   36,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   38,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   39,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   41,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   43,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   45,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   48,
+   "store",
+   "protocol.store",
+   41,
+   "已静态确认",
+   "(path, data)",
+   "path, data"
+  ],
+  [
+   "winwatch",
+   50,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   51,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   61,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   48,
+   "enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "winwatch",
+   54,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   57,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   74,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   76,
+   "j.count",
+   "jobguard.count",
+   32,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "winwatch",
+   76,
+   "j.members",
+   "jobguard.members",
+   37,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "winwatch",
+   77,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   83,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   84,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   85,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   86,
+   "new_process",
+   "winwatch.new_process",
+   49,
+   "已静态确认",
+   "(job, argv, cwd)",
+   "job, argv, cwd"
+  ],
+  [
+   "winwatch",
+   114,
+   "j.count",
+   "jobguard.count",
+   32,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "winwatch",
+   117,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   119,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   134,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   46,
+   "j.birth",
+   "jobguard.birth",
+   42,
+   "已静态确认",
+   "(h)",
+   "h"
+  ],
+  [
+   "winwatch",
+   89,
+   "metadata",
+   "winwatch.metadata",
+   33,
+   "已静态确认",
+   "(h, job, pid, parent, argv)",
+   "h, job, pid, parent, argv"
+  ],
+  [
+   "winwatch",
+   90,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   91,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   99,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   100,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   105,
+   "publish",
+   "winwatch.publish",
+   47,
+   "已静态确认",
+   "(p, obj)",
+   "p, obj"
+  ],
+  [
+   "winwatch",
+   109,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   111,
+   "j.ok",
+   "jobguard.ok",
+   29,
+   "已静态确认",
+   "(value)",
+   "value"
+  ],
+  [
+   "winwatch",
+   113,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   116,
+   "j.count",
+   "jobguard.count",
+   32,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "winwatch",
+   97,
+   "demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "winwatch",
+   102,
+   "metadata",
+   "winwatch.metadata",
+   33,
+   "已静态确认",
+   "(h, job, pid, parent, argv)",
+   "h, job, pid, parent, argv"
+  ],
+  [
+   "winwatch",
+   99,
+   "j.members",
+   "jobguard.members",
+   37,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "winwatch",
+   117,
+   "j.members",
+   "jobguard.members",
+   37,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "winwatch",
+   85,
+   "j.count",
+   "jobguard.count",
+   32,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "winwatch",
+   126,
+   "j.count",
+   "jobguard.count",
+   32,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "winwatch",
+   127,
+   "j.count",
+   "jobguard.count",
+   32,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "winwatch",
+   127,
+   "j.members",
+   "jobguard.members",
+   37,
+   "已静态确认",
+   "(job)",
+   "job"
+  ],
+  [
+   "worker",
+   76,
+   "protocol.demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "worker",
+   80,
+   "protocol.demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "worker",
+   81,
+   "protocol.demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "worker",
+   91,
+   "payload.launch",
+   "payload.launch",
+   12,
+   "已静态确认",
+   "(mode, source)",
+   "mode, source"
+  ],
+  [
+   "worker",
+   92,
+   "protocol.demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "worker",
+   93,
+   "protocol.demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "worker",
+   97,
+   "protocol.demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "worker",
+   102,
+   "isolated",
+   "worker.isolated",
+   7,
+   "已静态确认",
+   "(cfg, wire, received)",
+   "cfg, wire, received"
+  ],
+  [
+   "worker",
+   81,
+   "ports.ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "worker",
+   93,
+   "ports.ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "worker",
+   86,
+   "protocol.demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "worker",
+   87,
+   "protocol.demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ],
+  [
+   "worker",
+   98,
+   "protocol.enc",
+   "protocol.enc",
+   9,
+   "已静态确认",
+   "(x)",
+   "x"
+  ],
+  [
+   "worker",
+   87,
+   "ports.ask",
+   "ports.ask",
+   8,
+   "已静态确认",
+   "(op, **kw)",
+   "op, **kw"
+  ],
+  [
+   "worker",
+   89,
+   "protocol.demand",
+   "protocol.demand",
+   7,
+   "已静态确认",
+   "(b, msg)",
+   "b, msg"
+  ]
+ ],
+ "issues": [],
+ "checks": [
+  [
+   "13 sources",
+   true
+  ],
+  [
+   "Guard and Kernel call coverage",
+   true
+  ],
+  [
+   "8 empty public calls",
+   true
+  ],
+  [
+   "guard lead",
+   true
+  ],
+  [
+   "argv parity",
+   true
+  ],
+  [
+   "request schemas",
+   true
+  ],
+  [
+   "response validator used twice",
+   true
+  ],
+  [
+   "req header",
+   true
+  ],
+  [
+   "reply fields L93",
+   true
+  ],
+  [
+   "reply fields L125",
+   true
+  ],
+  [
+   "callback approve",
+   true
+  ],
+  [
+   "callback claim",
+   true
+  ],
+  [
+   "callback a.approve",
+   true
+  ],
+  [
+   "two reply envelopes",
+   true
+  ],
+  [
+   "cfg receiver",
+   true
+  ],
+  [
+   "ans receiver",
+   true
+  ],
+  [
+   "authority.approve",
+   true
+  ],
+  [
+   "authority.claim",
+   true
+  ],
+  [
+   "outer new_process",
+   true
+  ],
+  [
+   "outer watch",
+   true
+  ],
+  [
+   "outer domain",
+   true
+  ],
+  [
+   "outer metadata",
+   true
+  ],
+  [
+   "outer publish",
+   true
+  ],
+  [
+   "gate grant",
+   true
+  ],
+  [
+   "gate pair",
+   true
+  ],
+  [
+   "gate both",
+   true
+  ],
+  [
+   "gate environment",
+   true
+  ],
+  [
+   "gate make_spec",
+   true
+  ],
+  [
+   "gate deadline",
+   true
+  ],
+  [
+   "gate verify_sources",
+   true
+  ],
+  [
+   "gate loaded",
+   true
+  ],
+  [
+   "boss callbacks",
+   true
+  ],
+  [
+   "first terminal",
+   true
+  ],
+  [
+   "profile",
+   true
+  ],
+  [
+   "alias0",
+   true
+  ],
+  [
+   "jobguard native argc 34",
+   true
+  ],
+  [
+   "jobguard native argc 39",
+   true
+  ],
+  [
+   "jobguard native argc 44",
+   true
+  ],
+  [
+   "jobguard native argc 60",
+   true
+  ],
+  [
+   "jobguard native argc 62",
+   true
+  ],
+  [
+   "jobguard native argc 64",
+   true
+  ],
+  [
+   "jobguard native argc 74",
+   true
+  ],
+  [
+   "jobguard native argc 75",
+   true
+  ],
+  [
+   "jobguard native argc 108",
+   true
+  ],
+  [
+   "jobguard native argc 126",
+   true
+  ],
+  [
+   "jobguard native argc 86",
+   true
+  ],
+  [
+   "jobguard native argc 77",
+   true
+  ],
+  [
+   "jobguard native argc 142",
+   true
+  ],
+  [
+   "jobguard native argc 145",
+   true
+  ],
+  [
+   "jobguard native argc 179",
+   true
+  ],
+  [
+   "jobguard native argc 176",
+   true
+  ],
+  [
+   "jobguard native argc 144",
+   true
+  ],
+  [
+   "winwatch native argc 50",
+   true
+  ],
+  [
+   "winwatch native argc 27",
+   true
+  ],
+  [
+   "winwatch native argc 34",
+   true
+  ],
+  [
+   "winwatch native argc 38",
+   true
+  ],
+  [
+   "winwatch native argc 51",
+   true
+  ],
+  [
+   "winwatch native argc 59",
+   true
+  ],
+  [
+   "winwatch native argc 54",
+   true
+  ],
+  [
+   "winwatch native argc 57",
+   true
+  ],
+  [
+   "winwatch native argc 90",
+   true
+  ],
+  [
+   "frozen empty/geometry_ops",
+   true
+  ],
+  [
+   "protocol digest signature analytic_state",
+   true
+  ],
+  [
+   "evidence digest signature analytic_state",
+   true
+  ],
+  [
+   "analytic_state guard",
+   true
+  ],
+  [
+   "protocol digest signature lower_closed",
+   true
+  ],
+  [
+   "evidence digest signature lower_closed",
+   true
+  ],
+  [
+   "lower_closed guard",
+   true
+  ],
+  [
+   "protocol digest signature planar_inverse",
+   true
+  ],
+  [
+   "evidence digest signature planar_inverse",
+   true
+  ],
+  [
+   "planar_inverse guard",
+   true
+  ],
+  [
+   "frozen empty/legacy_terms",
+   true
+  ],
+  [
+   "protocol digest signature distance_components_from_points",
+   true
+  ],
+  [
+   "evidence digest signature distance_components_from_points",
+   true
+  ],
+  [
+   "distance_components_from_points guard",
+   true
+  ],
+  [
+   "protocol digest signature geometry",
+   true
+  ],
+  [
+   "evidence digest signature geometry",
+   true
+  ],
+  [
+   "geometry guard",
+   true
+  ],
+  [
+   "protocol digest signature inverse",
+   true
+  ],
+  [
+   "evidence digest signature inverse",
+   true
+  ],
+  [
+   "inverse guard",
+   true
+  ],
+  [
+   "frozen empty/proof",
+   true
+  ],
+  [
+   "protocol digest signature bound",
+   true
+  ],
+  [
+   "evidence digest signature bound",
+   true
+  ],
+  [
+   "bound guard",
+   true
+  ],
+  [
+   "protocol digest signature assemble",
+   true
+  ],
+  [
+   "evidence digest signature assemble",
+   true
+  ],
+  [
+   "assemble guard",
+   true
+  ],
+  [
+   "isolated modules",
+   true
+  ],
+  [
+   "no obvious stubs",
+   true
+  ],
+  [
+   "plan09",
+   true
+  ],
+  [
+   "pair09-0",
+   true
+  ],
+  [
+   "pair09-1",
+   true
+  ],
+  [
+   "pair09-2",
+   true
+  ],
+  [
+   "pair09-3",
+   true
+  ],
+  [
+   "pair09-4",
+   true
+  ],
+  [
+   "pair09-5",
+   true
+  ],
+  [
+   "pair09-6",
+   true
+  ],
+  [
+   "pair09-7",
+   true
+  ],
+  [
+   "pair09-8",
+   true
+  ],
+  [
+   "pair09-9",
+   true
+  ],
+  [
+   "pair09-10",
+   true
+  ],
+  [
+   "pair09-11",
+   true
+  ],
+  [
+   "pair09-12",
+   true
+  ],
+  [
+   "pair09-13",
+   true
+  ],
+  [
+   "pair09-14",
+   true
+  ],
+  [
+   "pair09-15",
+   true
+  ],
+  [
+   "pair09-16",
+   true
+  ],
+  [
+   "pair09-17",
+   true
+  ],
+  [
+   "pair09-18",
+   true
+  ],
+  [
+   "pair09-19",
+   true
+  ],
+  [
+   "pair09-20",
+   true
+  ],
+  [
+   "pair09-21",
+   true
+  ],
+  [
+   "pair09-22",
+   true
+  ],
+  [
+   "pair09-23",
+   true
+  ],
+  [
+   "pair09-24",
+   true
+  ],
+  [
+   "pair09-25",
+   true
+  ],
+  [
+   "pair09-26",
+   true
+  ],
+  [
+   "pair09-27",
+   true
+  ],
+  [
+   "pair09-28",
+   true
+  ],
+  [
+   "pair09-29",
+   true
+  ],
+  [
+   "pair09-30",
+   true
+  ],
+  [
+   "plan10",
+   true
+  ],
+  [
+   "pair10-0",
+   true
+  ],
+  [
+   "pair10-1",
+   true
+  ],
+  [
+   "pair10-2",
+   true
+  ],
+  [
+   "pair10-3",
+   true
+  ],
+  [
+   "pair10-4",
+   true
+  ],
+  [
+   "pair10-5",
+   true
+  ],
+  [
+   "pair10-6",
+   true
+  ],
+  [
+   "pair10-7",
+   true
+  ],
+  [
+   "pair10-8",
+   true
+  ],
+  [
+   "pair10-9",
+   true
+  ],
+  [
+   "pair10-10",
+   true
+  ],
+  [
+   "pair10-11",
+   true
+  ],
+  [
+   "pair10-12",
+   true
+  ],
+  [
+   "pair10-13",
+   true
+  ],
+  [
+   "pair10-14",
+   true
+  ],
+  [
+   "pair10-15",
+   true
+  ],
+  [
+   "pair10-16",
+   true
+  ],
+  [
+   "pair10-17",
+   true
+  ],
+  [
+   "pair10-18",
+   true
+  ],
+  [
+   "pair10-19",
+   true
+  ],
+  [
+   "pair10-20",
+   true
+  ],
+  [
+   "pair10-21",
+   true
+  ],
+  [
+   "pair10-22",
+   true
+  ],
+  [
+   "pair10-23",
+   true
+  ],
+  [
+   "pair10-24",
+   true
+  ],
+  [
+   "pair10-25",
+   true
+  ],
+  [
+   "pair10-26",
+   true
+  ],
+  [
+   "pair10-27",
+   true
+  ],
+  [
+   "pair10-28",
+   true
+  ],
+  [
+   "pair10-29",
+   true
+  ],
+  [
+   "pair10-30",
+   true
+  ],
+  [
+   "D1 bridge",
+   true
+  ],
+  [
+   "D1 E0 read",
+   true
+  ],
+  [
+   "D1 unit read",
+   true
+  ],
+  [
+   "D1 absolute close",
+   true
+  ],
+  [
+   "D1 bounded wait",
+   true
+  ],
+  [
+   "D1 replay",
+   true
+  ],
+  [
+   "D2 before root",
+   true
+  ],
+  [
+   "D2 shared replay",
+   true
+  ],
+  [
+   "D2 re-pin",
+   true
+  ],
+  [
+   "D3 strict parser equality",
+   true
+  ],
+  [
+   "D3 reject",
+   true
+  ],
+  [
+   "D3 policy equality",
+   true
+  ],
+  [
+   "D4 independent quotas",
+   true
+  ],
+  [
+   "D4 terminal & configuration",
+   true
+  ]
+ ],
+ "needs_review": [
+  [
+   "jobguard",
+   54,
+   "self.errors.append",
+   "jobguard.Guard.errors.append"
+  ],
+  [
+   "jobguard",
+   70,
+   "self.timer.start",
+   "jobguard.Guard.timer.start"
+  ],
+  [
+   "jobguard",
+   82,
+   "self.stop.set",
+   "jobguard.Guard.stop.set"
+  ],
+  [
+   "jobguard",
+   134,
+   "self.stop.is_set",
+   "jobguard.Guard.stop.is_set"
+  ],
+  [
+   "jobguard",
+   165,
+   "self.done.set",
+   "jobguard.Guard.done.set"
+  ],
+  [
+   "jobguard",
+   174,
+   "self.members.items",
+   "jobguard.Guard.members.items"
+  ],
+  [
+   "jobguard",
+   67,
+   "self.done.wait",
+   "jobguard.Guard.done.wait"
+  ],
+  [
+   "jobguard",
+   76,
+   "self.receipts.append",
+   "jobguard.Guard.receipts.append"
+  ],
+  [
+   "jobguard",
+   90,
+   "self.members.items",
+   "jobguard.Guard.members.items"
+  ],
+  [
+   "jobguard",
+   102,
+   "self.stop.is_set",
+   "jobguard.Guard.stop.is_set"
+  ],
+  [
+   "jobguard",
+   126,
+   "op",
+   "op"
+  ],
+  [
+   "jobguard",
+   129,
+   "self.stop.is_set",
+   "jobguard.Guard.stop.is_set"
+  ],
+  [
+   "jobguard",
+   140,
+   "self.members.items",
+   "jobguard.Guard.members.items"
+  ],
+  [
+   "jobguard",
+   190,
+   "self.stop.is_set",
+   "jobguard.Guard.stop.is_set"
+  ],
+  [
+   "jobguard",
+   56,
+   "self.stop.is_set",
+   "jobguard.Guard.stop.is_set"
+  ],
+  [
+   "jobguard",
+   87,
+   "self.receipts.append",
+   "jobguard.Guard.receipts.append"
+  ],
+  [
+   "jobguard",
+   120,
+   "resume",
+   "resume"
+  ],
+  [
+   "jobguard",
+   146,
+   "self.exits.append",
+   "jobguard.Guard.exits.append"
+  ],
+  [
+   "jobguard",
+   168,
+   "self.timer.join",
+   "jobguard.Guard.timer.join"
+  ],
+  [
+   "jobguard",
+   171,
+   "self.p.wait",
+   "jobguard.Guard.p.wait"
+  ],
+  [
+   "jobguard",
+   183,
+   "self.p._handle.Close",
+   "jobguard.Guard.p._handle.Close"
+  ],
+  [
+   "jobguard",
+   168,
+   "self.timer.is_alive",
+   "jobguard.Guard.timer.is_alive"
+  ],
+  [
+   "jobguard",
+   155,
+   "self.members.values",
+   "jobguard.Guard.members.values"
+  ],
+  [
+   "ports",
+   79,
+   "self.stack.append",
+   "ports.Session.stack.append"
+  ],
+  [
+   "ports",
+   89,
+   "self.stack.pop",
+   "ports.Session.stack.pop"
+  ],
+  [
+   "ports",
+   134,
+   "protected",
+   "protected"
+  ],
+  [
+   "ports",
+   29,
+   "session.reported.is_set",
+   "ports.Session.reported.is_set"
+  ],
+  [
+   "ports",
+   30,
+   "session.reported.set",
+   "ports.Session.reported.set"
+  ],
+  [
+   "ports",
+   98,
+   "marker[5]",
+   "marker[5]"
+  ],
+  [
+   "ports",
+   106,
+   "marker[5]",
+   "marker[5]"
+  ],
+  [
+   "protocol",
+   109,
+   "self.faults.append",
+   "protocol.Kernel.faults.append"
+  ],
+  [
+   "protocol",
+   185,
+   "self.stack.pop",
+   "protocol.Kernel.stack.pop"
+  ],
+  [
+   "protocol",
+   111,
+   "self.faults.append",
+   "protocol.Kernel.faults.append"
+  ],
+  [
+   "protocol",
+   115,
+   "self.faults.append",
+   "protocol.Kernel.faults.append"
+  ],
+  [
+   "protocol",
+   165,
+   "self.stack.append",
+   "protocol.Kernel.stack.append"
+  ],
+  [
+   "protocol",
+   60,
+   "self.path.open",
+   "protocol.Journal.path.open"
+  ],
+  [
+   "protocol",
+   215,
+   "self.nodes.values",
+   "protocol.Kernel.nodes.values"
+  ],
+  [
+   "runner",
+   24,
+   "exec",
+   "exec"
+  ],
+  [
+   "supervisor",
+   17,
+   "approve",
+   "approve"
+  ],
+  [
+   "supervisor",
+   165,
+   "g.stop.is_set",
+   "jobguard.Guard.stop.is_set"
+  ],
+  [
+   "supervisor",
+   76,
+   "claim",
+   "claim"
+  ],
+  [
+   "supervisor",
+   159,
+   "k.nodes.items",
+   "protocol.Kernel.nodes.items"
+  ],
+  [
+   "worker",
+   71,
+   "exec",
+   "exec"
+  ]
+ ],
+ "wire": {
+  "raw": [
+   "data",
+   "name"
+  ],
+  "reserve": [
+   "binding"
+  ],
+  "received": [
+   "binding",
+   "ticket"
+  ],
+  "entered": [
+   "binding",
+   "ticket"
+  ],
+  "start": [
+   "binding",
+   "ticket"
+  ],
+  "return": [
+   "binding",
+   "data",
+   "ticket"
+  ],
+  "ack": [
+   "binding",
+   "data",
+   "ticket"
+  ],
+  "loaded": [
+   "files"
+  ],
+  "end": [
+   "count"
+  ],
+  "child": [
+   "argv",
+   "child",
+   "parent"
+  ]
+ },
+ "AST_calls": 2038,
+ "prediction": {
+  "09": {
+   "operations": 31,
+   "requests": 192,
+   "actual": null
+  },
+  "10": {
+   "operations": 31,
+   "requests": 193,
+   "actual": null
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "JP": "我同意在原预算内修复监督器，保留本次故障记录及已用时间，重新完成完整空数据验收，重点核实异常终止和全进程树退出证据。验收完成后提交审核，暂不启动实案计算。",
+  "dry_only": true,
+  "interpreter": "737a7e3b71e3578f8432acc7dd88c452e593622c544bc13da4789d69c63da5ae",
+  "version": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "cmd": "python -I -S -B -X utf8 supervisor.py",
+  "files": {
+    "jobguard.py": "ceaf48134c66ed73b4dfaff4182d448a9248654d0c08ee9866259e6f28633e25",
+    "ports.py": "6c5e8f3e9af88c3d993c333a69bafa89f2aeac846ab2192a29ff16174581269d",
+    "supervisor.py": "f9a5ec2fdd7ed9a46527802ad7da02488e552ab14b20e2f1fc4c974c855027af",
+    "transform.json": "b99531f2d047d7ab467d221f9f76b12d9f7c392563252bff831f4b85dc25a928",
+    "worker.py": "bcd69921918a5c0a9c6e321ed707e357e17c71f6d04e00a372104e256005d575",
+    "entries/geometry_ops.py": "1b1523ceab11ff783d6a0d58cd24d18602de74cdb8d9b863f6ec064b5d8c29ec",
+    "entries/legacy_terms.py": "380ab9405e55e640a444b0ccb8514f042aa5ad8066565566a84d32d26fdbbadf",
+    "entries/proof.py": "541c4b40ae4353221b6673ef0c19b262e3e6e4cde05122262e299999365c4e5b"
+  },
+  "run01": {
+    "journal.jsonl": "e2c8cab5a8a606bfcc97fb97389ce36e7f57177ee89e234c3ac48529fc2a971d",
+    "stop.json": "270fc8caaea616f92fb6ded4e5da7395a807f84b3bbed69642762e4fc6a554a3",
+    "test/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "authority": {
+    "Paraxis_O7P7-N16_F0至F1连续接续_首批阶段0及阶段1正式执行任务书_v1.0_待三方联合审核.md": "B6016AFAF7D01E64C8C726B78A2CF41E5EF04FA950AD333BF6AE2D6333177184",
+    "规范附件指纹.csv": "F82CCFEFAB2268B0BDB57F44833C12C42406621B153443808E52A629D604F4A7",
+    "lock.json": "721219268F3C3424E0A888B81F6B38804ECE5361C826DA1DD011CFA085BB45BC",
+    "事后进程快照.json": "79E80B448F97B5F89ABE1696EA687724D8AB2D4717AEDFD447A9D7462790F558"
+  },
+  "budget": {
+    "G0_s": 900,
+    "G1_s": 1800,
+    "total_s": 2700,
+    "prior_measured_lower_bound_ns": 378032000,
+    "additional_reserve_ns": 69621968000
+  }
+}
