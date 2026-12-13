@@ -1,0 +1,142 @@
+{
+ "old_slices": {
+  "65": "unit rx ry coordinates points inverse physical_coords independent pair_distance cylinder_sdf",
+  "229": "overlap_radial without_inner projection xy_polygon_sdf extrude_sdf box_sdf",
+  "66": "obstacle_list min_witness pins geometry",
+  "85": "distance_components_from_points",
+  "84": "near spherical_ray columns_cross differentiate_leg upper_drive"
+ },
+ "derivation": "admission, static_fields, legacy_terms, proof, geometry_ops adapted by math_path / inputs / native. ports, worker and supervisor integrated by A1. prior program preserved.",
+ "old": {
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\admission.py": "0684B8CB703AD55889FDCBA9602D4241BA9A8DDA9FE783BAC89873FD88113F64",
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\geometry_ops.py": "95D3111A3CAA2F6AA6E8A8EA78953E8EAD71E45C04C891B6121634D4249DB313",
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\legacy_terms.py": "032F32EA7B35E0B07367C3C4B6502FC097A44AB40411C73C18A41325B8C0726C",
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\ports.py": "37A2486D355689A525DBD8D0AE83CFA4ACA9C4655B8B798E9463C02BDFB89B12",
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\proof.py": "C5DA1E345FAA3EA0747159557474132C379C1873CEFB720C77F88CC4EA0BB01D",
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\static_fields.py": "01C207AE0E65D34B833954408928E0DF2B7118C33183A01AC0B2CC9C79C5986D",
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\supervisor.py": "BE5CC9B49A99F77F9810D0A06B7B1835A5BE6D508B1B3F47B709159C83A9CA31",
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\worker.py": "852DB4987A59DD18A984CA0A64245CDC6E1689DEDD0E435217A313B0C37D203B"
+ },
+ "index": "D44D5A99683A5E228644FCF46AA0E83EE2C70092B91301B4D5CDBE96E0D4FA46",
+ "dry": "synthetic 31 only, same decorated native entry, jobs timeout 12/120 seconds",
+ "g1": "31 reservations per point. 8 sets x3 + 1 analytic + 2 N16 inverse + 2 N16 proxy + 1 assembly + 1 bound. fail closed",
+ "program": {
+  "admission.py": {
+   "sha": "A4AF1E1A61ABED3BC238D8F787BB62FF9550C4401B02FD8CE879982D1DD8725B",
+   "imports": [
+    "import numpy as np, hashlib, io, json, csv, zipfile, sys, os",
+    "from pathlib import Path",
+    "from ports import save, digest",
+    "from static_fields import base_inputs"
+   ],
+   "dynamic": []
+  },
+  "geometry_ops.py": {
+   "sha": "B5AD3FEFEC3B6DD4B0D27DC65B9ADE31F06E68EF6C33CCEED1907756C14592FC",
+   "imports": [
+    "import math",
+    "import numpy as np",
+    "from scipy.spatial.transform import Rotation",
+    "from types import SimpleNamespace as NS",
+    "import legacy_terms as h",
+    "import ports",
+    "from ports import native, save, digest",
+    "from proof import assemble, bound"
+   ],
+   "dynamic": [
+    "__import__('ports')",
+    "__import__('ports')",
+    "__import__('ports')"
+   ]
+  },
+  "jobguard.py": {
+   "sha": "2C8766F9B9DAE89356BA4FF8FE650B35EFEBC18D01C075D26E8505A8D3940EBE",
+   "imports": [
+    "import os, ctypes as c, time, threading, subprocess, sys",
+    "from ctypes import wintypes as w",
+    "from protocol import demand, GUARD"
+   ],
+   "dynamic": []
+  },
+  "legacy_terms.py": {
+   "sha": "D098B8A69CBA3FF9CB64EA88CC3E9A8E910F08626F1330C73A7C6D93ED40C2EC",
+   "imports": [
+    "from ports import native",
+    "import numpy as np, math",
+    "from scipy.spatial.transform import Rotation",
+    "from types import SimpleNamespace"
+   ],
+   "dynamic": [
+    "__import__('ports')",
+    "__import__('ports')",
+    "__import__('ports')"
+   ]
+  },
+  "ports.py": {
+   "sha": "D62DF64F7069B02B1845CF6841039B91BD692644804414E5DD559D9D2138F27B",
+   "imports": [
+    "import json, sys, os, hashlib, threading, functools",
+    "import inspect, time, base64",
+    "import legacy_terms as lt",
+    "import geometry_ops as go"
+   ],
+   "dynamic": []
+  },
+  "proof.py": {
+   "sha": "3B40A5DB045266C4D5CB837812C3CAB7E1620D5F724E95FD0531986FDBB4E6BF",
+   "imports": [
+    "import math, numpy as np",
+    "from flint import arb as A, ctx",
+    "from scipy.linalg import lu_factor, lu_solve",
+    "from ports import native, save"
+   ],
+   "dynamic": [
+    "__import__('ports')",
+    "__import__('ports')"
+   ]
+  },
+  "protocol.py": {
+   "sha": "1577376CD902B92ECA22010EC84BC1CF62525EA8BF48EA48CD90DCFBBDA87F70",
+   "imports": [
+    "import hashlib, json, os, time, math, threading, types, inspect, struct, sys",
+    "from pathlib import Path",
+    "from collections import Counter"
+   ],
+   "dynamic": []
+  },
+  "static_fields.py": {
+   "sha": "4A87E88F9A2205AB4E252EEBC01EC1DE944AB9834E3D21E76AEB8CC9B31747AB",
+   "imports": [
+    "import csv, json, io, numpy as np",
+    "from pathlib import Path",
+    "from legacy_terms import rx as Rx, ry as Ry, EZ as Z"
+   ],
+   "dynamic": []
+  },
+  "supervisor.py": {
+   "sha": "C04A5A9D2EE606309B2C8B5A0CB1A2834BD70081C2CEFCE3AECA031587BEB0CA",
+   "imports": [
+    "import time",
+    "import json, hashlib, subprocess, sys, ctypes as ct, threading, queue, os, traceback, datetime",
+    "from pathlib import Path",
+    "import ports, jobguard, base64, struct, zipfile, csv"
+   ],
+   "dynamic": []
+  },
+  "worker.py": {
+   "sha": "705E99E50BC6CD847AE0E4CB014F2CE47E439A16587BA28063768C5523552568",
+   "imports": [
+    "import sys, os, json, hashlib, subprocess, time, traceback, importlib",
+    "from pathlib import Path",
+    "import ports as p",
+    "import geometry_ops as go, proof, legacy_terms as lt, admission, static_fields",
+    "import numpy as np",
+    "from flint import arb, ctx",
+    "import inspect"
+   ],
+   "dynamic": [
+    "importlib.import_module(check)"
+   ]
+  }
+ }
+}

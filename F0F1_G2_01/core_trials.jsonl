@@ -1,0 +1,81 @@
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 0, "test": [0, 0.0, 0.125], "passed": true, "elapsed_ns": 5035400}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [0, 0.0, 0.125], "passed": true, "elapsed_ns": 6280200}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [0, 0.0, 0.125], "passed": true, "elapsed_ns": 10289700}
+{"fn": "anchor", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.125, "passed": true, "elapsed_ns": 3190300}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [1, 0.125, 0.25], "passed": true, "elapsed_ns": 5965200}
+{"fn": "join", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.125, "passed": true, "elapsed_ns": 2938200}
+{"fn": "anchor", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.25, "passed": true, "elapsed_ns": 3623700}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [2, 0.25, 0.375], "passed": true, "elapsed_ns": 4154100}
+{"fn": "join", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.25, "passed": true, "elapsed_ns": 1332200}
+{"fn": "anchor", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.375, "passed": true, "elapsed_ns": 4034800}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [3, 0.375, 0.5], "passed": true, "elapsed_ns": 6992200}
+{"fn": "join", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.375, "passed": true, "elapsed_ns": 3419900}
+{"fn": "anchor", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.5, "passed": true, "elapsed_ns": 1517300}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [4, 0.5, 0.625], "passed": true, "elapsed_ns": 6123200}
+{"fn": "join", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.5, "passed": true, "elapsed_ns": 3350400}
+{"fn": "anchor", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.625, "passed": true, "elapsed_ns": 2726500}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [5, 0.625, 0.75], "passed": true, "elapsed_ns": 5453300}
+{"fn": "join", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.625, "passed": true, "elapsed_ns": 1766000}
+{"fn": "anchor", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.75, "passed": true, "elapsed_ns": 1589900}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [6, 0.75, 0.875], "passed": true, "elapsed_ns": 5139500}
+{"fn": "join", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.75, "passed": true, "elapsed_ns": 2498700}
+{"fn": "anchor", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.875, "passed": true, "elapsed_ns": 1456200}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [7, 0.875, 1.0], "passed": true, "elapsed_ns": 6319000}
+{"fn": "join", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 0.875, "passed": true, "elapsed_ns": 1325300}
+{"fn": "anchor", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": 1.0, "passed": true, "elapsed_ns": 3347600}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [8, 0.9375, 1.0], "passed": true, "elapsed_ns": 7716100}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [8, 0.9375, 0.96875], "passed": true, "elapsed_ns": 2759200}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [8, 0.9375, 0.953125], "passed": true, "elapsed_ns": 3289300}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [8, 0.9375, 0.9453125], "passed": false, "detail": "Traceback (most recent call last):\n  File \"<stdin>\", line 12, in call\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 182, in prove\n    req(mag(correction)<rad,'inclusion')\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 12, in req\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: inclusion\n", "elapsed_ns": 1833400}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [8, 0.9375, 0.94140625], "passed": false, "detail": "Traceback (most recent call last):\n  File \"<stdin>\", line 12, in call\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 182, in prove\n    req(mag(correction)<rad,'inclusion')\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 12, in req\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: inclusion\n", "elapsed_ns": 1559900}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [8, 0.9375, 0.939453125], "passed": false, "detail": "Traceback (most recent call last):\n  File \"<stdin>\", line 12, in call\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 182, in prove\n    req(mag(correction)<rad,'inclusion')\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 12, in req\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: inclusion\n", "elapsed_ns": 1530000}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [8, 0.9375, 0.9384765625], "passed": false, "detail": "Traceback (most recent call last):\n  File \"<stdin>\", line 12, in call\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 182, in prove\n    req(mag(correction)<rad,'inclusion')\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 12, in req\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: inclusion\n", "elapsed_ns": 2692000}
+{"fn": "prove", "source": "0aa219cec9415ff9f80c574973e6bf6108f7bb10e356839e852231230c9e3da3", "side": 1, "test": [8, 0.9375, 0.93798828125], "passed": false, "detail": "Traceback (most recent call last):\n  File \"<stdin>\", line 12, in call\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 182, in prove\n    req(mag(correction)<rad,'inclusion')\n  File \"E:\\Paraxis\\F0F1_G2_01\\core.py\", line 12, in req\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: inclusion\n", "elapsed_ns": 1787500}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [0, 0.0, 0.0625], "passed": true, "elapsed_ns": 7189400}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [0, 0.03125, 0.0625], "passed": true, "elapsed_ns": 3377500}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [0, 0.046875, 0.0625], "passed": true, "elapsed_ns": 2833000}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [0, 0.0546875, 0.0625], "passed": true, "elapsed_ns": 2945000}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [0, 0.05859375, 0.0625], "passed": true, "elapsed_ns": 4449000}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [0, 0.060546875, 0.0625], "passed": true, "elapsed_ns": 3605500}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [0, 0.0615234375, 0.0625], "passed": true, "elapsed_ns": 4731500}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [0, 0.06201171875, 0.0625], "passed": true, "elapsed_ns": 4288500}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [8, 0.9375, 1.0], "passed": true, "elapsed_ns": 5136700}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [8, 0.9375, 0.96875], "passed": true, "elapsed_ns": 6468400}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [8, 0.9375, 0.953125], "passed": true, "elapsed_ns": 4582600}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [8, 0.9375, 0.9453125], "passed": true, "elapsed_ns": 5202200}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [8, 0.9375, 0.94140625], "passed": true, "elapsed_ns": 6161300}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [8, 0.9375, 0.939453125], "passed": true, "elapsed_ns": 3562900}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [8, 0.9375, 0.9384765625], "passed": true, "elapsed_ns": 3482400}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [8, 0.9375, 0.93798828125], "passed": true, "elapsed_ns": 3084000}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 0, "test": [0, 0.0, 1.0], "passed": true, "elapsed_ns": 7140700}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 0, "test": 0.125, "passed": true, "elapsed_ns": 2380800}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 0, "test": 0.25, "passed": true, "elapsed_ns": 1383300}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 0, "test": 0.375, "passed": true, "elapsed_ns": 1461600}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 0, "test": 0.5, "passed": true, "elapsed_ns": 2075300}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 0, "test": 0.625, "passed": true, "elapsed_ns": 1879200}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 0, "test": 0.75, "passed": true, "elapsed_ns": 3474700}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 0, "test": 0.875, "passed": true, "elapsed_ns": 2366500}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 0, "test": 1.0, "passed": true, "elapsed_ns": 2048800}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [0, 0.0, 0.125], "passed": true, "elapsed_ns": 8754200}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.125, "passed": true, "elapsed_ns": 3262000}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [1, 0.125, 0.25], "passed": true, "elapsed_ns": 6961300}
+{"fn": "join", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.125, "passed": true, "elapsed_ns": 1621800}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.25, "passed": true, "elapsed_ns": 2371200}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [2, 0.25, 0.375], "passed": true, "elapsed_ns": 6328900}
+{"fn": "join", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.25, "passed": true, "elapsed_ns": 3285700}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.375, "passed": true, "elapsed_ns": 2507200}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [3, 0.375, 0.5], "passed": true, "elapsed_ns": 5454800}
+{"fn": "join", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.375, "passed": true, "elapsed_ns": 1425700}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.5, "passed": true, "elapsed_ns": 2501900}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [4, 0.5, 0.625], "passed": true, "elapsed_ns": 6151800}
+{"fn": "join", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.5, "passed": true, "elapsed_ns": 1875100}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.625, "passed": true, "elapsed_ns": 2483000}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [5, 0.625, 0.75], "passed": true, "elapsed_ns": 5535500}
+{"fn": "join", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.625, "passed": true, "elapsed_ns": 2030200}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.75, "passed": true, "elapsed_ns": 2438600}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [6, 0.75, 0.875], "passed": true, "elapsed_ns": 6216400}
+{"fn": "join", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.75, "passed": true, "elapsed_ns": 2345900}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.875, "passed": true, "elapsed_ns": 2479400}
+{"fn": "prove", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": [7, 0.875, 1.0], "passed": true, "elapsed_ns": 5880800}
+{"fn": "join", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 0.875, "passed": true, "elapsed_ns": 1537400}
+{"fn": "anchor", "source": "a25d12e2eec4b77e58c187f25a5acc366d7c349c0130f52130560e5568aa1186", "side": 1, "test": 1.0, "passed": true, "elapsed_ns": 2440800}

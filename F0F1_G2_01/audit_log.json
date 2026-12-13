@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "cmd": "python -I -S -B -X utf8 F0F1_G2_01/audit_support.py",
+  "code": 0,
+  "stderr": "",
+  "rows": [
+    {
+      "sha": "b8750d5247883db6c1ca737eda29e3f2776b9980b041e9810f8ffca9ca5b7ed1",
+      "joined": 16,
+      "anchors": 18,
+      "calls": 34,
+      "max_norm": 0.41922185931125583,
+      "min_slack": 2.224891748225978e-07,
+      "elapsed": 0.2879733
+    },
+    {
+      "hulls": 64,
+      "max_injective": 0.05845595150780336,
+      "independent_margin_deg": 0.45043191313743586,
+      "independent_wheel_m": 0.130634772784758,
+      "total_elapsed_s": 0.3664862
+    }
+  ],
+  "sha": {
+    "audit_interval.py": "8CDF7100A3ABB8CCB03B68267C43A7D3E237A5B6EB5D03F211BB844DB444A085",
+    "audit_support.py": "8720BBC0C3CE2E67518F26332DEB13F1E3E94DA31C1D56D1494A90F7BDFFB615",
+    "result/cover.json": "3BD055657C0A61E2E7AD92F9DE706F3621ED68BEFBCA46C7FDF489EFBA1B09A1"
+  }
+}

@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-13",
+ "source": "JP async call_e89f18c5e97c43babdbbac096233ca2b",
+ "question": "原 G0 当前可派发 0 秒。是否一次性批准 F0→F1 恢复批？建议保留旧耗时与失败记录，另给 G0 最多 900 秒，沿用 G1 最多 1800 秒、K00/K08 条件重建及七个内部节点（最多 9 槽、279 子操作）。数学 Agent 可连续完成入口适配、同入口空验、端点和内部节点，首错停，不等 E2～E7，不开求根、LP 或 G2。",
+ "answer": "批准上述恢复批，允许数学子 Agent 执行，关键节点由 A1 复核",
+ "prior_auth": "Agent 1、分析 Agent 2 独立审核和我审核完毕，现已经可以核对并执行任务",
+ "prior_lock": "721219268F3C3424E0A888B81F6B38804ECE5361C826DA1DD011CFA085BB45BC",
+ "prior_record": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\build.json",
+ "prior_ledger": "unchanged, no recovery of old slots",
+ "reviewer": "分析 Agent 1",
+ "N": "N-A",
+ "addendum": {
+  "source": "JP call_f893d3882010473d90aeb7a69dd23c43",
+  "question": "恢复批按你批准的“首错停”已停止。两进程在截止前约 7 秒都已退出，但 Job 终止成功后立即重复单杀产生错误 5，触发判退。未用任何几何槽。是否允许修正清理顺序后在原总限内继续，并把实案前可修复的纯空夹具故障交给数学子 Agent 自行处理？",
+  "answer": "允许，保留失败和耗时，G0 累计不超 900 秒，实案首错仍停"
+ },
+ "prior_runs": [
+  {
+   "name": "F0F1_resume01",
+   "stop_sha": "1D235FDC08D6DC258CDD9986E331CA3B5E977AAD469B8D899EAA7326D321B617",
+   "journal_sha": "67CA0784861F0DB19936F7558F5B06C68519944ECC7E0A07A351A2D64D7A6624",
+   "clock_start": 361829017612400,
+   "last_account_ns": 361836569267900,
+   "observed_ns": 7551655500,
+   "lock": "FD935B9D6CF1DF14A561A01C9F8BA3835453346F5AF611B9C31F5D5EB1414C35"
+  },
+  {
+   "name": "F0F1_resume02",
+   "stop_sha": "EEAA583A80EB1F75660AB4785D93B5F03CD8600D2B4977CEA902CB6D1544A208",
+   "journal_sha": "83E147A75FFD9338199B7B9693AE6548DD6979A0D0045FB55082A208D33D3ACB",
+   "clock_start": 370471210369600,
+   "last_account_ns": 370473144155000,
+   "observed_ns": 1933785400,
+   "lock": "776DFEE46B0A704DC1BAFD0DE73A82879B1EF89F463DE58C04304D2BB637B814"
+  },
+  {
+   "name": "F0F1_resume03",
+   "stop_sha": "658D0D2EC1F5A6731615D85012435AFCDCB4979FD38332A8B0125B168A3FC6E0",
+   "journal_sha": "783A821A4682934C12AEC2B3B33EBE5E9AD3ABD2A8E0F3F85A92DE350382D84C",
+   "clock_start": 381167118137000,
+   "last_account_ns": 381200940366700,
+   "observed_ns": 33822229700,
+   "lock": "890BA2CDD6E45E79C5A74EE856385AEB69C020A097839A7C1F99BD9570AC1F07"
+  }
+ ],
+ "prior_debit_s": 100,
+ "prior_observed_ns": 43307670600,
+ "note": "100 s withheld including observed stops plus unallocated guard. No previous real slot. No time transfer. Attempt 04 G0 <=800 s, G1 <=1800 s, total <=2600 s.",
+ "k00": {
+  "source": "JP call_689280e817ff41c3aeda6699bb2a95af",
+  "question": "实案已依“首错停”封存。K00 原量和导数完整，失败出在图外根的 ±π 切口检查。是否批准只用已存原量做一次修正后的误差认证，若通过再连续执行余下八点？保留原失败，不重算 K00 几何，不增加 9 个几何槽，另计 1 个认证操作（累计最多 280），沿用 G1 累计 1800 秒和单槽 120 秒，不开求根、LP 或 G2。",
+  "answer": "批准一次同键认证，通过后继续余下八点，实案首错仍停"
+ }
+}
