@@ -1,0 +1,10 @@
+{"ns": 241000, "mode": "synthetic wrench + endpoint boxes", "sources": {"F0F1_J_01\\wrench.py": "EF1259BBE880C579E382C704C1BD4A730A3D6C5DA6CFCE31A92A1AF02CCD5903", "F0F1_J_01\\endpoint_data\\F0.json": "DCD7FBE0F1610F7012D8E88EF8FC6F93B1BD4E9BE1272B4939B18CFFBCDC6700", "F0F1_J_01\\endpoint_data\\F1.json": "B6A453CE6366AAC4353E81435046EBC8DAC121FCB3D15E8107E1191CBD88EC29"}}
+{"ns": 999600, "call": "wrench.evaluate", "leaf": "F0", "mode": "zero"}
+{"ns": 12035700, "result": 0.134659286715782}
+{"ns": 12520800, "call": "wrench.evaluate", "leaf": "F1", "mode": "zero"}
+{"ns": 18515500, "result": 0.25842383122546475}
+{"ns": 18570400, "call": "wrench.lm2", "leaf": "F1", "mode": "synthetic xyz"}
+{"ns": 25924900, "coeff": "[[[0.1365306650 +/- 1.11e-11], [0.2073588482 +/- 3.10e-11], [0.0593886575 +/- 6.68e-11]], [[-0.2268489333 +/- ", "gravity": [2.015346882870492, 2.015346883129877]}
+{"ns": 26070500, "call": "wrench.evaluate", "leaf": "F1", "mode": "synthetic nonzero tangential and yaw"}
+{"ns": 35767900, "result": 0.29812418963957094}
+{"ns": 35821400, "done": true}

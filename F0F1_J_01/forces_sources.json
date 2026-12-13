@@ -1,0 +1,82 @@
+{
+  "inputs": {
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II/同帧见证/C_L_080_初筛_x.json": {
+      "bytes": 614229,
+      "sha256": "79ed17703694c1821696f4d800781243095a36abd5420fb666a54697d2e61eff"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z固定三列同键算术补正/C-Z固定三列_补正向量与误差分项.json": {
+      "bytes": 82729,
+      "sha256": "056b74bacfb9ffd4b284c54d7104a72ed79078e646be514213907c004c17af03"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z_LP矩阵与格序.npz": {
+      "bytes": 242967,
+      "sha256": "e2a722eb7f6584dac5e85e5afb9c5ffaad46f32ff16ab92f57b5199f4032e2e7"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/F1同姿双后端完整格力载荷交接验收/B包_C主算/C_完整参数线段.npz": {
+      "bytes": 10975,
+      "sha256": "f673af99393f328059671c38608c988db76c49cedbf63d3841ae64b68d86f1aa"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P固定比例0p4单次定姿回验/C-P定姿回验_唯一格力与误差.json": {
+      "bytes": 161856,
+      "sha256": "de582143c48a586f64559c594faebc40b28653cbbd9f00a39512d34f4fe04cbf"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P原预留槽正载查询/C-P_原矩阵与格序.npz": {
+      "bytes": 244680,
+      "sha256": "6992d66f6c98cab91630b81e3ac8073c63b1b10a83264ba8f56f883d9cdae915"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z同键零LP静力回验/D-Z静力回验_补正向量与误差.json": {
+      "bytes": 117092,
+      "sha256": "3e85ec0f91276b91f53db8bcf9bd3ee967889ad656b73674b865fe5b2a5d08e2"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z原预留槽独立零载/D-Z_LP矩阵与格序.npz": {
+      "bytes": 236967,
+      "sha256": "eba93c5c50df7d451b6e81fb48296b16e74e83cb469830120289832183358828"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/F1同姿双后端完整格力载荷交接验收/C包_D独立/D_完整参数线段.npz": {
+      "bytes": 57365,
+      "sha256": "db9d2aa12c86788f9e62196b5a39f025d0940fa229935671bf1ad5b7bce06790"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/D-P_补正向量与误差.json": {
+      "bytes": 154829,
+      "sha256": "a311db6dbe980903b935afa72fd502d89bf5515a255b870dcd045465667f6ae5"
+    },
+    "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_原矩阵与格序.npz": {
+      "bytes": 238436,
+      "sha256": "81e471b49ca84fe9022801d6a9102dcad4f7a10bfc839b584ef84510708c6678"
+    }
+  },
+  "keys": {
+    "F0": {
+      "vector": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II/同帧见证/C_L_080_初筛_x.json",
+      "field": "contact.grid=result.slot_contact_force"
+    },
+    "C-Z": {
+      "vector": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z固定三列同键算术补正/C-Z固定三列_补正向量与误差分项.json",
+      "field": "full_corrected_4321",
+      "guard": "component_error_bound_4321",
+      "matrix": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-Z_LP矩阵与格序.npz",
+      "closed": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/F1同姿双后端完整格力载荷交接验收/B包_C主算/C_完整参数线段.npz"
+    },
+    "C-P": {
+      "vector": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P固定比例0p4单次定姿回验/C-P定姿回验_唯一格力与误差.json",
+      "field": "full_4321",
+      "guard": "full_error_4321",
+      "matrix": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/C-P原预留槽正载查询/C-P_原矩阵与格序.npz",
+      "closed": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/F1同姿双后端完整格力载荷交接验收/B包_C主算/C_完整参数线段.npz"
+    },
+    "D-Z": {
+      "vector": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z同键零LP静力回验/D-Z静力回验_补正向量与误差.json",
+      "field": "full_4321",
+      "guard": "component_error_4321",
+      "matrix": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-Z原预留槽独立零载/D-Z_LP矩阵与格序.npz",
+      "closed": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/F1同姿双后端完整格力载荷交接验收/C包_D独立/D_完整参数线段.npz"
+    },
+    "D-P": {
+      "vector": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P同键零LP静力回验/D-P_补正向量与误差.json",
+      "field": "full_4321",
+      "guard": "component_error_4321",
+      "matrix": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/D-P原预留槽独立正载/D-P_原矩阵与格序.npz",
+      "closed": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行/51组F1同姿静力接载/F1同姿双后端完整格力载荷交接验收/C包_D独立/D_完整参数线段.npz"
+    }
+  }
+}
