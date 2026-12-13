@@ -1,0 +1,19 @@
+{
+  "created_beijing": "20261214T035421+0800",
+  "root": "E:\\Paraxis",
+  "base_commit": "2e57c3fa604e0ab112474e3a1a1b5c07d9e56c9d",
+  "head_commit": "d88f6bde39cf126f9ece85cd16980d1b0097ba84",
+  "bundle": {
+    "path": "D:\\Paraxis_Backups\\git_20261214T035421+0800_d88f6bde39_J_incremental\\G1_G2_S_J.bundle",
+    "bytes": 14012576,
+    "sha256": "3a673bd59d1fe2c22a326bfeecdab4fff5419c3ff6a718eabeaf2387f51708f4"
+  },
+  "changed_zip": {
+    "path": "D:\\Paraxis_Backups\\git_20261214T035421+0800_d88f6bde39_J_incremental\\changed_files.zip",
+    "bytes": 14061018,
+    "sha256": "c9498a2cc146db3f6de8e58791ffd40541b224b44d4dd6fdc4bb2b1034e268ee"
+  },
+  "changed_files": 54,
+  "remote_push": "not_performed",
+  "bundle_verify": "The bundle uses this hash algorithm: sha1"
+}
