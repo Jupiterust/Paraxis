@@ -1,0 +1,144 @@
+{
+  "versions": {
+    "entry_d_candidate.py": "D2F058D0D67D84F7EEFEA13888125FD17961E9141262546817D729481E6743A1",
+    "independent_geometry.py": "1307E6D1AAEA32E9C9D9967FC48D363FA15B9789A499F35DDD36D125C7D5890A",
+    "d_handoff.py": "A392ED1048C45D2DA633B86982D26B0F9BEBB4F954CCE9CF024EDD466BE8F10C",
+    "meter_d.py": "0584CDE6D4BD70674353CA702724C6FBE7469366C92BAB925D854AC99653C5D9",
+    "synthetic_acceptance.py": "F3F303DBFE578F92909F2D9211D9AAE320F079E0A074E8263D16A2F9DBF3B9B3",
+    "supervise_repair.py": "7B6B4177E5DAB38A3F85E335CE775C96CA7C1F4CE36C1288AE0BC1078D236BAD"
+  },
+  "authorization_sha256": "E154ECB748FA85BD38E531EEE05CF848486248637E7445C5196F8F00721510FC",
+  "frozen_error_sha256": "86F2FDDEB6591032DCA0A46085C0A6173DE8506D78E1AD696C505F44B95DA7F0",
+  "left_right_normals_verified": true,
+  "numerical_consumer_success": {
+    "raw_sha256": "2F5ADC082ED59D92E45A507788A9CC685FF1DCD5294CCE2145C8A80C77B3F573",
+    "raw_file": "合成正常_独立原始几何.json",
+    "consumed_shape": [
+      1,
+      2,
+      3
+    ],
+    "ordered_normal_components": [
+      [
+        0.0,
+        -0.9968017063026194,
+        0.0799146939691727
+      ],
+      [
+        0.0,
+        -0.9902159962126371,
+        -0.1395431146442365
+      ]
+    ],
+    "closure_before_error_s": 0.0455456,
+    "bound_by_physical_leg": {
+      "L": {
+        "contraction": 0.019178870364535527,
+        "closed_target_bound_m": 2.3727377202958374e-09,
+        "angle_deg": [
+          2.0037963060419e-06,
+          2.0037963060419e-06,
+          5.114668745750492e-06,
+          5.114668745750492e-06
+        ],
+        "theta_guard_deg": [
+          9.043687607539218e-07,
+          2.2072825808460033e-06
+        ],
+        "wheel_guard_m": [
+          5.4347369801315395e-09,
+          8.4425513220386e-09
+        ],
+        "link_z_guard_m": 8.717751521093097e-09,
+        "J_C": 2.6996987044847365,
+        "J_D": 3.2526778897967836,
+        "J_P": 1.9688282615563,
+        "small_neighbourhood_m": 1e-05,
+        "C_root_height_lower_m": 0.2999942454936898,
+        "D_root_height_lower_m": 0.19986610505855198,
+        "yaw_chart_lower": 0.999986301182208
+      },
+      "R": {
+        "contraction": 0.01917887036453553,
+        "closed_target_bound_m": 2.3727377202958374e-09,
+        "angle_deg": [
+          2.1100671779938824e-06,
+          2.1100671779938824e-06,
+          5.263155890610953e-06,
+          5.263155890610953e-06
+        ],
+        "theta_guard_deg": [
+          9.043687607539218e-07,
+          2.207282580846004e-06
+        ],
+        "wheel_guard_m": [
+          5.450534273302854e-09,
+          8.453214494929237e-09
+        ],
+        "link_z_guard_m": 8.717751521093097e-09,
+        "J_C": 2.6996987044847365,
+        "J_D": 3.252677889796784,
+        "J_P": 1.9688282615563,
+        "small_neighbourhood_m": 1e-05,
+        "C_root_height_lower_m": 0.29999424549368986,
+        "D_root_height_lower_m": 0.19986610505855198,
+        "yaw_chart_lower": 0.9999863011822079
+      }
+    },
+    "readback_after_execution_sha256": "2F5ADC082ED59D92E45A507788A9CC685FF1DCD5294CCE2145C8A80C77B3F573",
+    "geometry_passed": false,
+    "classified_as": "synthetic consumer-path acceptance"
+  },
+  "expected_consumer_error": {
+    "raw_sha256": "936A0107B4F18E7F108F75E194985E244C00DB5A544BDFECE17FA70B6EBB01E0",
+    "raw_file": "合成传播失败_独立原始几何.json",
+    "consumed_shape": [
+      1,
+      2,
+      3
+    ],
+    "ordered_normal_components": [
+      [
+        0.0,
+        -0.9968017063026194,
+        0.0799146939691727
+      ],
+      [
+        0.0,
+        -0.9902159962126371,
+        -0.1395431146442365
+      ]
+    ],
+    "closure_before_error_s": 0.0454404,
+    "failure": "14 mm offset map lacks local contraction evidence",
+    "readback_after_execution_sha256": "936A0107B4F18E7F108F75E194985E244C00DB5A544BDFECE17FA70B6EBB01E0",
+    "geometry_passed": false,
+    "classified_as": "synthetic error-path acceptance"
+  },
+  "invalid_schema_denials": [
+    {
+      "kind": "missing",
+      "reason": "normal leg order: expected physical L,R exactly once"
+    },
+    {
+      "kind": "swapped",
+      "reason": "normal leg order: expected physical L,R exactly once"
+    },
+    {
+      "kind": "duplicate",
+      "reason": "normal leg order: expected physical L,R exactly once"
+    },
+    {
+      "kind": "shape",
+      "reason": "setting an array element with a sequence. The requested array has an inhomogeneous shape after 2 dimensions. The detected shape was (2, 3) + inhomogeneous part."
+    },
+    {
+      "kind": "nonfinite",
+      "reason": "normals order L,R: requires finite numbers"
+    }
+  ],
+  "B_comparison_calls": 0,
+  "physical_geometry": 0,
+  "LP": 0,
+  "CAD": 0
+}

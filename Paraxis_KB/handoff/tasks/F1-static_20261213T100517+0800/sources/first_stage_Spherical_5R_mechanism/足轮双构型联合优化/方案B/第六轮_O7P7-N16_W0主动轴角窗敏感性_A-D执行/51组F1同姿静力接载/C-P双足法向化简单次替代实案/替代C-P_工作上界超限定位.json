@@ -1,0 +1,32 @@
+{
+  "physical_key": "A/F1/+16mm/W0/51",
+  "id": "83ecee35e45f439c980a534305cc9390",
+  "upper_bound_excesses": [
+    {
+      "column_0": 14,
+      "left_grid_0": 4,
+      "work_upper_N": 1.9999600000000004,
+      "corrected_nominal_N": 1.9999599999995141,
+      "uncertainty_guard_N": 2.2892151711924497e-07,
+      "conservative_work_overrun_N": 2.2892103084156018e-07,
+      "signed_tol_N": 1e-07,
+      "conservative_physical_pressure_margin_N": 3.9771078969198445e-05
+    },
+    {
+      "column_0": 77,
+      "left_grid_0": 25,
+      "work_upper_N": 1.9999599999999997,
+      "corrected_nominal_N": 1.999960000000338,
+      "uncertainty_guard_N": 1.3736127092299654e-07,
+      "conservative_work_overrun_N": 1.3736160909692984e-07,
+      "signed_tol_N": 1e-07,
+      "conservative_physical_pressure_margin_N": 3.9862638390943074e-05
+    }
+  ],
+  "other_rows_with_excess": 0,
+  "lower_bound_excesses": 0,
+  "diagnosis_only": true,
+  "solution_unchanged": true,
+  "new_LP": 0,
+  "new_correction": 0
+}
