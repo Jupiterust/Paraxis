@@ -1,0 +1,30 @@
+{
+  "JP": "我同意在原预算内先进行纯空夹具程序调试，保留前两次故障记录及已用时间。调试通过后再开展一次正式完整空验，分别登记调试与验收记录，重点核实异常终止及全进程树退出证据。完成后提交审核，暂不启动实案计算。",
+  "dry_only": true,
+  "interpreter": "737a7e3b71e3578f8432acc7dd88c452e593622c544bc13da4789d69c63da5ae",
+  "version": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "command": "python -I -S -B -X utf8 supervisor.py debugNN|formal",
+  "files": {
+    "jobguard.py": "5aeb02c5f69bfd59d7cf252b6b7284aabff7e4b6c7149396cf2f7e7411a63ffa",
+    "ports.py": "6c5e8f3e9af88c3d993c333a69bafa89f2aeac846ab2192a29ff16174581269d",
+    "supervisor.py": "057f7daf1304e34f68acf212883d8d3da80f89db378d8f9e28a5bd0c2a165f0e",
+    "transform.json": "b99531f2d047d7ab467d221f9f76b12d9f7c392563252bff831f4b85dc25a928",
+    "worker.py": "065a060fe96bcc8827ca7725a43a352f7be4d39f16b382c51a4e452f0c304066",
+    "entries/geometry_ops.py": "1b1523ceab11ff783d6a0d58cd24d18602de74cdb8d9b863f6ec064b5d8c29ec",
+    "entries/legacy_terms.py": "380ab9405e55e640a444b0ccb8514f042aa5ad8066565566a84d32d26fdbbadf",
+    "entries/proof.py": "541c4b40ae4353221b6673ef0c19b262e3e6e4cde05122262e299999365c4e5b"
+  },
+  "history": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\run01\\journal.jsonl": "e2c8cab5a8a606bfcc97fb97389ce36e7f57177ee89e234c3ac48529fc2a971d",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\run01\\stop.json": "270fc8caaea616f92fb6ded4e5da7395a807f84b3bbed69642762e4fc6a554a3",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\run01\\test\\stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\G0_监督器补正与空验02\\run02\\empty_result.json": "bbdfd6865d2bdcc51719624489609c433dc15a7bf11ab8a65e5586cd1036bcba",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\G0_监督器补正与空验02\\run02\\journal.jsonl": "82abe0a9f548d96f06caf46a39428ea56cd132358c88fd91168a3f52336d9912",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\G0_监督器补正与空验02\\run02\\abort_tree\\stderr.txt": "07eaa5323c1eb2e3d71bce3879a4d1ef7c2a8259c1ece22b5dcb733262f7a6cf",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\G0_监督器补正与空验02\\run02\\both_queries\\stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\G0_监督器补正与空验02\\run02\\first_query\\stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备\\G0_监督器补正与空验02\\freeze.json": "02fac05d22cf38c1ea8100df45017718968d462d15f412d8a3703470c7580d18"
+  },
+  "task_sha": "B6016AFAF7D01E64C8C726B78A2CF41E5EF04FA950AD333BF6AE2D6333177184",
+  "carry_ns": 90000000000
+}

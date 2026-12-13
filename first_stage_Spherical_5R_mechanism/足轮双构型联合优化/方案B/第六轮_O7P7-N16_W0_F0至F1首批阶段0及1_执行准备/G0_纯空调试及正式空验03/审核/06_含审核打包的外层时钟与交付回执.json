@@ -1,0 +1,28 @@
+{
+  "archive": "Paraxis_F0-F1_G0_空夹具调试与正式验收03_联合审核.zip",
+  "sha256": "1914D8BAC7344D7E9B18C4320C429AA5E30935DD186D86FB40B8EE276629FED8",
+  "verified_members": 338,
+  "hashlist": "DF55D052C697E915EA37B488FEAEF19FF9919661D7812F6532A72B88B6832F25",
+  "audit_py": "9D8DD6935E2F81AB8188816F558E29B17A302297D698EA3C232E6CE2638D02D3",
+  "stage_limit_s": 900,
+  "total_limit_s": 2700,
+  "run01_ns_lower": 378032000,
+  "run02_ns_to_final": 201832500,
+  "carried_including_protection_ns": 90000000000,
+  "clock_start_ns": 324742766471400,
+  "after_formal_flush_ns": 325008831181500,
+  "package_verified": true,
+  "formal_passed": 18,
+  "formal_runs": 1,
+  "formal_events": 419,
+  "G0_release": false,
+  "G1_started": false,
+  "math": [
+    12530,
+    24000
+  ],
+  "new_real_calls": 0,
+  "review_cutoff_ns": 325057505581500,
+  "after_formal_through_package_ns": 48674400000,
+  "cumulative_including_guard_ns": 404739110100
+}

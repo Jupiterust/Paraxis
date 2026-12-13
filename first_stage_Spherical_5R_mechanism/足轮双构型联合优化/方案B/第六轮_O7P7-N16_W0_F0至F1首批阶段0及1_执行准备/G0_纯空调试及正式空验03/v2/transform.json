@@ -1,0 +1,47 @@
+{
+  "legacy_terms.py": [
+    "032F32EA7B35E0B07367C3C4B6502FC097A44AB40411C73C18A41325B8C0726C",
+    "380AB9405E55E640A444B0CCB8514F042AA5AD8066565566A84D32D26FDBBADF",
+    [
+      "from ports import native",
+      "@native(\"n16_inverse\")",
+      "def inverse(g,q,load=None):",
+      " raise RuntimeError('dry body forbidden')",
+      "@native(\"n16_proxy\")",
+      "def geometry(g,f,k,peer,n=1025):",
+      " raise RuntimeError('dry body forbidden')",
+      "@native(\"proxy_from_points\")",
+      "def distance_components_from_points(design, world, hip):",
+      " raise RuntimeError('dry body forbidden')"
+    ]
+  ],
+  "geometry_ops.py": [
+    "95D3111A3CAA2F6AA6E8A8EA78953E8EAD71E45C04C891B6121634D4249DB313",
+    "1B1523CEAB11FF783D6A0D58CD24D18602DE74CDB8D9B863F6EC064B5D8C29EC",
+    [
+      "from ports import native",
+      "@native('planar_inverse')",
+      "def planar_inverse(rel,normals,par):",
+      " raise RuntimeError('dry body forbidden')",
+      "@native('lower_closed')",
+      "def lower_closed(target,idx,orig,R,par,psi):",
+      " raise RuntimeError('dry body forbidden')",
+      "@native('analytic_state')",
+      "def analytic_state(v,R,orig,par):",
+      " raise RuntimeError('dry body forbidden')"
+    ]
+  ],
+  "proof.py": [
+    "C5DA1E345FAA3EA0747159557474132C379C1873CEFB720C77F88CC4EA0BB01D",
+    "541C4B40AE4353221B6673EF0C19B262E3E6E4CDE05122262E299999365C4E5B",
+    [
+      "from ports import native",
+      "@native('assemble')",
+      "def assemble(z,raw):",
+      " raise RuntimeError('dry body forbidden')",
+      "@native('bound')",
+      "def bound(z,w,report):",
+      " raise RuntimeError('dry body forbidden')"
+    ]
+  ]
+}

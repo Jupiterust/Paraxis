@@ -1,0 +1,524 @@
+{
+  "version": "v2",
+  "run": "debug02",
+  "sha": "01f960e5d1bfd7b6299930c8869cd0bf833c61f1e112675e0181ea061b265713",
+  "journal": "91b335373f76843a6047d6544cf02d82bb9ac4c8569e25da3713b520811c5999",
+  "head": "8ee4e784de7e40df8ee0d19e55bdfa43c15b432f67d760cba343785048ca02e0",
+  "events": 418,
+  "cases": [
+    "nul_denied",
+    "first_query",
+    "both_queries",
+    "abort_tree",
+    "test",
+    "fault_reserve_write",
+    "fault_reserve_truncated",
+    "fault_reserve_readback",
+    "fault_reserve_collision",
+    "fault_reserve_lost",
+    "fault_return_write",
+    "fault_return_truncated",
+    "fault_return_readback",
+    "fault_return_collision",
+    "fault_return_lost",
+    "normal_tree",
+    "short",
+    "tree"
+  ],
+  "report": [
+    {
+      "mode": "nul_denied",
+      "unit": "debug02.empty.nul_denied",
+      "seq": [
+        3,
+        14
+      ],
+      "start": 324761973203300,
+      "deadline": 324881973203300,
+      "due": 324874973203300,
+      "request": null,
+      "confirmed": 324762089920000,
+      "sealed": 324762090736900,
+      "processes": [
+        {
+          "pid": 26236,
+          "created": 134416029385315614,
+          "exit": 0,
+          "observed_ns": 324762088278700
+        }
+      ],
+      "left_ns": 119883283300,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "first_query",
+      "unit": "debug02.empty.first_query",
+      "seq": [
+        15,
+        24
+      ],
+      "start": 324762091473700,
+      "deadline": 324882091473700,
+      "due": 324875091473700,
+      "request": 324762098296300,
+      "confirmed": 324762101161900,
+      "sealed": 324762102423900,
+      "processes": [
+        {
+          "pid": 26596,
+          "created": 134416029386500961,
+          "exit": 123,
+          "observed_ns": 324762098933400
+        }
+      ],
+      "left_ns": 119990311800,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "both_queries",
+      "unit": "debug02.empty.both_queries",
+      "seq": [
+        25,
+        35
+      ],
+      "start": 324762103315300,
+      "deadline": 324882103315300,
+      "due": 324875103315300,
+      "request": 324762111176300,
+      "confirmed": 324762115093800,
+      "sealed": 324762117382800,
+      "processes": [
+        {
+          "pid": 28224,
+          "created": 134416029386616887,
+          "exit": 123,
+          "observed_ns": 324762112705100
+        }
+      ],
+      "left_ns": 119988221500,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "abort_tree",
+      "unit": "debug02.empty.abort_tree",
+      "seq": [
+        36,
+        50
+      ],
+      "start": 324762118674800,
+      "deadline": 324882118674800,
+      "due": 324875118674800,
+      "request": 324762256584000,
+      "confirmed": 324762267809700,
+      "sealed": 324762268993200,
+      "processes": [
+        {
+          "pid": 40084,
+          "created": 134416029386782762,
+          "exit": 123,
+          "observed_ns": 324762265564200
+        },
+        {
+          "pid": 25016,
+          "created": 134416029387785269,
+          "exit": 123,
+          "observed_ns": 324762266401800
+        }
+      ],
+      "left_ns": 119850865100,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "test",
+      "unit": "debug02.empty.test",
+      "seq": [
+        51,
+        209
+      ],
+      "start": 324762269680300,
+      "deadline": 324882269680300,
+      "due": 324875269680300,
+      "request": null,
+      "confirmed": 324762546999900,
+      "sealed": 324762547962600,
+      "processes": [
+        {
+          "pid": 47996,
+          "created": 134416029388277603,
+          "exit": 0,
+          "observed_ns": 324762545404300
+        }
+      ],
+      "left_ns": 119722680400,
+      "active": 0,
+      "starts": 31,
+      "returned": 31
+    },
+    {
+      "mode": "fault_reserve_write",
+      "unit": "debug02.empty.fault_reserve_write",
+      "seq": [
+        210,
+        223
+      ],
+      "start": 324762548702700,
+      "deadline": 324882548702700,
+      "due": 324875548702700,
+      "request": 324762643465600,
+      "confirmed": 324762648489100,
+      "sealed": 324762649767300,
+      "processes": [
+        {
+          "pid": 49752,
+          "created": 134416029391066653,
+          "exit": 123,
+          "observed_ns": 324762647044700
+        }
+      ],
+      "left_ns": 119900213600,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "fault_reserve_truncated",
+      "unit": "debug02.empty.fault_reserve_truncated",
+      "seq": [
+        224,
+        237
+      ],
+      "start": 324762650545000,
+      "deadline": 324882650545000,
+      "due": 324875650545000,
+      "request": 324762739209100,
+      "confirmed": 324762743082600,
+      "sealed": 324762744510400,
+      "processes": [
+        {
+          "pid": 25780,
+          "created": 134416029392082217,
+          "exit": 123,
+          "observed_ns": 324762741868500
+        }
+      ],
+      "left_ns": 119907462400,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "fault_reserve_readback",
+      "unit": "debug02.empty.fault_reserve_readback",
+      "seq": [
+        238,
+        251
+      ],
+      "start": 324762745286900,
+      "deadline": 324882745286900,
+      "due": 324875745286900,
+      "request": 324762850011200,
+      "confirmed": 324762867301100,
+      "sealed": 324762868649700,
+      "processes": [
+        {
+          "pid": 48284,
+          "created": 134416029393033046,
+          "exit": 123,
+          "observed_ns": 324762865840400
+        }
+      ],
+      "left_ns": 119877985800,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "fault_reserve_collision",
+      "unit": "debug02.empty.fault_reserve_collision",
+      "seq": [
+        252,
+        265
+      ],
+      "start": 324762869348600,
+      "deadline": 324882869348600,
+      "due": 324875869348600,
+      "request": 324762973709000,
+      "confirmed": 324762977359800,
+      "sealed": 324762979080900,
+      "processes": [
+        {
+          "pid": 44880,
+          "created": 134416029394277495,
+          "exit": 123,
+          "observed_ns": 324762976236600
+        }
+      ],
+      "left_ns": 119891988800,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "fault_reserve_lost",
+      "unit": "debug02.empty.fault_reserve_lost",
+      "seq": [
+        266,
+        280
+      ],
+      "start": 324762980208800,
+      "deadline": 324882980208800,
+      "due": 324875980208800,
+      "request": 324763082891500,
+      "confirmed": 324763087288300,
+      "sealed": 324763088655200,
+      "processes": [
+        {
+          "pid": 38356,
+          "created": 134416029395386551,
+          "exit": 123,
+          "observed_ns": 324763086013700
+        }
+      ],
+      "left_ns": 119892920500,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "fault_return_write",
+      "unit": "debug02.empty.fault_return_write",
+      "seq": [
+        281,
+        298
+      ],
+      "start": 324763089434700,
+      "deadline": 324883089434700,
+      "due": 324876089434700,
+      "request": 324763179806400,
+      "confirmed": 324763184052500,
+      "sealed": 324763185494000,
+      "processes": [
+        {
+          "pid": 50248,
+          "created": 134416029396473226,
+          "exit": 123,
+          "observed_ns": 324763182789300
+        }
+      ],
+      "left_ns": 119905382200,
+      "active": 0,
+      "starts": 2,
+      "returned": 0
+    },
+    {
+      "mode": "fault_return_truncated",
+      "unit": "debug02.empty.fault_return_truncated",
+      "seq": [
+        299,
+        316
+      ],
+      "start": 324763186069100,
+      "deadline": 324883186069100,
+      "due": 324876186069100,
+      "request": 324763293699400,
+      "confirmed": 324763299334200,
+      "sealed": 324763301172900,
+      "processes": [
+        {
+          "pid": 50520,
+          "created": 134416029397439909,
+          "exit": 123,
+          "observed_ns": 324763297575100
+        }
+      ],
+      "left_ns": 119886734900,
+      "active": 0,
+      "starts": 2,
+      "returned": 0
+    },
+    {
+      "mode": "fault_return_readback",
+      "unit": "debug02.empty.fault_return_readback",
+      "seq": [
+        317,
+        334
+      ],
+      "start": 324763302146100,
+      "deadline": 324883302146100,
+      "due": 324876302146100,
+      "request": 324763411789400,
+      "confirmed": 324763417217800,
+      "sealed": 324763418822900,
+      "processes": [
+        {
+          "pid": 15256,
+          "created": 134416029398605235,
+          "exit": 123,
+          "observed_ns": 324763415720400
+        }
+      ],
+      "left_ns": 119884928300,
+      "active": 0,
+      "starts": 2,
+      "returned": 0
+    },
+    {
+      "mode": "fault_return_collision",
+      "unit": "debug02.empty.fault_return_collision",
+      "seq": [
+        335,
+        352
+      ],
+      "start": 324763419625200,
+      "deadline": 324883419625200,
+      "due": 324876419625200,
+      "request": 324763510903500,
+      "confirmed": 324763516430200,
+      "sealed": 324763518041800,
+      "processes": [
+        {
+          "pid": 38256,
+          "created": 134416029399777642,
+          "exit": 123,
+          "observed_ns": 324763514781300
+        }
+      ],
+      "left_ns": 119903195000,
+      "active": 0,
+      "starts": 2,
+      "returned": 0
+    },
+    {
+      "mode": "fault_return_lost",
+      "unit": "debug02.empty.fault_return_lost",
+      "seq": [
+        353,
+        371
+      ],
+      "start": 324763518793200,
+      "deadline": 324883518793200,
+      "due": 324876518793200,
+      "request": 324763622929900,
+      "confirmed": 324763626877900,
+      "sealed": 324763628521300,
+      "processes": [
+        {
+          "pid": 36964,
+          "created": 134416029400765959,
+          "exit": 123,
+          "observed_ns": 324763625630700
+        }
+      ],
+      "left_ns": 119891915300,
+      "active": 0,
+      "starts": 2,
+      "returned": 0
+    },
+    {
+      "mode": "normal_tree",
+      "unit": "debug02.empty.normal_tree",
+      "seq": [
+        372,
+        386
+      ],
+      "start": 324763629470900,
+      "deadline": 324883629470900,
+      "due": 324876629470900,
+      "request": null,
+      "confirmed": 324763788997700,
+      "sealed": 324763790254100,
+      "processes": [
+        {
+          "pid": 12876,
+          "created": 134416029401887197,
+          "exit": 0,
+          "observed_ns": 324763786831300
+        },
+        {
+          "pid": 21152,
+          "created": 134416029402793625,
+          "exit": 0,
+          "observed_ns": 324763787543400
+        }
+      ],
+      "left_ns": 119840473200,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "short",
+      "unit": "debug02.empty.short",
+      "seq": [
+        387,
+        401
+      ],
+      "start": 324763791100500,
+      "deadline": 324776791100500,
+      "due": 324769791100500,
+      "request": 324769793195600,
+      "confirmed": 324769797589300,
+      "sealed": 324769798230000,
+      "processes": [
+        {
+          "pid": 29904,
+          "created": 134416029403499741,
+          "exit": 123,
+          "observed_ns": 324769796261500
+        },
+        {
+          "pid": 30396,
+          "created": 134416029404604262,
+          "exit": 123,
+          "observed_ns": 324769796771400
+        }
+      ],
+      "left_ns": 6993511200,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    },
+    {
+      "mode": "tree",
+      "unit": "debug02.empty.tree",
+      "seq": [
+        402,
+        416
+      ],
+      "start": 324769798707100,
+      "deadline": 324889798707100,
+      "due": 324882798707100,
+      "request": 324882804689100,
+      "confirmed": 324882808872400,
+      "sealed": 324882809643300,
+      "processes": [
+        {
+          "pid": 33684,
+          "created": 134416029463562198,
+          "exit": 123,
+          "observed_ns": 324882807454200
+        },
+        {
+          "pid": 41284,
+          "created": 134416029464572820,
+          "exit": 123,
+          "observed_ns": 324882807984700
+        }
+      ],
+      "left_ns": 6989834700,
+      "active": 0,
+      "starts": 0,
+      "returned": 0
+    }
+  ],
+  "all_passed": true,
+  "elapsed_ns": 120932033700
+}

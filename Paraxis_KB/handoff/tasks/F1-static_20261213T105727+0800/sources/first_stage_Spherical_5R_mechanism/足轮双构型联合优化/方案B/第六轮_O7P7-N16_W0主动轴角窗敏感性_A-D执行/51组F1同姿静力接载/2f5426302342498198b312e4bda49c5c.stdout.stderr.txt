@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\deliver.py", line 6, in <module>
+    from meter_lp import HERE,F1,LOG,AUTH,SLOTS,hashbytes,locked,log,op,read,rows,sha,write
+ImportError: cannot import name 'op' from 'meter_lp' (E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\meter_lp.py). Did you mean: 'np'?

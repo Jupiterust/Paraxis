@@ -1,0 +1,315 @@
+{
+  "immutable_inputs": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\C-Z单次替代LP停点结项与零LP校正基诊断_JP授权及联合裁定登记.md": {
+      "bytes": 1867,
+      "sha256": "2F9D6E7ECD66433E8EEE3B60B0D2E194B08CB21DEAD8594568ED69160102A19E"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_C-Z单次替代LP停点_独立审核意见_v1.0.md": {
+      "bytes": 2481,
+      "sha256": "182A35F4BBFC7C3882FDC41FA33E15C06D97BB85E2139269733EEE552A480974"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md": {
+      "bytes": 32610,
+      "sha256": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简单次替代LP\\C-Z替代_原格序未校正向量.json": {
+      "bytes": 40157,
+      "sha256": "85D10109B2A30837F75E877AA0C7FFB3F5AF2A9D7B07998746EFF7616300C420"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z_LP矩阵与格序.npz": {
+      "bytes": 242967,
+      "sha256": "E2A722EB7F6584DAC5E85E5AFB9C5FFAAD46F32FF16AB92F57B5199F4032E2E7"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\normal_cz.py": {
+      "bytes": 10156,
+      "sha256": "090ACD9AF9CDF773137BB0BFF458508E91E052A1061674C67C5D619AB12E867C"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简补正验收\\static_lp_candidate.py": {
+      "bytes": 10219,
+      "sha256": "BA36A69BB0B6E3DC0078E75321DDD45407207518394CE93B200FC8D365FD005E"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简单次替代LP\\交付指纹.json": {
+      "bytes": 1910,
+      "sha256": "5D8A19523EB718AE6D3D16E85A461B629B909D435AB625DAB041A0FAE7302575"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简单次替代LP\\C-Z替代LP持久流水.jsonl": {
+      "bytes": 1965814,
+      "sha256": "BAB77361A0F4D30331DC07E3752D53095D834C00FD8619D1CB6FEFAF0444F711"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简单次替代LP\\C-Z替代_计量账.json": {
+      "bytes": 1853,
+      "sha256": "E4D23F0DBCEB7068F74362F629D86F6DD6FA7012C3F991FBFCE857F790BE8241"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简单次替代LP\\C-Z替代_拒绝向量边界及承力诊断.json": {
+      "bytes": 13871,
+      "sha256": "86004C86A7BF29AEA8DFA4C4C33F0A78173D7D75448FE4A4361182FE3034494D"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同姿静力接载\\C-Z法向化简单次替代LP\\C-Z替代_求解原量.json": {
+      "bytes": 50338,
+      "sha256": "27683F58EEF1941B2DC08195E96A75036BDDB4541AA647A1CC909F4CCC08612A"
+    }
+  },
+  "physical_key": "A/F1/+16mm/W0/51",
+  "solve_id": "1eb137612da54b5b935d1833debe8d64",
+  "dimensions": [
+    4321,
+    11552
+  ],
+  "normal_active_columns": 696,
+  "active_normals_at_work_lower": 620,
+  "active_normals_at_work_upper": 73,
+  "active_normals_strict_interior": 3,
+  "other_closed_original_columns": 2232,
+  "structural_zero_rows": {
+    "Fx": {
+      "nominal_residual": -0.0,
+      "whole_normal_row_exactly_zero": true,
+      "conservative_residual_under_normal_only_source_model": 0.0
+    },
+    "Fy": {
+      "nominal_residual": -0.0,
+      "whole_normal_row_exactly_zero": true,
+      "conservative_residual_under_normal_only_source_model": 0.0
+    },
+    "Mz": {
+      "nominal_residual": -0.0,
+      "whole_normal_row_exactly_zero": true,
+      "conservative_residual_under_normal_only_source_model": 0.0
+    }
+  },
+  "right_exact_zero_coordinates": 2160,
+  "fixed_left_exact_zero_coordinates": 72,
+  "all_vertical_only": true,
+  "basis_diagnostic_only": {
+    "columns": [
+      62,
+      230,
+      1241
+    ],
+    "matrix": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        -0.06440100694599288,
+        0.01559899305400711,
+        0.0005989930540071103
+      ],
+      [
+        0.023909506547728707,
+        0.013909506547728726,
+        -0.07109049345227128
+      ]
+    ],
+    "singular_values_scaled": [
+      1.7674866639284381,
+      0.8150049335994505,
+      0.48246789718248667
+    ],
+    "determinant": -0.006950000000000004,
+    "cond_2_raw": 35.19498962520302,
+    "cond_2_scaled": 3.663428539494953,
+    "inverse_nominal": [
+      [
+        0.16075853401074447,
+        -12.230215827338132,
+        2.158273381294965
+      ],
+      [
+        0.6566874437794183,
+        13.66906474820144,
+        9.35251798561151
+      ],
+      [
+        0.18255402220983724,
+        -1.4388489208633066,
+        -11.510791366906474
+      ]
+    ],
+    "inverse_defect_inf": 2.7629526580714425e-10,
+    "inverse_nominal_norm_inf": 23.678270177592367,
+    "inverse_enclosure_norm_inf": 23.67827018413456,
+    "source_rhs_components": {
+      "archived_nominal_imbalance": [
+        0.0,
+        1.2267747581673483e-16,
+        1.7802599672211983e-15
+      ],
+      "mass_and_first_moment_source": [
+        4e-13,
+        9.81e-11,
+        9.81e-11
+      ],
+      "material_point_source": [
+        0.0,
+        5.886e-10,
+        5.886e-10
+      ],
+      "row_roundoff": [
+        2.091127271341976e-12,
+        5.350986649231907e-14,
+        4.409533552677918e-14
+      ]
+    },
+    "movement_bound_components_N": {
+      "archived_nominal_imbalance": [
+        5.342659711140949e-15,
+        1.832679972829595e-14,
+        2.0668715420942786e-14
+      ],
+      "mass_and_first_moment_source": [
+        1.4115750954045736e-09,
+        2.258679941788625e-09,
+        1.2704327344631623e-09
+      ],
+      "material_point_source": [
+        8.469064751945383e-09,
+        1.3550503600866244e-08,
+        7.622158277125235e-09
+      ],
+      "row_roundoff": [
+        1.0857735602661022e-12,
+        2.5170492714773424e-12,
+        9.663085161921155e-13
+      ]
+    },
+    "update_roundoff_N": [
+      3.864289000585397e-15,
+      1.383512096091834e-14,
+      1.861036237619291e-15
+    ],
+    "total_hypothetical_movement_bound_N": [
+      9.881734827858935e-09,
+      1.581173275384704e-08,
+      8.893579849856249e-09
+    ],
+    "total_work_bound_guard_N": [
+      9.881738692147867e-09,
+      1.5811746588967894e-08,
+      8.893581710892424e-09
+    ],
+    "residual": [
+      -0.0,
+      -0.0,
+      0.0,
+      -1.2267747581673483e-16,
+      -1.7802599672211983e-15,
+      -0.0
+    ]
+  },
+  "basis_column_margins": [
+    {
+      "column": 62,
+      "cell": 20,
+      "foot": "L",
+      "coordinate": "Fz",
+      "classification": "rank-3 diagnostic basis",
+      "archived_value": 0.5438503084580474,
+      "working_low": 0.0,
+      "working_high": 1.9999599999999942,
+      "nominal_low_margin": 0.5438503084580474,
+      "nominal_high_margin": 1.456109691541947,
+      "hypothetical_movement_bound": 9.881734827858935e-09,
+      "work_review_guard": 9.881738692147867e-09,
+      "conservative_low_margin": 0.5438502985763087,
+      "conservative_high_margin": 1.4561096816602082,
+      "review_excess": 0.0,
+      "review_tolerance": 1e-07,
+      "within_original_tolerance": true,
+      "local_m": [
+        -0.1425,
+        -0.047499999999999994,
+        -0.05
+      ],
+      "world_m": [
+        -0.1425,
+        -0.1725,
+        0.0
+      ]
+    },
+    {
+      "column": 230,
+      "cell": 76,
+      "foot": "L",
+      "coordinate": "Fz",
+      "classification": "rank-3 diagnostic basis",
+      "archived_value": 1.9471201435083614,
+      "working_low": 0.0,
+      "working_high": 1.9999599999999997,
+      "nominal_low_margin": 1.9471201435083614,
+      "nominal_high_margin": 0.05283985649163836,
+      "hypothetical_movement_bound": 1.581173275384704e-08,
+      "work_review_guard": 1.5811746588967894e-08,
+      "conservative_low_margin": 1.9471201276966148,
+      "conservative_high_margin": 0.052839840679891774,
+      "review_excess": 0.0,
+      "review_tolerance": 1e-07,
+      "within_original_tolerance": true,
+      "local_m": [
+        -0.1325,
+        0.0325,
+        -0.05
+      ],
+      "world_m": [
+        -0.1325,
+        -0.0925,
+        0.0
+      ]
+    },
+    {
+      "column": 1241,
+      "cell": 413,
+      "foot": "L",
+      "coordinate": "Fz",
+      "classification": "rank-3 diagnostic basis",
+      "archived_value": 0.26191754803363243,
+      "working_low": 0.0,
+      "working_high": 1.9999599999999997,
+      "nominal_low_margin": 0.26191754803363243,
+      "nominal_high_margin": 1.7380424519663673,
+      "hypothetical_movement_bound": 8.893579849856249e-09,
+      "work_review_guard": 8.893581710892424e-09,
+      "conservative_low_margin": 0.2619175391400507,
+      "conservative_high_margin": 1.7380424430727857,
+      "review_excess": 0.0,
+      "review_tolerance": 1e-07,
+      "within_original_tolerance": true,
+      "local_m": [
+        -0.0475,
+        0.0175,
+        -0.05
+      ],
+      "world_m": [
+        -0.0475,
+        -0.1075,
+        0.0
+      ]
+    }
+  ],
+  "nonbasis_max_work_excess": 1.4210570498107737e-14,
+  "number_of_nonbasis_columns_with_nominal_work_excess": 0,
+  "heterogeneous_work_tolerance": 1e-07,
+  "original_upper_rows_interval_diagnostic": {
+    "max_nominal": 1.7763568394002505e-15,
+    "max_guarded_at_any_sign": 2.9183190533102945e-09,
+    "limiting_zero_based_row": 11541,
+    "within_original_tolerance": true
+  },
+  "archived_failure_column": 2,
+  "archived_failure_robust_excess_N": 2.0605181200575125e-07,
+  "source_LP_still_closed": true,
+  "F1_zero_load_status": "undecided",
+  "seals": [
+    "D-Z",
+    "C-P",
+    "D-P"
+  ],
+  "new_LP": 0,
+  "actual_correction": 0,
+  "new_candidate": 0,
+  "round_total": 12525,
+  "remaining": 11475,
+  "elapsed_diagnostic_s": 0.6284213
+}
