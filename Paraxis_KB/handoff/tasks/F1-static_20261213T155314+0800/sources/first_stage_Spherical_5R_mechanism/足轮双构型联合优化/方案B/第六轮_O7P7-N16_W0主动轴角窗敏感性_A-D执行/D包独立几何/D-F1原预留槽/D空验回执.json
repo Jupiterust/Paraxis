@@ -1,0 +1,30 @@
+{
+  "versions": {
+    "entry_d_f1.py": {
+      "bytes": 17707,
+      "sha256": "C1F14327F57E3B3703BB336F42FE991A325D73D4990A2B933429BFB407D4FF23"
+    },
+    "d_handoff.py": {
+      "bytes": 5793,
+      "sha256": "A392ED1048C45D2DA633B86982D26B0F9BEBB4F954CCE9CF024EDD466BE8F10C"
+    },
+    "independent_geometry.py": {
+      "bytes": 11310,
+      "sha256": "1307E6D1AAEA32E9C9D9967FC48D363FA15B9789A499F35DDD36D125C7D5890A"
+    },
+    "meter_d.py": {
+      "bytes": 5932,
+      "sha256": "1B6E4BF740901B88A7B4EDDBDB63BDA650FD524C0C7A6AC177C8CD897138DBF7"
+    },
+    "release_registry.py": {
+      "bytes": 3133,
+      "sha256": "8EC988D5DD0DA4FD530C293058C4BB12F54387E61DEE90EA7850BFC20C188EB4"
+    },
+    "supervise_f1.py": {
+      "bytes": 2734,
+      "sha256": "580F6E1B4712883256080A06EFE039E178CDCB4AC40307618FAD096DD2264F80"
+    }
+  },
+  "physical_geometry": 0,
+  "math_calls": 0
+}

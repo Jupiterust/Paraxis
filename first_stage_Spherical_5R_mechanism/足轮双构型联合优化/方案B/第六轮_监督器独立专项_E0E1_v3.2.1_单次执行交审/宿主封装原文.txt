@@ -1,0 +1,34 @@
+$ErrorActionPreference='Stop'
+[Console]::OutputEncoding=[Text.Encoding]::UTF8
+$folder=Join-Path (Split-Path -Parent $PWD.Path) '第六轮_监督器独立专项_E0E1_v3.2.1_单次执行交审'
+$hostErr=[Console]::Error
+$capture=[IO.StringWriter]::new()
+$state=1
+$failure=''
+$terminal=''
+$info=[ordered]@{version=$PSVersionTable.PSVersion.ToString();host_pid=$PID;frequency=[Diagnostics.Stopwatch]::Frequency;host_path=[Diagnostics.Process]::GetCurrentProcess().MainModule.FileName;launch=[DateTimeOffset]::Now.ToString('o')}
+[Console]::SetError($capture)
+$info.startTicks=[Diagnostics.Stopwatch]::GetTimestamp()
+try {
+    $terminal = & .\08_launch.ps1 -RecordPin 7374f51d1f54fc65c28f55f05100f68cf79e36fb8f992b989698f95bb55def5e -ProgramPin 7010dfd4a48c4df8a2275e8928b948f5ad1a6cc3974e91c5704dda1a899041a8
+    $info.endTicks=[Diagnostics.Stopwatch]::GetTimestamp()
+    $state=0
+} catch {
+    $info.endTicks=[Diagnostics.Stopwatch]::GetTimestamp()
+    $failure=$_.ToString()+[Environment]::NewLine+$_.InvocationInfo.PositionMessage+[Environment]::NewLine+$_.ScriptStackTrace
+} finally {
+    [Console]::SetError($hostErr)
+}
+$info.exit=$state
+$info.returned=[DateTimeOffset]::Now.ToString('o')
+$info.stdout_lines=@($terminal).Count
+$info.error=$failure
+$info.consoleError=$capture.ToString()
+$ev=$info|ConvertTo-Json -Depth 8
+foreach ($f in @(@('host.json',$ev),@('stdout.txt',($terminal -join [Environment]::NewLine)),@('stderr.txt',$capture.ToString()),@('exception.txt',$failure))) {
+    $stream=[IO.File]::Open((Join-Path $folder $f[0]),[IO.FileMode]::CreateNew,[IO.FileAccess]::Write,[IO.FileShare]::Read)
+    try { $buf=[Text.Encoding]::UTF8.GetBytes([string]$f[1]);$stream.Write($buf,0,$buf.Length);$stream.Flush($true) } finally { $stream.Dispose() }
+}
+Write-Output $ev
+Write-Output $terminal
+exit $state

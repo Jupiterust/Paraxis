@@ -1,0 +1,49 @@
+{
+  "ledger": "空数据与合成验收流水_a82018f93664.jsonl",
+  "normal": {
+    "pass_": true,
+    "derivative_comparison_m_per_rad": 2.220446049250313e-16,
+    "angular_comparison_rad_per_rad": 6.661338147750939e-16,
+    "synthetic_wrong_branch_rejected": true,
+    "in_slot_primitive_counts": {
+      "lower": 8,
+      "planar": 8,
+      "inverse": 2,
+      "part": 2,
+      "legacy": 0
+    },
+    "blocked": [
+      "frozen target does not match reserved physical key",
+      "legacy_state/historical finite-difference state: kind_limit",
+      "legacy_proxy/historical pose-reevaluating proxy: kind_limit",
+      "unscoped_lower/outside single frozen bracket: kind_limit",
+      "difference/input outside frozen body or signed update: kind_limit",
+      "unscoped_lower/direct lateral or reentry: kind_limit",
+      "root/dummy request: kind_limit",
+      "LP/dummy request: kind_limit",
+      "difference/input outside frozen body or signed update: kind_limit",
+      "n16_inverse/R: kind_limit",
+      "difference/proxy resolution differs from frozen grid: kind_limit",
+      "planar_inverse/5/neutral: kind_limit",
+      "lower_closed/ninth lower primitive: kind_limit"
+    ],
+    "synthetic_import_fence": true,
+    "actual_project_geometry": 0,
+    "LP": 0,
+    "roots": 0,
+    "CAD": 0
+  },
+  "failure": {
+    "failure_charged": true,
+    "reopen_enforces_cap": true
+  },
+  "timeout": {
+    "tree_confirmed": {
+      "21888": true,
+      "4156": true
+    },
+    "reservations_interrupted": 1,
+    "watchdog_lag_s": 0.0054035
+  },
+  "new_study_calls": 0
+}

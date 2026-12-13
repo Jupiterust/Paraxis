@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\03_program\runner.py", line 172, in <module>
+    bootstrap(prog);active(pin,prog,ceiling,bridge)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\03_program\runner.py", line 118, in active
+    obs=winwatch.watch(f,cmd,spec['argv'] if slot=='P02' else [],worker,D,spec['guard'],events)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\03_program\winwatch.py", line 104, in watch
+    handles[role]=h;census();check()
+                    ^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\03_program\winwatch.py", line 77, in census
+    demand(a['total']==a['active']==len(handles)==len(m) and set(m)=={x['pid'] for x in identities.values()},'census')
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\03_program\protocol.py", line 8, in demand
+    if not b:raise ValueError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^
+ValueError: census
+
+[{"phase":"E0","at":342905999435400,"limit":343025766956500,"arrival":342906000680200},{"phase":"outer0","at":342909583752400,"limit":342953583722800,"arrival":342909584854000},{"phase":"P01","at":342909596824200,"limit":342945596799200,"arrival":342909597520200}]

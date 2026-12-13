@@ -1,0 +1,1533 @@
+{
+  "task": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7真实足踝机构双侧路径回代筛选专项_正式任务书_v1.0_待三方签批.md",
+  "auth": "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7真实足踝机构双侧路径回代筛选专项_v1.0_三方签批记录.md",
+  "approved_sha": "02ace8e928c35cbfda7eec5cb8169499b4e46e83dfb5c0b23c4445dcb9f0a7b2",
+  "prior": 10181,
+  "budgets": {
+    "replay": 100,
+    "fixed": 300,
+    "path": 400,
+    "review": 200
+  },
+  "previous_manifest_entries": 51,
+  "archive_hash_crosscheck": {
+    "stated_in_note": "179ffa4109429123518730abd3e5afdfdb6ce06a3c89dbbbdfd614ccd8f005ea0",
+    "actual_manifest": "179ffa4109429123518730abd3e5afdfdb6ce06a3c89dbbdfd614ccd8f005ea0",
+    "package_identical_to_live": true,
+    "matching_underlying_files": 51,
+    "statement_differs": true
+  },
+  "sources": {
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7真实足踝机构双侧路径回代筛选专项_正式任务书_v1.0_待三方签批.md": "02ace8e928c35cbfda7eec5cb8169499b4e46e83dfb5c0b23c4445dcb9f0a7b2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_O7P7真实足踝机构双侧路径回代筛选专项_v1.0_三方签批记录.md": "701f9dcc64145f6c31d68431ebf8b318c359d5e86809de5bcadda001dc19d42f",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载.zip": "3f7e258e06eb503f369aed5cbecc954be77a557451f98ddb2adbdcdb18e062ad",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/结项文件_SHA256.json": "179ffa4109429123518730abd3e5afdfdb6ce06a3c89dbbdfd614ccd8f005ea0",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/专项联合结项归档记录.md": "170a2a5baa1537bfec432a1bbc4f1f07da56eb5fef25999a8416c6efc7f017fe",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/路径验收与约束审计.json": "3d7fddb29318e8439d45bff3d56c19c78bed3682191e039effb41b4deb8df53c",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/路径阶段和复现索引.json": "82c876addabda814ed1bf9763c7de401191c6e621c6cea9e2a6cde39446df30b",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/镜像轴序独立复核及最近角配对.json": "25bd44466ac0c58a672e6a4f1d5eaa4d2884b722d4a5ad2f8324565ae5f1b946",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/双侧逐帧足踝与载荷.csv": "91157ebba7a2c3bfef3943133b317b70b1045cf8c9700957254c362a838c5061",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_腿部与足踝联合力矩可行域/镜像被动轴参数.json": "b502b81cee36b1c1885d7c9ec471ce416c4e1d98f744c02c962936d4fb4c224e",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_腿部与足踝联合力矩可行域/四类足踝概念矩阵.csv": "6cf588dd99b709cdeed33288aed214e8eb97e94cc5a2d081c564e7d35b741501",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/800与450兼容及O4P3收纳对照.csv": "3a64f9acea78c1ef9437f33507a4c1b0a0b632ec3eb62878a9dad4242c28ad33",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_OC_PE收尾扩展与足踝最低力矩/450毫米端点及收纳.jsonl": "2a4fa5cec218203ec736de45543b07aead882a6200095e29c7dfc0a577611ded",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7双侧单足连续卸载/unload_model.py": "d81a0044fd5bcdd701c3a8db073075313ac1dd46dc38bc58693f8beddf057855",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_C021中心化质量与五杆有限几何/center_core.py": "b031b095ca1d08b1a55276fe484df1d2517fad8aa304ea82a9b5515ab635e52a",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_足踝力学需求反求/ank_common.py": "3f8ab5c6cd31aa0fbe208c64880af8e421b48f824fdad50f19465af6c903c4f2",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_单足承载理论可行域/single_core.py": "d763e668dcf858d700e9e188f8a862f7849b15db63459704324c37b4dff083b7",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_R6-2有界分级筛选/r62_model.py": "62caafd99e79a91d8e459c78d3f193141620e03f4cf3f99bf28aed3870c21daa",
+    "E:/Paraxis/first_stage_Spherical_5R_mechanism/paraxis_stage_b_ankle.py": "4481d647443641ccfb7359a9d3d882562b55ba1335d010d587e7005a3474d82f"
+  },
+  "candidates": [
+    {
+      "id": "P1",
+      "family": "A",
+      "parts": [
+        {
+          "part": "Roll_spring_or_cam",
+          "kg": 0.022400000000000003,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 22.0,
+          "membership": "CPE/sole local Roll transmission link",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_follower_or_anchor",
+          "kg": 0.022400000000000003,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 17.0,
+          "membership": "Roll local attachment",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_torsion_spring",
+          "kg": 0.022879999999999998,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            10.0
+          ],
+          "sphere_proxy_mm": 22.0,
+          "membership": "Pitch local end on CPE",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_spring_anchor",
+          "kg": 0.012319999999999998,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "sphere_proxy_mm": 18.0,
+          "membership": "Pitch local end on carrier",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "kg": 0.045,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 26.0,
+          "membership": "axis bearing seats",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "kg": 0.027,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "sphere_proxy_mm": 23.0,
+          "membership": "intermediate cradle",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "sole_side_seat",
+          "kg": 0.018,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            7.0
+          ],
+          "sphere_proxy_mm": 25.0,
+          "membership": "foot/axis carrier",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "kg": 0.0135,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "sphere_proxy_mm": 16.0,
+          "membership": "locked intrinsic Yaw and mechanical stops",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "kg": 0.0165,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 15.0,
+          "membership": "instrumentation/fastener allowance",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        }
+      ],
+      "actives": [
+        false,
+        false
+      ],
+      "drive": [
+        null,
+        null
+      ],
+      "passive_coeff_B_K": [
+        [
+          1.6868822388078244,
+          15.525590071130251
+        ],
+        [
+          -2.6029580513137422,
+          0.9813007456596138
+        ]
+      ],
+      "ankle_kinematics": "14 mm XYZ intrinsic Roll first, Pitch second, Yaw locked",
+      "reference_angle_rad": [
+        0.0,
+        -0.07280536565114093
+      ],
+      "signed_transform": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0,
+          -1.0
+        ]
+      ],
+      "pivots": {
+        "Roll": "sole+R_s*[0,0,14]mm",
+        "Pitch": "sole+R_s*(z-Rx*z)",
+        "Yaw": "same origin as Pitch",
+        "relative_geometry": "Roll leaf pair sole→intermediate, Pitch pair intermediate→CPE, keyed Yaw at CPE interface"
+      },
+      "capacity_surface": "32 sided conservative polygon inside ellipsoid for both active axes per ankle; four channels require simultaneous supply and heat removal",
+      "range_deg": [
+        30.0,
+        110.0
+      ],
+      "passive_capacity_Nm": [
+        2.5,
+        18.0
+      ],
+      "scope": "conditional mechanical hypothesis; no supplier or bench rating or CAD authority",
+      "structural_interface": "axial/radial bearing, shaft and stops provisional, internal wrench computed, allowable hardware strength unknown",
+      "stop_state": "foot mode pinned continuous engagement. No verified wheel release, re-index or latch",
+      "mass_replacements": [
+        "existing sole 0.180 kg retained",
+        "existing ankle bearing hardware has no separate mass item",
+        "all new entries counted as additive; remove identical net mass from remaining chassis at (0,0,75) mm"
+      ],
+      "historical_seed": "P1"
+    },
+    {
+      "id": "P2",
+      "family": "A",
+      "parts": [
+        {
+          "part": "Roll_spring_or_cam",
+          "kg": 0.030800000000000004,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 22.0,
+          "membership": "CPE/sole local Roll transmission link",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_follower_or_anchor",
+          "kg": 0.030800000000000004,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 17.0,
+          "membership": "Roll local attachment",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_torsion_spring",
+          "kg": 0.031459999999999995,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            10.0
+          ],
+          "sphere_proxy_mm": 22.0,
+          "membership": "Pitch local end on CPE",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_spring_anchor",
+          "kg": 0.016939999999999997,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "sphere_proxy_mm": 18.0,
+          "membership": "Pitch local end on carrier",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "kg": 0.055,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 26.0,
+          "membership": "axis bearing seats",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "kg": 0.033,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "sphere_proxy_mm": 23.0,
+          "membership": "intermediate cradle",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "sole_side_seat",
+          "kg": 0.022000000000000002,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            7.0
+          ],
+          "sphere_proxy_mm": 25.0,
+          "membership": "foot/axis carrier",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "kg": 0.018000000000000002,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "sphere_proxy_mm": 16.0,
+          "membership": "locked intrinsic Yaw and mechanical stops",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "kg": 0.022000000000000002,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 15.0,
+          "membership": "instrumentation/fastener allowance",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        }
+      ],
+      "actives": [
+        false,
+        false
+      ],
+      "drive": [
+        null,
+        null
+      ],
+      "passive_coeff_B_K": [
+        [
+          0.11168716503461347,
+          1.598755935846377
+        ],
+        [
+          -3.877157212206975,
+          41.99999999999999
+        ]
+      ],
+      "ankle_kinematics": "14 mm XYZ intrinsic Roll first, Pitch second, Yaw locked",
+      "reference_angle_rad": [
+        0.0,
+        -0.07280536565114093
+      ],
+      "signed_transform": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0,
+          -1.0
+        ]
+      ],
+      "pivots": {
+        "Roll": "sole+R_s*[0,0,14]mm",
+        "Pitch": "sole+R_s*(z-Rx*z)",
+        "Yaw": "same origin as Pitch",
+        "relative_geometry": "Roll leaf pair sole→intermediate, Pitch pair intermediate→CPE, keyed Yaw at CPE interface"
+      },
+      "capacity_surface": "32 sided conservative polygon inside ellipsoid for both active axes per ankle; four channels require simultaneous supply and heat removal",
+      "range_deg": [
+        30.0,
+        110.0
+      ],
+      "passive_capacity_Nm": [
+        2.5,
+        18.0
+      ],
+      "scope": "conditional mechanical hypothesis; no supplier or bench rating or CAD authority",
+      "structural_interface": "axial/radial bearing, shaft and stops provisional, internal wrench computed, allowable hardware strength unknown",
+      "stop_state": "foot mode pinned continuous engagement. No verified wheel release, re-index or latch",
+      "mass_replacements": [
+        "existing sole 0.180 kg retained",
+        "existing ankle bearing hardware has no separate mass item",
+        "all new entries counted as additive; remove identical net mass from remaining chassis at (0,0,75) mm"
+      ],
+      "historical_seed": "P2"
+    },
+    {
+      "id": "AP1",
+      "family": "B",
+      "parts": [
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "kg": 0.24,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 34.0,
+          "membership": "drive housing/reaction bracket",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "kg": 0.077,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sphere_proxy_mm": 27.200000000000003,
+          "membership": "reducer stator",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "kg": 0.033,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            -2.0
+          ],
+          "sphere_proxy_mm": 18.700000000000003,
+          "membership": "reducer output flange",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_spring_or_cam",
+          "kg": 0.02,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 22.0,
+          "membership": "CPE/sole local Roll transmission link",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_follower_or_anchor",
+          "kg": 0.02,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 17.0,
+          "membership": "Roll local attachment",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "kg": 0.06,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 26.0,
+          "membership": "axis bearing seats",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "kg": 0.036,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "sphere_proxy_mm": 23.0,
+          "membership": "intermediate cradle",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "sole_side_seat",
+          "kg": 0.024,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            7.0
+          ],
+          "sphere_proxy_mm": 25.0,
+          "membership": "foot/axis carrier",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "kg": 0.018000000000000002,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "sphere_proxy_mm": 16.0,
+          "membership": "locked intrinsic Yaw and mechanical stops",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "kg": 0.022000000000000002,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 15.0,
+          "membership": "instrumentation/fastener allowance",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        }
+      ],
+      "actives": [
+        false,
+        true
+      ],
+      "drive": [
+        null,
+        {
+          "cap_Nm": [
+            -16.0,
+            16.0
+          ],
+          "axis": "Pitch",
+          "reduction": 25.0,
+          "static_assumed_efficiency": 0.8,
+          "static_efficiency_sensitivity": [
+            0.7,
+            0.85
+          ],
+          "driving_efficiency_assumption": 0.8,
+          "backdriving_efficiency_assumption": 0.7,
+          "positive_continuous_motor_Nm_required": 0.8,
+          "negative_continuous_motor_Nm_required": -0.8,
+          "power_and_thermal": "unknown; require stationary holding and simultaneous channels at final mount; only s path",
+          "source": "historical output capacity hypothesis; ratio and efficiencies are concept assumptions",
+          "peak_or_stall_Nm": null,
+          "continuous_speed_rpm": null,
+          "actual_output_Nm": null,
+          "current_limit_A": null,
+          "thermal_limit": null,
+          "physical_evidence": "unknown"
+        }
+      ],
+      "passive_coeff_B_K": [
+        [
+          1.6868822388078244,
+          15.525590071130251
+        ],
+        [
+          -2.6029580513137422,
+          0.9813007456596138
+        ]
+      ],
+      "ankle_kinematics": "14 mm XYZ intrinsic Roll first, Pitch second, Yaw locked",
+      "reference_angle_rad": [
+        0.0,
+        -0.07280536565114093
+      ],
+      "signed_transform": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0,
+          -1.0
+        ]
+      ],
+      "pivots": {
+        "Roll": "sole+R_s*[0,0,14]mm",
+        "Pitch": "sole+R_s*(z-Rx*z)",
+        "Yaw": "same origin as Pitch",
+        "relative_geometry": "Roll leaf pair sole→intermediate, Pitch pair intermediate→CPE, keyed Yaw at CPE interface"
+      },
+      "capacity_surface": "32 sided conservative polygon inside ellipsoid for both active axes per ankle; four channels require simultaneous supply and heat removal",
+      "range_deg": [
+        30.0,
+        110.0
+      ],
+      "passive_capacity_Nm": [
+        2.5,
+        18.0
+      ],
+      "scope": "conditional mechanical hypothesis; no supplier or bench rating or CAD authority",
+      "structural_interface": "axial/radial bearing, shaft and stops provisional, internal wrench computed, allowable hardware strength unknown",
+      "stop_state": "foot mode pinned continuous engagement. No verified wheel release, re-index or latch",
+      "mass_replacements": [
+        "existing sole 0.180 kg retained",
+        "existing ankle bearing hardware has no separate mass item",
+        "all new entries counted as additive; remove identical net mass from remaining chassis at (0,0,75) mm"
+      ],
+      "historical_seed": "AP1"
+    },
+    {
+      "id": "AP2-CAM",
+      "family": "B",
+      "parts": [
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "kg": 0.31,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 39.0,
+          "membership": "drive housing/reaction bracket",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "kg": 0.098,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sphere_proxy_mm": 31.200000000000003,
+          "membership": "reducer stator",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "kg": 0.042,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            -2.0
+          ],
+          "sphere_proxy_mm": 21.450000000000003,
+          "membership": "reducer output flange",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_spring_or_cam",
+          "kg": 0.025,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 22.0,
+          "membership": "CPE/sole local Roll transmission link",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_follower_or_anchor",
+          "kg": 0.025,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 17.0,
+          "membership": "Roll local attachment",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "kg": 0.065,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 26.0,
+          "membership": "axis bearing seats",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "kg": 0.039,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "sphere_proxy_mm": 23.0,
+          "membership": "intermediate cradle",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "sole_side_seat",
+          "kg": 0.026000000000000002,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            7.0
+          ],
+          "sphere_proxy_mm": 25.0,
+          "membership": "foot/axis carrier",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "kg": 0.018000000000000002,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "sphere_proxy_mm": 16.0,
+          "membership": "locked intrinsic Yaw and mechanical stops",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "kg": 0.022000000000000002,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 15.0,
+          "membership": "instrumentation/fastener allowance",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        }
+      ],
+      "actives": [
+        false,
+        true
+      ],
+      "drive": [
+        null,
+        {
+          "cap_Nm": [
+            -21.0,
+            21.0
+          ],
+          "axis": "Pitch",
+          "reduction": 30.0,
+          "static_assumed_efficiency": 0.8,
+          "static_efficiency_sensitivity": [
+            0.7,
+            0.85
+          ],
+          "driving_efficiency_assumption": 0.8,
+          "backdriving_efficiency_assumption": 0.7,
+          "positive_continuous_motor_Nm_required": 0.875,
+          "negative_continuous_motor_Nm_required": -0.875,
+          "power_and_thermal": "unknown; require stationary holding and simultaneous channels at final mount; only s path",
+          "source": "historical output capacity hypothesis; ratio and efficiencies are concept assumptions",
+          "peak_or_stall_Nm": null,
+          "continuous_speed_rpm": null,
+          "actual_output_Nm": null,
+          "current_limit_A": null,
+          "thermal_limit": null,
+          "physical_evidence": "unknown"
+        }
+      ],
+      "passive_coeff_B_K": [
+        [
+          0.11168716503461347,
+          1.598755935846377
+        ],
+        [
+          -3.877157212206975,
+          41.99999999999999
+        ]
+      ],
+      "ankle_kinematics": "14 mm XYZ intrinsic Roll first, Pitch second, Yaw locked",
+      "reference_angle_rad": [
+        0.0,
+        -0.07280536565114093
+      ],
+      "signed_transform": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0,
+          -1.0
+        ]
+      ],
+      "pivots": {
+        "Roll": "sole+R_s*[0,0,14]mm",
+        "Pitch": "sole+R_s*(z-Rx*z)",
+        "Yaw": "same origin as Pitch",
+        "relative_geometry": "Roll leaf pair sole→intermediate, Pitch pair intermediate→CPE, keyed Yaw at CPE interface"
+      },
+      "capacity_surface": "32 sided conservative polygon inside ellipsoid for both active axes per ankle; four channels require simultaneous supply and heat removal",
+      "range_deg": [
+        30.0,
+        110.0
+      ],
+      "passive_capacity_Nm": [
+        2.5,
+        18.0
+      ],
+      "scope": "conditional mechanical hypothesis; no supplier or bench rating or CAD authority",
+      "structural_interface": "axial/radial bearing, shaft and stops provisional, internal wrench computed, allowable hardware strength unknown",
+      "stop_state": "foot mode pinned continuous engagement. No verified wheel release, re-index or latch",
+      "mass_replacements": [
+        "existing sole 0.180 kg retained",
+        "existing ankle bearing hardware has no separate mass item",
+        "all new entries counted as additive; remove identical net mass from remaining chassis at (0,0,75) mm"
+      ],
+      "historical_seed": "AP2",
+      "cam": {
+        "d0_rad": 0.02,
+        "width_rad": 0.17,
+        "return_k_Nm_rad": 0.05,
+        "amplitude_Nm": -2.897033958101406,
+        "peak_reference_config": "R1 C33 32 archived, updated CG and part gravity, algebraic equilibrium",
+        "aperture_component": "preloaded compression spring, roller/cam on intermediate-yoke/sole path",
+        "spring_k_N_m": 2500.0,
+        "preload_N": 110.0,
+        "equivalent_precompression_m": 0.044,
+        "spring_travel_interval_m": [
+          0.035,
+          0.053
+        ],
+        "design_abs_effective_lever_mm": 20.0,
+        "proof": "shape derived from potential; follower contact and negative tangent stiffness under supported loads need physical validation"
+      }
+    },
+    {
+      "id": "AA1",
+      "family": "C",
+      "parts": [
+        {
+          "part": "Roll_motor_stator_rotor",
+          "kg": 0.14,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 25.0,
+          "membership": "drive housing/reaction bracket",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "kg": 0.036399999999999995,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sphere_proxy_mm": 20.0,
+          "membership": "reducer stator",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_driven_flange",
+          "kg": 0.0156,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            -2.0
+          ],
+          "sphere_proxy_mm": 13.750000000000002,
+          "membership": "reducer output flange",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "kg": 0.24,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 34.0,
+          "membership": "drive housing/reaction bracket",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "kg": 0.061599999999999995,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sphere_proxy_mm": 27.200000000000003,
+          "membership": "reducer stator",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "kg": 0.026399999999999996,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            -2.0
+          ],
+          "sphere_proxy_mm": 18.700000000000003,
+          "membership": "reducer output flange",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "kg": 0.075,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 26.0,
+          "membership": "axis bearing seats",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "kg": 0.045,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "sphere_proxy_mm": 23.0,
+          "membership": "intermediate cradle",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "sole_side_seat",
+          "kg": 0.03,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            7.0
+          ],
+          "sphere_proxy_mm": 25.0,
+          "membership": "foot/axis carrier",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "kg": 0.022500000000000003,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "sphere_proxy_mm": 16.0,
+          "membership": "locked intrinsic Yaw and mechanical stops",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "kg": 0.027500000000000004,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 15.0,
+          "membership": "instrumentation/fastener allowance",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        }
+      ],
+      "actives": [
+        true,
+        true
+      ],
+      "drive": [
+        {
+          "cap_Nm": [
+            -2.0,
+            2.0
+          ],
+          "axis": "Roll",
+          "reduction": 15.0,
+          "static_assumed_efficiency": 0.8,
+          "static_efficiency_sensitivity": [
+            0.7,
+            0.85
+          ],
+          "driving_efficiency_assumption": 0.8,
+          "backdriving_efficiency_assumption": 0.7,
+          "positive_continuous_motor_Nm_required": 0.16666666666666666,
+          "negative_continuous_motor_Nm_required": -0.16666666666666666,
+          "power_and_thermal": "unknown; require stationary holding and simultaneous channels at final mount; only s path",
+          "source": "historical output capacity hypothesis; ratio and efficiencies are concept assumptions",
+          "peak_or_stall_Nm": null,
+          "continuous_speed_rpm": null,
+          "actual_output_Nm": null,
+          "current_limit_A": null,
+          "thermal_limit": null,
+          "physical_evidence": "unknown"
+        },
+        {
+          "cap_Nm": [
+            -16.0,
+            16.0
+          ],
+          "axis": "Pitch",
+          "reduction": 25.0,
+          "static_assumed_efficiency": 0.8,
+          "static_efficiency_sensitivity": [
+            0.7,
+            0.85
+          ],
+          "driving_efficiency_assumption": 0.8,
+          "backdriving_efficiency_assumption": 0.7,
+          "positive_continuous_motor_Nm_required": 0.8,
+          "negative_continuous_motor_Nm_required": -0.8,
+          "power_and_thermal": "unknown; require stationary holding and simultaneous channels at final mount; only s path",
+          "source": "historical output capacity hypothesis; ratio and efficiencies are concept assumptions",
+          "peak_or_stall_Nm": null,
+          "continuous_speed_rpm": null,
+          "actual_output_Nm": null,
+          "current_limit_A": null,
+          "thermal_limit": null,
+          "physical_evidence": "unknown"
+        }
+      ],
+      "passive_coeff_B_K": [
+        [
+          1.6868822388078244,
+          15.525590071130251
+        ],
+        [
+          -2.6029580513137422,
+          0.9813007456596138
+        ]
+      ],
+      "ankle_kinematics": "14 mm XYZ intrinsic Roll first, Pitch second, Yaw locked",
+      "reference_angle_rad": [
+        0.0,
+        -0.07280536565114093
+      ],
+      "signed_transform": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0,
+          -1.0
+        ]
+      ],
+      "pivots": {
+        "Roll": "sole+R_s*[0,0,14]mm",
+        "Pitch": "sole+R_s*(z-Rx*z)",
+        "Yaw": "same origin as Pitch",
+        "relative_geometry": "Roll leaf pair sole→intermediate, Pitch pair intermediate→CPE, keyed Yaw at CPE interface"
+      },
+      "capacity_surface": "32 sided conservative polygon inside ellipsoid for both active axes per ankle; four channels require simultaneous supply and heat removal",
+      "range_deg": [
+        30.0,
+        110.0
+      ],
+      "passive_capacity_Nm": [
+        2.5,
+        18.0
+      ],
+      "scope": "conditional mechanical hypothesis; no supplier or bench rating or CAD authority",
+      "structural_interface": "axial/radial bearing, shaft and stops provisional, internal wrench computed, allowable hardware strength unknown",
+      "stop_state": "foot mode pinned continuous engagement. No verified wheel release, re-index or latch",
+      "mass_replacements": [
+        "existing sole 0.180 kg retained",
+        "existing ankle bearing hardware has no separate mass item",
+        "all new entries counted as additive; remove identical net mass from remaining chassis at (0,0,75) mm"
+      ],
+      "historical_seed": "AA1"
+    },
+    {
+      "id": "AA2",
+      "family": "C",
+      "parts": [
+        {
+          "part": "Roll_motor_stator_rotor",
+          "kg": 0.17,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 30.0,
+          "membership": "drive housing/reaction bracket",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_reduction_housing",
+          "kg": 0.0385,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sphere_proxy_mm": 24.0,
+          "membership": "reducer stator",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_driven_flange",
+          "kg": 0.0165,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            -2.0
+          ],
+          "sphere_proxy_mm": 16.5,
+          "membership": "reducer output flange",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_motor_stator_rotor",
+          "kg": 0.31,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 39.0,
+          "membership": "drive housing/reaction bracket",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_reduction_housing",
+          "kg": 0.0805,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sphere_proxy_mm": 31.200000000000003,
+          "membership": "reducer stator",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Pitch_driven_flange",
+          "kg": 0.0345,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            -2.0
+          ],
+          "sphere_proxy_mm": 21.450000000000003,
+          "membership": "reducer output flange",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "CPE_seat_and_axis_bearings",
+          "kg": 0.085,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 26.0,
+          "membership": "axis bearing seats",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Roll_Pitch_carrier_bearings",
+          "kg": 0.051000000000000004,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "sphere_proxy_mm": 23.0,
+          "membership": "intermediate cradle",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "sole_side_seat",
+          "kg": 0.034,
+          "host": "sole",
+          "offset_mm": [
+            0.0,
+            0.0,
+            7.0
+          ],
+          "sphere_proxy_mm": 25.0,
+          "membership": "foot/axis carrier",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "Yaw_key_and_stops",
+          "kg": 0.022500000000000003,
+          "host": "CPE",
+          "offset_mm": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "sphere_proxy_mm": 16.0,
+          "membership": "locked intrinsic Yaw and mechanical stops",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        },
+        {
+          "part": "encoders_wires_fasteners",
+          "kg": 0.027500000000000004,
+          "host": "carrier",
+          "offset_mm": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "sphere_proxy_mm": 15.0,
+          "membership": "instrumentation/fastener allowance",
+          "mass_evidence": "concept estimate",
+          "cg_evidence": "concept mounting center",
+          "packaging_evidence": "proxy sphere assumption"
+        }
+      ],
+      "actives": [
+        true,
+        true
+      ],
+      "drive": [
+        {
+          "cap_Nm": [
+            -5.0,
+            5.0
+          ],
+          "axis": "Roll",
+          "reduction": 20.0,
+          "static_assumed_efficiency": 0.8,
+          "static_efficiency_sensitivity": [
+            0.7,
+            0.85
+          ],
+          "driving_efficiency_assumption": 0.8,
+          "backdriving_efficiency_assumption": 0.7,
+          "positive_continuous_motor_Nm_required": 0.3125,
+          "negative_continuous_motor_Nm_required": -0.3125,
+          "power_and_thermal": "unknown; require stationary holding and simultaneous channels at final mount; only s path",
+          "source": "historical output capacity hypothesis; ratio and efficiencies are concept assumptions",
+          "peak_or_stall_Nm": null,
+          "continuous_speed_rpm": null,
+          "actual_output_Nm": null,
+          "current_limit_A": null,
+          "thermal_limit": null,
+          "physical_evidence": "unknown"
+        },
+        {
+          "cap_Nm": [
+            -21.0,
+            21.0
+          ],
+          "axis": "Pitch",
+          "reduction": 30.0,
+          "static_assumed_efficiency": 0.8,
+          "static_efficiency_sensitivity": [
+            0.7,
+            0.85
+          ],
+          "driving_efficiency_assumption": 0.8,
+          "backdriving_efficiency_assumption": 0.7,
+          "positive_continuous_motor_Nm_required": 0.875,
+          "negative_continuous_motor_Nm_required": -0.875,
+          "power_and_thermal": "unknown; require stationary holding and simultaneous channels at final mount; only s path",
+          "source": "historical output capacity hypothesis; ratio and efficiencies are concept assumptions",
+          "peak_or_stall_Nm": null,
+          "continuous_speed_rpm": null,
+          "actual_output_Nm": null,
+          "current_limit_A": null,
+          "thermal_limit": null,
+          "physical_evidence": "unknown"
+        }
+      ],
+      "passive_coeff_B_K": [
+        [
+          0.11168716503461347,
+          1.598755935846377
+        ],
+        [
+          -3.877157212206975,
+          41.99999999999999
+        ]
+      ],
+      "ankle_kinematics": "14 mm XYZ intrinsic Roll first, Pitch second, Yaw locked",
+      "reference_angle_rad": [
+        0.0,
+        -0.07280536565114093
+      ],
+      "signed_transform": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0,
+          -1.0
+        ]
+      ],
+      "pivots": {
+        "Roll": "sole+R_s*[0,0,14]mm",
+        "Pitch": "sole+R_s*(z-Rx*z)",
+        "Yaw": "same origin as Pitch",
+        "relative_geometry": "Roll leaf pair sole→intermediate, Pitch pair intermediate→CPE, keyed Yaw at CPE interface"
+      },
+      "capacity_surface": "32 sided conservative polygon inside ellipsoid for both active axes per ankle; four channels require simultaneous supply and heat removal",
+      "range_deg": [
+        30.0,
+        110.0
+      ],
+      "passive_capacity_Nm": [
+        2.5,
+        18.0
+      ],
+      "scope": "conditional mechanical hypothesis; no supplier or bench rating or CAD authority",
+      "structural_interface": "axial/radial bearing, shaft and stops provisional, internal wrench computed, allowable hardware strength unknown",
+      "stop_state": "foot mode pinned continuous engagement. No verified wheel release, re-index or latch",
+      "mass_replacements": [
+        "existing sole 0.180 kg retained",
+        "existing ankle bearing hardware has no separate mass item",
+        "all new entries counted as additive; remove identical net mass from remaining chassis at (0,0,75) mm"
+      ],
+      "historical_seed": "AA2"
+    }
+  ],
+  "initial_opportunity": {
+    "replay": 20,
+    "fixed_each": 44,
+    "fixed_shared": 20,
+    "path_first_each_side_max": 25,
+    "path_nominal_limit": 300,
+    "one_candidate_local_max": 90,
+    "review_primary": 100,
+    "review_secondary": 80,
+    "wheel_critical_reserve": 20
+  },
+  "nodes": {
+    "preflight": "E0, B4, B8, B12, actuator-near B15, B16 contact zero, lift 0 edge, lift 1 and 8 by side",
+    "leg_axes_reference": "limits and sign from O7P7 archived passes",
+    "matching_cop": "fixed relative foot contact"
+  },
+  "local_reselection": {
+    "eligible_count": 1,
+    "source": "same nearby archived and preceding passing pose; mirror as seed only",
+    "method": "bounded staged continuation, two matched starts per side, at most 45 iterations per start",
+    "trust_position_m": [
+      0.015,
+      0.02,
+      0.025
+    ],
+    "trust_euler_rad": [
+      0.05,
+      0.045,
+      0.035
+    ]
+  },
+  "first_layer": "exact fixed contact and geometry with ideal axes at archived poses",
+  "compare_gates": {
+    "passive_residual_Nm": 0.02,
+    "mu": 0.45,
+    "max_pressure_kPa": 80.0
+  },
+  "rank_rule": "actual-model dual E0 and 17 nodes first; weaker-side path margin and 5 mm, evidence then mass/stow; B then one differentiated foil",
+  "run_timestamp": "2026-12-01T20:08:50+08:00"
+}

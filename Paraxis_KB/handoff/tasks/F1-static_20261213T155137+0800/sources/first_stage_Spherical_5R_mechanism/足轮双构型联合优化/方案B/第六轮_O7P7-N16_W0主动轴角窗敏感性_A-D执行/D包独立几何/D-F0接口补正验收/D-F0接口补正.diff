@@ -1,0 +1,229 @@
+--- archive/entry_d.py
++++ entry_d_candidate.py
+@@ -11,6 +11,9 @@
+ from scipy.spatial.transform import Rotation
+ 
+ from meter_d import HERE,OLD,B,CAP,Slot,parse,ready,op,log,events,sha,write
++from d_handoff import build_raw,persist_then_error
++from pathlib import Path
++sys.path.append(str(Path(__file__).resolve().parent.parent))
+ from d_sources import Source,base_inputs,proxy_functions
+ from independent_geometry import Design,LABELS,POINTS,Rx,Ry,four_updates,upper,crank,material_wheels,lower_proxy
+ 
+@@ -106,11 +109,10 @@
+     return float(np.max(abs(np.asarray(a)-np.asarray(b))))
+ 
+ 
+-def positions(frame,state,part):
+-    xyz=np.asarray([x["xyz"] for x in frame["frames"]])
+-    n=np.asarray([x["n"] for x in frame["frames"]])
+-    return dict(xyz=xyz,q=part["q"],hip=frame["origins"],gg=dict(world_R=[frame["world_R"]],
+-         feet=[frame["target"]],norm=[n]))
++def commit_initial(slot,key,source,body,footer,orientation,board,result,driver,needs,wheels,lower,design,error):
++    raw=build_raw(key,source,body,footer,orientation,board,result,driver,needs,wheels,lower,
++                  synthetic=slot.empty)
++    return persist_then_error(slot,f"{key}_独立原始几何.json",raw,result,driver,orientation,design,error)
+ 
+ 
+ def probe(key):
+@@ -177,16 +179,8 @@
+                                                                 "segment_tight","structure_tight","min_side_mm")}
+             needs[side]["space"]["hits"]=[r for r in proxy["axis_hits"] if r["solid_proxy_witness"]]
+             needs[side]["pins"]=pin
+-        st={"st":positions(result,des,driver),"closure_m":result["closure_m"],"orientation":orientation}
+-        with slot.measure("closure_error","per-axis and tire supporting height upper envelopes"):
+-            err=error(st,des)
+-        record=dict(physical_key=key,original_source=data["geometry_seed_file"],axis_order=LABELS,
+-                     n16_channel_order=["L_N16_1","L_N16_2","R_N16_1","R_N16_2"],
+-                     original_body=body,footprint_world=footer,foot_plate_R=orientation,material_world=board,
+-                     geom=result,spherical=driver,cranks=needs,wheels=wheels,lower_proxies=lower,
+-                     error_envelope=err,physical_sole_gap_m=board[:,:,2].min(axis=1),shared_component_proxy=True)
+-        raw_sha=write(f"{key}_独立原始几何.json",record)
+-        log("D_raw_lock",key=key,raw_sha256=raw_sha,parent_id=slot.parent)
++        raw_sha,err=commit_initial(slot,key,data["geometry_seed_file"],body,footer,orientation,board,
++                                   result,driver,needs,wheels,lower,des,error)
+         h=source.compare_b(i)
+         bb_source=data["reference"][i]
+         b_angles=h["original_angles"]
+@@ -273,14 +267,11 @@
+ def main():
+     ready()
+     mode,=sys.argv[1:]
+-    if mode in ("dry","timeout"):
+-        return dry(mode)
+-    if mode=="inputs":
+-        return inputs()
+-    if mode in ("D-F0","D-F1"):
+-        with op("D_read",mode):
+-            return probe(mode)
+-    raise PermissionError("unknown D entry")
++    if mode in ("dry","timeout","synthetic"):
++        from synthetic_acceptance import run
++        return run(mode,commit_initial)
++    from meter_d import deny
++    deny("real geometry and LP are sealed by the current JP approval",key=mode)
+ 
+ if __name__=="__main__":
+     main()
+--- archive/independent_geometry.py
++++ independent_geometry.py
+@@ -88,7 +88,7 @@
+         residual=np.array([norm(c)-oc,norm(d)-od,norm(v-c)-ce,norm(p-d)-dp,n@(p-c)])
+         if np.max(abs(residual))>2e-10:
+             raise ValueError("world-frame lower loop residual")
+-        frames.append(dict(xyz=xyz,n=n,CPE=r,a=a,b=b,chart_normal=n_chart,heights=[hc,hd],
++        frames.append(dict(side=("L","R")[i],xyz=xyz,n=n,CPE=r,a=a,b=b,chart_normal=n_chart,heights=[hc,hd],
+                            p_root=original_root,residual=residual,
+                            sine=norm(np.cross(c-p,d-p))/(norm(c-p)*norm(d-p))))
+     return frames
+--- archive/meter_d.py
++++ meter_d.py
+@@ -8,9 +8,10 @@
+ from uuid import uuid4
+ 
+ HERE=Path(__file__).resolve().parent
+-OLD=HERE.parent
++ARCHIVE=HERE.parent
++OLD=ARCHIVE.parent
+ B=OLD/"解析雅可比与底层计量补正_待三方审核"/"B包受监督恢复"
+-LOG=HERE/"D包独立几何持久流水.jsonl"
++LOG=HERE/"D-F0接口补正持久流水.jsonl"
+ SIGN="053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF"
+ CAP={"circle_frame":8,"spherical_closure":1,"wheel_material_geometry":1,"lower_proxy":1,
+      "crank_closure":2,"frozen_component_proxy":2,"closure_error":1}
+@@ -30,6 +31,8 @@
+ 
+ 
+ def log(event_name,**data):
++    if event_name in ("D-F0_pass","D-F1_pass","D_raw_lock"):
++        raise PermissionError("physical verdict disabled by current approval")
+     row=dict(event=event_name,pack="D",sub="common",run=os.environ["R"],at_ns=now(),signed=SIGN,**data)
+     with LOG.open("a",encoding="utf8",newline="\n") as f:
+         f.write(json.dumps(row,ensure_ascii=False,allow_nan=False)+"\n")
+@@ -103,13 +106,7 @@
+     def open(self):
+         ready()
+         if not self.empty:
+-            history=events()
+-            occupied=[r["key"] for r in history if r["event"]=="reserve" and r.get("kind")=="D_explicit"]
+-            expected=[k for k in ALLOWED if k not in occupied]
+-            if self.key not in ALLOWED or not expected or expected[0]!=self.key:
+-                deny("unavailable or out-of-order D key",key=self.key)
+-            if self.key=="D-F1" and not any(r["event"]=="D-F0_pass" for r in history):
+-                deny("D-F0 gate has not passed",key=self.key)
++            deny("JP approval is limited to empty and synthetic acceptance",key=self.key)
+         with op("D_empty" if self.empty else "D_explicit",self.key,self.source,parent=f"A/{self.key[2:]}") as pid:
+             self.parent=pid
+             try:
+--- /dev/null
++++ d_handoff.py
+@@ -0,0 +1,109 @@
++"""Validated D handoff. Raw evidence is committed before uncertainty or comparison."""
++import math
++from pathlib import Path
++
++import numpy as np
++
++from meter_d import HERE, log, parse, sha, write
++
++LEG_ORDER=("L","R")
++LEG_AXES=tuple(f"{side}_M{k}" for side in LEG_ORDER for k in range(1,5))
++N16_AXES=tuple(f"{side}_N16_{k}" for side in LEG_ORDER for k in range(1,3))
++WHEELS=("WM-L","WA-L","WM-R","WA-R")
++SCHEMA="w0-d-raw-interface/1.1"
++
++
++def finite_array(value,shape,field):
++    a=np.asarray(value,dtype=np.float64)
++    if a.shape!=shape:
++        raise ValueError(f"{field}: expected {shape}, received {a.shape}")
++    if not np.isfinite(a).all():
++        raise ValueError(f"{field}: requires finite numbers")
++    return a
++
++
++def positions(frame,part):
++    """Create the exact unbatched/batched fields expected by frozen bounds()."""
++    legs=frame["frames"]
++    if tuple(leg.get("side") for leg in legs)!=LEG_ORDER:
++        raise ValueError("normal leg order: expected physical L,R exactly once")
++    xyz=finite_array([leg["xyz"] for leg in legs],(2,6,3),"xyz order L,R")
++    n=finite_array([leg["n"] for leg in legs],(2,3),"normals order L,R")
++    if not np.allclose(np.linalg.norm(n,axis=1),1.,rtol=0.,atol=1e-10):
++        raise ValueError("normals L,R are not unit vectors")
++    world=finite_array(frame["world_R"],(3,3),"world_R")
++    feet=finite_array(frame["target"],(2,3),"target foot order L,R")
++    normal_batch=np.ascontiguousarray(n[None,:,:])
++    return dict(xyz=xyz,q=finite_array(part["q"],(2,2,2),"q physical L,R"),
++                hip=finite_array(frame["origins"],(2,3),"hip physical L,R"),
++                gg=dict(world_R=np.ascontiguousarray(world[None,:,:]),
++                        feet=np.ascontiguousarray(feet[None,:,:]),norm=normal_batch))
++
++
++def build_raw(physical_key,source,body,footprint,orientation,board,frame,driver,cranks,wheels,lower,
++              *,synthetic=False):
++    """Payload with an explicit ordered twelve-axis vector and contact material."""
++    legs=finite_array(driver["signed_deg"],(8,),"eight leg axes")
++    if set(cranks)!=set(LEG_ORDER):
++        raise ValueError("exactly one N16 record per physical side is required")
++    axes=np.concatenate((legs,*[finite_array(cranks[s]["physical_deg"],(2,),f"{s} N16")
++                                for s in LEG_ORDER]))
++    if tuple(w["wheel"] for w in wheels)!=WHEELS:
++        raise ValueError("wheel material order must be WM-L, WA-L, WM-R, WA-R")
++    for wheel in wheels:
++        pts=np.asarray(wheel["contact_xyz_m"])
++        if pts.ndim!=2 or pts.shape[1:]!=(3,) or len(pts)==0 or not np.isfinite(pts).all():
++            raise ValueError(f"{wheel['wheel']}: invalid wheel material")
++    board=np.asarray(board,dtype=np.float64)
++    if (board.ndim!=3 or board.shape[0]!=2 or board.shape[-1]!=3 or
++            board.shape[1]<3 or not np.isfinite(board).all()):
++        raise ValueError("invalid sole material L,R")
++    return dict(schema=SCHEMA,physical_key=physical_key,synthetic=synthetic,geometry_passed=False,
++                evidence_level="raw_before_uncertainty_and_comparison",
++                original_source=source,physical_leg_order=LEG_ORDER,world_coordinates="XYZ in metres",
++                normal_array_order=("batch","physical_leg_L_R","world_XYZ"),
++                axis_order=LEG_AXES,n16_channel_order=N16_AXES,twelve_axis_order=LEG_AXES+N16_AXES,
++                twelve_axis_deg=axes,original_body=finite_array(body,(6,),"body"),
++                footprint_world=finite_array(footprint,(2,3),"footprint"),
++                foot_plate_R=finite_array(orientation,(2,3,3),"sole orientation"),material_world=board,
++                geom=frame,spherical=driver,cranks=cranks,wheels=wheels,lower_proxies=lower,
++                physical_sole_gap_m=board[:,:,2].min(axis=1),shared_component_proxy=True)
++
++
++def reopen_raw(name,expected):
++    path=HERE/name
++    if sha(path.read_bytes())!=expected:
++        raise ValueError(f"{name}: raw geometry SHA-256 changed")
++    card=parse(path)
++    if card.get("schema")!=SCHEMA or card.get("geometry_passed") is not False:
++        raise ValueError("raw card may not contain a passed geometry verdict")
++    return card
++
++
++def persist_then_error(slot,name,record,frame,driver,orientation,design,error):
++    """Production sequence used by both the guarded candidate and synthetic tests."""
++    if not slot.parent or slot.key!=record["physical_key"]:
++        raise PermissionError("raw evidence requires the matching reserved slot")
++    if bool(record["synthetic"])!=slot.empty:
++        raise PermissionError("raw evidence and slot have different authorization")
++    if name!=f"{slot.key}_独立原始几何.json" or (HERE/name).exists():
++        raise PermissionError("raw evidence filename already used or outside its reserved key")
++    digest=write(name,record)
++    reopen_raw(name,digest)
++    lock_event="D_synthetic_raw_lock" if slot.empty else "D_raw_lock"
++    block_event="D_synthetic_error_blocked" if slot.empty else "D_error_blocked"
++    log(lock_event,key=slot.key,raw_file=name,raw_sha256=digest,parent_id=slot.parent)
++    try:
++        with slot.measure("closure_error","per-axis and tire supporting height upper envelopes"):
++            closure=float(frame["closure_m"])
++            if not math.isfinite(closure) or closure<0.:
++                raise ValueError("closure must be finite and nonnegative")
++            state=dict(st=positions(frame,driver),closure_m=closure,
++                       orientation=finite_array(orientation,(2,3,3),"sole orientation"))
++            bound=error(state,design)
++    except Exception as exc:
++        reopen_raw(name,digest)
++        log(block_event,key=slot.key,raw_sha256=digest,parent_id=slot.parent,
++            geometry_passed=False,issue=f"{type(exc).__name__}: {exc}")
++        raise
++    return digest,bound

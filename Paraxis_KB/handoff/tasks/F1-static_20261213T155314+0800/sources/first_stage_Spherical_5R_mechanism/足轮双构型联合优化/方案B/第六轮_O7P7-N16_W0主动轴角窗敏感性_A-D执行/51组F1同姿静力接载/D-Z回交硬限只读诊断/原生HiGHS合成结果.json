@@ -1,0 +1,380 @@
+{
+  "scope": "synthetic only; no project vector or matrix read",
+  "project_LP": 0,
+  "runtime": {
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "scipy": "1.16.3",
+    "numpy": "2.2.6",
+    "highs": "1.8.0",
+    "scipy_linprog_ipm_source": {
+      "path": "D:\\python_exe_doc\\Lib\\site-packages\\scipy\\optimize\\_linprog_highs.py",
+      "bytes": 17564,
+      "sha256": "C7F71EE2C03DFC3A34283483708D7A940F8F3865BA0A4D1384B1C1748F3050A9"
+    },
+    "scipy_highs_wrapper": {
+      "path": "D:\\python_exe_doc\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_highs_wrapper.py",
+      "bytes": 11632,
+      "sha256": "1F2A701C25725DC78B53F0185AC802E74F74D484695C6C2127D51D907302994D"
+    },
+    "native_core": {
+      "path": "D:\\python_exe_doc\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_core.cp312-win_amd64.pyd",
+      "bytes": 5912576,
+      "sha256": "13C79C236F5695948D4DD195DC8EF30ED0DB100A4579B5B2176737AB160E468C"
+    },
+    "python_highspy_callback_export": []
+  },
+  "native_options": {
+    "run_crossover": {
+      "status": "HighsStatus.kOk",
+      "val": "on"
+    },
+    "ipm_iteration_limit": {
+      "status": "HighsStatus.kOk",
+      "val": 2147483647
+    },
+    "simplex_iteration_limit": {
+      "status": "HighsStatus.kOk",
+      "val": 2147483647
+    },
+    "simplex_update_limit": {
+      "status": "HighsStatus.kOk",
+      "val": 5000
+    },
+    "time_limit": {
+      "status": "HighsStatus.kOk",
+      "val": "inf"
+    },
+    "crossover_iteration_limit": {
+      "status": "HighsStatus.kError",
+      "val": 0
+    },
+    "crossover_update_limit": {
+      "status": "HighsStatus.kError",
+      "val": 0
+    },
+    "crossover_maxiter": {
+      "status": "HighsStatus.kError",
+      "val": 0
+    },
+    "ipx_crossover_iteration_limit": {
+      "status": "HighsStatus.kError",
+      "val": 0
+    }
+  },
+  "precall_off_readback": "off",
+  "public_callback_rejection": "HiGHS solvers do not support the callback interface.",
+  "prototype_A": [
+    [
+      0.0,
+      5.0,
+      -3.0,
+      -3.0,
+      3.0,
+      -5.0,
+      3.0,
+      2.0,
+      -3.0,
+      -3.0,
+      -5.0,
+      -2.0,
+      5.0,
+      5.0,
+      2.0,
+      5.0
+    ],
+    [
+      -1.0,
+      -3.0,
+      -1.0,
+      -3.0,
+      4.0,
+      4.0,
+      0.0,
+      -2.0,
+      -4.0,
+      -4.0,
+      -3.0,
+      4.0,
+      -1.0,
+      4.0,
+      -1.0,
+      -4.0
+    ],
+    [
+      -2.0,
+      1.0,
+      1.0,
+      -5.0,
+      3.0,
+      4.0,
+      2.0,
+      -3.0,
+      5.0,
+      2.0,
+      -3.0,
+      0.0,
+      -1.0,
+      4.0,
+      4.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0,
+      1.0,
+      -5.0,
+      -3.0,
+      2.0,
+      1.0,
+      -2.0,
+      5.0,
+      -3.0,
+      1.0,
+      -1.0,
+      0.0,
+      -2.0,
+      -3.0,
+      -3.0
+    ],
+    [
+      4.0,
+      -4.0,
+      3.0,
+      4.0,
+      -2.0,
+      0.0,
+      3.0,
+      4.0,
+      -2.0,
+      3.0,
+      -4.0,
+      2.0,
+      -5.0,
+      -1.0,
+      3.0,
+      -1.0
+    ],
+    [
+      4.0,
+      -1.0,
+      -3.0,
+      -5.0,
+      -4.0,
+      -2.0,
+      -2.0,
+      1.0,
+      -2.0,
+      3.0,
+      -2.0,
+      1.0,
+      0.0,
+      -3.0,
+      -1.0,
+      -1.0
+    ],
+    [
+      3.0,
+      1.0,
+      5.0,
+      4.0,
+      1.0,
+      -2.0,
+      -5.0,
+      5.0,
+      4.0,
+      -1.0,
+      -4.0,
+      -3.0,
+      2.0,
+      -2.0,
+      -1.0,
+      2.0
+    ],
+    [
+      4.0,
+      -2.0,
+      1.0,
+      1.0,
+      -1.0,
+      3.0,
+      2.0,
+      5.0,
+      5.0,
+      -2.0,
+      1.0,
+      5.0,
+      3.0,
+      1.0,
+      4.0,
+      -2.0
+    ]
+  ],
+  "prototype_b": [
+    3.0,
+    -5.5,
+    6.0,
+    -3.5,
+    3.5,
+    -8.5,
+    4.5,
+    14.0
+  ],
+  "block_repetition": 128,
+  "case_count": 6,
+  "tests": [
+    {
+      "case": "native_500_maxiter_crossover_on",
+      "options": {
+        "maxiter": 500,
+        "time_limit": 25.0,
+        "presolve": false,
+        "primal_feasibility_tolerance": 1e-09,
+        "dual_feasibility_tolerance": 1e-09,
+        "ipm_optimality_tolerance": 1e-09,
+        "run_crossover": "on",
+        "disp": true
+      },
+      "ipm": 8,
+      "crossover": 1024,
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_s": 0.0188289,
+      "max_equality_residual": 7.105427357601002e-15,
+      "min_box_slack": 0.0,
+      "objective": 0.0,
+      "scipy_optimize_warnings": [
+        "Unrecognized options detected: {'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+      ]
+    },
+    {
+      "case": "native_unrecognized_crossover_limit_500",
+      "options": {
+        "maxiter": 500,
+        "time_limit": 25.0,
+        "presolve": false,
+        "primal_feasibility_tolerance": 1e-09,
+        "dual_feasibility_tolerance": 1e-09,
+        "ipm_optimality_tolerance": 1e-09,
+        "run_crossover": "on",
+        "crossover_iteration_limit": 500,
+        "disp": true
+      },
+      "ipm": 8,
+      "crossover": 1024,
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_s": 0.0155766,
+      "max_equality_residual": 7.105427357601002e-15,
+      "min_box_slack": 0.0,
+      "objective": 0.0,
+      "scipy_optimize_warnings": [
+        "Unrecognized options detected: {'run_crossover': 'on', 'crossover_iteration_limit': 500}. These will be passed to HiGHS verbatim.",
+        "Unrecognized options detected: {'crossover_iteration_limit': 500}"
+      ]
+    },
+    {
+      "case": "native_crossover_off",
+      "options": {
+        "maxiter": 500,
+        "time_limit": 25.0,
+        "presolve": false,
+        "primal_feasibility_tolerance": 1e-09,
+        "dual_feasibility_tolerance": 1e-09,
+        "ipm_optimality_tolerance": 1e-09,
+        "run_crossover": "off",
+        "disp": true
+      },
+      "ipm": 8,
+      "crossover": 0,
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_s": 0.0116502,
+      "max_equality_residual": 5.329070518200751e-15,
+      "min_box_slack": 0.4568662490804514,
+      "objective": 0.0,
+      "scipy_optimize_warnings": [
+        "Unrecognized options detected: {'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+      ]
+    },
+    {
+      "case": "native_crossover_off_default_presolve",
+      "options": {
+        "maxiter": 500,
+        "time_limit": 25.0,
+        "presolve": true,
+        "primal_feasibility_tolerance": 1e-09,
+        "dual_feasibility_tolerance": 1e-09,
+        "ipm_optimality_tolerance": 1e-09,
+        "run_crossover": "off",
+        "disp": true
+      },
+      "ipm": 6,
+      "crossover": 0,
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_s": 0.0182894,
+      "max_equality_residual": 5.6780802282219156e-11,
+      "min_box_slack": 0.4246275521776848,
+      "objective": 0.0,
+      "scipy_optimize_warnings": [
+        "Unrecognized options detected: {'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+      ]
+    },
+    {
+      "case": "native_ipm_iter_zero",
+      "options": {
+        "maxiter": 0,
+        "time_limit": 25.0,
+        "presolve": false,
+        "primal_feasibility_tolerance": 1e-09,
+        "dual_feasibility_tolerance": 1e-09,
+        "ipm_optimality_tolerance": 1e-09,
+        "run_crossover": "off",
+        "disp": true
+      },
+      "ipm": 0,
+      "crossover": 0,
+      "status": 1,
+      "success": false,
+      "message": "Iteration limit reached. (HiGHS Status 14: model_status is Iteration limit reached; primal_status is Infeasible)",
+      "elapsed_s": 0.0048634,
+      "max_equality_residual": null,
+      "min_box_slack": null,
+      "objective": null,
+      "scipy_optimize_warnings": [
+        "Unrecognized options detected: {'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+      ]
+    },
+    {
+      "case": "native_solver_time_zero",
+      "options": {
+        "maxiter": 500,
+        "time_limit": 0.0,
+        "presolve": false,
+        "primal_feasibility_tolerance": 1e-09,
+        "dual_feasibility_tolerance": 1e-09,
+        "ipm_optimality_tolerance": 1e-09,
+        "run_crossover": "off",
+        "disp": true
+      },
+      "ipm": 8,
+      "crossover": 0,
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_s": 0.011843,
+      "max_equality_residual": 5.329070518200751e-15,
+      "min_box_slack": 0.4568662490804514,
+      "objective": 0.0,
+      "scipy_optimize_warnings": [
+        "Unrecognized options detected: {'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+      ]
+    }
+  ],
+  "native_positive_crossover_hard_limit_proven": false,
+  "native_off_verified": true
+}

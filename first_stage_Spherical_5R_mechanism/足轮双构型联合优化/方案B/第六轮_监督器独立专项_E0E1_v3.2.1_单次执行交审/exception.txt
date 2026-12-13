@@ -1,0 +1,6 @@
+EOF outer1
+At E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\08_launch.ps1:50 char:54
++ …     if ([string]::IsNullOrEmpty($line.Result)) { throw "EOF $label" }
++                                                    ~~~~~~~~~~~~~~~~~~
+at <ScriptBlock>, E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\08_launch.ps1: line 50
+at <ScriptBlock>, <No file>: line 14

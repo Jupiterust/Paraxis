@@ -1,0 +1,95 @@
+{
+  "edition": "V1.1/v3.2.1",
+  "date": "2026-12-13",
+  "review": "待分析Agent 1独立复审及JP最终审核，未授权执行",
+  "task": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\19_首批正式执行任务书_V1.1.md",
+    "bytes": 7897,
+    "SHA256": "E200418DF91B546256BDF4FB82BFACA9B0E36598C5101B76D0F9EB265347395C"
+  },
+  "norm": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\20_规范附件指纹.csv",
+    "bytes": 3260,
+    "SHA256": "9F07E45C8C180431627CDBA517B3104A4ED667721278EC02D9F0558CFD6CF59A"
+  },
+  "programs": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\04_program.json",
+    "bytes": 1113,
+    "SHA256": "7010DFD4A48C4DF8A2275E8928B948F5AD1A6CC3974E91C5704DDA1A899041A8"
+  },
+  "launcher": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\08_launch.ps1",
+    "bytes": 5292,
+    "SHA256": "FEA4F2D72EE2F4C84D208D7A253D3B3709537088477AA34D28FD39274A600CC3"
+  },
+  "manifest": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\21_全包清单.csv",
+    "bytes": 7253,
+    "SHA256": "CD6DB81048FFCB29E49025AB56DEB71A668C914E430187E46C0DCD6B3AA250A8"
+  },
+  "zip": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\Paraxis_E0E1_v3.2.1_首批任务书V1.1_独立复审.zip",
+    "bytes": 627661,
+    "SHA256": "DF47AE53D3783E8045EAF9CAE74F41E15E45D3AB214263EB5A322D838C506FAC"
+  },
+  "workspace_zip": {
+    "path": "C:\\Users\\TX\\OneDrive\\文档\\ChatGPT\\Paraxis\\Paraxis_E0E1_v3.2.1_首批任务书V1.1_独立复审.zip",
+    "bytes": 627661,
+    "SHA256": "DF47AE53D3783E8045EAF9CAE74F41E15E45D3AB214263EB5A322D838C506FAC"
+  },
+  "members": 73,
+  "registered": 72,
+  "norm_count": 34,
+  "verified": "CRC + SHA256 + bytes + workspace ZIP identical",
+  "prior": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\Paraxis_E0E1_v3.2_首批任务书V1.0_独立审核.zip",
+    "bytes": 205871,
+    "SHA256": "2D093282A9BE3810C042E3B731D840D6A759EAA04CE540B8B900B34BBE9C6680"
+  },
+  "review_original": {
+    "path": "E:\\Paraxis\\Paraxis_KB\\reviews\\Supervisor_E01_v32_20261213\\分析Agent1_监督器v3.2及E0E1任务书V1.0_独立审核意见.md",
+    "bytes": 10325,
+    "SHA256": "91ECBBA22EC1EA2DD8D11BD869A308D82475563D76367455A3509CBD0BE7A2D4"
+  },
+  "static": {
+    "ast_calls": 2038,
+    "mapped": 828,
+    "partial": 1,
+    "checks_pass": 168,
+    "ps_parse_errors": 0
+  },
+  "P": {
+    "first": "2026-12-13T14:14:23.067907+08:00",
+    "last": "2026-12-13T14:23:43.917229+08:00",
+    "source": "perf_counter_ns，同机同次启动假设，仅离线准备采样",
+    "first_ns": 337886512915500,
+    "last_ns": 338447362062700,
+    "elapsed_s": "560.8491472",
+    "historical_s": "2834.6789089",
+    "observed_sum_s": "3395.5280561",
+    "unmeasured": "首采样前、历史段间隔、末采样后回执编制、复制、回读和对话交付未测，采样差含等待，非净人工工时。"
+  },
+  "E": {
+    "approved_seconds": 0,
+    "batch_proposed_s": 240,
+    "planned_s": 2450,
+    "roots": 0,
+    "tests": 0,
+    "trees": 0,
+    "empty": 0,
+    "debug": 0,
+    "injection": 0,
+    "reservation": 0,
+    "formal_clock": 0
+  },
+  "M": {
+    "total": 24000,
+    "used": 12530,
+    "remaining": 11470,
+    "dispatch_g0_s": 0,
+    "G1": 0,
+    "operations": 0,
+    "actual_case_calls": 0,
+    "promoted": 0
+  }
+}

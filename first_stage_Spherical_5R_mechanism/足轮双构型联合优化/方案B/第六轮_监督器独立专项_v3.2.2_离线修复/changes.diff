@@ -1,0 +1,189 @@
+--- v3.2.1/authority.py
++++ v3.2.2/authority.py
+@@ -9,7 +9,7 @@
+ NORM=DOC/'20_规范附件指纹.csv'
+ PROG=DOC/'04_program.json'
+ N=10**9
+-POLICY=dict(project='Paraxis-Supervisor-E01-v321',edition='1.1',phases=['E0','E1'],
++POLICY=dict(project='Paraxis-Supervisor-E01-v322',edition='1.1',phases=['E0','E1'],
+  units={'P01':[1,1,0,31,192,36],'P02':[1,1,1,31,193,40]},trees=2,
+  seconds=[2450,240,120,120,44],lead=7,repeat=False,stop='first_failure_or_P02',
+  forbid=['robot','real_data','E2-E7','recovery','debug','injection','retry','alternative'])
+@@ -110,7 +110,7 @@
+  names=['protocol.py','ports.py','payload.py','jobguard.py','worker.py','supervisor.py',
+         'empty/geometry_ops.py','empty/legacy_terms.py','empty/proof.py']
+  cap=POLICY['units'][slot][-1]*N
+- return dict(run=pin,slot=slot,mode='EMPTY',key='EMPTY/E01/'+slot,version='3.2.1',program=files['supervisor.py'],
++ return dict(run=pin,slot=slot,mode='EMPTY',key='EMPTY/E01/'+slot,version='3.2.2',program=files['supervisor.py'],
+   files={k:files[k] for k in names},runtime=env['version'],python=env['python_sha'],argv=child_command(),
+   child='normal' if slot=='P02' else 'none',folder=str(root/slot/'inner'),emergency=str(backup),
+   capture=str(root/slot/'profile.jsonl'),unit_start=anchor,unit_cap_ns=cap,total=t+2450*N,batch=t+240*N,
+--- v3.2.1/evidence.py
++++ v3.2.2/evidence.py
+@@ -34,6 +34,32 @@
+  return name,H(E(stored((name,k,t,args))))
+ def inventory(folder):
+  return {p.relative_to(folder).as_posix():H(p.read_bytes()) for p in sorted(folder.rglob('*')) if p.is_file()}
++def check_censuses(outside,slot,start,due):
++ # Reconstruct the ordered identity prefixes from the independently sealed exits.
++ roles=['boss','worker']+(['child'] if slot=='P02' else [])
++ ids=outside['members'];rows=outside['events']
++ check(set(ids)==set(roles) and len(rows)==len(roles),'census count')
++ check(len({x['pid'] for x in ids.values()})==len(ids),'duplicate pid')
++ last=start
++ for idx,row in enumerate(rows+[outside['final_snapshot']]):
++  end=idx==len(roles)
++  names=roles[:idx+1]
++  expected={k:[ids[k]['pid'],ids[k]['created']] for k in names}
++  want=[] if end else sorted(x[0] for x in expected.values())
++  tag,t,m,a,info=row
++  check(tag==('final' if end else 'live') and info['phase']==('exit' if end else names[-1]),'phase')
++  check(E(info['expected'])==E(expected) and info['handles']==sorted(names) and
++        E(info['want'])==E(want) and E(sorted(m))==E(want),'live membership')
++  check(E(a)==E(dict(total=len(names),active=len(want),terminated=0,bytes=48)),'accounting')
++  check(not info['failed'] and not info['missing'] and not info['additional'] and
++        'error' not in info and info['flags']==0x0008000C,'census failure or mode')
++  check(last<=info['started']<=info['counted']<=info['listed']<=t<=outside['confirmed']<due,'snapshot order')
++  if end:
++   check(a==outside['account'] and m==outside['ids'] and
++         all(t0['at']<=info['started'] for t0 in outside['exits'].values()),'exit snapshot')
++  else:
++   check(last<=ids[names[-1]]['observed']<=info['started'],'observation order')
++  last=t
+ def unit(home,doc,slot):
+  root=read(home/(slot+'.root'));s=root['spec'];D=root['D'];dual=slot=='P02'
+  limit=min(s['total'],s['phase'],s['batch'],s['parent_deadline'],s['unit_start']+s['unit_cap_ns'])
+@@ -42,7 +68,7 @@
+  ids=outside['members'];W=ids['worker'];boss=ids['boss']
+  check(boss['parent']==root['pid'] and W['parent']==boss['pid'] and outside['confirmed']<D,'lineage')
+  env=read(doc/'08_environment.json');exe=env['exe'];prog=read(doc/'04_program.json')
+- check(s['mode']=='EMPTY' and s['version']=='3.2.1' and s['key']=='EMPTY/E01/'+slot and
++ check(s['mode']=='EMPTY' and s['version']=='3.2.2' and s['key']=='EMPTY/E01/'+slot and
+        s['child']==('normal' if dual else 'none') and s['runtime']==env['version'] and
+        s['python']==env['python_sha'] and s['program']==prog['supervisor.py'] and
+        s['capture']==str(Path(env['primary'])/slot/'profile.jsonl') and
+@@ -57,6 +83,7 @@
+        'import sys,time;sys.stdout.buffer.write(b"READY");sys.stdout.buffer.flush();sys.exit(0) if sys.stdin.buffer.read(1)==b"Q" else time.sleep(240)'],'child command')
+  check(root['pid']==read(home/'E0.seal')['entry'],'registered observer')
+  check(set(ids)==({'worker','boss','child'} if dual else {'worker','boss'}),'member set')
++ check_censuses(outside,slot,s['unit_start'],D-s['guard'])
+  check(outside['account']['total']==len(ids) and not outside['account']['active'] and not outside['ids'],'outer census')
+  check(set(outside['events'][-1][2])=={m['pid'] for m in ids.values()},'last census')
+  check(all(i[0]=='live' for i in outside['events']) and len(outside['events'])==len(ids),'live census')
+@@ -213,7 +240,7 @@
+  a=pair('authority.json');e=pair('E0.json');s0=pair('E0.seal')
+  check(H((doc/'JP_AUTH/record.json').read_bytes())==a['pin']==e['pin']==pin,'authorization pin')
+  g=read(doc/'JP_AUTH/record.json')
+- policy=dict(project='Paraxis-Supervisor-E01-v321',edition='1.1',phases=['E0','E1'],
++ policy=dict(project='Paraxis-Supervisor-E01-v322',edition='1.1',phases=['E0','E1'],
+   units={'P01':[1,1,0,31,192,36],'P02':[1,1,1,31,193,40]},trees=2,
+   seconds=[2450,240,120,120,44],lead=7,repeat=False,stop='first_failure_or_P02',
+   forbid=['robot','real_data','E2-E7','recovery','debug','injection','retry','alternative'])
+--- v3.2.1/jobguard.py
++++ v3.2.2/jobguard.py
+@@ -37,7 +37,7 @@
+ def members(job):
+  m=Members();n=U()
+  ok(query(job,3,c.byref(m),c.sizeof(m),c.byref(n)))
+- if m.assigned!=m.listed or m.listed>8:raise RuntimeError('partial job list')
++ if m.assigned!=m.listed or m.listed>8:raise RuntimeError(('partial job list',m.assigned,m.listed,n.value,list(m.ids[:min(8,m.listed)])))
+  return list(m.ids[:m.listed])
+ def birth(h):
+  t=[c.c_uint64() for _ in range(4)]
+--- v3.2.1/winwatch.py
++++ v3.2.2/winwatch.py
+@@ -46,6 +46,9 @@
+  return dict(pid=pid,parent=parent,created=j.birth(h),image=p.value,command=cmd,observed=clock())
+ def publish(p,obj):
+  tmp=p.with_suffix('.tmp');store(tmp,enc(obj));tmp.rename(p)
++# No console for boss. Keep the suspended start and atomic Job-list attachment.
++# The worker already receives explicit stdin/stdout/stderr through Guard.spawn.
++BOSS_FLAGS=0x00080000 | 0x00000004 | 0x00000008
+ def new_process(job,argv,cwd):
+  n=Z();init(None,1,0,c.byref(n));demand(n.value>0,'attr size')
+  mem=c.create_string_buffer(n.value);j.ok(init(mem,1,0,c.byref(n)))
+@@ -54,9 +57,40 @@
+   j.ok(update(mem,0,0x2000D,jobs,c.sizeof(jobs),None,None))
+   si=Extended();si.base.cb=c.sizeof(si);si.attrs=c.addressof(mem)
+   pi=Info();cmd=c.create_unicode_buffer(subprocess.list2cmdline(argv))
+-  j.ok(createproc(sys.executable,cmd,None,None,False,0x08080004,None,str(cwd),c.byref(si),c.byref(pi)))
++  j.ok(createproc(sys.executable,cmd,None,None,False,BOSS_FLAGS,None,str(cwd),c.byref(si),c.byref(pi)))
+   return pi
+  finally:delete(mem)
++def observe_census(job,handles,identities,events,phase,final=False):
++ # Do not do file I/O or open unrecognised PIDs on the emergency path.
++ # The existing outer abort path writes events to both failed.json copies.
++ expected={r:[m['pid'],m['created']] for r,m in identities.items()}
++ want=[] if final else sorted(x[0] for x in expected.values())
++ info=dict(phase=phase,started=clock(),flags=BOSS_FLAGS,expected=expected,
++           handles=sorted(handles),want=want,failed=[])
++ a=None;m=None
++ try:
++  a=j.count(job)
++  info['counted']=clock()
++  m=j.members(job)
++  info['listed']=clock()
++ except BaseException as exc:
++  info['error']=repr(exc)
++  events.append(['census_error',clock(),m,a,info])
++  raise
++ n=len(handles)
++ tests={'handles':set(handles)==set(identities),'unique':len(set(x[0] for x in expected.values()))==n,
++        'total':a['total']==n,'active':a['active']==len(want),'length':len(m)==len(want),
++        'pids':sorted(m)==want,'terminated':a['terminated']==0}
++ info['failed']=[k for k,ok in tests.items() if not ok]
++ info['additional']=sorted(set(m)-set(want))
++ info['missing']=sorted(set(want)-set(m))
++ row=['final' if final else 'live',clock(),m,a,info]
++ if info['failed']:
++  row[0]='census_rejected'
++  events.append(row)
++  raise ValueError(('census',phase,info['failed']))
++ if not final:events.append(row)
++ return row
+ def watch(base,argv,childcmd,worker,deadline,lead,events):
+  due=deadline-lead;job=j.ok(j.create(None,None));handles={};identities={};exits={}
+  done=threading.Event();expired=threading.Event();mu=threading.Lock()
+@@ -72,10 +106,6 @@
+    if clock()>=due:fire('lead');return
+  def check():
+   demand(clock()<due and not expired.is_set(),'outer deadline')
+- def census():
+-  a=j.count(job);m=j.members(job)
+-  demand(a['total']==a['active']==len(handles)==len(m) and set(m)=={x['pid'] for x in identities.values()},'census')
+-  events.append(['live',clock(),m,a])
+  timer=threading.Thread(target=alarm,daemon=True)
+  try:
+   check();timer.start()
+@@ -87,7 +117,7 @@
+   handles['boss']=pi.proc
+   try:
+    identities['boss']=metadata(pi.proc,job,pi.pid,os.getpid(),argv)
+-   census();check();demand(start_thread(pi.thread)==1,'resume supervisor')
++   observe_census(job,handles,identities,events,'boss');check();demand(start_thread(pi.thread)==1,'resume supervisor')
+   finally:j.ok(j.close(pi.thread))
+   import json
+   for role,cmd,parent in [('worker',worker,'boss'),('child',childcmd,'worker')]:
+@@ -101,7 +131,7 @@
+    # No direct termination authority until IsProcessInJob has confirmed the generation.
+    try:identities[role]=metadata(h,job,pid,identities[parent]['pid'],cmd)
+    except BaseException:j.close(h);raise
+-   handles[role]=h;census();check()
++   handles[role]=h;observe_census(job,handles,identities,events,role);check()
+    publish(base/(role+'.ok'),dict(pid=pid))
+   for role in reversed(handles):
+    h=handles[role]
+@@ -114,11 +144,11 @@
+   a=j.count(job)
+   while a['active']:
+    check();time.sleep(.002);a=j.count(job)
+-  demand(a['total']==len(handles) and not j.members(job),'final census')
++  last=observe_census(job,handles,identities,events,'exit',True)
+   order=[x['ended'] for x in exits.values()]
+   demand(all(a<b for a,b in zip(order,order[1:])),'exit order')
+   check()
+-  return dict(members=identities,exits=exits,account=a,ids=[],events=events,confirmed=clock())
++  return dict(members=identities,exits=exits,account=last[3],ids=last[2],final_snapshot=last,events=events,confirmed=clock())
+  except BaseException:
+   fire('abort')
+   for role,h in handles.items():events.append(['wait',role,j.wait(h,500),clock()])

@@ -1,0 +1,143 @@
+{
+  "version": "v3.2.1/V1.1",
+  "key": "EMPTY/E01/P01",
+  "pins": {
+    "19": "e200418df91b546256bdf4fb82bfaca9b0e36598c5101b76d0f9eb265347395c",
+    "20": "9f07e45c8c180431627cdba517b3104a4ed667721278ec02d9f0558cfd6cf59a",
+    "04": "7010dfd4a48c4df8a2275e8928b948f5ad1a6cc3974e91c5704dda1a899041a8",
+    "08": "fea4f2d72ee2f4c84d208d7a253d3b3709537088477aa34d28fd39274a600cc3",
+    "RecordPin": "7374f51d1f54fc65c28f55f05100f68cf79e36fb8f992b989698f95bb55def5e",
+    "ProgramPin": "7010dfd4a48c4df8a2275e8928b948f5ad1a6cc3974e91c5704dda1a899041a8"
+  },
+  "admission": "admitted",
+  "same_files": 6,
+  "failed_json_only_differing_fields": [
+    "observed"
+  ],
+  "norm": 34,
+  "release_files": 72,
+  "events": [
+    [
+      "live",
+      342909631896700,
+      [
+        49552
+      ],
+      {
+        "active": 1,
+        "bytes": 48,
+        "terminated": 0,
+        "total": 1
+      }
+    ],
+    [
+      "terminate",
+      "abort",
+      342909985179000,
+      1,
+      342909985302800
+    ],
+    [
+      "direct",
+      "boss",
+      342909985316100,
+      0,
+      342909985397700
+    ],
+    [
+      "direct",
+      "worker",
+      342909985401800,
+      0,
+      342909985426900
+    ],
+    [
+      "wait",
+      "boss",
+      0,
+      342909990769600
+    ],
+    [
+      "wait",
+      "worker",
+      0,
+      342909990785800
+    ],
+    [
+      "abort_census",
+      342909990804100,
+      {
+        "active": 0,
+        "bytes": 48,
+        "terminated": 0,
+        "total": 3
+      },
+      [],
+      {
+        "boss": {
+          "command": "D:\\python_exe_doc\\python.exe -I -S -B -X utf8 E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\03_program\\runner.py boss 7374f51d1f54fc65c28f55f05100f68cf79e36fb8f992b989698f95bb55def5e 7010dfd4a48c4df8a2275e8928b948f5ad1a6cc3974e91c5704dda1a899041a8 P01",
+          "created": 134416210861799471,
+          "image": "D:\\python_exe_doc\\python.exe",
+          "observed": 342909631873800,
+          "parent": 19416,
+          "pid": 49552
+        },
+        "worker": {
+          "command": "D:\\python_exe_doc\\python.exe -I -S -B -X utf8 E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\03_program\\worker.py",
+          "created": 134416210864393894,
+          "image": "D:\\python_exe_doc\\python.exe",
+          "observed": 342909985120500,
+          "parent": 49552,
+          "pid": 43568
+        }
+      },
+      {}
+    ],
+    [
+      "closed_after_stop",
+      342909990990600
+    ]
+  ],
+  "host_timeline": [
+    {
+      "phase": "E0",
+      "at": 342905999435400,
+      "limit": 343025766956500,
+      "arrival": 342906000680200
+    },
+    {
+      "phase": "outer0",
+      "at": 342909583752400,
+      "limit": 342953583722800,
+      "arrival": 342909584854000
+    },
+    {
+      "phase": "P01",
+      "at": 342909596824200,
+      "limit": 342945596799200,
+      "arrival": 342909597520200
+    }
+  ],
+  "first_error": "ValueError: census",
+  "fault_census_raw": null,
+  "chain_tail": "7fb2b68e44592a5c3f75533e68326f8f1c6234c20e9cc77eb024af6665470be4",
+  "root_started": 1,
+  "observed_entries": 0,
+  "actual_entries_independently_confirmed": null,
+  "completed_units": 0,
+  "unit_finish_ns": null,
+  "final_confirmed_ns": null,
+  "host_observation_elapsed_ns": 4300324300,
+  "wait_codes": [
+    0,
+    0
+  ],
+  "exit_three_proofs": false,
+  "formal_batch_pass": false,
+  "retry": false,
+  "P02": "SEALED",
+  "M": [
+    12530,
+    24000
+  ]
+}

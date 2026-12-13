@@ -1,0 +1,1132 @@
+{
+  "note": "准备目录 lib 为本机 python-flint 0.9.0 运行环境。仅核字节，不导入。Git 留清单，恢复原件用异盘 C_full_engineering。",
+  "files": [
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/__init__.py",
+      "bytes": 3156,
+      "sha256": "51B38D54B85E213A7AE1E801F9D6E9FEC6E31AA25D28F57732DF12DC0F1D0948",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/flint_base/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/flint_base/flint_base.lib",
+      "bytes": 1784,
+      "sha256": "E6849D77944802CF26579FE90B7E5C94D4B9DC3F477AB710749A8011E6D2C1A4",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/flint_base/flint_base.pyd",
+      "bytes": 271360,
+      "sha256": "CB8FFFB322708F770B73D0EC4D322CB0E85B396EC02CA282770109E19B23CB7A",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/flint_base/flint_base.pyi",
+      "bytes": 9056,
+      "sha256": "FF4610FD080221A80A5DC9057FE823D7F64B2920266B39848B0059E941D32E08",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/flint_base/flint_context.lib",
+      "bytes": 1912,
+      "sha256": "64C4D9AD5EE82CA43DFABF0E8846E49B08AFCBAD8D87DAFADBB4A7605C497A6C",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/flint_base/flint_context.pyd",
+      "bytes": 87552,
+      "sha256": "88D83BDF31ADD7779E8F9E15185D18977CB3D32FFC144A55C6F69FA6682A1112",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/flint_base/flint_context.pyi",
+      "bytes": 1337,
+      "sha256": "72BF036F201F38270A7EDA8E66DA4DA966DAEFCF3E9AD57C9FC114062356F5DC",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/functions/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/functions/showgood.lib",
+      "bytes": 1750,
+      "sha256": "6D506AF8942154B8D4F15443B67AAD630353B5F246D3C509BD0839EB277D6E3A",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/functions/showgood.pyd",
+      "bytes": 81408,
+      "sha256": "593B6D6CC9986128E757743D371B253BB8F9EA93E2BEB55C62626C98B9694053",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/py.typed",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/pyflint.lib",
+      "bytes": 1732,
+      "sha256": "1367A31D1A69DEFD18A8541C4F48B78D2B49C5E95636AFB27A49B5936044ABCA",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/pyflint.pyd",
+      "bytes": 23040,
+      "sha256": "F1427349D712CB17A6AA1CD19DCCE469417462FA66BD7EDD6D049B5D11138A55",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/pyflint.pyi",
+      "bytes": 75,
+      "sha256": "BAA6DD22979CCDAA5FDB8C632902998232AE0A6F64D23E005D1A81429E668876",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/__main__.py",
+      "bytes": 4628,
+      "sha256": "BC5A3D8B710EB54D311AE642F48122791A17CEF8E22D409BEE9FAB8BB7907B63",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/helpers.py",
+      "bytes": 5016,
+      "sha256": "1C51182AD26C6C5215A4570D0371AE218B144C4E500784B03D3FD56B1C050C89",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_acb.py",
+      "bytes": 24888,
+      "sha256": "44E6EB84F02624B5ABF270A72349D97549D286337CCF0F2A8E10F36124418AFE",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_acb_mat.py",
+      "bytes": 12490,
+      "sha256": "E99C9F84A03C9DD44C8BF710D70C1958FA3791CB101C49DF106E24969AD13C44",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_acb_poly.py",
+      "bytes": 9895,
+      "sha256": "8E36BBD3E5D18409C4316B029F80F6578AF6CE944AC3167F28E93C647B8A01A2",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_acb_series.py",
+      "bytes": 11302,
+      "sha256": "064064BA49576786703EE945B114E2383C0501B792FD3DFC3C45AB221BE8C9F2",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_acb_theta.py",
+      "bytes": 1858,
+      "sha256": "02A22F96FE78C15C58552C359310F214F6687FFD521867B1F841E3110C834A11",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_all.py",
+      "bytes": 219866,
+      "sha256": "D7FD26E67733A7B60E8E7A9A2A99B4451D0454924BDE4239FFA12A3CDBB11685",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_arb.py",
+      "bytes": 30930,
+      "sha256": "3F8875E760A2188CA6D23A64192467FC92E3470C032A34AAB260B57F27238E14",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_arb_mat.py",
+      "bytes": 10082,
+      "sha256": "F3DD7E55BD24610C3B238D828EC96F266E461E9B6FDF72CBAA7B7DD474D446DF",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_arb_poly.py",
+      "bytes": 8319,
+      "sha256": "61AE9101F3CFEE2A5AF78D1B08CD556E7D221B1D21CE6C41E60EE4AB02D4768B",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_arb_series.py",
+      "bytes": 11574,
+      "sha256": "8AACFA7586FB093F6BDCDA2B7A52BBEE9DE514236FBFEB9E288BACCC00EFB58E",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_dirichlet.py",
+      "bytes": 2394,
+      "sha256": "665E4605DD8C2A23C1251C628A70128FD02726D7E21F755BC52C3EC4C96A375F",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_docstrings.py",
+      "bytes": 3557,
+      "sha256": "21A51901EBE24C9515D926C6B300FF7EAE2704DF645B8A701329BE319508F4B3",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_fmpq_vec.py",
+      "bytes": 1621,
+      "sha256": "4718DC8C6C1A507EE064620888CF9E89778DF29F8E3FBC13EEC7BDCCC0423371",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/test/test_fmpz_vec.py",
+      "bytes": 2105,
+      "sha256": "C9BDFD1E219097E7E3C946F2108EFDFE0480C1D24517B64CD574AAEFDC7FD7DD",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/_gr.lib",
+      "bytes": 1664,
+      "sha256": "AEFEED2AAFDA165000E52A682D51F39B41A82F5689EE789374EBBCD3BF81A718",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/_gr.pyd",
+      "bytes": 410112,
+      "sha256": "2E546F92C5188E0D018534ACAEEBFAE194FA24784519B80FC5309A3F4405CC9C",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb.lib",
+      "bytes": 1664,
+      "sha256": "AE833F8353DDC7E69CA467D4E42FDBE6097E3F20D0CE6A2035DA4CFC4F4BE8EA",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb.pyd",
+      "bytes": 359424,
+      "sha256": "6559277133403EBDC06730C50F2768570568CE0A2D5D9084D527F5D85ED0B93C",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb.pyi",
+      "bytes": 10339,
+      "sha256": "661B8C4076559FE71B5DB475DEBAAF0E1B90F2D350DAC5FC71E0508C80FF78D0",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_mat.lib",
+      "bytes": 1732,
+      "sha256": "24AEC6F0C15D9B64327B28BCB3B98986F7212851CC6B873D2BB797C95C4C8F3E",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_mat.pyd",
+      "bytes": 133632,
+      "sha256": "7101FB1549D94DA162BD029D1E5278D7637018288DCE6F41A037FDA3004CA716",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_mat.pyi",
+      "bytes": 3944,
+      "sha256": "F8B3DDE1AAE033028AE7C76D17A86AAFAF5537B686D89D5F12873B982BE09910",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_poly.lib",
+      "bytes": 1750,
+      "sha256": "F44A4060430FE3B169055FC34792B357F710441AE3CB57278F2768514F777668",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_poly.pyd",
+      "bytes": 110592,
+      "sha256": "27997D1DCE6E869E1242B0F4D985A0D203E751D751CFA99E0735085FC97F6D3F",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_poly.pyi",
+      "bytes": 3053,
+      "sha256": "9745EBFC6DA4AEF60649FD97AA1B36FA1BDC948BC6FECBC0F6E51B074C84E1D0",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_series.lib",
+      "bytes": 1784,
+      "sha256": "6F973E11BEA6331A792025CD4B7740E881AF5953A40D6F192B7EBAFAD0F247D4",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_series.pyd",
+      "bytes": 163328,
+      "sha256": "353A75B54FCF83530B3C5633FF7C2EBFCEA05724665EA0B67C370524FCA12595",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_series.pyi",
+      "bytes": 5351,
+      "sha256": "445B057490D152811869F5F50FE88FD6A82BC5ACCD5DDE7FAC8A9E4B6A0676A1",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_theta.lib",
+      "bytes": 1766,
+      "sha256": "A19EAE9D395081A082AEF4039116B0CC59AC202865C4B63EB12159C3EDBEA8D4",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_theta.pyd",
+      "bytes": 57344,
+      "sha256": "17C886333765F18328B1534726F9C873F5F8A549BBDD8804A800B62AC8A62FDA",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/acb_theta.pyi",
+      "bytes": 437,
+      "sha256": "20EE7388343B771781C7A263B2077091C0D203428B0A4D910D7A17E75E3FBA6C",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb.lib",
+      "bytes": 1664,
+      "sha256": "1F7999C195F73B8C673CEC379AE781CEB376F02547CFC5941474F13B9AFFAEC1",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb.pyd",
+      "bytes": 322048,
+      "sha256": "8216E9AB3FD7358234BBC3AEC620998BF4A637ED93BAADB2ACFABD0A82428360",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb.pyi",
+      "bytes": 9529,
+      "sha256": "0B8F83271C2D328B49CD9D924C9CD6EC7383D6F72E59261EA754E42A2092D1F4",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb_mat.lib",
+      "bytes": 1732,
+      "sha256": "F5C3CAB5C01428147DF3C6C901BF35127D7F0315CA657AC47386EB9FA770C3D0",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb_mat.pyd",
+      "bytes": 125440,
+      "sha256": "AE68A710F826366D0F0ECE01F79FBF8D4A97FAE7DE34F0F16EB0ED740590C821",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb_mat.pyi",
+      "bytes": 4027,
+      "sha256": "C53BAB68A1B9FB8426F20653A36B8E39E324B47083F8B08756C328DA3905D536",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb_poly.lib",
+      "bytes": 1750,
+      "sha256": "A8A85269ECC6D627653AE4F99158BC72BEE39D8F2DDB797A9A3EA12E2A18FA3A",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb_poly.pyd",
+      "bytes": 103936,
+      "sha256": "AE58BFF417D89274132A0DAEE15EEE0DC8DB3F685D2B32C0B002D0D3C9D3D795",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb_poly.pyi",
+      "bytes": 4211,
+      "sha256": "557DC3C518C173073C1547BC09FED589102CC5F6BF1A8CCAED00EE1F26604280",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb_series.lib",
+      "bytes": 1784,
+      "sha256": "D447A0734CD67AD84BE15DF5007D75EEAC7BD2083B9A52A805A4B64702F46623",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb_series.pyd",
+      "bytes": 163840,
+      "sha256": "123464B87628208DC2586EF71E3B8D481F7E2B1E601D3E89DE579B6D02D864A4",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arb_series.pyi",
+      "bytes": 5994,
+      "sha256": "272CC03F466479B3EC193CCEEC5580150341646C9A10EB397095EFD43E460B82",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arf.lib",
+      "bytes": 1664,
+      "sha256": "7B88BF78720E480545DDFC78918215962C6A68C2181A19ABFD3B7317C54CE21A",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arf.pyd",
+      "bytes": 88064,
+      "sha256": "50581C442F4122301C4CF4E0324B97B5596CE399319CD72299307DF69372A86E",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/arf.pyi",
+      "bytes": 1900,
+      "sha256": "6B7C07D89ACBD097BAFB0033C7C07D200D73D80C810615CDEED25CBBDE3F8662",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/dirichlet.lib",
+      "bytes": 1766,
+      "sha256": "B2EA815BBAA76EBF1BF75782CB7CF6B23A0632D28BF77091975671462A1AC256",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/dirichlet.pyd",
+      "bytes": 78848,
+      "sha256": "A57A1046BF7AE0FBFA08F625530D8EB6A56BFFDF6BA3BE0D4E97BCFFF7AE2381",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/dirichlet.pyi",
+      "bytes": 1333,
+      "sha256": "2FA0555EB5D6D10F51B807F4194F8A6CBF27654B86CCDC092F0751C964F86401",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq.lib",
+      "bytes": 1682,
+      "sha256": "00B35C538D325CACEB12757257200975E49004923DBF83634EF03ABF429A19D3",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq.pyd",
+      "bytes": 99328,
+      "sha256": "B480310EF0126C937170650DCE5BC30442B0D6B3CB0560D2751EDD93928CE15B",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq.pyi",
+      "bytes": 2917,
+      "sha256": "279C5A062D08BA82340174BFE6A7BECDC697939593CB33DCAE232B0A5561E924",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_mat.lib",
+      "bytes": 1750,
+      "sha256": "B474D93E03532B68ED1FFF8A964A6019584561844C08DEFC3DAD436CBF7FB434",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_mat.pyd",
+      "bytes": 92672,
+      "sha256": "069C658FB7C984483F7BEFE451157DA22722C367D456AA49AA127818D6055B56",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_mat.pyi",
+      "bytes": 2440,
+      "sha256": "A409B5A1A4F8D1B9F031ADF1BF2CB1168157CCB678AB02DC68108D597E49D1EF",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_mpoly.lib",
+      "bytes": 1784,
+      "sha256": "B179AC217468584BB8A41E0F32B21AD20E1284D65EB28607EA3AC84799680985",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_mpoly.pyd",
+      "bytes": 214528,
+      "sha256": "5EE8FC039915ECBB1A1BCA4BE6A989E4DAE5F446B38F0ED886C02509492ECD25",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_mpoly.pyi",
+      "bytes": 5178,
+      "sha256": "CEF1E0E7DD92889CE51BF232517F0FEB77302FDF6EFDA90BD2BF734CA5CC454B",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_poly.lib",
+      "bytes": 1766,
+      "sha256": "1842038BE567BC170360440E0C61D27994091FB751ED63640997BB2FBE241931",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_poly.pyd",
+      "bytes": 141824,
+      "sha256": "EB5F00243B93A49D86B4C6080CFC2F49E8AFA4FE1E22BC8435A16F2AA8A08087",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_poly.pyi",
+      "bytes": 3831,
+      "sha256": "480CC06221DD7E21E9D71F16C9D49880938B0EC017D168AAC4089A9E9A009420",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_series.lib",
+      "bytes": 1800,
+      "sha256": "447A2AAD691D654AD93331DCC1C15F8B59A46AC332835A5C19CF88AF2C2B64D6",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_series.pyd",
+      "bytes": 109568,
+      "sha256": "6ACE0C8AC7860484A9B9C9DCED6B8B9B89122BE54D8F1BECB1CFDA8C21B24FAD",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_series.pyi",
+      "bytes": 2842,
+      "sha256": "25CD0E7F8205CEB389824834DC949F74060EB6CFB3B7ED2A9515BB34AE3608FC",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_vec.lib",
+      "bytes": 1750,
+      "sha256": "F5A35A9C12DF7DD8E9A84F9D4D27276B6526578F6F779ABAEC8E25AA89126C24",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_vec.pyd",
+      "bytes": 69120,
+      "sha256": "ED9C98CD497750DEF04FC955459F5054BC053A2597321CDB4A0F9466CC152AF1",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpq_vec.pyi",
+      "bytes": 632,
+      "sha256": "BC3BF9F1C008BB61DA11DDA0A7D02946EA0A1F5BCD65B942773A607310617FF7",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz.lib",
+      "bytes": 1682,
+      "sha256": "F8D8ED5ADD003A5F041399F0E10D92B2EBDA241F010E46454E266C492FD8EBAA",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz.pyd",
+      "bytes": 135680,
+      "sha256": "98C1791D1374D067E7AF124A7E2235F787AC20A0C784D7E6EFFAAD46C526A53D",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz.pyi",
+      "bytes": 4272,
+      "sha256": "0E8F5958D75FB9905C46099822C37A33AC7EE72DF804D9C05AD464B0A7E412A3",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mat.lib",
+      "bytes": 1750,
+      "sha256": "22231C3F5E1AC5B014B9538C5E2B68FFE9CF8D92B0E71D4D8F81ADD11BDEBED7",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mat.pyd",
+      "bytes": 135680,
+      "sha256": "71D70AB91529FBE050E6E864F4A6029C24C6A0548D4FE559F84FF2F9B631046C",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mat.pyi",
+      "bytes": 4288,
+      "sha256": "999446AC5AAF5C02E218A6B9DCAC5CC6B7F5C5EB38448CC40F348F69757D938E",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod.lib",
+      "bytes": 1750,
+      "sha256": "E6E006CF806EFF8B8460CEFC763678046E8F6BD6BA7842524290158251146C33",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod.pyd",
+      "bytes": 95744,
+      "sha256": "0F6B76557C4BFB80367AE216082A924FBDF736151C34490875FED8173C05D4F3",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod.pyi",
+      "bytes": 2024,
+      "sha256": "90C80A683EE4ACCE8DDFBA82C298AE20EAC5C7E2DCF3A125A304F2756B024C55",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod_mat.lib",
+      "bytes": 1896,
+      "sha256": "192F127FBAA48C9E8D38B89B77D35C1BD34C81FE6CFAC8B0E3878E28F0CD1299",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod_mat.pyd",
+      "bytes": 130048,
+      "sha256": "6611F0BE6A2D3467B0D37B1DD7A1EAAD91749D213FA5EF5CEF8B96A74543B383",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod_mat.pyi",
+      "bytes": 2633,
+      "sha256": "8A7793D259360BE3BE9C87EC13F10C634001A076E2E33E9E7772FF024DFEE439",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod_mpoly.lib",
+      "bytes": 1932,
+      "sha256": "49CF84A47763F91C3B0D68B453D86FAB8D9513D6CB4A0D6818C87D98E01CB15B",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod_mpoly.pyd",
+      "bytes": 211968,
+      "sha256": "59CF2971A08F9E029E18964D43757E217AA2FF5B20E7CF88D33B6C5B6529865C",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod_mpoly.pyi",
+      "bytes": 5749,
+      "sha256": "9D25D25D13E3978ECD56AB659CC5729DCDF18EF561DBA6337F239591551035E8",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod_poly.lib",
+      "bytes": 1912,
+      "sha256": "E535E94D311730C7BC6FF9AF54CD69C3DDE1EAAD71612E2D679F91A1C7587197",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod_poly.pyd",
+      "bytes": 228352,
+      "sha256": "A23719E0D70FF4D15FBD3FBA615A4A37AEC2EEDEFB54C23DDB868BE8B792A423",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mod_poly.pyi",
+      "bytes": 7064,
+      "sha256": "990E5F2D97178213B66C55FDDD5055B7FC2C9C715DCEA89DB61A2087CE98FBFD",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mpoly.lib",
+      "bytes": 1784,
+      "sha256": "ED721B673CAEC29269CF6C9AD09EF21D5FB32ECA1602BEEC214D8385D388BF39",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mpoly.pyd",
+      "bytes": 228352,
+      "sha256": "CC98E6373791CA6C802AE6D8A03990033F402DA6E1CA909A30273B976428B721",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_mpoly.pyi",
+      "bytes": 5724,
+      "sha256": "452D286BBED2A904F234D3F1A96AA952484D2B54A2980D41392ACED8AD5A3C40",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_poly.lib",
+      "bytes": 1766,
+      "sha256": "094501F08C9D66E62D63B405E01F5A51787FCBE32725B273A89B467070A9A08B",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_poly.pyd",
+      "bytes": 154624,
+      "sha256": "62282CB1B2EBB98BF74F2FA2A41D35D6EC2574E345736C126328CE3CC59180F0",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_poly.pyi",
+      "bytes": 4227,
+      "sha256": "BDC7F946FA931336CBCF917333B2BFCE0BD8B857CFCE90855DB4385807A0DFA3",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_series.lib",
+      "bytes": 1800,
+      "sha256": "A3E9FFEBB16E0F7C487D59B80B921AA3727AA23A759E61986684EBB25F2BC89A",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_series.pyd",
+      "bytes": 86016,
+      "sha256": "472AB331DF82E2FE1D0C03C4A844B63FC6BBAFFA5DD73304B174B800CAE048CF",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_series.pyi",
+      "bytes": 1672,
+      "sha256": "2C2753E3CED5E8EC5D3AA7203064E17504011FA44C0467367980BD2ACC7ACBF5",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_vec.lib",
+      "bytes": 1750,
+      "sha256": "9ED954DF4D667C9FD50D2F15A6E606E3C6063E27FAE5A499B553309424428CED",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_vec.pyd",
+      "bytes": 72192,
+      "sha256": "F8C3C4A09BF4DE5B33A56F41041F3042387665F776E09EBAB78B7319D5F65D4B",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fmpz_vec.pyi",
+      "bytes": 677,
+      "sha256": "E99033A5B80CC9D2C891DA99BEF46CB8D279FC2458A602D939143CA5D4F93C92",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fq_default.lib",
+      "bytes": 1784,
+      "sha256": "344E7F842B482BA5A5A12A86744EFA68DFFDC146546EDAF0CFB7B049573D86EE",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fq_default.pyd",
+      "bytes": 140288,
+      "sha256": "D0E1F8DCB793950E4943EF207F6FE7856C7FF990671CE3BDD368B39ABF2750CA",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fq_default.pyi",
+      "bytes": 2855,
+      "sha256": "B2F628D7FA89DDB1AFD74BCB5F8022CF0D509EDCD965592A9F0F09AD85739CF4",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fq_default_poly.lib",
+      "bytes": 1948,
+      "sha256": "31776C000767E6B8AAFE45F2BD125C6F7502AAE3AAC5B1E346A3D98FAE22F7A3",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fq_default_poly.pyd",
+      "bytes": 232448,
+      "sha256": "C3D07A44A8BDAA10E521809529137BDFCF2F23116C3EC2B5DA4B53A220280E62",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/fq_default_poly.pyi",
+      "bytes": 6545,
+      "sha256": "B9C6B4C91B537933E51DB93608A3AD3404D8DF5F2EEF7A4C848017B235393DC9",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod.lib",
+      "bytes": 1682,
+      "sha256": "DF7153B8A88542983828170C63229A25BCA6AE051ED50C7D7E890370C149DCF4",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod.pyd",
+      "bytes": 71168,
+      "sha256": "D2DB1C5A790978E341A811ED3D6F5E14181E2BF3526E77020470C41671060DD7",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod.pyi",
+      "bytes": 1163,
+      "sha256": "E540C1519B9A81BD71A6072C4963D8112B23DCB435B7845349B40BD606255F55",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_mat.lib",
+      "bytes": 1750,
+      "sha256": "D2BD2971CDFA141045E08704FB3B0414689E71E698E245379B4515C461F7D6AD",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_mat.pyd",
+      "bytes": 98816,
+      "sha256": "665BEC3B90F0959A6DE7604136DFBCD429DEFB5079DE74448168B130DE007F3D",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_mat.pyi",
+      "bytes": 2626,
+      "sha256": "AE49207279D135AEB5AAC819395346B0A266233A1BCA8A3ABE4E584EE5FA10ED",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_mpoly.lib",
+      "bytes": 1784,
+      "sha256": "B7FFCA86935865A664546FCDAB0E9A76E04BFDC86AEAD9E45F7311568A3079C1",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_mpoly.pyd",
+      "bytes": 209920,
+      "sha256": "BFA9A70724C4FD13F4EE6D0A3C66B58F4CBBC207D26E58F44C3D506FB8FDCCCD",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_mpoly.pyi",
+      "bytes": 5329,
+      "sha256": "69110B834B7C335058D6CFA169F73AD972EC4C5400436715A1AC08DD6F73683B",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_poly.lib",
+      "bytes": 1766,
+      "sha256": "965387C2E0A9DCC9A7BE34A11DCF8C0294316D1A26E8D4CA40D2F4CB879C3172",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_poly.pyd",
+      "bytes": 170496,
+      "sha256": "4AD643D2D9C1FC22008D3D7E3890E2CF0986F057FF8453BD2B0CEB65EE7DD53B",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_poly.pyi",
+      "bytes": 3678,
+      "sha256": "5C136B2D80097FE9731DB6ECE6826293E054EA3A1B78E465C812E3D0AE0FFFF7",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_series.lib",
+      "bytes": 1800,
+      "sha256": "DB43CBE5AB635738290FD24E052A506907C081926BAFE32B6ACBB24762443EA1",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/types/nmod_series.pyd",
+      "bytes": 46592,
+      "sha256": "7B318B370791ACC2E145E9EE69B06575DB721B4298B4FBE8A5E269483BD95036",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/typing.py",
+      "bytes": 12393,
+      "sha256": "A9E5AAAA561599F76931BCC947CFC8CBE3E8DA528692482E7DB12D98397B81E2",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/flint/utils/flint_exceptions.py",
+      "bytes": 786,
+      "sha256": "88BD68C2D4B41A2D18C48A5E80906278A96BF47252620B65671BD3C66D466362",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/DELVEWHEEL",
+      "bytes": 432,
+      "sha256": "7BBEF0AEB67065B95DF888D004B19AE889E915CEF5BAAD82DE703C40A44C1AC8",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "CEEBAE7B8927A3227E5303CF5E0F1F7B34BB542AD7250AC03FBCDE36EC2F1508",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/LICENSE",
+      "bytes": 1102,
+      "sha256": "A887C9ADB6AA9906EB9B89A98516FB64E611A4C3FD656123BC4F3860E639749C",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/flint-3.6.0/COPYING",
+      "bytes": 35149,
+      "sha256": "3972DC9744F6499F0F9B2DBF76696F2AE7AD8AF9B23DDE66D6AF86C9DFB36986",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/flint-3.6.0/COPYING.LESSER",
+      "bytes": 7652,
+      "sha256": "E3A994D82E644B03A792A930F574002658412F62407F5FEE083F2555C5F23118",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/gcc/COPYING.LIB",
+      "bytes": 27037,
+      "sha256": "362AA1AF296393556B4C77891986CC62EF2B55CAF5B9DFD2AB9102E742D880B7",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/gcc/COPYING.RUNTIME",
+      "bytes": 3397,
+      "sha256": "90077BA306EE9D8ED966CAB1B4ABD69B6E728ACF08777283CC50283CD9503FA6",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/gcc/COPYING3",
+      "bytes": 35821,
+      "sha256": "0B383D5A63DA644F628D99C33976EA6487ED89AAA59F0B3257992DEAC1171E6B",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/gmp-6.3.0/COPYING",
+      "bytes": 35147,
+      "sha256": "8CEB4B9EE5ADEDDE47B31E975C1D90C73AD27B6B165A1DCD80C7C545EB65B903",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/gmp-6.3.0/COPYING.LESSERv3",
+      "bytes": 7639,
+      "sha256": "A853C2FFEC17057872340EEE242AE4D96CBF2B520AE27D903E1B2FEF1A5F9D1C",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/mpfr-4.2.2/COPYING",
+      "bytes": 35149,
+      "sha256": "3972DC9744F6499F0F9B2DBF76696F2AE7AD8AF9B23DDE66D6AF86C9DFB36986",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/mpfr-4.2.2/COPYING.LESSER",
+      "bytes": 7652,
+      "sha256": "E3A994D82E644B03A792A930F574002658412F62407F5FEE083F2555C5F23118",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/licenses/python-flint.libs/winpthreads/COPYING",
+      "bytes": 2940,
+      "sha256": "1C8D23063C3772B9435831410B31B51FEF3D9CF2138A442DC367EF5D72239F67",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/METADATA",
+      "bytes": 24779,
+      "sha256": "5916181439CBC4D71A2E033AA50F8809CFF66A641879DA630023500EAEF34901",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/RECORD",
+      "bytes": 14131,
+      "sha256": "9CF7A2A209181EE42B2FFF81EAF6BDEEFE9326844E47416495F255130DA9B34E",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/REQUESTED",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint-0.9.0.dist-info/WHEEL",
+      "bytes": 84,
+      "sha256": "5EBF1141048E68B657AB667BAD3C5DFC6921982BBC95781337D55AF8F33D29ED",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint.libs/libflint.24.0.0-9b2d98b6da8eded35def7bc3b288ff65.dll",
+      "bytes": 14806405,
+      "sha256": "AAC725ED1C5DBB74C57230DDA97634A87D6475E46ACD54B3849D16C134A23E57",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint.libs/libgcc_s_seh-1-ca70890bbc5723b6d0ea31e9c9cded2b.dll",
+      "bytes": 143872,
+      "sha256": "4661795A1DEBB1448F2CCFECC054FC369561F44C616FF3DFA25650327555037F",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint.libs/libgmp-10-b84ebdfad40b1a203ac4096a9c8425c2.dll",
+      "bytes": 1085401,
+      "sha256": "B84EBDFAD40B1A203AC4096A9C8425C288D88F1EBC71E052E048ADA8A46975B0",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint.libs/libmpfr-6-681398cede0f6f27feb0cbd931b38241.dll",
+      "bytes": 903030,
+      "sha256": "DDDD060671CC9ADFD6E7C78B44B0DAFF3957ABE9F4831212805AEBF4CD7BFF05",
+      "available": true,
+      "digest_status": "self_direct"
+    },
+    {
+      "relative_path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_O7P7-N16_W0_F0至F1首批阶段0及1_执行准备/lib/python_flint.libs/libwinpthread-1-f5042e8e3d21edce20c1bc99445f551b.dll",
+      "bytes": 55808,
+      "sha256": "F5042E8E3D21EDCE20C1BC99445F551B89212403164E9388D2C6F48D6D6BCB78",
+      "available": true,
+      "digest_status": "self_direct"
+    }
+  ]
+}

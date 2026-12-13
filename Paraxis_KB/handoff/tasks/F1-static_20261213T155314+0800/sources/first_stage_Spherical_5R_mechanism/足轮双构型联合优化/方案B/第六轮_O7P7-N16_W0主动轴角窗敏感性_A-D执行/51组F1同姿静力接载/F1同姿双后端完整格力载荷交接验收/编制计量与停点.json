@@ -1,0 +1,38 @@
+{
+  "prepared_at_Asia_Shanghai": "2026-12-12T19:45:46+08:00",
+  "physical_key": "A/F1/+16mm/W0/51",
+  "authorization": "JP V1.0 编制指令，授权原件读取、任务书编制与只读预检",
+  "read_only_files_verified": 346,
+  "preflight": {
+    "bytes": 10180,
+    "sha256": "BEF5AF784A4791C0F692444BA45BADE8A69758C4A09C87FE564C7442793CFAF4"
+  },
+  "inputs_index": {
+    "bytes": 137938,
+    "sha256": "A248F11BA531B3614BD7D32E00638B6043A5811F96F283D3FDEE7F44C2040C18"
+  },
+  "task_book": {
+    "file": "Paraxis_F1同姿双后端完整格力载荷交接验收_正式研究任务书_v1.0_待三方签批.md",
+    "bytes": 17341,
+    "sha256": "3BA0BD59855FB6FA89B84DA19E0E0AE0ADB0D87C172CBCF57056C18F8092C48C"
+  },
+  "new_LP": 0,
+  "new_roots": 0,
+  "new_pose_searches": 0,
+  "new_arithmetic_corrections": 0,
+  "new_full_force_blends": 0,
+  "new_full_blend_rechecks": 0,
+  "cumulative": 12530,
+  "remaining": 11470,
+  "preflight_corrections": [
+    "更正 D-Z 工作矩阵文件名",
+    "将零载边界与正载边界逐列判为嵌套",
+    "修正预检字符串及编码名"
+  ],
+  "stopped_at": "编制完成，待独立审核与 JP 正式执行授权",
+  "technical_cases_retained": [
+    "D-Z 原回交触限与替代运行归档例外",
+    "D-P 原 HighsDebugLevel 归档停点"
+  ],
+  "execution_authorized": false
+}

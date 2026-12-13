@@ -1,0 +1,73 @@
+{
+  "edition": "V1.0/v3.2",
+  "date": "2026-12-13",
+  "review": "待分析Agent 1独立技术审核及JP最终审核，未授权执行",
+  "task": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2_任务书送审\\19_首批正式执行任务书_V1.0.md",
+    "bytes": 6330,
+    "SHA256": "D2AA043099DEFE6968CB9E5D0646E51F94055C033527675983312401382F4FA5"
+  },
+  "norm": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2_任务书送审\\20_规范附件指纹.csv",
+    "bytes": 3260,
+    "SHA256": "E4A401062FE8406E2D22899799CF3D3CDF96F452157D40532E8426EFDD9F458D"
+  },
+  "programs": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2_任务书送审\\04_program.json",
+    "bytes": 1113,
+    "SHA256": "7467E5D11FBC7277A8125645B230F1AE5C36F2DA5E3D9B7D1ACAE2F093F61B1E"
+  },
+  "manifest": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2_任务书送审\\21_全包清单.csv",
+    "bytes": 6613,
+    "SHA256": "2CCD4B77C89506E0CB457C53EDA62C0B04085B45332D9585871934871B263945"
+  },
+  "zip": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\Paraxis_E0E1_v3.2_首批任务书V1.0_独立审核.zip",
+    "bytes": 205871,
+    "SHA256": "2D093282A9BE3810C042E3B731D840D6A759EAA04CE540B8B900B34BBE9C6680"
+  },
+  "workspace_zip": {
+    "path": "C:\\Users\\TX\\OneDrive\\文档\\ChatGPT\\Paraxis\\Paraxis_E0E1_v3.2_首批任务书V1.0_独立审核.zip",
+    "bytes": 205871,
+    "SHA256": "2D093282A9BE3810C042E3B731D840D6A759EAA04CE540B8B900B34BBE9C6680"
+  },
+  "members": 68,
+  "registered": 67,
+  "norm_count": 34,
+  "verified": "CRC + SHA256 + bytes + workspace ZIP identical",
+  "P": {
+    "first": "2026-12-13T13:37:01.795101+08:00",
+    "last": "2026-12-13T13:57:01.456082+08:00",
+    "source": "perf_counter_ns; 同机同次启动假设，非正式钟",
+    "first_ns": 335645240384100,
+    "last_ns": 336844900769900,
+    "elapsed_s": "1199.6603858",
+    "historical_s": "1635.0185231",
+    "observed_sum_s": "2834.6789089",
+    "unmeasured": "收到消息至首次采样、历史间隔、此次末采样后回执编制、复制、回读及对话交付未计。采样区间含等待，不代表净人工工时。"
+  },
+  "E": {
+    "approved_seconds": 0,
+    "batch_proposed_s": 240,
+    "planned_s": 2450,
+    "roots": 0,
+    "tests": 0,
+    "trees": 0,
+    "empty": 0,
+    "debug": 0,
+    "injection": 0,
+    "reservation": 0,
+    "formal_clock": 0
+  },
+  "M": {
+    "total": 24000,
+    "used": 12530,
+    "remaining": 11470,
+    "dispatch_g0_s": 0,
+    "G1": 0,
+    "operations": 0,
+    "actual_case_calls": 0,
+    "promoted": 0
+  }
+}

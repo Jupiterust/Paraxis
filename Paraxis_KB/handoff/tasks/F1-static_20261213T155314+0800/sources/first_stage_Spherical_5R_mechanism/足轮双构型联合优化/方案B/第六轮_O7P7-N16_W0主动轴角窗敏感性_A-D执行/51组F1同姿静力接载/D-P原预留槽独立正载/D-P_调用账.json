@@ -1,0 +1,34 @@
+{
+  "calls": 1,
+  "arithmetic_corrections": 0,
+  "reserved": [
+    {
+      "event": "reserve",
+      "monotonic_ns": 220792841914000,
+      "run": "2411eab93fb24e7a8cf9cf0dd9860b69",
+      "key": "D-P",
+      "id": "48a640dbe139411e92e36dcb949f1538",
+      "physical_key": "A/F1/+16mm/W0/51",
+      "matrix_sha256": "81E471B49CA84FE9022801D6A9102DCAD4F7A10BFC839B584EF84510708C6678",
+      "independent_D_sha256": "316A650C37C8698AD38AA1EC3E60A7CCD9F88730C92DE61747E25194D64BD4BA",
+      "method": "highs-ipm",
+      "run_crossover": "off",
+      "max_ipm_iterations": 500,
+      "solver_time_limit_s": 21.3119713,
+      "request_at_ns": 220814753863700,
+      "deadline_ns": 220816753863700
+    }
+  ],
+  "passed": false,
+  "right_accepted_lower_N": null,
+  "candidate_right_interval_N": null,
+  "cumulative": 12530,
+  "remaining": 11470,
+  "slot": "D-P",
+  "same_pose_convex_transfer_reviewed": false,
+  "independent_review_pending": true,
+  "technical_stop": "auxiliary serialization: HighsDebugLevel",
+  "static_certificate_started": false,
+  "essential_return_complete": true,
+  "source_calls_rerun": 0
+}

@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-13T15:28:28+08:00",
+  "created": "2026-12-13T15:53:13+08:00",
   "root_mapping": {
     "package_root": "Paraxis_KB",
     "project_root": "E:\\Paraxis"
@@ -39,7 +39,7 @@
     {
       "path": "Paraxis_KB/START_HERE.md",
       "exists": true,
-      "bytes": 4138
+      "bytes": 4121
     },
     {
       "path": "Paraxis_KB/BASELINE.md",
@@ -49,7 +49,7 @@
     {
       "path": "Paraxis_KB/CURRENT_STATE.md",
       "exists": true,
-      "bytes": 15114
+      "bytes": 16315
     },
     {
       "path": "Paraxis_KB/WORKFLOW.md",
@@ -64,22 +64,22 @@
     {
       "path": "Paraxis_KB/index/evidence.jsonl",
       "exists": true,
-      "bytes": 73180
+      "bytes": 81723
     },
     {
       "path": "Paraxis_KB/index/study_index.jsonl",
       "exists": true,
-      "bytes": 5235
+      "bytes": 5627
     },
     {
       "path": "Paraxis_KB/index/events.jsonl",
       "exists": true,
-      "bytes": 20181
+      "bytes": 21716
     },
     {
       "path": "Paraxis_KB/index/authorizations.jsonl",
       "exists": true,
-      "bytes": 14730
+      "bytes": 15529
     },
     {
       "path": "Paraxis_KB/index/scan.json",
