@@ -1,0 +1,298 @@
+{
+  "scope": "offline review only, no entrypoint or Windows Job",
+  "identities": {
+    "19_首批正式执行任务书_V1.3.md": "9E3C3DC471875348982F9CDD9A3497108E41A9EB5156A43BDCAE29F11A35E75D",
+    "20_规范附件指纹.csv": "06AD8C806ED7D7C95D3DA53E1DF2130DB6A3D3E90CD5D93FCDE198BE2102FC1B",
+    "04_program.json": "7E8DCF40E443C4392374C425BF49389A9CA07C8D2BBBADA80E1A8B15825C56F3",
+    "08_launch.ps1": "FEA4F2D72EE2F4C84D208D7A253D3B3709537088477AA34D28FD39274A600CC3",
+    "Paraxis_E01_v323_V13_review_20261213.zip": "A86FF914D6821AB82E5BA1D6E8D15572DDABB1FCBF760A8AFB594C50DA0276B0",
+    "Paraxis_E01_v323_V13_review_20261213.json": "6A10A7ED0B6DB3AEB727BFAADFA7CAC145577C71C6285F6243F8CECA2AEEF2D5"
+  },
+  "zip_files": 66,
+  "norm": 34,
+  "versions": 36,
+  "dependency_bytes_matched": 425,
+  "shell_hash_match": true,
+  "existing_at_review": [],
+  "python_sources": 13,
+  "AST_calls": 2262,
+  "mapped_signature_rebind": 895,
+  "partial": [
+    [
+      "protocol",
+      119
+    ]
+  ],
+  "dynamic_rows": 43,
+  "reported_checks": 169,
+  "P01": {
+    "ordered_requests": 192,
+    "classes": {
+      "lower_closed": 8,
+      "planar_inverse": 8,
+      "proxy_from_points": 8,
+      "analytic_state": 1,
+      "n16_inverse": 2,
+      "n16_proxy": 2,
+      "assemble": 1,
+      "bound": 1
+    },
+    "expected_entries": 31,
+    "actual": null,
+    "journal_expected": 813,
+    "profile_expected": 33,
+    "design_only_order_digest": "D01F72B7E078D1993B0D15BFE69B418071367E0ABC9DBDE96BD994C91BDC1906"
+  },
+  "P02": {
+    "ordered_requests": 193,
+    "classes": {
+      "lower_closed": 8,
+      "planar_inverse": 8,
+      "proxy_from_points": 8,
+      "analytic_state": 1,
+      "n16_inverse": 2,
+      "n16_proxy": 2,
+      "assemble": 1,
+      "bound": 1
+    },
+    "expected_entries": 31,
+    "actual": null,
+    "journal_expected": 818,
+    "profile_expected": 34,
+    "design_only_order_digest": "E52F1F17A79C01ABB454C224129B9854D513B17E20C217C8CACBD19838E34467"
+  },
+  "full_units": 78,
+  "planned_trees": 65,
+  "conditional_units": 8,
+  "unit_seconds": [
+    0,
+    76,
+    510,
+    418,
+    500,
+    220,
+    108,
+    0
+  ],
+  "stage_seconds": [
+    120,
+    120,
+    570,
+    500,
+    570,
+    270,
+    180,
+    120
+  ],
+  "planning_sum_s": 2450,
+  "provisional_after_two_caps_s": 1970,
+  "offline_ns": 592474950400,
+  "offline_observed_subtotal_ns": 4334036398400,
+  "reported_engineering": {
+    "new_batches": 0,
+    "new_roots": 0,
+    "new_trees": 0,
+    "old_P01": 1,
+    "old_P02": 0
+  },
+  "reported_math": {
+    "used": 12530,
+    "cap": 24000,
+    "remaining": 11470,
+    "G0_dispatch_s": 0,
+    "G1": 0,
+    "promotions": 0
+  },
+  "anchor_checks": [
+    121,
+    122,
+    123,
+    128,
+    132,
+    134,
+    135,
+    136,
+    142,
+    144,
+    160,
+    161,
+    162,
+    167
+  ],
+  "prefix_dual": [
+    "E0.confirm",
+    "E0.json",
+    "E0.seal",
+    "P01.audit",
+    "P01.boss",
+    "P01.clock",
+    "P01.close",
+    "P01.outer",
+    "P01.redeemed",
+    "P01.root",
+    "authority.json"
+  ],
+  "changed_in_04": [
+    "03_program/authority.py",
+    "03_program/evidence.py",
+    "03_program/jobguard.py",
+    "03_program/runner.py",
+    "03_program/winwatch.py",
+    "03_program/worker.py",
+    "04_program.json",
+    "06_独立总控与进程关系.md",
+    "07_授权核验与根槽核销.md",
+    "08_environment.json",
+    "08_执行环境与命令.md",
+    "09_P01正向定义.md",
+    "10_P02正向与别名.md",
+    "11_许可与首尾通信.md",
+    "12_原量与封账.md",
+    "13_双层进程及退出三证.md",
+    "14_预算与截止.md",
+    "15_验收判据与独立复核.md",
+    "16_停点封存及恢复限制.md",
+    "18_三账及准备工作量.md",
+    "20_规范附件指纹.csv",
+    "19_首批正式执行任务书_V1.3.md"
+  ],
+  "stderr_paths": {
+    "boss": [
+      56,
+      59,
+      64,
+      65,
+      67,
+      68,
+      70
+    ],
+    "child": [
+      70,
+      72,
+      90,
+      93,
+      94,
+      96,
+      102
+    ],
+    "collect": [
+      83,
+      84,
+      87,
+      88,
+      90,
+      92,
+      95,
+      96
+    ],
+    "gate": [
+      132,
+      134,
+      136,
+      144,
+      149,
+      153,
+      155,
+      158,
+      160,
+      171
+    ],
+    "replay": [
+      207,
+      208,
+      209,
+      310,
+      349,
+      368,
+      369,
+      370
+    ]
+  },
+  "outer_order": [
+    130,
+    133,
+    143,
+    146,
+    148,
+    149,
+    161,
+    165
+  ],
+  "inner_order": [
+    98,
+    109,
+    112,
+    121
+  ],
+  "domain_only": [
+    4000,
+    3,
+    3997
+  ],
+  "reported_targeted": 31,
+  "reproduced_offline": {
+    "05_crosscheck.py": {
+      "script_sha": "0489EDCEC84AA71ADC905B393837DA79B0CF70613269324F097E4D24AD6CE4F3",
+      "archive_json_sha": "F4FA40454E62857EB3BE0647511F04DE5294BDBF2514DFA4E0883541C1225F49",
+      "matched": true
+    },
+    "05_evidence_check.py": {
+      "script_sha": "1EFDC6BB7C9FE0B76C55845D293747137E6352B7015BBAFA4154C38974EA1E9F",
+      "archive_json_sha": "9A9411C077316C95DED2C45258A3F3316DCFB92884D56F76855A34911B75BF26",
+      "matched": true
+    },
+    "05_offline_check.py": {
+      "script_sha": "E328D2C3CB3C29D26562F35E19675964A3FCF634FA5FB8D5F9492B088D00963C",
+      "archive_json_sha": "9BE26BD3AC8CA3332BD053A2DF2A2BF6BF507EC11A277DEB9FFE5A60055C4994",
+      "matched": true
+    },
+    "05_static.py": {
+      "script_sha": "C26113F5DB58C483B039A123DD612D01FDF98FADC30515BCBB61E67AD1C4C922",
+      "archive_json_sha": "B4C7FC1F8EA2FEEA538FFBBDE90C31D27CD04CA08D29B0B95CE1360948DC2E16",
+      "matched": true
+    }
+  },
+  "memory_only": [
+    2,
+    100
+  ],
+  "powershell_parse_only": {
+    "sha256": "FEA4F2D72EE2F4C84D208D7A253D3B3709537088477AA34D28FD39274A600CC3",
+    "version": "7.7.0",
+    "tokens": 1126,
+    "errors": 0
+  },
+  "extra_memory_rejections": {
+    "P01/boss/no_eof_key": "stderr incomplete or nonempty",
+    "P01/boss/eof_int": "stderr incomplete or nonempty",
+    "P01/boss/false_length": "stderr incomplete or nonempty",
+    "P01/worker/no_eof_key": "stderr incomplete or nonempty",
+    "P01/worker/eof_int": "stderr incomplete or nonempty",
+    "P01/worker/false_length": "stderr incomplete or nonempty",
+    "P01/same_pid_other_creation": "worker generation",
+    "P01/initial_total": "inner not empty",
+    "P01/first_bad_final_correct": "inner prefix pids",
+    "P01/first_extra_final_correct": "inner prefix count",
+    "P01/inner_exit_copy_changed": "inner exit copy",
+    "P01/inner_final_copy_changed": "inner final copy",
+    "P01/read_overlap": "stderr completion time",
+    "P01/duplicate_file_id_consistent_fields": "stderr file identity",
+    "P02/boss/no_eof_key": "stderr incomplete or nonempty",
+    "P02/boss/eof_int": "stderr incomplete or nonempty",
+    "P02/boss/false_length": "stderr incomplete or nonempty",
+    "P02/worker/no_eof_key": "stderr incomplete or nonempty",
+    "P02/worker/eof_int": "stderr incomplete or nonempty",
+    "P02/worker/false_length": "stderr incomplete or nonempty",
+    "P02/child/no_eof_key": "stderr incomplete or nonempty",
+    "P02/child/eof_int": "stderr incomplete or nonempty",
+    "P02/child/false_length": "stderr incomplete or nonempty",
+    "P02/same_pid_other_creation": "worker generation",
+    "P02/initial_total": "inner not empty",
+    "P02/first_bad_final_correct": "inner prefix pids",
+    "P02/first_extra_final_correct": "inner prefix count",
+    "P02/inner_exit_copy_changed": "inner exit copy",
+    "P02/inner_final_copy_changed": "inner final copy",
+    "P02/read_overlap": "stderr completion time",
+    "P02/duplicate_file_id_consistent_fields": "stderr file identity"
+  }
+}

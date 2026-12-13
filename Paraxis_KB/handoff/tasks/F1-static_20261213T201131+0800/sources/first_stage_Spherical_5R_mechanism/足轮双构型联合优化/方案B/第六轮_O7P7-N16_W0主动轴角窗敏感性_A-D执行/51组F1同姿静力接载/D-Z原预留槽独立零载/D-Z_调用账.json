@@ -1,0 +1,68 @@
+{
+  "used": 1,
+  "reported_as_passed": false,
+  "round_total": 12526,
+  "remaining": 11474,
+  "booked_slots": [
+    {
+      "event": "reserve",
+      "pack": "D",
+      "sub": "51",
+      "run": "1ea295f400a24dec80f8e0d53238b2d9",
+      "at_ns": 132205205530900,
+      "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+      "kind": "LP",
+      "key": "D-Z",
+      "id": "98b11b2124dd41f8a11244f4431f7e32",
+      "physical_key": "A/F1/+16mm/W0/51",
+      "method": "highs-ipm",
+      "authorization_sha256": "AF2103B8D3B3354C1F095E2F3DC016183BD6EC48FAE6DCCAA744FD7C8AB518E3",
+      "release_excerpt_sha256": "C78D70E3429FC4B2047509654B14F3D15FC31F68098FC4520ED76D8091619643",
+      "model_sha256": "EBA93C5C50DF7D451B6E81FB48296B16E74E83CB469830120289832183358828",
+      "frozen_D_sha256": "316A650C37C8698AD38AA1EC3E60A7CCD9F88730C92DE61747E25194D64BD4BA",
+      "max_iterations": 500,
+      "solver_time_limit_s": 22.1923999,
+      "deadline_ns": 132228147923100
+    }
+  ],
+  "execution_exit": [
+    {
+      "event": "exit",
+      "pack": "D",
+      "sub": "51",
+      "run": "1ea295f400a24dec80f8e0d53238b2d9",
+      "at_ns": 132205608298600,
+      "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+      "worker": "run_dz.py",
+      "parent_id": null,
+      "pid": 30372,
+      "code": 1,
+      "termination": null,
+      "end_ns": 132205608200600,
+      "elapsed_s": 2.460274,
+      "stdout": "debc4bad40484babb3ca9cb35cf19d51.stdout.txt",
+      "stderr": "debc4bad40484babb3ca9cb35cf19d51.stdout.stderr.txt"
+    }
+  ],
+  "physical_key": "A/F1/+16mm/W0/51",
+  "prior_tape": {
+    "bytes": 1972485,
+    "sha256": "1C463C0B625C5AB2B10051EEEFB40539995D82B4EC4857CD942B29FE14D08CC7"
+  },
+  "closed_slots": [
+    "C-P",
+    "D-P",
+    "C-49",
+    "D-49"
+  ],
+  "independent_review_pending": true,
+  "iteration_gate": {
+    "passed": false,
+    "ipm": 10,
+    "crossover": 1186,
+    "limit": 500,
+    "solver_optimal": true
+  },
+  "arithmetic_corrections": 0,
+  "strict_witness_acquired": false
+}

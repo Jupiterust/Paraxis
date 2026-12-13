@@ -1,0 +1,409 @@
+{
+ "mode": "pure memory",
+ "positive": 2,
+ "negative": 100,
+ "rejections": [
+  [
+   "P01/boss/missing",
+   "stderr file"
+  ],
+  [
+   "P01/boss/nonempty with matching hash",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/boss/pid",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/boss/created",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/boss/eof",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/boss/length",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/boss/sha256",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/boss/file_id",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/boss/path",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/boss/begin",
+   "stderr completion time"
+  ],
+  [
+   "P01/boss/done",
+   "stderr completion time"
+  ],
+  [
+   "P01/worker/missing",
+   "stderr file"
+  ],
+  [
+   "P01/worker/nonempty with matching hash",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/worker/pid",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/worker/created",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/worker/eof",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/worker/length",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/worker/sha256",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/worker/file_id",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/worker/path",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P01/worker/begin",
+   "stderr completion time"
+  ],
+  [
+   "P01/worker/done",
+   "stderr completion time"
+  ],
+  [
+   "P01/run",
+   "stderr identity"
+  ],
+  [
+   "P01/slot",
+   "stderr identity"
+  ],
+  [
+   "P01/version",
+   "stderr identity"
+  ],
+  [
+   "P01/key",
+   "stderr identity"
+  ],
+  [
+   "no receipt",
+   "'stderr.complete.json'"
+  ],
+  [
+   "worker fd2",
+   "worker fd2"
+  ],
+  [
+   "missing scan 0",
+   "inner prefix count"
+  ],
+  [
+   "duplicate pid 0",
+   "inner prefix pids"
+  ],
+  [
+   "wrong prefix 0",
+   "inner prefix pids"
+  ],
+  [
+   "scan 0/active",
+   "inner prefix accounting"
+  ],
+  [
+   "scan 0/total",
+   "inner prefix accounting"
+  ],
+  [
+   "scan 0/terminated",
+   "inner prefix accounting"
+  ],
+  [
+   "scan 0/bytes",
+   "inner prefix accounting"
+  ],
+  [
+   "exit generation",
+   "inner exit generation"
+  ],
+  [
+   "terminal count",
+   "inner final accounting"
+  ],
+  [
+   "P02/boss/missing",
+   "stderr file"
+  ],
+  [
+   "P02/boss/nonempty with matching hash",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/boss/pid",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/boss/created",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/boss/eof",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/boss/length",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/boss/sha256",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/boss/file_id",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/boss/path",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/boss/begin",
+   "stderr completion time"
+  ],
+  [
+   "P02/boss/done",
+   "stderr completion time"
+  ],
+  [
+   "P02/child/missing",
+   "child stderr scope"
+  ],
+  [
+   "P02/child/nonempty with matching hash",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/child/pid",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/child/created",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/child/eof",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/child/length",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/child/sha256",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/child/file_id",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/child/path",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/child/begin",
+   "stderr completion time"
+  ],
+  [
+   "P02/child/done",
+   "stderr completion time"
+  ],
+  [
+   "P02/worker/missing",
+   "stderr file"
+  ],
+  [
+   "P02/worker/nonempty with matching hash",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/worker/pid",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/worker/created",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/worker/eof",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/worker/length",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/worker/sha256",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/worker/file_id",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/worker/path",
+   "stderr incomplete or nonempty"
+  ],
+  [
+   "P02/worker/begin",
+   "stderr completion time"
+  ],
+  [
+   "P02/worker/done",
+   "stderr completion time"
+  ],
+  [
+   "P02/run",
+   "stderr identity"
+  ],
+  [
+   "P02/slot",
+   "stderr identity"
+  ],
+  [
+   "P02/version",
+   "stderr identity"
+  ],
+  [
+   "P02/key",
+   "stderr identity"
+  ],
+  [
+   "no receipt",
+   "'stderr.complete.json'"
+  ],
+  [
+   "worker fd2",
+   "worker fd2"
+  ],
+  [
+   "missing scan 0",
+   "inner prefix count"
+  ],
+  [
+   "duplicate pid 0",
+   "inner prefix pids"
+  ],
+  [
+   "wrong prefix 0",
+   "inner prefix pids"
+  ],
+  [
+   "scan 0/active",
+   "inner prefix accounting"
+  ],
+  [
+   "scan 0/total",
+   "inner prefix accounting"
+  ],
+  [
+   "scan 0/terminated",
+   "inner prefix accounting"
+  ],
+  [
+   "scan 0/bytes",
+   "inner prefix accounting"
+  ],
+  [
+   "missing scan 1",
+   "inner prefix count"
+  ],
+  [
+   "duplicate pid 1",
+   "inner prefix pids"
+  ],
+  [
+   "wrong prefix 1",
+   "inner prefix pids"
+  ],
+  [
+   "scan 1/active",
+   "inner prefix accounting"
+  ],
+  [
+   "scan 1/total",
+   "inner prefix accounting"
+  ],
+  [
+   "scan 1/terminated",
+   "inner prefix accounting"
+  ],
+  [
+   "scan 1/bytes",
+   "inner prefix accounting"
+  ],
+  [
+   "exit generation",
+   "inner exit generation"
+  ],
+  [
+   "terminal count",
+   "inner final accounting"
+  ],
+  [
+   "wrong parent",
+   "child generation"
+  ],
+  [
+   "wrong worker generation",
+   "worker generation"
+  ],
+  [
+   "wrong child generation",
+   "child generation"
+  ],
+  [
+   "unexpected child",
+   "child stderr scope"
+  ],
+  [
+   "child still open",
+   "child stderr binding"
+  ],
+  [
+   "wrong child",
+   "child stderr binding"
+  ],
+  [
+   "wrong first scan time",
+   "inner first order"
+  ],
+  [
+   "wrong last scan time",
+   "inner child order"
+  ]
+ ],
+ "formal_runs": 0,
+ "jobs": 0
+}

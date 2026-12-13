@@ -1,0 +1,109 @@
+{
+  "scope": "offline only, no subject execution",
+  "identities": {
+    "19_首批正式执行任务书_V1.0.md": "D2AA043099DEFE6968CB9E5D0646E51F94055C033527675983312401382F4FA5",
+    "20_规范附件指纹.csv": "E4A401062FE8406E2D22899799CF3D3CDF96F452157D40532E8426EFDD9F458D",
+    "04_program.json": "7467E5D11FBC7277A8125645B230F1AE5C36F2DA5E3D9B7D1ACAE2F093F61B1E",
+    "08_launch.ps1": "7EC615300C1820CE9F9CCF6D434B0E349BED09235B3F74D46732B89EB8AB9B66",
+    "Paraxis_E0E1_v3.2_首批任务书V1.0_独立审核.zip": "2D093282A9BE3810C042E3B731D840D6A759EAA04CE540B8B900B34BBE9C6680",
+    "Paraxis_E0E1_v3.2_首批任务书V1.0_包外回执.json": "5C5BC7BEE5F4AE49D304CD1DF9E983B6EC9F53CAC7864499EC2E6A5F749DCEFB"
+  },
+  "zip_files": 68,
+  "norm": 34,
+  "sources": 19,
+  "local_source_matches": 19,
+  "basis": 6,
+  "dependency_bytes_matched": 425,
+  "shell_hash_match": true,
+  "workspace_copies": 2,
+  "python_sources": 13,
+  "AST_calls": 1880,
+  "mapped_signature_rebind": 754,
+  "partial": [
+    [
+      "protocol",
+      119
+    ]
+  ],
+  "dynamic_rows": 43,
+  "reported_checks_only": 154,
+  "P01": {
+    "ordered_requests": 192,
+    "classes": {
+      "lower_closed": 8,
+      "planar_inverse": 8,
+      "proxy_from_points": 8,
+      "analytic_state": 1,
+      "n16_inverse": 2,
+      "n16_proxy": 2,
+      "assemble": 1,
+      "bound": 1
+    },
+    "expected_entries": 31,
+    "actual": null
+  },
+  "P02": {
+    "ordered_requests": 193,
+    "classes": {
+      "lower_closed": 8,
+      "planar_inverse": 8,
+      "proxy_from_points": 8,
+      "analytic_state": 1,
+      "n16_inverse": 2,
+      "n16_proxy": 2,
+      "assemble": 1,
+      "bound": 1
+    },
+    "expected_entries": 31,
+    "actual": null
+  },
+  "full_units": 78,
+  "planned_trees": 65,
+  "conditional_units": 8,
+  "unit_seconds": [
+    0,
+    76,
+    510,
+    418,
+    500,
+    220,
+    108,
+    0
+  ],
+  "stage_seconds": [
+    120,
+    120,
+    570,
+    500,
+    570,
+    270,
+    180,
+    120
+  ],
+  "planning_sum_s": 2450,
+  "offline_ns": 1199660385800,
+  "offline_cumulative_ns": 2834678908900,
+  "reported_engineering": {
+    "approved_seconds": 0,
+    "batch_proposed_s": 240,
+    "planned_s": 2450,
+    "roots": 0,
+    "tests": 0,
+    "trees": 0,
+    "empty": 0,
+    "debug": 0,
+    "injection": 0,
+    "reservation": 0,
+    "formal_clock": 0
+  },
+  "reported_math": {
+    "total": 24000,
+    "used": 12530,
+    "remaining": 11470,
+    "dispatch_g0_s": 0,
+    "G1": 0,
+    "operations": 0,
+    "actual_case_calls": 0,
+    "promoted": 0
+  }
+}

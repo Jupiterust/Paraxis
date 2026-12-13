@@ -1,0 +1,168 @@
+{
+  "frame": "math_world_x_forward_y_lateral_z_up",
+  "order": [
+    "L",
+    "R"
+  ],
+  "columns": [
+    "normalize(E-C)",
+    "-signed_leg_plane_normal",
+    "cross(column0,column1)"
+  ],
+  "source_key": "N0372/800_parallel",
+  "pose_source": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\数值研究\\第五轮_CAD数学姿态交换.json",
+  "independent_joint_csv": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\数值研究\\第五轮_CAD铰心坐标.csv",
+  "rest": [
+    [
+      [
+        0.47509462180514667,
+        7.020013412031913e-18,
+        0.8799347136758641
+      ],
+      [
+        5.1764468482093474e-17,
+        1.0,
+        -4.489843287417388e-17
+      ],
+      [
+        -0.8799347136758641,
+        8.150224735302905e-17,
+        0.47509462180514667
+      ]
+    ],
+    [
+      [
+        0.47509462180514667,
+        7.020013412031913e-18,
+        0.8799347136758641
+      ],
+      [
+        5.1764468482093474e-17,
+        1.0,
+        -4.489843287417388e-17
+      ],
+      [
+        -0.8799347136758641,
+        8.150224735302905e-17,
+        0.47509462180514667
+      ]
+    ]
+  ],
+  "exact_payload_bytes": 144,
+  "exact_payload_sha256": "2DC8EE86E2E501429E3F28F2B209756819853491F31C7AC69C6316E6B0043E5E",
+  "canonical_decimals": 12,
+  "independently_expected_canonical_sha256": "62873A028B9FDDDF71EEEA24F355A12137B20F5050D9A6FD703B19A286C317A5",
+  "independent_max_entry_difference": 4.8552307471002883e-17,
+  "archived_pose_checks": {
+    "F0": {
+      "max_entry_difference": 4.440892098500626e-16,
+      "canonical_sha256": "62873A028B9FDDDF71EEEA24F355A12137B20F5050D9A6FD703B19A286C317A5"
+    },
+    "F1": {
+      "max_entry_difference": 2.220446049250313e-16,
+      "canonical_sha256": "62873A028B9FDDDF71EEEA24F355A12137B20F5050D9A6FD703B19A286C317A5"
+    }
+  },
+  "spring_397_coefficients": [
+    4.0223073988129645,
+    5.648974794297757
+  ],
+  "spring_bias_div_stiffness": 1.4044115066801814,
+  "spring_first_profile_present": true,
+  "legacy_pose_files": [
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第四轮_横向与弹性联合\\P0_姿态与敏感性.json",
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第四轮_横向与弹性联合\\P0_单足最小电机与提前支持.json"
+  ],
+  "seed": [
+    0.038,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "source_fingerprints": {
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\交付指纹.json": {
+      "observed_sha256": "B218F64756B479D3C03303811819551A5A933AA42736FA510C1E2BA20490CA09",
+      "bytes": 8683,
+      "expected_sha256": "B218F64756B479D3C03303811819551A5A933AA42736FA510C1E2BA20490CA09"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\A_允许依赖预期索引.json": {
+      "observed_sha256": "A90F9E551A0B16AE6BFD3FCB0421C327A874504313D261282EABB29F4ED8192B",
+      "bytes": 440272,
+      "expected_sha256": "A90F9E551A0B16AE6BFD3FCB0421C327A874504313D261282EABB29F4ED8192B"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\数值研究\\第五轮_CAD数学姿态交换.json": {
+      "observed_sha256": "D8548BB769E0F252657091E9F7A032EACDF96017D3CDA105704491446D79B7C7",
+      "bytes": 29952,
+      "expected_sha256": "D8548BB769E0F252657091E9F7A032EACDF96017D3CDA105704491446D79B7C7"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第五轮_实体与载荷联合\\数值研究\\第五轮_CAD铰心坐标.csv": {
+      "observed_sha256": "1D82E516CFEC2F96245E8BF785F133CCE6BF53F4EDE84BA4A2E5FBA417E95F25",
+      "bytes": 7304,
+      "expected_sha256": "1D82E516CFEC2F96245E8BF785F133CCE6BF53F4EDE84BA4A2E5FBA417E95F25"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\B_F0_同姿几何缓存.pkl": {
+      "observed_sha256": "4100AC24B3EA121C829DDD27191F160619ABAC74DA847E81D3B7F6988FD6B9A9",
+      "bytes": 30498,
+      "expected_sha256": "4100AC24B3EA121C829DDD27191F160619ABAC74DA847E81D3B7F6988FD6B9A9"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\B_F0_主几何.json": {
+      "observed_sha256": "4C76603A04688FDE3D0FFDC8C957CF080E23C08DD52F29ED9942EB6D879B1639",
+      "bytes": 47811,
+      "expected_sha256": "4C76603A04688FDE3D0FFDC8C957CF080E23C08DD52F29ED9942EB6D879B1639"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\B_F1_同姿几何缓存.pkl": {
+      "observed_sha256": "2D2307A56624710F3E722013DEB624FD509FFC8772B660F730B47001C9D3A5E5",
+      "bytes": 30498,
+      "expected_sha256": "2D2307A56624710F3E722013DEB624FD509FFC8772B660F730B47001C9D3A5E5"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\B_F1_主几何.json": {
+      "observed_sha256": "ABD0CEF4C503ABCFC18F14644BF11E1D9B86514E20D02E2623C0D68B11842394",
+      "bytes": 47759,
+      "expected_sha256": "ABD0CEF4C503ABCFC18F14644BF11E1D9B86514E20D02E2623C0D68B11842394"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_round5_loads.py": {
+      "observed_sha256": "6B360F80248836C9564BB253717BCC11858F9006A76C818FDC1E0A399B4F549C",
+      "bytes": 10360,
+      "expected_sha256": "6B360F80248836C9564BB253717BCC11858F9006A76C818FDC1E0A399B4F549C"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_stage_b_ankle.py": {
+      "observed_sha256": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F",
+      "bytes": 16116,
+      "expected_sha256": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_staged_paths.py": {
+      "observed_sha256": "45B7CCFC760EFE3DCFEDE95E13C1C20AC9486232CCF37D6D85525485AA0139AD",
+      "bytes": 6423,
+      "expected_sha256": "45B7CCFC760EFE3DCFEDE95E13C1C20AC9486232CCF37D6D85525485AA0139AD"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_wheel_compliance.py": {
+      "observed_sha256": "BCAEA0B60F0C1B6BA361F92E846D194439305717DD498D98618466B2CED174D6",
+      "bytes": 25069,
+      "expected_sha256": "BCAEA0B60F0C1B6BA361F92E846D194439305717DD498D98618466B2CED174D6"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第四轮_横向与弹性联合\\P0_单足最小电机与提前支持.json": {
+      "observed_sha256": "A1AB75B0D0791697F24CF302A3636C8501C8A410E616737DE64E29E2E10F44C9",
+      "bytes": 32390,
+      "expected_sha256": "A1AB75B0D0791697F24CF302A3636C8501C8A410E616737DE64E29E2E10F44C9"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第四轮_横向与弹性联合\\P0_姿态与敏感性.json": {
+      "observed_sha256": "16DDED26122A1B7E40097DB7E7D5492F07A4F40E9720F354F4AB874EA295152D",
+      "bytes": 172689,
+      "expected_sha256": "16DDED26122A1B7E40097DB7E7D5492F07A4F40E9720F354F4AB874EA295152D"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\脚掌需求反求\\脚掌模型_偏置与被动件复核.json": {
+      "observed_sha256": "DAE03915778284456F8DAC616E3802C2AE53C12E7C284D61AFF6D4A6702B984C",
+      "bytes": 21611,
+      "expected_sha256": "DAE03915778284456F8DAC616E3802C2AE53C12E7C284D61AFF6D4A6702B984C"
+    },
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\脚掌需求反求\\脚掌需求数值结果.json": {
+      "observed_sha256": "1E796EAF06CD7D884ABAF0E1553C7E92535D03DFBFA4BB808F7AB0A72E88C401",
+      "bytes": 9214,
+      "expected_sha256": "1E796EAF06CD7D884ABAF0E1553C7E92535D03DFBFA4BB808F7AB0A72E88C401"
+    }
+  },
+  "physical_calls": 0
+}
