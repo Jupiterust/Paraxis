@@ -1,0 +1,39 @@
+{
+  "physical_key": "A/F1/+16mm/W0/51",
+  "one_shot_reservation": [
+    {
+      "event": "fixed_correction_reserve",
+      "pack": "C",
+      "sub": "51",
+      "run": "9dd0b0caf5b14909a0ce778acb23cd3b",
+      "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+      "at_ns": 131769644755500,
+      "id": "3fab8de22ff0478a8d19fe5739edbc2b",
+      "key": "A/F1/+16mm/W0/51",
+      "authorized_columns": [
+        62,
+        230,
+        1241
+      ],
+      "authorization": "A8C5682BDE32BBA6E395AB8EAE487E3C547322AA6167FC081526FC1804ACACF3",
+      "original_vector_sha256": "85D10109B2A30837F75E877AA0C7FFB3F5AF2A9D7B07998746EFF7616300C420",
+      "matrix_sha256": "E2A722EB7F6584DAC5E85E5AFB9C5FFAAD46F32FF16AB92F57B5199F4032E2E7",
+      "new_LP": 0
+    }
+  ],
+  "successful_C_Z_main_witness_pending_review": true,
+  "prior_replacement_still_rejected": true,
+  "new_LP": 0,
+  "round_total": 12525,
+  "remaining": 11475,
+  "independent_and_positive_slots_sealed": [
+    "D-Z",
+    "C-P",
+    "D-P"
+  ],
+  "report_sha256": "D22A8EDCDA58BC0465A0131932573B6A07336DB85164AA26FF36AFDF76DBD024",
+  "prior_ledger_fingerprint": {
+    "bytes": 1965814,
+    "sha256": "BAB77361A0F4D30331DC07E3752D53095D834C00FD8619D1CB6FEFAF0444F711"
+  }
+}

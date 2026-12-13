@@ -1,0 +1,52 @@
+{
+  "scope": "V1.1/EMPTY31 P01 failed, read-only original site, no execution of subject",
+  "stop_zip": "c6ec789bc7f3e3928d70444be77d4959f5b974d448e3bab578dcf10bc17414c9",
+  "receipt": "d8ebce3152f007b1f197ab32e133d87a34dea89ba7b2dc9bf5a6b334a838906a",
+  "frozen": "df47ae53d3783e8045eaf9cae74f41e15e45d3ab214263eb5a322d838c506fac",
+  "authorization_pin": "7374f51d1f54fc65c28f55f05100f68cf79e36fb8f992b989698f95bb55def5e",
+  "program_pin": "7010dfd4a48c4df8a2275e8928b948f5ad1a6cc3974e91c5704dda1a899041a8",
+  "checked": {
+    "members": 40,
+    "frozen": 73,
+    "norm": 34,
+    "programs": 13,
+    "dependencies": 425,
+    "loaded": 76,
+    "matching_pairs": 6,
+    "ledger_rows": 9,
+    "time_rows": 15
+  },
+  "tail": "7fb2b68e44592a5c3f75533e68326f8f1c6234c20e9cc77eb024af6665470be4",
+  "identities": {
+    "boss": [
+      49552,
+      134416210861799471,
+      19416
+    ],
+    "worker": [
+      43568,
+      134416210864393894,
+      49552
+    ]
+  },
+  "abort_account": {
+    "active": 0,
+    "bytes": 48,
+    "terminated": 0,
+    "total": 3
+  },
+  "live_at_failure": null,
+  "failure_window_ns": 58500,
+  "abort_to_close_sample_ns": 5811600,
+  "seconds": {
+    "E0": "3.8167663",
+    "outer0": "0.0130764",
+    "P01_to_abort": "0.3883798",
+    "through_host_observation": "4.3003243",
+    "formal_u1": null,
+    "formal_batch": null
+  },
+  "P01_root": 1,
+  "P02_root": 0,
+  "release": false
+}

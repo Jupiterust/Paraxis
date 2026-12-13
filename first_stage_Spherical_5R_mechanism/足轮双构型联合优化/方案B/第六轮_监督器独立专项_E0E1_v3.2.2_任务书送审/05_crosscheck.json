@@ -1,0 +1,41 @@
+{
+  "mode": "offline",
+  "source_files": 13,
+  "norm_files": 34,
+  "unit_plans": {
+    "P01": {
+      "requests": 192,
+      "theoretical_journal_rows": 813,
+      "max_config_bytes_for_declared_field_widths": 1303,
+      "actual_execution": null
+    },
+    "P02": {
+      "requests": 193,
+      "theoretical_journal_rows": 818,
+      "max_config_bytes_for_declared_field_widths": 1305,
+      "actual_execution": null
+    }
+  },
+  "bind_keys": [
+    "i",
+    "input_sha",
+    "key",
+    "kind",
+    "mode",
+    "op_id",
+    "parent",
+    "parent_index",
+    "parent_type",
+    "pid",
+    "program",
+    "run",
+    "side",
+    "slot",
+    "tag",
+    "tid",
+    "turn",
+    "version"
+  ],
+  "expansions": 7,
+  "new_jobs": 0
+}

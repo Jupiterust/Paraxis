@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checks": [
+    "LP_blocked",
+    "native_HiGHS_run_blocked",
+    "roots_blocked",
+    "scalar_roots_blocked",
+    "correction_blocked",
+    "matrix_id_mismatch_rejected",
+    "materials_mismatch_rejected",
+    "physical_key_mismatch_rejected",
+    "strict_zero_checks_value_and_error",
+    "inclusive_work_tolerance_and_strict_positive_lower_bound",
+    "parameter_representation_and_snapshot_roundoff",
+    "journal_failure_prevents_operation"
+  ],
+  "actual_case_data": false,
+  "preflight_code": {
+    "bytes": 13387,
+    "sha256": "7E251960C33584BC848B824996344AB5368378B2F8167CF752DD8C7A3946BC6F"
+  },
+  "synthetic_forbidden_attempts": 5,
+  "LP": 0,
+  "nonlinear_roots": 0,
+  "poses": 0,
+  "corrections": 0,
+  "case_blends": 0
+}

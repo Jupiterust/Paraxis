@@ -1,0 +1,48 @@
+{
+  "status": "待分析Agent 1复核与JP决定，无执行授权",
+  "files": {
+    "19": {
+      "bytes": 8734,
+      "SHA256": "59E27C3620C641AEAC0F373EDB08E3A36794543BC84DAF74ED588DF2A24CD0C8"
+    },
+    "20": {
+      "bytes": 3260,
+      "SHA256": "968E847E6C306201E0A745C4B5C9FE5D26558EA04EF46B23ED70BF5038DB1022"
+    },
+    "04": {
+      "bytes": 1126,
+      "SHA256": "A463D0975BD04C9E3AB6B34B0AB7AED06208412E82ABAE1BFCB45EF6647E2E05"
+    },
+    "08": {
+      "bytes": 5292,
+      "SHA256": "FEA4F2D72EE2F4C84D208D7A253D3B3709537088477AA34D28FD39274A600CC3"
+    }
+  },
+  "manifest": {
+    "bytes": 5875,
+    "SHA256": "755449FA69653C816689F90944A747D852621C9CF7843763F2F2E1DCF4DF1F80"
+  },
+  "zip": {
+    "path": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\Paraxis_E01_v322_V12_review_20261213.zip",
+    "members": 62,
+    "bytes": 878678,
+    "SHA256": "E98BC9FA4A28D8CE8333B42577C9DA8ED26EF3420D94A5CB3E51538C54D22C4B"
+  },
+  "prior_zip_sha256": "C6EC789BC7F3E3928D70444BE77D4959F5B974D448E3BAB578DCF10BC17414C9",
+  "P": {
+    "start_ns": 343665805649100,
+    "end_ns": 344011839041000,
+    "elapsed_s": 346.0333919,
+    "note": "本次首个可回溯脚本采样至核包后采样，含等待与工具往返。同启动域假设，未采区间未知，不计入 E。"
+  },
+  "E": {
+    "new_batches": 0,
+    "new_roots": 0,
+    "old_P01": 1,
+    "old_P02": 0
+  },
+  "M": [
+    12530,
+    24000
+  ]
+}

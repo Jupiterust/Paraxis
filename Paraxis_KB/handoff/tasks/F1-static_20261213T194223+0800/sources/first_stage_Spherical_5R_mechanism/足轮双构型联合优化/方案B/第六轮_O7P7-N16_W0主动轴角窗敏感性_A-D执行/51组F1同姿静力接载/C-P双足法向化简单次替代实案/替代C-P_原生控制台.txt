@@ -1,0 +1,30 @@
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [6e-07, 1e+01]
+  Cost   [1e+00, 1e+00]
+  Bound  [2e-07, 2e+00]
+  RHS    [1e+00, 1e+02]
+Presolving model
+36 rows, 1392 cols, 27144 nonzeros  0s
+23 rows, 1392 cols, 18096 nonzeros  0s
+Presolve : Reductions: rows 23(-13); columns 1392(-1); elements 18096(-9072)
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+         22    -9.9999998000e-01 Pr: 0(0) 0s
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 22
+Objective value     : -9.9999998000e-01
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.01
+C-P corrected certificate False right: {'nominal_N': 0.99999998, 'lower_N': np.float64(0.9999999799999929), 'upper_N': np.float64(0.9999999800000071)} issues: ['conservative original work rows, bounds or equilibrium']
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\C-P双足法向化简单次替代实案\worker.py", line 296, in <module>
+    execute()
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\C-P双足法向化简单次替代实案\worker.py", line 211, in execute
+    certify(red,lp,lo,hi,outcome.x,contacts,arithmetic,model,weight,feet,helpers,ident,raw_sha)
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\51组F1同姿静力接载\C-P双足法向化简单次替代实案\worker.py", line 288, in certify
+    raise ValueError("full original strict certificate rejected")
+ValueError: full original strict certificate rejected

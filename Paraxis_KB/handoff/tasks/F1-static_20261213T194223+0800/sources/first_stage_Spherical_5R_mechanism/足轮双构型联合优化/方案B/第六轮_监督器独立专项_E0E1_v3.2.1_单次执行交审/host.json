@@ -1,0 +1,14 @@
+{
+  "version": "7.7.0",
+  "host_pid": 15504,
+  "frequency": 10000000,
+  "host_path": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe",
+  "launch": "2026-12-13T15:38:02.3449033+08:00",
+  "startTicks": 3429057944426,
+  "endTicks": 3429100672808,
+  "exit": 1,
+  "returned": "2026-12-13T15:38:06.6273471+08:00",
+  "stdout_lines": 1,
+  "error": "EOF outer1\r\nAt E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\08_launch.ps1:50 char:54\r\n+ …     if ([string]::IsNullOrEmpty($line.Result)) { throw \"EOF $label\" }\r\n+                                                    ~~~~~~~~~~~~~~~~~~\r\nat <ScriptBlock>, E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\08_launch.ps1: line 50\r\nat <ScriptBlock>, <No file>: line 14",
+  "consoleError": "Traceback (most recent call last):\r\n  File \"E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\03_program\\runner.py\", line 172, in <module>\r\n    bootstrap(prog);active(pin,prog,ceiling,bridge)\r\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\03_program\\runner.py\", line 118, in active\r\n    obs=winwatch.watch(f,cmd,spec['argv'] if slot=='P02' else [],worker,D,spec['guard'],events)\r\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\03_program\\winwatch.py\", line 104, in watch\r\n    handles[role]=h;census();check()\r\n                    ^^^^^^^^\r\n  File \"E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\03_program\\winwatch.py\", line 77, in census\r\n    demand(a['total']==a['active']==len(handles)==len(m) and set(m)=={x['pid'] for x in identities.values()},'census')\r\n  File \"E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\03_program\\protocol.py\", line 8, in demand\r\n    if not b:raise ValueError(msg)\r\n             ^^^^^^^^^^^^^^^^^^^^^\r\nValueError: census\r\n\r\n[{\"phase\":\"E0\",\"at\":342905999435400,\"limit\":343025766956500,\"arrival\":342906000680200},{\"phase\":\"outer0\",\"at\":342909583752400,\"limit\":342953583722800,\"arrival\":342909584854000},{\"phase\":\"P01\",\"at\":342909596824200,\"limit\":342945596799200,\"arrival\":342909597520200}]\r\n"
+}

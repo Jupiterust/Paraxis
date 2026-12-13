@@ -1,0 +1,453 @@
+--- v321/03_program/authority.py
++++ v322/03_program/authority.py
+@@ -5,11 +5,11 @@
+ import winwatch
+ ROOT=Path(__file__).resolve().parent
+ DOC=ROOT.parent
+-TASK=DOC/'19_首批正式执行任务书_V1.1.md'
++TASK=DOC/'19_首批正式执行任务书_V1.2.md'
+ NORM=DOC/'20_规范附件指纹.csv'
+ PROG=DOC/'04_program.json'
+ N=10**9
+-POLICY=dict(project='Paraxis-Supervisor-E01-v321',edition='1.1',phases=['E0','E1'],
++POLICY=dict(project='Paraxis-Supervisor-E01-v322',edition='1.2',phases=['E0','E1'],
+  units={'P01':[1,1,0,31,192,36],'P02':[1,1,1,31,193,40]},trees=2,
+  seconds=[2450,240,120,120,44],lead=7,repeat=False,stop='first_failure_or_P02',
+  forbid=['robot','real_data','E2-E7','recovery','debug','injection','retry','alternative'])
+@@ -110,7 +110,7 @@
+  names=['protocol.py','ports.py','payload.py','jobguard.py','worker.py','supervisor.py',
+         'empty/geometry_ops.py','empty/legacy_terms.py','empty/proof.py']
+  cap=POLICY['units'][slot][-1]*N
+- return dict(run=pin,slot=slot,mode='EMPTY',key='EMPTY/E01/'+slot,version='3.2.1',program=files['supervisor.py'],
++ return dict(run=pin,slot=slot,mode='EMPTY',key='EMPTY/E01/'+slot,version='3.2.2',program=files['supervisor.py'],
+   files={k:files[k] for k in names},runtime=env['version'],python=env['python_sha'],argv=child_command(),
+   child='normal' if slot=='P02' else 'none',folder=str(root/slot/'inner'),emergency=str(backup),
+   capture=str(root/slot/'profile.jsonl'),unit_start=anchor,unit_cap_ns=cap,total=t+2450*N,batch=t+240*N,
+--- v321/03_program/evidence.py
++++ v322/03_program/evidence.py
+@@ -34,6 +34,32 @@
+  return name,H(E(stored((name,k,t,args))))
+ def inventory(folder):
+  return {p.relative_to(folder).as_posix():H(p.read_bytes()) for p in sorted(folder.rglob('*')) if p.is_file()}
++def check_censuses(outside,slot,start,due):
++ # Reconstruct the ordered identity prefixes from the independently sealed exits.
++ roles=['boss','worker']+(['child'] if slot=='P02' else [])
++ ids=outside['members'];rows=outside['events']
++ check(set(ids)==set(roles) and len(rows)==len(roles),'census count')
++ check(len({x['pid'] for x in ids.values()})==len(ids),'duplicate pid')
++ last=start
++ for idx,row in enumerate(rows+[outside['final_snapshot']]):
++  end=idx==len(roles)
++  names=roles[:idx+1]
++  expected={k:[ids[k]['pid'],ids[k]['created']] for k in names}
++  want=[] if end else sorted(x[0] for x in expected.values())
++  tag,t,m,a,info=row
++  check(tag==('final' if end else 'live') and info['phase']==('exit' if end else names[-1]),'phase')
++  check(E(info['expected'])==E(expected) and info['handles']==sorted(names) and
++        E(info['want'])==E(want) and E(sorted(m))==E(want),'live membership')
++  check(E(a)==E(dict(total=len(names),active=len(want),terminated=0,bytes=48)),'accounting')
++  check(not info['failed'] and not info['missing'] and not info['additional'] and
++        'error' not in info and info['flags']==0x0008000C,'census failure or mode')
++  check(last<=info['started']<=info['counted']<=info['listed']<=t<=outside['confirmed']<due,'snapshot order')
++  if end:
++   check(a==outside['account'] and m==outside['ids'] and
++         all(t0['at']<=info['started'] for t0 in outside['exits'].values()),'exit snapshot')
++  else:
++   check(last<=ids[names[-1]]['observed']<=info['started'],'observation order')
++  last=t
+ def unit(home,doc,slot):
+  root=read(home/(slot+'.root'));s=root['spec'];D=root['D'];dual=slot=='P02'
+  limit=min(s['total'],s['phase'],s['batch'],s['parent_deadline'],s['unit_start']+s['unit_cap_ns'])
+@@ -42,7 +68,7 @@
+  ids=outside['members'];W=ids['worker'];boss=ids['boss']
+  check(boss['parent']==root['pid'] and W['parent']==boss['pid'] and outside['confirmed']<D,'lineage')
+  env=read(doc/'08_environment.json');exe=env['exe'];prog=read(doc/'04_program.json')
+- check(s['mode']=='EMPTY' and s['version']=='3.2.1' and s['key']=='EMPTY/E01/'+slot and
++ check(s['mode']=='EMPTY' and s['version']=='3.2.2' and s['key']=='EMPTY/E01/'+slot and
+        s['child']==('normal' if dual else 'none') and s['runtime']==env['version'] and
+        s['python']==env['python_sha'] and s['program']==prog['supervisor.py'] and
+        s['capture']==str(Path(env['primary'])/slot/'profile.jsonl') and
+@@ -57,6 +83,7 @@
+        'import sys,time;sys.stdout.buffer.write(b"READY");sys.stdout.buffer.flush();sys.exit(0) if sys.stdin.buffer.read(1)==b"Q" else time.sleep(240)'],'child command')
+  check(root['pid']==read(home/'E0.seal')['entry'],'registered observer')
+  check(set(ids)==({'worker','boss','child'} if dual else {'worker','boss'}),'member set')
++ check_censuses(outside,slot,s['unit_start'],D-s['guard'])
+  check(outside['account']['total']==len(ids) and not outside['account']['active'] and not outside['ids'],'outer census')
+  check(set(outside['events'][-1][2])=={m['pid'] for m in ids.values()},'last census')
+  check(all(i[0]=='live' for i in outside['events']) and len(outside['events'])==len(ids),'live census')
+@@ -213,7 +240,7 @@
+  a=pair('authority.json');e=pair('E0.json');s0=pair('E0.seal')
+  check(H((doc/'JP_AUTH/record.json').read_bytes())==a['pin']==e['pin']==pin,'authorization pin')
+  g=read(doc/'JP_AUTH/record.json')
+- policy=dict(project='Paraxis-Supervisor-E01-v321',edition='1.1',phases=['E0','E1'],
++ policy=dict(project='Paraxis-Supervisor-E01-v322',edition='1.2',phases=['E0','E1'],
+   units={'P01':[1,1,0,31,192,36],'P02':[1,1,1,31,193,40]},trees=2,
+   seconds=[2450,240,120,120,44],lead=7,repeat=False,stop='first_failure_or_P02',
+   forbid=['robot','real_data','E2-E7','recovery','debug','injection','retry','alternative'])
+@@ -228,7 +255,7 @@
+    check(p.is_relative_to(doc) and H(p.read_bytes())==row['sha256'] and p.stat().st_size==int(row['bytes']),'norm')
+  check(s0['report']['domain']==e['domain'] and s0['report']['runtime']==read(doc/'08_environment.json'),'runtime')
+  for k,n in [('JP','JP_AUTH/JP.txt'),('review','JP_AUTH/A1.txt'),('programs','04_program.json'),
+-             ('task','19_首批正式执行任务书_V1.1.md'),('norm','20_规范附件指纹.csv')]:
++             ('task','19_首批正式执行任务书_V1.2.md'),('norm','20_规范附件指纹.csv')]:
+   check(a['grant'][k]==H((doc/n).read_bytes()),k)
+  t=a['origin'];confirm=pair('E0.confirm');phase=confirm['E1start'];u=0;last=phase;N=10**9
+  q=a['qpc'];S=q['S'];A=q['A'];B=q['B']
+--- v321/03_program/jobguard.py
++++ v322/03_program/jobguard.py
+@@ -37,7 +37,7 @@
+ def members(job):
+  m=Members();n=U()
+  ok(query(job,3,c.byref(m),c.sizeof(m),c.byref(n)))
+- if m.assigned!=m.listed or m.listed>8:raise RuntimeError('partial job list')
++ if m.assigned!=m.listed or m.listed>8:raise RuntimeError(('partial job list',m.assigned,m.listed,n.value,list(m.ids[:min(8,m.listed)])))
+  return list(m.ids[:m.listed])
+ def birth(h):
+  t=[c.c_uint64() for _ in range(4)]
+--- v321/03_program/winwatch.py
++++ v322/03_program/winwatch.py
+@@ -46,6 +46,9 @@
+  return dict(pid=pid,parent=parent,created=j.birth(h),image=p.value,command=cmd,observed=clock())
+ def publish(p,obj):
+  tmp=p.with_suffix('.tmp');store(tmp,enc(obj));tmp.rename(p)
++# No console for boss. Keep the suspended start and atomic Job-list attachment.
++# The worker already receives explicit stdin/stdout/stderr through Guard.spawn.
++BOSS_FLAGS=0x00080000 | 0x00000004 | 0x00000008
+ def new_process(job,argv,cwd):
+  n=Z();init(None,1,0,c.byref(n));demand(n.value>0,'attr size')
+  mem=c.create_string_buffer(n.value);j.ok(init(mem,1,0,c.byref(n)))
+@@ -54,9 +57,40 @@
+   j.ok(update(mem,0,0x2000D,jobs,c.sizeof(jobs),None,None))
+   si=Extended();si.base.cb=c.sizeof(si);si.attrs=c.addressof(mem)
+   pi=Info();cmd=c.create_unicode_buffer(subprocess.list2cmdline(argv))
+-  j.ok(createproc(sys.executable,cmd,None,None,False,0x08080004,None,str(cwd),c.byref(si),c.byref(pi)))
++  j.ok(createproc(sys.executable,cmd,None,None,False,BOSS_FLAGS,None,str(cwd),c.byref(si),c.byref(pi)))
+   return pi
+  finally:delete(mem)
++def observe_census(job,handles,identities,events,phase,final=False):
++ # Do not do file I/O or open unrecognised PIDs on the emergency path.
++ # The existing outer abort path writes events to both failed.json copies.
++ expected={r:[m['pid'],m['created']] for r,m in identities.items()}
++ want=[] if final else sorted(x[0] for x in expected.values())
++ info=dict(phase=phase,started=clock(),flags=BOSS_FLAGS,expected=expected,
++           handles=sorted(handles),want=want,failed=[])
++ a=None;m=None
++ try:
++  a=j.count(job)
++  info['counted']=clock()
++  m=j.members(job)
++  info['listed']=clock()
++ except BaseException as exc:
++  info['error']=repr(exc)
++  events.append(['census_error',clock(),m,a,info])
++  raise
++ n=len(handles)
++ tests={'handles':set(handles)==set(identities),'unique':len(set(x[0] for x in expected.values()))==n,
++        'total':a['total']==n,'active':a['active']==len(want),'length':len(m)==len(want),
++        'pids':sorted(m)==want,'terminated':a['terminated']==0}
++ info['failed']=[k for k,ok in tests.items() if not ok]
++ info['additional']=sorted(set(m)-set(want))
++ info['missing']=sorted(set(want)-set(m))
++ row=['final' if final else 'live',clock(),m,a,info]
++ if info['failed']:
++  row[0]='census_rejected'
++  events.append(row)
++  raise ValueError(('census',phase,info['failed']))
++ if not final:events.append(row)
++ return row
+ def watch(base,argv,childcmd,worker,deadline,lead,events):
+  due=deadline-lead;job=j.ok(j.create(None,None));handles={};identities={};exits={}
+  done=threading.Event();expired=threading.Event();mu=threading.Lock()
+@@ -72,10 +106,6 @@
+    if clock()>=due:fire('lead');return
+  def check():
+   demand(clock()<due and not expired.is_set(),'outer deadline')
+- def census():
+-  a=j.count(job);m=j.members(job)
+-  demand(a['total']==a['active']==len(handles)==len(m) and set(m)=={x['pid'] for x in identities.values()},'census')
+-  events.append(['live',clock(),m,a])
+  timer=threading.Thread(target=alarm,daemon=True)
+  try:
+   check();timer.start()
+@@ -87,7 +117,7 @@
+   handles['boss']=pi.proc
+   try:
+    identities['boss']=metadata(pi.proc,job,pi.pid,os.getpid(),argv)
+-   census();check();demand(start_thread(pi.thread)==1,'resume supervisor')
++   observe_census(job,handles,identities,events,'boss');check();demand(start_thread(pi.thread)==1,'resume supervisor')
+   finally:j.ok(j.close(pi.thread))
+   import json
+   for role,cmd,parent in [('worker',worker,'boss'),('child',childcmd,'worker')]:
+@@ -101,7 +131,7 @@
+    # No direct termination authority until IsProcessInJob has confirmed the generation.
+    try:identities[role]=metadata(h,job,pid,identities[parent]['pid'],cmd)
+    except BaseException:j.close(h);raise
+-   handles[role]=h;census();check()
++   handles[role]=h;observe_census(job,handles,identities,events,role);check()
+    publish(base/(role+'.ok'),dict(pid=pid))
+   for role in reversed(handles):
+    h=handles[role]
+@@ -114,11 +144,11 @@
+   a=j.count(job)
+   while a['active']:
+    check();time.sleep(.002);a=j.count(job)
+-  demand(a['total']==len(handles) and not j.members(job),'final census')
++  last=observe_census(job,handles,identities,events,'exit',True)
+   order=[x['ended'] for x in exits.values()]
+   demand(all(a<b for a,b in zip(order,order[1:])),'exit order')
+   check()
+-  return dict(members=identities,exits=exits,account=a,ids=[],events=events,confirmed=clock())
++  return dict(members=identities,exits=exits,account=last[3],ids=last[2],final_snapshot=last,events=events,confirmed=clock())
+  except BaseException:
+   fire('abort')
+   for role,h in handles.items():events.append(['wait',role,j.wait(h,500),clock()])
+--- v321/04_program.json
++++ v322/04_program.json
+@@ -1,15 +1,15 @@
+ {
+- "authority.py": "bd569d58acdcf643e6f2a9f15c3859708944e5f4a37f30f923e00479a4b3092c",
+- "empty/geometry_ops.py": "b1e0d3b9efc8331636902bb2c5aab950acf590ec0020cb98682311becd638c8e",
+- "empty/legacy_terms.py": "afc3432bdcf5332822d63f56241f5a5b1ae8cd165daa52993df444c72a0eb3ba",
+- "empty/proof.py": "7822d64626e6234209ccfa4bb338bcacca94fa3eaa83a11e379d895c3bc03449",
+- "evidence.py": "bf26a6de3c4d2f3a8ef816bb749ddbf6fa12bc712f808b56be7a838361f5c5a5",
+- "jobguard.py": "8482b720d4e13201fb37f853eb2a78d91dda80f99a0faf43b7fd3e4995d3f65e",
+- "payload.py": "33e1f111b7eb82c15e88c4e42b524135271c80688be31f05c773298cb8bb21ae",
+- "ports.py": "6219e008b8dc666bd03dac89645604b6f1ff5ff70f86a91bbce2ac7f583f6cac",
+- "protocol.py": "1577376cd902b92eca22010ec84bc1cf62525ea8bf48ea48cd90dcfbbda87f70",
+- "runner.py": "f657322aace077c0dfa43e717fac494ee324e808650cb7b1901e032233eb48eb",
+- "supervisor.py": "fe41ad349f004ee3cb6119b666e961e210cb265a5e35d8ae354e59fc2d5f124f",
+- "winwatch.py": "8a1132681316b124ec087b319524ce0b6feb3e8808eff84dddb0632938690a13",
+- "worker.py": "cb75cfc8c2414f57205b57bc7f8ab0d0a23c362f86464e41c5db7ba484463b55"
++  "authority.py": "4c33bc5c265e14eafcf2b07934b9b18e9d92beab6973800059be2e5446880883",
++  "empty/geometry_ops.py": "b1e0d3b9efc8331636902bb2c5aab950acf590ec0020cb98682311becd638c8e",
++  "empty/legacy_terms.py": "afc3432bdcf5332822d63f56241f5a5b1ae8cd165daa52993df444c72a0eb3ba",
++  "empty/proof.py": "7822d64626e6234209ccfa4bb338bcacca94fa3eaa83a11e379d895c3bc03449",
++  "evidence.py": "476f24e0baddea47757b542585aaf3f93fe7ccdbcb7531ef7aa2a9a8aaebd392",
++  "jobguard.py": "0738058b14e52dc33a9fc16e24d31d182794bc6b672d40658ec54f8863757692",
++  "payload.py": "33e1f111b7eb82c15e88c4e42b524135271c80688be31f05c773298cb8bb21ae",
++  "ports.py": "6219e008b8dc666bd03dac89645604b6f1ff5ff70f86a91bbce2ac7f583f6cac",
++  "protocol.py": "1577376cd902b92eca22010ec84bc1cf62525ea8bf48ea48cd90dcfbbda87f70",
++  "runner.py": "f657322aace077c0dfa43e717fac494ee324e808650cb7b1901e032233eb48eb",
++  "supervisor.py": "fe41ad349f004ee3cb6119b666e961e210cb265a5e35d8ae354e59fc2d5f124f",
++  "winwatch.py": "be5d797dd07e1fbed9fe944fa3f7bbc92e2f1ac52abe94bcd8a8b1bd0263f315",
++  "worker.py": "cb75cfc8c2414f57205b57bc7f8ab0d0a23c362f86464e41c5db7ba484463b55"
+ }
+--- v321/06_独立总控与进程关系.md
++++ v322/06_独立总控与进程关系.md
+@@ -9,7 +9,7 @@
+                   └ 仅 P02 指定空孙进程
+ 
+ 1. 启动器持有总控的 Process，并行读取 stdout、stderr。总控从 04 清单校验字节，只加载 protocol、jobguard、winwatch、authority、evidence、supervisor 的基础设施定义。E0 无工作进程。外层单调墙钟、授权账、双目录写入不依赖主管心跳。
+-2. P01/P02 均先核销根，再启动主管。winwatch.new_process 以 STARTUPINFOEX 的 JOB_LIST 在创建时即分配外 Job，并挂起主线程。只有身份和清册相符才恢复。外 Job 由总控单独持有，限制 2/3 个活动成员，禁止脱离，最后句柄关闭杀树。主管的工作子树继承外 Job，工作端另在挂起期间加入 Guard 的内 Job。孙进程继承双重约束，单独做父子核对。宿主和总控不在待杀的自建 Job 内。
++2. P01/P02 均由外层先预占根，再启动主管，主管独立核销后才可创建工端。winwatch.new_process 以 STARTUPINFOEX 的 JOB_LIST 在创建时即分配外 Job，并挂起主线程。只有身份和清册相符才恢复。外 Job 由总控单独持有，限制 2/3 个活动成员，禁止脱离，最后句柄关闭杀树。主管的工作子树继承外 Job，工作端另在挂起期间加入 Guard 的内 Job。孙进程继承双重约束，单独做父子核对。宿主和总控不在待杀的自建 Job 内。
+ 3. 主管在 hello 后和允许孙进程退出前以 .ready 发布 PID，等待外层核对并创建 .ok。总控按约束的实际 Job 成员打开并保有代际句柄，从 OS 另取父 PID、命令、创建时间、进程镜像、退出码和清册。主管的报告只供对照。可以从 outside.json、外层副本和 inner/exit.json 交叉复核。
+ 4. 主管失联、拒绝或阻塞，外层 watch 的独立计时线程和主循环可发外 Job 终止，补扫已归属句柄。保留发令、返回、等待和末次清册。内层故障时 Guard.fire 先停派，关 Job 与句柄检查不依赖写日志。阻塞到硬限由 Ceiling 退出总控，外 Job 最后句柄关闭兜底。宿主另限整批。异常退出不自动取得清树结论。
+ 5. 主目录保存全量，备用目录保存授权、根、核销、主管摘要、独立清册、审计与时间凭证、封账和可写时的故障报告。两卷不同不证明独立物理磁盘。完整原量不能用备份摘要替换。信任受控本机、冻结代码、文件访问权限和 JP 传入的外部摘要，不防同权限蓄意改写。
+--- v321/07_授权核验与根槽核销.md
++++ v322/07_授权核验与根槽核销.md
+@@ -3,9 +3,12 @@
+ 
+ 1. 审核人、JP 各自在本人原文写明 19、20、04_program.json 三个完整 SHA-256 和肯定决定。审核标识 A1_REVIEW_PASS_E0_E1，JP 标识 JP_AUTHORIZE_E0_E1_ONCE。保留完整 UTF-8 原话、身份、日期和出处，分别为 JP_AUTH/A1.txt、JP_AUTH/JP.txt。若存在条件未完成、撤销、否定语义或歧义，拒绝送入入口。禁止数学 Agent 补写认可标识。
+ 2. 经 JP 核对的 JP_AUTH/record.json 是单个对象。键 policy 精确复制 authority.POLICY，JP、review、task、norm、programs 分别为两原文、19、20、04 的小写 SHA-256，decision 为 JP 的肯定标识。禁止重复键、其他键、隐含授权。JP 须在受信独立渠道直接给出此文件字节摘要 RecordPin 和清单摘要 ProgramPin。程序核对哈希、字段、范围、原文标识及版本。摘要只能验证同版，不能鉴别签字人的真实身份。由 JP 本人核对原文和两个命令输入，禁止从待验目录自取摘要充当批准。
+-3. POLICY 固定 Paraxis-Supervisor-E01-v321/1.1，阶段 E0、E1，单元数组依次为根、工作、孙、体、请求、秒。P01 为 1/1/0/31/192/36，P02 为 1/1/1/31/193/40。受测树总上限 2；总、批、E0、E1、外围为 2450/240/120/120/44，保护 7。首次失败或 P02 后停，不重试，不开后续、替代、调试、注入、恢复、机器人及实案入口。
++3. POLICY 固定 Paraxis-Supervisor-E01-v322/1.2，阶段 E0、E1，单元数组依次为根、工作、孙、体、请求、秒。P01 为 1/1/0/31/192/36，P02 为 1/1/1/31/193/40。受测树总上限 2；总、批、E0、E1、外围为 2450/240/120/120/44，保护 7。首次失败或 P02 后停，不重试，不开后续、替代、调试、注入、恢复、机器人及实案入口。
+ 4. 宿主排他建 outer.console，外层排他建两个固定目录，任何一处既存即停。完成 E0 后对 spec 重建比对，approve 校验授权、版本、域、P01 前件、截止。以固定路径 P01.root 或 P02.root 的首次排他创建为唯一根预占，存完整 spec、摘要、主管父 PID、时刻和截止。主卷成功后备用卷同名存证，必须两份刷盘回读一致才允许主管。跨卷不宣称原子事务，任何半写、空文件、单边完成或冲突均按已占或占用未知封存，禁止重置。
+ 5. 主管重新验证，claim(ident,spec_sha,D) 校验父代、根、键、内外截止和最早限制，排他创建 .redeemed。Journal.unit、Kernel.begin 的 root_reserved 与 root_started 是同根消费轨迹，不能再扣一槽。尚未有 unit 时由外根判已占。P02 锚定前还须完成 15 的整组前缀复核和 P01.release 双卷落盘回读。申请时重核摘要与失败标记。换运行 ID、改路径、重启、删除文件均不得恢复。尝试启动后即使未到根也先停审。无自动续租。
+ 
+-## V1.1 授权解析
++## V1.2 授权解析
+ 先锁定原字节摘要，再对 UTF-8 对象逐层保留键值对解析。键在转义解码后重复立即判退，包括 policy、units 和嵌套对象。parse_constant 拒绝 NaN、Infinity、−Infinity。授权数值全部为整数，parse_float 也拒绝小数及指数形式，防止超范围数值转成无穷。规范化 JSON 按类型比较，布尔值不可代替计数。原始字节用于 pin，不以规范化结果替代原指纹。首验、主管重验、放行复核和批后回放均执行此规则，独立回放另有同义解析与固定政策，不导入主管。拒绝条件不能由肯定词子串覆盖。当前无新授权文件。
++
++## 新批次边界
++旧 v321 的 RecordPin、ProgramPin、人员审核、启动回执、占用及未用时限均不得移用。新批次须独立审查与授权，JP 应明确接受 18 所列新批预算和两条新目录，不能从一般性的继续工作推定。旧 08 启动器如字节相同，仅保留其文件身份。JP_AUTH 只在新批次获授权后建立。首六行原文采用明确约定的 UTF-8、LF 和结尾规则，同时另存消息原件。以实际原文文件和实测记录散列为准，不自动增删签批内容。批次唯一身份为版本、记录摘要、槽及键的组合。
+--- v321/08_environment.json
++++ v322/08_environment.json
+@@ -7,9 +7,9 @@
+   "system": "Windows 11 Pro 26H2 x64",
+   "boot_observed": "2026-12-09T16:22:55.546745+08:00",
+   "qpc": 10000000,
+-  "code": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审\\03_program",
+-  "primary": "E:\\Paraxis\\Supervisor_E01_v32",
+-  "backup": "C:\\Users\\TX\\Paraxis_E01_v32",
++  "code": "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_监督器独立专项_E0E1_v3.2.2_任务书送审\\03_program",
++  "primary": "E:\\Paraxis\\Supervisor_E01_v322",
++  "backup": "C:\\Users\\TX\\Paraxis_E01_v322",
+   "env": {
+     "SystemRoot": "C:\\WINDOWS",
+     "WINDIR": "C:\\WINDOWS"
+--- v321/08_执行环境与命令.md
++++ v322/08_执行环境与命令.md
+@@ -1,8 +1,8 @@
+ # 仅供未来同版授权使用
+-待审根目录为 E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_监督器独立专项_E0E1_v3.2.1_任务书送审。便携副本只读审核，不得就地启动。送审时 08_environment.json、08_shell.json 给出绝对路径、启动域观察、架构、系统版本和解释器身份。不得在 03_program 内生成额外文件。
++待审根目录为 E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_监督器独立专项_E0E1_v3.2.2_任务书送审。便携副本只读审核，不得就地启动。送审时 08_environment.json、08_shell.json 给出绝对路径、启动域观察、架构、系统版本和解释器身份。不得在 03_program 内生成额外文件。
+ 
+ ## 授权后唯一入口
+-在已打开且无并发任务的 08_shell.json 指定 PowerShell 7.7.0 会话，以送审根为当前目录。由 JP 外部固定的启动器哈希和包清单比对同版后，调用下列命令。尖括号是未授权时不可运行的参数说明。只提交一次。由受信调用方保留宿主状态、原始错误流和唯一标准输出行，按 UTF-8 原样保全。成功末行须可单独按 15 复核。两个固定证据目录沿用 v32 名称以防通过版本变化获得重试，任何既存目录都禁用，不得清空。
++在已打开且无并发任务的 08_shell.json 指定 PowerShell 7.7.0 会话，以送审根为当前目录。由 JP 外部固定的启动器哈希和包清单比对同版后，调用下列命令。尖括号是未授权时不可运行的参数说明。只提交一次。由受信调用方保留宿主状态、原始错误流和唯一标准输出行，按 UTF-8 原样保全。成功末行须可单独按 15 复核。新目录只供 JP 另批的新批次使用。旧 v32 两卷不得修改、清理或作为新证据填充。新目录任一已存在即判退。
+ 
+     & .\08_launch.ps1 -RecordPin <JP单独签发的64位小写十六进制> -ProgramPin <JP确认的04摘要>
+ 
+@@ -18,4 +18,4 @@
+ ## E0 核对边界
+ * 入口核对 shell 镜像、版本和时钟频率，核对 JP 独立绑定的授权与 20、04 及逐件程序。Windows x64 build 26300/10075，CPython 3.12.6，指针 8，Startup/Extended/Info/Accounting/Limits 结构大小 104/112/24/48/144。QPC 10 MHz，实际启动域取 NtQuerySystemInformation(90) 前 16 字节，登记并在主管重核。历史 LastBootUpTime 是观察值，不能替代本次域，跨启动不得拼接。
+ * 08_dependencies.json 列 425 个绝对路径和小写摘要，含标准库源、编码、扩展、解释器和关键系统库的预定集合，全量核对。Python 有路径模块另取实际集合。操作系统内建及冻结模块依托镜像，系统转发库依托版本与平台，未声称穷尽动态 DLL。依赖变化、路径及大小写身份不明或新依赖先复审。主管及总控按 bootstrap 编译校验后的字节，工端仅加载 6 个业务空模块，禁止动态扩展。版本、载入和平台匹配均待动态验收。
+-* 主 E:\Paraxis\Supervisor_E01_v32、备 C:\Users\TX\Paraxis_E01_v32 固定 NTFS 卷标识见清单。只允许受控账户、无并发写、无转接及残存尝试；E0 核卷、排他创建、写入刷新与回读。未校核前禁止让受测进程运行。外层只初始化基础设施，禁止预探 Job、工端、别名或故障。嵌套 Job、活体观察与退出均留到对应单元。
++* 主 E:\Paraxis\Supervisor_E01_v322、备 C:\Users\TX\Paraxis_E01_v322 固定 NTFS 卷标识见清单。只允许受控账户、无并发写、无转接及残存尝试；E0 核卷、排他创建、写入刷新与回读。未校核前禁止让受测进程运行。外层只初始化基础设施，禁止预探 Job、工端、别名或故障。嵌套 Job、活体观察与退出均留到对应单元。
+--- v321/13_双层进程及退出三证.md
++++ v322/13_双层进程及退出三证.md
+@@ -4,3 +4,8 @@
+ * 双方分别核对受控 PID、创建 FILETIME、父代及句柄关联。外层以 IsProcessInJob、NtQueryInformationProcess 的 0/60、QueryFullProcessImageNameW 和冻结命令确认身份。绝不按同名进程、孤立 PID 或全局进程列表杀进程。未识别的子 PID 不作为直接终止对象。外层只杀所持本单元 Job 或已注册的原句柄。
+ * 退出三证须同时成立。第一，逐成员 WaitForSingleObject 证实退出，原创建时间一致，退出码为 0。第二，Job 计数 total 等于预登记累计、active=0。第三，Job 成员列表完整且为空。内层预期 1/2，外层预期 2/3。外层保存同代 GetProcessTimes 的严格退出次序，时次并列或证据矛盾不得仅凭推测通过。FILETIME 不用于计算预算。
+ * 主管阻塞由外部发 TerminateJobObject，补查直接句柄，保存事件和终态。主、备都不可写，或总控骤停，必须由执行人登记最后可证时间与未知区间并请求独立审核。超时仍需完成安全清理。关句柄、终止请求成功、无输出或单次快照均不足以签发退出证明。外层杀树无法验证的能力保留给 E3。不得在本批故意触发异常。
++
++## v3.2.2 外层清册补正
++主管 CreateProcessW 的标志为 0x0008000C，含扩展启动信息、挂起主线程和分离控制台。分离控制台不允许脱离 Job。工端仍为 0xC，指定孙仍为 8。任何未登记成员都拒绝，包含可能的控制台宿主。禁止按名称豁免，禁止从累计数减一。
++
++活体顺序为主管、主管加工端、仅 P02 再加指定孙。每次对登记角色与代次、实际 PID 多重集、累计数、活动数、因超限终止数逐项比较。全部活体必须同时在册。终态累计数须等于登记数、超限终止为 0、活动数为 0、列表为空。记录 started、counted、listed 和最终观察时刻，查询并非同一时刻的原子快照。发现矛盾直接停止。总控先在内存保留 census_rejected 或 census_error，先清理后尝试双写，骤停、无留存或截断时保留未决，不补造。主管和工端持有的原句柄不得用新开的同名 PID 句柄代替。
+--- v321/14_预算与截止.md
++++ v322/14_预算与截止.md
+@@ -1,4 +1,4 @@
+-# V1.1 单一绝对截止与首批时间账
++# V1.2 单一绝对截止与首批时间账
+ 仅限未来获批的首批。程序使用同一启动域、同一 QPC，频率 10,000,000 Hz。以下时戳统一是整数 ns，式中秒数先乘 10⁹。任何边界相等按未在限内完成处理。域不明、频率变化、时间倒退均停止。
+ 
+ ## D1 原点
+--- v321/15_验收判据与独立复核.md
++++ v322/15_验收判据与独立复核.md
+@@ -16,7 +16,7 @@
+ ## 复核方法
+ 03_program/evidence.py 仅用标准库，独立于主管和协议实现。unit 在下一单元前读取实际证据，batch 在交付前重复核对已生成件及双副本。执行后的独立审查可在有正式记录后按以下参数只读重放，不创建树、不补写流水。当前不得运行。
+ 
+-    & 'D:\python_exe_doc\python.exe' -I -S -B -X utf8 '.\03_program\evidence.py' 'E:\Paraxis\Supervisor_E01_v32' 'C:\Users\TX\Paraxis_E01_v32' <独立RecordPin> '.\JP_AUTH\outer.console' <独立保存的宿主末行原件路径>
++    & 'D:\python_exe_doc\python.exe' -I -S -B -X utf8 '.\03_program\evidence.py' 'E:\Paraxis\Supervisor_E01_v322' 'C:\Users\TX\Paraxis_E01_v322' <独立RecordPin> '.\JP_AUTH\outer.console' <独立保存的宿主末行原件路径>
+ 
+ 从送审根执行。第三个参数取 JP 当次确认的摘要。第五个参数须为受信宿主保存的唯一成功行，须含 qpc_ns 和 .seal 的大写 SHA-256，允许末尾一个换行。缺失、超限、摘要异常或错误流非空即不得通过。程序验证记录中所带的授权、版本、两份工件及每个槽的传输字节和回执，遇首错抛异常。无成功件时不尝试补造，限人工只读判定失败或未决。执行时生成的 review.json 是外层核验结果，不含尚未发生的宿主退出。审核人还须独立检查授权来源、程序及原件的同版性、未启动任何其他树、宿主的最终时间行和错误流、正式全部用时、侧录源限制与任何不明异常。不能以审核脚本自证自身可信。若动态环境不匹配，不得通过修改附件就地续跑。
+ 
+@@ -39,3 +39,6 @@
+ 2. unit 与 root_reserved 各见一次同根的 1→0。按 8/8/8/1/2/2/1/1 初始化并逐条 RESERVED 比较准确 before、after，每类减至 0。复核 CALLS_SEALED、inner_sealed 两份已用总数。禁止仅凭总和或相邻差验收。
+ 3. 由 09、10 的 wire 逐条展开主管全序。准备与写返回、worker_seen、各操作状态、孙登记与清册、四件持久化、终端、树封账和内封账须严格等列。profile 必须为 config → 仅 P02 的 alias → body 0…30 → terminal。末答 send_begin ≤ received ≤ verified ≤ 终端侧录 ns ≤ 主管 terminal 落盘记录时刻 < due。终端时刻是事件采样，不替代刷盘后的附加回读。日志链、消息、票、退出和封账独立核对。
+ 4. E0、单元及批次标志均为检查后汇总。时域、宿主退出、最终行及真实授权由审查人同时核对。不存在仅凭返回布尔值的放行路径。
++
++## v3.2.2 独立复核
++每次 live 及 final_snapshot 由独立读取器重建期望前缀。依物理角色、原始 PID、创建时间、实际观测顺序、受限预算与终态账户交叉判定。主管启动标志须再与冻结源码和 04 程序摘要交叉核对，记录中的 flags 属程序声明。不能把 flags 字段当成实际无附加控制台的操作系统独立证明。若有额外成员，不得先过滤再验收。最终清册不得替代任何活体快照。
+--- v321/18_三账及准备工作量.md
++++ v322/18_三账及准备工作量.md
+@@ -1,17 +1,12 @@
+-# 2026-12-13 离线准备记录
+-* P 独立登记本次首个离线采样，北京时间 14:14:23.067907，perf_counter_ns=337886512915500。包外回执给出本次末采样和差值。覆盖原件核对、静态阅读、程序编制、静态解析、文档编制、封包和回读之间的经过时间，含交互和工具等待，不能当成净人工工时。前三笔为 748.1191369、886.8993862、1199.6603858 s，合计 2834.6789089 s。前后未采区间不补零，时钟同域采用当前同机同次启动假设，未经正式执行钟认证。
+-* E 为工程规划。78 单元、65 棵受测树上限，预计 599+309=908 s，硬限 1832+618=2450 s。首批 240 s 在其中，尚未开放。原 16 项只作历史备选，额外 8 个调试和复验单元全部封存。E0、P01、P02 启动、调试、故障注入、真实 Job 测试、树、正式预占及正式时钟均为 0。程序编制和静态解析不计正式 E 调用。
+-* M 保留 12530/24000，余 11470。G0 可派发 0 s，旧 619.9179538 s 未整体获准排除，净余额未决。G1 0/9、底层 0/279、整机晋级 0。未打开真实数学入口或输入。O7P7–N16–W0、理想 15 kg、主对照 ±49°、指定路径探索 ±51°、N-A 曲柄口径全部不变。
++# 原有消耗与本版拟议批次
+ 
+-|阶段|单元 s|外围 s|合计 s|
+-|---|---:|---:|---:|
+-|E0|0|120|120|
+-|E1|76|44|120|
+-|E2|510|60|570|
+-|E3|418|82|500|
+-|E4|500|70|570|
+-|E5|220|50|270|
+-|E6|108|72|180|
+-|E7|0|120|120|
++## 已发生
++v3.2.1 的 E0 获程序准入，P01 已使用 1 根、1 树，P02 原位封存。正式批次未通过。E0 用时 3.8167663 s，P01 起点到两句柄关闭后采样 0.3941914 s，批起点至宿主捕获异常 4.3003243 s。后两者相互包含。无正式完成时钟，尾段未知，不退款、不冲正。原件见依据/旧批失败原件.zip，SHA-256 为 C6EC789BC7F3E3928D70444BE77D4959F5B974D448E3BAB578DCF10BC17414C9。
+ 
+-本轮无正式执行凭据、无原有余额转入。旧记录中的审核角色和历史失败均原样保留。
++## 需要单独决定的范围
++提议由 JP 明确批准一批独立的修订版整链验证。现阶段只做离线编制。新批并非 v321 的余额或自动续跑。未经明确新批准全部动态额度为零。旧批不再打开。旧 78 项、65 棵树、2450 s 是完整方案规划，不代表已全部授权。8 项条件单元仍封存。旧 R1 调试和复验不因本方案启用，不能把离线检查充作 R1 动态调试。
++
++新批只拟议 E0 120 s、P01 36 s、P02 40 s、外围 44 s，最多两根两树，共 240 s。P02 仍须 P01 整链双卷放行。新旧两批合并最多实际占 3 根及 3 棵树，旧 P02 不计已耗。新批若获批，新增上限按独立 240 s 明列，不能宣称原 2450 s 全矩阵仍可按原上限不扣减执行。程序中的 2450 s 只是更宽的规划截止，240 s 和子限先行。建议规划先按前批整段 240 s 暂扣并给新批预留 240 s，按 2450−240−240=1970 s 给出后续规划天花板。此为保守规划示例，未确认的尾段另核，无新增执行权限。若原规划不能容纳本次独立重验，重新裁定前不开工。
++
++## 三账
++P 历史离线准备已观测 3395.5280561 s，范围止于 v321 送审，之后未采样区间未知。本版另列离线观测，不计为 E 执行。M 12530/24000，余 11470。G0 可派发 0 s，G1 0/9、底层 0/279，本次实案及晋级均 0。共同几何、质量、角窗不变。E2～E7、CAD、机器人、注入、替代、重试和恢复一律关闭。
+--- v321/19_首批正式执行任务书_V1.1.md
++++ v322/19_首批正式执行任务书_V1.2.md
+@@ -1,17 +1,22 @@
+-# Paraxis 监督器可靠性与执行基础设施独立验证专项 E0＋E1 首批正式执行任务书 V1.1
++# Paraxis 监督器可靠性与执行基础设施独立验证专项 E0＋E1 修订版首批正式执行任务书 V1.2
+ 2026-12-13　项目负责人 JP / jupiterust　数学 Agent 编制　分析 Agent 1 独立技术审核　JP 最终审核与授权
+ 
+ **待审稿。对本稿的编制授权不产生执行权限。** 当前不得执行 08_launch.ps1、runner、工作端、Job 或任何空测试。JP 的后续正式原始授权与其他必要条件齐备才可单次启动。
+ 
++## 0　此次要决定的事项
++v3.2.1 的 P01 失败维持，旧授权只用一次，不得复用。此次仅提请对新 v3.2.2 一次独立 240 s 整链验证作整体决定。涉及已消耗的 P01 同名工况重新执行一次、新证据根及独立时间账，见 18。只有 JP 在分析 Agent 1 同版复核后明确另批上述事项并提供新授权，才能执行。旧根、旧 P02 和所有条件槽不得解封。新批程序任何首错仍立即停止。
++    
++主管启动必须按 13 采用分离控制台、挂起和创建时纳入外 Job。总数不作折扣。清册前缀与终态必须依 15 同步独核。主管指令启用前不对未知 PID 操作。旧故障只能作为风险证据，不能预判附加进程身份。启动器 SHA-256 为 FEA4F2D72EE2F4C84D208D7A253D3B3709537088477AA34D28FD39274A600CC3。
++
+ ## 1　提交标的和适用范围
+-项目 ID Paraxis-Supervisor-E01-v321。程序 v3.2.1，仅 EMPTY31。审核对象是本文与下表绑定的全部规范附件，附件不得单独替换。
++项目 ID Paraxis-Supervisor-E01-v322。程序 v3.2.2，仅 EMPTY31。审核对象是本文与下表绑定的全部规范附件，附件不得单独替换。
+ 
+ |文件|SHA-256|
+ |---|---|
+-|20_规范附件指纹.csv（34 项）|9F07E45C8C180431627CDBA517B3104A4ED667721278EC02D9F0558CFD6CF59A|
+-|04_program.json（13 个 Python 文件）|7010DFD4A48C4DF8A2275E8928B948F5AD1A6CC3974E91C5704DDA1A899041A8|
++|20_规范附件指纹.csv（34 项）|968E847E6C306201E0A745C4B5C9FE5D26558EA04EF46B23ED70BF5038DB1022|
++|04_program.json（13 个 Python 文件）|A463D0975BD04C9E3AB6B34B0AB7AED06208412E82ABAE1BFCB45EF6647E2E05|
+ 
+-20 的相对路径、字节数与小写摘要锁定程序、环境、启动器、事件表及 06～18 规范。其中 17 的后续行仅约束未开放范围。01 为本轮编制授权摘录，02、04 差异、05、21 与依据目录供溯源。本文自身指纹由 21、ZIP 及包外回执提供。若发现程序和规范冲突，不得择宽执行，立即送审。程序、配置、判据或必要依赖变更，须重新核版。
++20 的相对路径、字节数与小写摘要锁定程序、环境、启动器、事件表及 06～18 规范。其中 17 的后续行仅约束未开放范围。01 说明本次编制边界，02、04、05、21 和依据目录供溯源。本文自身指纹由 21、ZIP 及包外回执提供。若发现程序和规范冲突，不得择宽执行，立即送审。程序、配置、判据或必要依赖变更，须重新核版。
+ 
+ 首批回答两个问题。冻结入口能否在一次有效授权下完成无孙进程的正常链；同一许可实现能否在双成员、嵌套和真实函数对象别名情况下保持逐项可核。不得从正向成功推断负向拦截可靠、超时清理可靠或机器人数学能力。
+ 
+@@ -26,7 +31,7 @@
+ 
+ 以 14 的单调起点、有效前缀和域为准。每一单元取专项、批、阶段、父、单元五个截止的最小值，保存原值。最少提前 7 秒触发保护，最迟相对单元起点为 29/33 秒。有效更早截止优先。主管和独立总控都必须执行保护，退出与所有清册须在时限内确认。E1 外围按实际合规单元耗时扣除，含首尾和审核结果交付。异常清理不得省略，不足时停止后继并记录超限。已批纯等待双钟同步排除原则保留，本版无中途自动停审、暂停或恢复入口。
+ 
+-### 3.1　V1.1 绝对时间验收
++### 3.1　V1.2 绝对时间验收
+ 取同一 QPC 域的 S、A、B、post 与频率，按 14 核 t0=A−(B−S)。两单元的结束只认各自 .close 双卷回读后采样 f，u=f−anchor。E0 终点、单元终点及外层交付不得用写前时刻替代。宿主、总控和回放共同执行
+ 
+     D = min(t0+2450s, t0+240s, T+120s, T+u₁+u₂+44s)
+--- v321/20_规范附件指纹.csv
++++ v322/20_规范附件指纹.csv
+@@ -1,35 +1,35 @@
+ path,bytes,sha256
+-03_program/authority.py,7258,bd569d58acdcf643e6f2a9f15c3859708944e5f4a37f30f923e00479a4b3092c
++03_program/authority.py,7258,4c33bc5c265e14eafcf2b07934b9b18e9d92beab6973800059be2e5446880883
+ 03_program/empty/geometry_ops.py,633,b1e0d3b9efc8331636902bb2c5aab950acf590ec0020cb98682311becd638c8e
+ 03_program/empty/legacy_terms.py,650,afc3432bdcf5332822d63f56241f5a5b1ae8cd165daa52993df444c72a0eb3ba
+ 03_program/empty/proof.py,341,7822d64626e6234209ccfa4bb338bcacca94fa3eaa83a11e379d895c3bc03449
+-03_program/evidence.py,22536,bf26a6de3c4d2f3a8ef816bb749ddbf6fa12bc712f808b56be7a838361f5c5a5
+-03_program/jobguard.py,8503,8482b720d4e13201fb37f853eb2a78d91dda80f99a0faf43b7fd3e4995d3f65e
++03_program/evidence.py,24119,476f24e0baddea47757b542585aaf3f93fe7ccdbcb7531ef7aa2a9a8aaebd392
++03_program/jobguard.py,8563,0738058b14e52dc33a9fc16e24d31d182794bc6b672d40658ec54f8863757692
+ 03_program/payload.py,1493,33e1f111b7eb82c15e88c4e42b524135271c80688be31f05c773298cb8bb21ae
+ 03_program/ports.py,6254,6219e008b8dc666bd03dac89645604b6f1ff5ff70f86a91bbce2ac7f583f6cac
+ 03_program/protocol.py,11309,1577376cd902b92eca22010ec84bc1cf62525ea8bf48ea48cd90dcfbbda87f70
+ 03_program/runner.py,8350,f657322aace077c0dfa43e717fac494ee324e808650cb7b1901e032233eb48eb
+ 03_program/supervisor.py,9368,fe41ad349f004ee3cb6119b666e961e210cb265a5e35d8ae354e59fc2d5f124f
+-03_program/winwatch.py,6657,8a1132681316b124ec087b319524ce0b6feb3e8808eff84dddb0632938690a13
++03_program/winwatch.py,8104,be5d797dd07e1fbed9fe944fa3f7bbc92e2f1ac52abe94bcd8a8b1bd0263f315
+ 03_program/worker.py,6333,cb75cfc8c2414f57205b57bc7f8ab0d0a23c362f86464e41c5db7ba484463b55
+-04_program.json,1113,7010dfd4a48c4df8a2275e8928b948f5ad1a6cc3974e91c5704dda1a899041a8
+-06_独立总控与进程关系.md,2382,4d926c041865ec1ae20b98ef9b828b6ba8b07cd84df8a78ed68cb481d0ecc595
+-07_授权核验与根槽核销.md,3394,c6e2ae869694bb396133e70683334b85f4252551dcfecd9da63943435eed923d
++04_program.json,1126,a463d0975bd04c9e3ab6b34b0ab7aed06208412e82abae1bfcb45ef6647e2e05
++06_独立总控与进程关系.md,2433,f62b7afbd0ccf13f97e8c71b72360287ac6ecdb4b2c98db26bcd330c061f965e
++07_授权核验与根槽核销.md,4006,b64edf630043132067ced3748cd56336cad14c3d6544497ea0ee7dee5cc7ceae
+ 08_dependencies.json,48483,090f01a59f41c00bcabd3ab014f2e77d31b5c05712c5022b1f84fdf9de96b638
+-08_environment.json,837,a0b733a99f8f61d4675d00c7108dcaf1361513f3e79e06827070ebfce1a59323
++08_environment.json,839,b969c1050fd247ba579371b4aefa6c9497d02881dcc89a6c611d8752be0acdd8
+ 08_launch.ps1,5292,fea4f2d72ee2f4c84d208d7a253d3b3709537088477aa34d28fd39274a600cc3
+ 08_shell.json,269,ec7248d02a0a02e324c9925bd766f88181c0a46f9a675c15ab702a92e438dfa9
+-08_执行环境与命令.md,3535,d16d451e762deeade443f4f8b6a7282de40ab0286e5335cf54aa3ccde6e2d6c9
++08_执行环境与命令.md,3556,20691e44938e840008d075d5c37df2c1da7b508fb54f5b4e9bf55aadd363da58
+ 09_events.json,7858,e90088e37a52dd553c4cc4ca1db1f2b4fcee24d1dfa56ad3f201683284a78eec
+ 09_P01正向定义.md,1314,44a01f8f517dabb1bb3edae9f8b10ab5c90f92a238a7d4e75e13cc3a4587de8c
+ 10_events.json,7866,21c8befdac717cefd78e890c21c53332ac9cd37d748ff80cd86f86c3a90ee6a6
+ 10_P02正向与别名.md,1402,b06320a6e632022acced7c780e2de51a0f743d49ee3680059b1bfa5b5df6ace2
+ 11_许可与首尾通信.md,2614,f72a8d2bb49125ac7099b9b7e0dbeac7ba712f1808e4c73bf4c3906d8bc2d3fd
+ 12_原量与封账.md,2024,7ea4774c20848cce5fd2f16bec8c6196bc996e8709587f6a1fecf0d677248a16
+-13_双层进程及退出三证.md,1783,5bc9b1422d514f6cf09d190e6d2abcaa57e20f7a4d91806ec4e7383b139a326d
+-14_预算与截止.md,4684,c0825a77a03c6433560a4a8360e5ab5f97503b045a158940d0e1c768fec02697
+-15_验收判据与独立复核.md,5531,38e9f8921069d0de5f217f00d116f8f88c9d4e40c133e4ca9c0c3226e315f8d1
++13_双层进程及退出三证.md,2767,42497e8a3a34fe86cd7d67f07196d09882c50f1ab8d3a7560a65264ab88940aa
++14_预算与截止.md,4684,0d7164fed4e6b03232f367dbf10a829102dadc65e95daea4e7eb99b78165ef8a
++15_验收判据与独立复核.md,6022,b29435737a9624fe70577a2599a2d97faa1fcf97cb75dfcb4d420822337aee0a
+ 16_停点封存及恢复限制.md,2377,584ae48a762a7e20d0044a5d8dee924a33a0703b16fbe28f885c6f5e640a2f96
+ 17_修订矩阵.csv,24025,dfc80e5f220358740bc1c953855b888534ac90d96e37178af8a1426e3adf500b
+ 17_后续矩阵勘误.md,2522,297bf40273e35383ffa796511f9596e7619ac0242ed1150943124b4f58485909
+-18_三账及准备工作量.md,1552,2ab125929a9d4486995acad1149aeb1e5ddf5edf59813c5e315bc5701489ee67
++18_三账及准备工作量.md,1994,ec840e2f56dae5db063c44b554bf130ae5b523fb1e4740711917976a76ae65cd
