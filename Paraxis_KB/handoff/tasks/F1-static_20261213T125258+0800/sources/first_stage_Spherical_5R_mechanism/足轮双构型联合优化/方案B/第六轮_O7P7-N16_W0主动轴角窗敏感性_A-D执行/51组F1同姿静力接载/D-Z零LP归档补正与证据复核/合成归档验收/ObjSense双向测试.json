@@ -1,0 +1,12 @@
+{
+  "minimize": {
+    "enum_type": "ObjSense",
+    "name": "kMinimize",
+    "value": 1
+  },
+  "maximize": {
+    "enum_type": "ObjSense",
+    "name": "kMaximize",
+    "value": -1
+  }
+}

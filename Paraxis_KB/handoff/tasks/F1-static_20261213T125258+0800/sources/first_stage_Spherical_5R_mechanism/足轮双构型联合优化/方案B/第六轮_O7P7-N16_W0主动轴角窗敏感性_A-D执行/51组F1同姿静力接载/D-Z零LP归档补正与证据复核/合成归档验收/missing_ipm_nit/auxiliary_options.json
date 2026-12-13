@@ -1,0 +1,10 @@
+{
+  "options": {
+    "sense": {
+      "enum_type": "ObjSense",
+      "name": "kMinimize",
+      "value": 1
+    },
+    "fixture_only": true
+  }
+}

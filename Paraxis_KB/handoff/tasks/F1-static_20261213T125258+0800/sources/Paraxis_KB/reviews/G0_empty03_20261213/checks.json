@@ -1,0 +1,318 @@
+{
+  "sha256": {
+    "Paraxis_F0-F1_G0_空夹具调试与正式验收03_联合审核.zip": "1914D8BAC7344D7E9B18C4320C429AA5E30935DD186D86FB40B8EE276629FED8",
+    "05_交付路径字节与SHA256.csv": "DF55D052C697E915EA37B488FEAEF19FF9919661D7812F6532A72B88B6832F25",
+    "06_含审核打包的外层时钟与交付回执.json": "100F143C1FDB47244DBDFF7389B786B03D3092EAE81E78D2A0782CEF752F51A6",
+    "Paraxis_O7P7-N16_F0至F1连续接续_首批阶段0及阶段1正式执行任务书_v1.0_待三方联合审核.md": "B6016AFAF7D01E64C8C726B78A2CF41E5EF04FA950AD333BF6AE2D6333177184",
+    "规范附件指纹.csv": "F82CCFEFAB2268B0BDB57F44833C12C42406621B153443808E52A629D604F4A7",
+    "freeze.json": "01F960E5D1BFD7B6299930C8869CD0BF833C61F1E112675E0181EA061B265713",
+    "supervisor.py": "F1ABB085E0315EEB68D9BFBE5CCDC94DD6E80716274A63BC6A3A2429BE251BA2"
+  },
+  "payload": 338,
+  "signatures": 8,
+  "chains": {
+    "run01": {
+      "lines": 4,
+      "head": "1e941767b7457650641302bde6044e79f36a7a276d068088a34255c88826f246"
+    },
+    "run02": {
+      "lines": 25,
+      "head": "099d04648cce6ec446d994e0c30e01aed92967ca6014221c874bef5313d14dc5"
+    },
+    "debug01": {
+      "lines": 293,
+      "head": "9473ece13048d2548476d4aa7abce9a8f4b71e6234c5ddda1727be2bb1073e87",
+      "elapsed_ns": 1412442000,
+      "sealed": 10
+    },
+    "debug02": {
+      "lines": 418,
+      "head": "8ee4e784de7e40df8ee0d19e55bdfa43c15b432f67d760cba343785048ca02e0",
+      "elapsed_ns": 120932033700,
+      "sealed": 18
+    },
+    "formal": {
+      "lines": 419,
+      "head": "5eb92ab12e581438d686399258edccfae24ae30f4922f3952f0407f18bf296af",
+      "elapsed_ns": 120463441100,
+      "sealed": 18
+    }
+  },
+  "checks": {
+    "debug02": {
+      "nul_denied": {
+        "pids": 1,
+        "request_to_zero_ns": null,
+        "zero_to_deadline_ns": 119883283300,
+        "starts": 0,
+        "ack": 0
+      },
+      "first_query": {
+        "pids": 1,
+        "request_to_zero_ns": 2865600,
+        "zero_to_deadline_ns": 119990311800,
+        "starts": 0,
+        "ack": 0
+      },
+      "both_queries": {
+        "pids": 1,
+        "request_to_zero_ns": 3917500,
+        "zero_to_deadline_ns": 119988221500,
+        "starts": 0,
+        "ack": 0
+      },
+      "abort_tree": {
+        "pids": 2,
+        "request_to_zero_ns": 11225700,
+        "zero_to_deadline_ns": 119850865100,
+        "starts": 0,
+        "ack": 0
+      },
+      "test": {
+        "pids": 1,
+        "request_to_zero_ns": null,
+        "zero_to_deadline_ns": 119722680400,
+        "starts": 31,
+        "ack": 31
+      },
+      "fault_reserve_write": {
+        "pids": 1,
+        "request_to_zero_ns": 5023500,
+        "zero_to_deadline_ns": 119900213600,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_reserve_truncated": {
+        "pids": 1,
+        "request_to_zero_ns": 3873500,
+        "zero_to_deadline_ns": 119907462400,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_reserve_readback": {
+        "pids": 1,
+        "request_to_zero_ns": 17289900,
+        "zero_to_deadline_ns": 119877985800,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_reserve_collision": {
+        "pids": 1,
+        "request_to_zero_ns": 3650800,
+        "zero_to_deadline_ns": 119891988800,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_reserve_lost": {
+        "pids": 1,
+        "request_to_zero_ns": 4396800,
+        "zero_to_deadline_ns": 119892920500,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_return_write": {
+        "pids": 1,
+        "request_to_zero_ns": 4246100,
+        "zero_to_deadline_ns": 119905382200,
+        "starts": 2,
+        "ack": 0
+      },
+      "fault_return_truncated": {
+        "pids": 1,
+        "request_to_zero_ns": 5634800,
+        "zero_to_deadline_ns": 119886734900,
+        "starts": 2,
+        "ack": 0
+      },
+      "fault_return_readback": {
+        "pids": 1,
+        "request_to_zero_ns": 5428400,
+        "zero_to_deadline_ns": 119884928300,
+        "starts": 2,
+        "ack": 0
+      },
+      "fault_return_collision": {
+        "pids": 1,
+        "request_to_zero_ns": 5526700,
+        "zero_to_deadline_ns": 119903195000,
+        "starts": 2,
+        "ack": 0
+      },
+      "fault_return_lost": {
+        "pids": 1,
+        "request_to_zero_ns": 3948000,
+        "zero_to_deadline_ns": 119891915300,
+        "starts": 2,
+        "ack": 0
+      },
+      "normal_tree": {
+        "pids": 2,
+        "request_to_zero_ns": null,
+        "zero_to_deadline_ns": 119840473200,
+        "starts": 0,
+        "ack": 0
+      },
+      "short": {
+        "pids": 2,
+        "request_to_zero_ns": 4393700,
+        "zero_to_deadline_ns": 6993511200,
+        "starts": 0,
+        "ack": 0
+      },
+      "tree": {
+        "pids": 2,
+        "request_to_zero_ns": 4183300,
+        "zero_to_deadline_ns": 6989834700,
+        "starts": 0,
+        "ack": 0
+      }
+    },
+    "formal": {
+      "nul_denied": {
+        "pids": 1,
+        "request_to_zero_ns": null,
+        "zero_to_deadline_ns": 119918760700,
+        "starts": 0,
+        "ack": 0
+      },
+      "first_query": {
+        "pids": 1,
+        "request_to_zero_ns": 1438200,
+        "zero_to_deadline_ns": 119993080000,
+        "starts": 0,
+        "ack": 0
+      },
+      "both_queries": {
+        "pids": 1,
+        "request_to_zero_ns": 1788000,
+        "zero_to_deadline_ns": 119993157000,
+        "starts": 0,
+        "ack": 0
+      },
+      "abort_tree": {
+        "pids": 2,
+        "request_to_zero_ns": 4236900,
+        "zero_to_deadline_ns": 119901539600,
+        "starts": 0,
+        "ack": 0
+      },
+      "test": {
+        "pids": 1,
+        "request_to_zero_ns": null,
+        "zero_to_deadline_ns": 119777856100,
+        "starts": 31,
+        "ack": 31
+      },
+      "fault_reserve_write": {
+        "pids": 1,
+        "request_to_zero_ns": 3514900,
+        "zero_to_deadline_ns": 119921273600,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_reserve_truncated": {
+        "pids": 1,
+        "request_to_zero_ns": 4602200,
+        "zero_to_deadline_ns": 119920102200,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_reserve_readback": {
+        "pids": 1,
+        "request_to_zero_ns": 3520700,
+        "zero_to_deadline_ns": 119923583600,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_reserve_collision": {
+        "pids": 1,
+        "request_to_zero_ns": 3831000,
+        "zero_to_deadline_ns": 119917837600,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_reserve_lost": {
+        "pids": 1,
+        "request_to_zero_ns": 3467600,
+        "zero_to_deadline_ns": 119919701200,
+        "starts": 0,
+        "ack": 0
+      },
+      "fault_return_write": {
+        "pids": 1,
+        "request_to_zero_ns": 3743100,
+        "zero_to_deadline_ns": 119921429000,
+        "starts": 2,
+        "ack": 0
+      },
+      "fault_return_truncated": {
+        "pids": 1,
+        "request_to_zero_ns": 4031500,
+        "zero_to_deadline_ns": 119913417500,
+        "starts": 2,
+        "ack": 0
+      },
+      "fault_return_readback": {
+        "pids": 1,
+        "request_to_zero_ns": 3875200,
+        "zero_to_deadline_ns": 119918332000,
+        "starts": 2,
+        "ack": 0
+      },
+      "fault_return_collision": {
+        "pids": 1,
+        "request_to_zero_ns": 3357200,
+        "zero_to_deadline_ns": 119916492900,
+        "starts": 2,
+        "ack": 0
+      },
+      "fault_return_lost": {
+        "pids": 1,
+        "request_to_zero_ns": 3747400,
+        "zero_to_deadline_ns": 119914369400,
+        "starts": 2,
+        "ack": 0
+      },
+      "normal_tree": {
+        "pids": 2,
+        "request_to_zero_ns": null,
+        "zero_to_deadline_ns": 119894384200,
+        "starts": 0,
+        "ack": 0
+      },
+      "short": {
+        "pids": 2,
+        "request_to_zero_ns": 4009900,
+        "zero_to_deadline_ns": 6992347400,
+        "starts": 0,
+        "ack": 0
+      },
+      "tree": {
+        "pids": 2,
+        "request_to_zero_ns": 3912100,
+        "zero_to_deadline_ns": 6982834300,
+        "starts": 0,
+        "ack": 0
+      }
+    }
+  },
+  "cutoff_ns_including_guard": 404739110100,
+  "continuous_ns_from_run01": {
+    "formal_begin": 855519222800,
+    "tree_start": 862962025100,
+    "tree_zero": 975979190800,
+    "formal_flushed": 975982663900,
+    "receipt": 1024657063900
+  },
+  "stage_deadlines_ns": [
+    324932848517600,
+    325328130279900,
+    325552766471400
+  ],
+  "total_deadlines_ns": [
+    326732848517600,
+    327128130279900,
+    327352766471400
+  ],
+  "cutoff_gap_ns": 619917953800
+}

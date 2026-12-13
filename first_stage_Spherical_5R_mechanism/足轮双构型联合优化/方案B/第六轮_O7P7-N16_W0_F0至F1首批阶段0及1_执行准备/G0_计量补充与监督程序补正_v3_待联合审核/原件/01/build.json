@@ -1,0 +1,25 @@
+{
+  "slices": {
+    "65": "unit rx ry coordinates points inverse physical_coords independent pair_distance cylinder_sdf",
+    "229": "overlap_radial without_inner projection xy_polygon_sdf extrude_sdf box_sdf",
+    "66": "obstacle_list min_witness pins geometry",
+    "85": "distance_components_from_points",
+    "84": "near spherical_ray columns_cross differentiate_leg upper_drive"
+  },
+  "d_sources": [
+    "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\d_sources.py",
+    "942ADFB0306E5C869066D7ACB1DED42CCC03BE5E4379C8FB7B53FD118A252C36"
+  ],
+  "sliced": "static_fields uses original D0 signed triangles; no standing evaluation, equivalent geometry globals; legacy_terms adds bottom wrappers, removal of clip and ring min trace",
+  "approval": "# 第六轮 F0→F1 首批任务书 v1.0 · JP 的 N-A 裁定与分析 Agent 2 审核记录\n\n2026-12-13 北京时间 · 分析 Agent 1 登记 · 适用于 O7P7–N16–W0 当前数学模型及本批任务书 §2.2 签批项 N。\n\n## JP 原话\n\n> 好的，我同意采用N-A曲柄角限口径，N16 当前数学模型采用方案 A：不额外设置独立曲柄角度硬限，遵循冻结闭环几何、原装配支和传动可逆性，记录四曲柄角度需求。\n\n来源为 JP 在本会话的直接决定。**N 项已裁定为 N-A。** 四曲柄按各自 E0 零位和物理外向轴记录角度需求。保留原支号、杆长、传动、闭合及具名代理等适用硬行。±49° 与该路径的 ±51° 仅及八腿轴。实机止挡、控制器限位及真实行程仍待证。如发现另有有效冻结硬限或同版硬冲突，按原任务书停报，不能静默忽略。\n\n## 分析 Agent 2 正式审核意见\n\n以下由 JP 同条消息转交，保留文字和项目顺序。\n\n> 技术同意\n>\n> **正式执行任务书 V1.0**\n>\n> - 同意研究目标和唯一指定路径。\n> - 同意 ±51°路径探索窗及 ±49°主基准对照。\n> - 同意 N-A。\n> - 同意 K00、K08 两个条件重建槽。\n> - 同意七个内部节点。\n> - 同意 279 次底层子操作上限。\n> - 同意 2,700 秒总墙钟。\n> - 同意失败封存和外层监督要求。\n> - 要求补充 N-A 正式裁定关联。\n> - 要求执行前完成监督器和原生入口空验。\n>\n> **审核结论：附条件同意，不要求退回重写。**\n\n本记录对应正式任务书。原提案的十项意见保留在原编制依据。未取得分析 Agent 2 单独签名文件、逐件核验范围或其回读的完整指纹，以下为分析 Agent 1 在工程原件上复核的版本。三方核版时请将接收版本与下表对应。\n\n## 版本与依赖\n\n| 依据 | 字节 | SHA-256 |\n|---|---:|---|\n| [任务书 v1.0](../../../first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/Paraxis_O7P7-N16_F0至F1连续接续_首批阶段0及阶段1正式执行任务书_v1.0_待三方联合审核.md) | 25,333 | B6016AFAF7D01E64C8C726B78A2CF41E5EF04FA950AD333BF6AE2D6333177184 |\n| [规范附件表](../../../first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/规范附件指纹.csv) | 1,941 | F82CCFEFAB2268B0BDB57F44833C12C42406621B153443808E52A629D604F4A7 |\n| [技术补正 v1.1](../../../first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/Paraxis_O7P7-N16_F0至F1连续运动学与准静态承载接续_正式研究提案技术补正_v1.1.md) | 21,192 | 49B9AB9B86B48BBFBA60525F46F581E2DFF43BDAC2A564CFED50414EFBCE480F |\n| [审核 ZIP](../../../first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/Paraxis_F0-F1_首批阶段0及1_提案补正及任务书v1.0_三方独立审核.zip) | 5,596,687 | B968E3234564BA6311FF2BA10377BC1693E71DA732DB4134F3E5B898A03A41AC |\n| [分析 Agent 1 意见](分析Agent1_F0至F1首批任务书v1.0_独立审核意见.md) | 13,084 | E851B1723974C943FA29FBD050F81A7C936206CEDC7C6DEF9052AAF4F2C57DA5 |\n\n## 交给数学 Agent 的执行边界\n\n1. 在后续放行记录中引用本件、其摘要和授权账 `auth:batch01-na-20261213`，即可定位 N-A 裁定。此次为独立增量，原任务书、规范附件表和送审 ZIP 均保留原字节。\n2. 三方核对同一版本。按 §1 冻结监督器、原生入口、适配与保护程序、白名单、空夹具、环境和启动命令。尚无实现验收回执。\n3. **本次 JP 决定只处理 N 项，未授权启动阶段 0、阶段 1 或预占。** 仍需 JP 对任务书、G0/G1、K00、K08 和七个内部点明示执行范围。未另获授权前不提前开正式空验。\n4. 按 §6，正式授权后先启总钟和阶段 0 钟，在无实案读权的条件下由同一监督器与原生入口完成空验，用时计入阶段 0 的 900 s。须证明底层拦截、拒绝重放、落盘回读与全树按时退出。任一缺证就停，不读实案。空验通过后仍须完成 G0 全部条件，才可按 R/K/H 处置进入获批节点。\n5. 上限不变。九个显式几何节点含两个条件端点，子操作最多 261+9+9=279，上层另计。总钟 2,700 s，阶段 1 为 1,800 s，每槽 120 s。G2、S、J、求根、LP 和其他零额项未开放。\n\n截至本次登记，N-A 关联已补齐，正式空验尚未执行。本次实案新增及预占均为 0。\n",
+  "JP_execution": "Agent 1、分析 Agent 2 独立审核和我审核完毕，现已经可以核对并执行任务",
+  "scope": "2026-12-13 JP 本轮执行授权关联首批 v1.0 及其规范表、auth:batch01-na-20261213。G0/G1，条件 K00 K08，K01..K07，按审核通过范围。A2意见由JP转交，非独立指纹文件。",
+  "hashes": {
+    "Paraxis_O7P7-N16_F0至F1连续接续_首批阶段0及阶段1正式执行任务书_v1.0_待三方联合审核.md": "B6016AFAF7D01E64C8C726B78A2CF41E5EF04FA950AD333BF6AE2D6333177184",
+    "规范附件指纹.csv": "F82CCFEFAB2268B0BDB57F44833C12C42406621B153443808E52A629D604F4A7",
+    "Paraxis_O7P7-N16_F0至F1连续运动学与准静态承载接续_正式研究提案技术补正_v1.1.md": "49B9AB9B86B48BBFBA60525F46F581E2DFF43BDAC2A564CFED50414EFBCE480F",
+    "Paraxis_F0-F1_首批阶段0及1_提案补正及任务书v1.0_三方独立审核.zip": "B968E3234564BA6311FF2BA10377BC1693E71DA732DB4134F3E5B898A03A41AC",
+    "JP_N-A裁定与分析Agent2任务书审核意见_20261213.md": "1E2DC072E64494FEBDDE2E0A54599D754CCD6BD405287A3CF9A01C83ECCBD5C0",
+    "分析Agent1_F0至F1首批任务书v1.0_独立审核意见.md": "E851B1723974C943FA29FBD050F81A7C936206CEDC7C6DEF9052AAF4F2C57DA5"
+  }
+}
