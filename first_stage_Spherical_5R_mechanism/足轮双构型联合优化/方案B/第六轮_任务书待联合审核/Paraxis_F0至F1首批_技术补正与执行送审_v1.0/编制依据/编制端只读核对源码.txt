@@ -1,0 +1,99 @@
+from pathlib import Path
+import hashlib, json,csv,io,zipfile,struct,sys
+root=Path('E:/Paraxis');kb=root/'Paraxis_KB'
+t=root/'first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核'
+src=next(t.glob('*F0至F1*提案附件_v1.0'));p=next(t.glob('*F0至F1*提案_v1.0_待*.md'))
+audit=kb/'reviews/F0_F1_proposal_20261213'
+opzip=next(src.glob('*.zip'))
+sha=lambda b:hashlib.sha256(b).hexdigest().upper()
+rd=lambda x:x.read_text(encoding='utf-8-sig')
+js=lambda x:json.loads(rd(x))
+ar=js(audit/'归档核查.json')
+rows=list(csv.reader(io.StringIO(rd(src/'提案输入与指纹.csv'))))[1:]
+f={row[0]:root/row[1] for row in rows}
+data=lambda key:js(f[key])
+
+new=t/'Paraxis_F0至F1首批_技术补正与执行送审_v1.0'
+res='Paraxis_F0至F1连续接续_联合审核意见逐项响应表_v1.0.md'
+fix='Paraxis_O7P7-N16_F0至F1连续运动学与准静态承载接续_正式研究提案技术补正_v1.1.md'
+task='Paraxis_O7P7-N16_F0至F1连续接续_首批阶段0及阶段1正式执行任务书_v1.0_待三方联合审核.md'
+zipname='Paraxis_F0-F1_首批阶段0及1_提案补正及任务书v1.0_三方独立审核.zip'
+fout=lambda name:new/name
+def put(name,b):
+ q=fout(name); q.parent.mkdir(exist_ok=True,parents=True)
+ if isinstance(b,str):b=b.encode('utf-8')
+ if q.exists():
+  assert q.read_bytes()==b,q
+ else:
+  with q.open('xb') as g:g.write(b)
+def csvdata(rr):
+ x=io.StringIO();csv.writer(x,lineterminator='\n').writerows(rr);return x.getvalue().encode('utf-8-sig')
+def sheet(n,rr):
+ assert len(set(len(x) for x in rr))==1,[(len(x),x[0]) for x in rr]
+ put(n+'.csv',csvdata(rr))
+extra=[root/z['path'] for z in ar['extra']]
+exroot=f['path-B-F1'].parent.parent.parent
+from collections import Counter
+def filehash(q): return sha(q.read_bytes())
+assert filehash(p)=='206041F101745FDC88BC786E652BCFE933C1AB7D5D5AB0CAF082D4A652F955B4'
+assert filehash(next(audit.glob('*.md')))=='27862E1AE4016C5CBCA8B9E381ADE1B631876C6BD7E9A4F99BA5FC864CFDE668'
+assert filehash(audit/'归档核查.json')=='6BD009B70806A32041FEE10766F499BFBE11AC287CF1A58EC7C3F5477AB0CD6C'
+for a,r in zip(extra,ar['extra']):assert filehash(a)==r['sha256']
+source=js(src/'送审原稿指纹.json')
+assert source['index_sha256']==filehash(src/'提案输入与指纹.csv') and source['axes_sha256']==filehash(src/'两端十二轴归档对照.csv')
+assert filehash(opzip)==filehash(Path.cwd()/opzip.name)=='3A4C1B553CA6B1D534C655DB50559EA70D07AF1DF50CFBAED211DA9F1EBAA0DD'
+report={'scope':'只读取档案、比较字节和已存数组，未运行原工程或新几何、静力验收','proposal':source,'zip':filehash(opzip),'live_changes':[]}
+with zipfile.ZipFile(opzip) as z:
+ assert z.testzip() is None
+ for l in z.read('SHA256SUMS.txt').decode().splitlines():
+  digest,n=l.split('  ',1);assert sha(z.read(n))==digest
+ assert z.read(p.name)==p.read_bytes()
+ for key,r,n,h,h0,status,mbr in rows:
+  if key!='B-B共同E0接口缓存':assert sha(z.read(mbr))==h
+  if h!=filehash(f[key]):report['live_changes'].append([key,h,filehash(f[key])])
+assert all(x[0].startswith('KB-') for x in report['live_changes'])
+report['old_manifest_entries']=len(rows)
+report['REST_payload_sha']=sha(struct.pack('<18d',*(x for a in data('B-REST双侧冻结基准')['rest'] for u in a for x in u)))
+assert report['REST_payload_sha']==ar['REST'][1]
+cur=js(extra[0])
+kk=list(csv.DictReader(io.StringIO(rd(src/'两端十二轴归档对照.csv'))))
+for i in (0,1):
+ d=data('path-D-F'+str(i));u=data('path-B-F'+str(i));dec=data('D%d-D-F%d_独核裁定'%(i,i))
+ assert dec['passed'] and dec['raw_sha256'].upper()==filehash(f['path-D-F'+str(i)])
+ assert d['original_body']==data('S13')['x_world_m_rad']==data('S04')['F']['start']
+ ang=u['original_angles']+u['N16_deg']
+ for a,b,c in zip(kk[i*12:(i+1)*12],ang,d['twelve_axis_deg'],strict=True):
+  assert float(a['B角_deg'])==b and float(a['D角_deg'])==c
+ hist=d['geom']['steps'];assert len(hist)==4
+ report['F'+str(i)]={'D裁定':dec['passed'],'原量锁定':dec['raw_sha256'],'D.Body':d['original_body'],'D-reference':d['footprint_world'],'D-已归档末轮输入':d['geom']['target'],'D-末轮offset':hist[-1]['offset'],'max_abs_angle_gap_deg':max(abs(a-b) for a,b in zip(ang,d['twelve_axis_deg']))}
+ if i==1:
+  assert d['geom']['target']==hist[-1]['target']
+  out=[[v+off for v,off in zip(vv,oo)] for vv,oo in zip(d['footprint_world'],hist[-1]['offset'])]
+  assert out==[x['E'] for x in cur['feet']]
+  diff=[[a-b for a,b in zip(u,v)] for u,v in zip(out,d['geom']['target'])]
+  assert diff==ar['E4_minus_E3_m']
+  report['E4_minus_E3_m']=diff
+a=data('S13');g=a['contact']['grid']
+assert a['result']['slot_contact_force']==g and len(g)==1440
+report['F0-grid']={'cells':len(g),'xyz_rows':len(a['result']['contact_xyz_m']),'support':sum(v[2]>0 for v in g[:720]),'right_nonzero':sum(any(v) for v in g[720:]),'left_shear_cells':sum(any(v[:2]) for v in g[:720]),'L_N16_2_margin_stored':a['result']['margin'][9]}
+for backend in 'CD':
+ with zipfile.ZipFile(f['Z'+backend+'-'+backend+'_完整参数线段']) as z:
+  raw=z.read('Z.npy');assert raw[:8]==b'\x93NUMPY\x01\x00'
+  off=10+int.from_bytes(raw[8:10],'little')
+  assert b"'<f8'" in raw[10:off] and b'(4321,)' in raw[10:off]
+  zvec=struct.unpack('<4321d',raw[off:])
+  groups=[zvec[i:i+3] for i in range(0,4320,3)]
+  shear=sum(any(row[:2]) for row in groups[:720])
+  assert ar[backend+'Z']['tangent_cells']==shear
+  report[backend+'Z']={'Z_npy_sha':sha(raw),'left_shear_cells':shear,'max_component':max(abs(x) for row in groups[:720] for x in row[:2]),'right_nonzero':sum(any(row) for row in groups[720:])}
+a=[json.loads(z) for z in rd(extra[2]).splitlines()]
+parents=[y for y in a if y.get('kind')=='geom_recovery' and y['event']=='reserve']
+report['legacy_tape']={'lines':len(a),'parents':{}}
+for p0 in parents:
+ children=[y for y in a if y.get('parent_id')==p0['id'] and y['event']=='reserve']
+ counts=Counter(y['kind'] for y in children)
+ assert [p0['id'],dict(counts)]==ar['recovery'][p0['key']] and len(children)==29
+ for y in [p0]+children:assert sum(o.get('id')==y['id'] and o['event']=='return' for o in a)==1
+ report['legacy_tape']['parents'][p0['key']]=[p0['id'],counts]
+print(len(parents),report['F0-grid'],report['DZ'],report['live_changes'])
+put('编制依据/数学Agent_既存数组与计量只读核对.json',json.dumps(report,ensure_ascii=False,indent=2))

@@ -1,0 +1,17 @@
+﻿项目,F0原档（B0/D0）,F1原档（B1/D1）,新要求与依据,可复用范围,缺证,重建判断
+身位,S13.C_L_080_初筛_x 和 D0.original_body,S06/S07 和 D1.original_body,逐位核S04.F.start及坐标图,身份,无新自由度,只读
+足印与材料,D0.footprint_world/foot_plate_R/material_world,D1同名字段,板系与全材料身份对应T16/T20,身份和历史坐标,新误差界,随槽
+十二轴,B0.original_angles/N16_deg及D0.twelve_axis_deg,B1与D1同字段,原轴序加物理符号表,归档参考,同支速度与保护,随槽
+球面支,D0.spherical.native_axis_evidence/q,D1同字段,T3 两组判别量及增益差,原分支,新邻域不翻支,随槽
+下部五杆,D0.geom.frames.n/heights/p_root,D1同字段,T2 原两圆与正向P,历史符号,含REST支图保护,随槽
+N16支,D0.cranks双侧assembly_branch和phase_e0_deg,D1同字段,T19.inverse/T3,E0及双正号,两根分离与角提升,随槽
+14 mm,D0.geom.steps/target及B0.verified_local_error,D1同字段和X01.feet.E,T4 同支球上后验界,旧四次返回,新源界和一般REST,K00/K08
+六阶矩阵,D0.geom与analytic_state局部量,D1同类,T1–2完整H与J,仅中间量,双侧六列及Hs,K00/K08
+有界秩,B0.original_info.clearance,B1同字段,T2.1 逐侧有界逆,仅原筛项,逆残差、根包络,K00/K08
+切向,D0.material_world静态,D1.material_world静态,T2.1原行和所有材料速度,位置,规定右移左静,K00/K08
+十二轴传动,D0.cranks.min_A/min_abs_B及球面,D1同字段,T3 总G置换和有界可逆,名义旧块,整图误差,K00/K08
+双窗,path-D-angles-F0 R_M4最小49余量下界约0.550898°,path-D-angles-F1 R_M1约+50.479136°和R_M4约−49.288392°，51下界约0.520836°,angle-task §2.2及path-51-note,原归档对照,新源误差,随槽
+四轮,B0.verified_wheel_lower_m及D0.wheels,B1同字段及D1.wheels,S15.all_wheels全材料下界,旧正隙记录,新界,随槽
+代理,D0.lower_proxies/shared_component_proxy和cranks.space,D1同字段,T20.geometry/pins、S15,具名历史风险,新硬行和分侧稳健性,随槽
+授权与裁定,D0-D-F0_独核裁定关联替代原量,D1-D-F1_独核裁定关联预留原量,复核raw_sha及审核版本,原通过等级,不可覆盖冲突,冲突停
+后续端点载荷,S13.result.slot_contact_force与contact_xyz_m,ZC-C_Z_验收和ZD-D_Z_验收,T6 逐格接缝,原档,连续选择与参考点,不在本批

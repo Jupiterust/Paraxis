@@ -1,0 +1,278 @@
+{
+  "scope": "只读取档案、比较字节和已存数组，未运行原工程或新几何、静力验收",
+  "proposal": {
+    "proposal": "Paraxis_O7P7-N16_F0至F1连续运动学与准静态承载接续_正式研究提案_v1.0_待三方联合审核.md",
+    "bytes": 35974,
+    "sha256": "206041F101745FDC88BC786E652BCFE933C1AB7D5D5AB0CAF082D4A652F955B4",
+    "index_sha256": "ECB98322C9538C0592BDA71F241AC4AE0238210AD26FBE90D715BC8D6E9B6658",
+    "axes_sha256": "272D59B3CD1D3075F35FC73F66FBE6202E11F0489CDE232BD14DBBA572105698",
+    "approval_scope": "proposal only",
+    "case_executed": false
+  },
+  "zip": "3A4C1B553CA6B1D534C655DB50559EA70D07AF1DF50CFBAED211DA9F1EBAA0DD",
+  "live_changes": [
+    [
+      "KB-CURRENT_STATE",
+      "B2AEA71CF0951CDD9374ACE2E0C4BEC6EB0166F98719CB9A4D88F03A8B320B90",
+      "9D761A5B3BE054506D4B28903249246F4DD36C8B7122C29C815AD6CAD83C84A7"
+    ]
+  ],
+  "old_manifest_entries": 105,
+  "REST_payload_sha": "2DC8EE86E2E501429E3F28F2B209756819853491F31C7AC69C6316E6B0043E5E",
+  "F0": {
+    "D裁定": true,
+    "原量锁定": "276D22A441637A4CEE9DB372E2938DEEFB021F288D6FF8D117ED7966A3FCCA84",
+    "D.Body": [
+      -0.11654564740267287,
+      -0.14705306174710242,
+      0.07143495463045482,
+      0.2166933066376795,
+      0.119999973455199,
+      0.8594727047270855
+    ],
+    "D-reference": [
+      [
+        0.0,
+        -0.125,
+        0.05
+      ],
+      [
+        0.0,
+        0.125,
+        0.055
+      ]
+    ],
+    "D-已归档末轮输入": [
+      [
+        0.0,
+        -0.12245225544448583,
+        0.05023377329549423
+      ],
+      [
+        0.0,
+        0.12755757532166323,
+        0.055235596326973724
+      ]
+    ],
+    "D-末轮offset": [
+      [
+        0.0,
+        0.0025477570797941586,
+        0.00023377561339498154
+      ],
+      [
+        0.0,
+        0.00255758732343801,
+        0.00023559855703891454
+      ]
+    ],
+    "max_abs_angle_gap_deg": 1.0658141036401503e-13
+  },
+  "F1": {
+    "D裁定": true,
+    "原量锁定": "6E3A47004229FDD9A53F462660BF80E847B00F83B59FFDC160FC4475A062CB83",
+    "D.Body": [
+      -0.11654564740267287,
+      -0.14705306174710242,
+      0.07143495463045482,
+      0.2166933066376795,
+      0.119999973455199,
+      0.8594727047270855
+    ],
+    "D-reference": [
+      [
+        0.0,
+        -0.125,
+        0.05
+      ],
+      [
+        0.016,
+        0.125,
+        0.05
+      ]
+    ],
+    "D-已归档末轮输入": [
+      [
+        0.0,
+        -0.12245225544448583,
+        0.05023377329549423
+      ],
+      [
+        0.016,
+        0.12754219981092157,
+        0.05023274827275428
+      ]
+    ],
+    "D-末轮offset": [
+      [
+        0.0,
+        0.0025477570797941586,
+        0.00023377561339498154
+      ],
+      [
+        0.0,
+        0.002542211533815674,
+        0.0002327504374572118
+      ]
+    ],
+    "max_abs_angle_gap_deg": 1.0658141036401503e-13
+  },
+  "E4_minus_E3_m": [
+    [
+      0.0,
+      1.2524279988102016e-08,
+      2.3179007532792006e-09
+    ],
+    [
+      0.0,
+      1.1722894099897019e-08,
+      2.1647029377347415e-09
+    ]
+  ],
+  "F0-grid": {
+    "cells": 1440,
+    "xyz_rows": 720,
+    "support": 142,
+    "right_nonzero": 0,
+    "left_shear_cells": 0,
+    "L_N16_2_margin_stored": 0.1346789902610599
+  },
+  "CZ": {
+    "Z_npy_sha": "61B710CF10334E2B3C2C831B935DDA90058359F0209805AAD71BCEC93029EEA5",
+    "left_shear_cells": 0,
+    "max_component": 0.0,
+    "right_nonzero": 0
+  },
+  "DZ": {
+    "Z_npy_sha": "76C7AE6CA48385265941E7F6EA960CDD0E119F9BE279B20C19B07E0B68D4FE1B",
+    "left_shear_cells": 696,
+    "max_component": 0.05652293442977917,
+    "right_nonzero": 0
+  },
+  "legacy_tape": {
+    "lines": 3265,
+    "parents": {
+      "F0": [
+        "89e985de2c76491693f7783f83d15ea1",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "F1": [
+        "7ff1d3fa1c55449995aa21005b384c91",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "49-0": [
+        "e8ee4f59cbbb4b8d905778b1a9f6bb4d",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "49-1": [
+        "1b6900ea59df43f2991d92232e1dcffd",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "49-2": [
+        "b6b380e6269d4ef28d387a4428714481",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "49-3": [
+        "6838f10705d74677bc2faa30cd267deb",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "49-4": [
+        "2b10f9100909442fb94164170a900b45",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "49-5": [
+        "ef5ef758c04d47ca80ad6f54afe390fd",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "49-6": [
+        "1e1d4cf2c8254ca88a69425bb3b8e6d4",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "49-7": [
+        "4569b9ea7ff24eaeb2834e2e1c788533",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ],
+      "49-8": [
+        "dc12158c03b74d82a98f0f9f6c94c53c",
+        {
+          "planar_inverse": 8,
+          "lower_closed": 8,
+          "proxy_from_points": 8,
+          "analytic_state": 1,
+          "n16_inverse": 2,
+          "n16_proxy": 2
+        }
+      ]
+    }
+  }
+}
