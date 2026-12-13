@@ -1,0 +1,57 @@
+{
+  "lps": 1,
+  "previous_round_total": 12524,
+  "cumulative": 12525,
+  "remaining": 11475,
+  "historical_failed_id": "6d7c27fd9691476287adbc8707d90616",
+  "replacement_reservation": {
+    "event": "reserve",
+    "pack": "C",
+    "sub": "51",
+    "run": "5f3f1e4165e24b2cbec2ae6d3464386a",
+    "at_ns": 130289229058700,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "kind": "LP",
+    "slot": "C-Z-replacement",
+    "key": "A/F1/+16mm/W0/51",
+    "id": "1eb137612da54b5b935d1833debe8d64",
+    "replacement_of": "6d7c27fd9691476287adbc8707d90616",
+    "method": "highs-ds",
+    "authorization_sha256": "1596D8BDB6EAC3C77D2DFFAAB6AB3D30912C79ED74A490D2E7DDD17736C2190C",
+    "original_matrix_sha256": "E2A722EB7F6584DAC5E85E5AFB9C5FFAAD46F32FF16AB92F57B5199F4032E2E7",
+    "physical_raw_sha256": "6E3A47004229FDD9A53F462660BF80E847B00F83B59FFDC160FC4475A062CB83",
+    "max_iterations": 500,
+    "solver_time_limit_s": 23.2852584,
+    "deadline_ns": 130313059516300
+  },
+  "solver_exit": [
+    {
+      "event": "exit",
+      "pack": "C",
+      "sub": "51",
+      "run": "5f3f1e4165e24b2cbec2ae6d3464386a",
+      "at_ns": 130289414146400,
+      "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+      "worker": "entry.py",
+      "parent_id": null,
+      "pid": 48876,
+      "code": 1,
+      "termination": null,
+      "end_ns": 130289414051100,
+      "elapsed_s": 1.3545253,
+      "stdout": "4ee0bb1fbac34db38e6d22f616277f3b.stdout.txt",
+      "stderr": "4ee0bb1fbac34db38e6d22f616277f3b.stdout.stderr.txt"
+    }
+  ],
+  "passed": false,
+  "seal": [
+    "D-Z",
+    "C-P",
+    "D-P",
+    "C-49",
+    "D-49"
+  ],
+  "prior_C_51_s": 31.2784456,
+  "elapsed_C_51_before_report_close_s": 45.4737199,
+  "predecessor_tape_sha256": "45539314508ED6E9EC8E0C205F8C8B09B35C131012A15545E537A29133FB1D14"
+}

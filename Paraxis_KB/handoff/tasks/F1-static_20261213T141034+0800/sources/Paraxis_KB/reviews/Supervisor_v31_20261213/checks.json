@@ -1,0 +1,253 @@
+{
+  "zip": "5FFD864594D51812298AB98E16615EE87E05113D3B1F99D3C0118A0FFA142ADE",
+  "receipt": "CF371CDE411351141CC218957F536AF1CDC93DD7F20C011A733CBAFF59063907",
+  "proposal": "AFCC1BBF00C535851C9F322CBEAE319EB49F12F3715A0FC82015F045A95B681C",
+  "payload": 78,
+  "mapping": 39,
+  "project_originals": 38,
+  "history": {
+    "01/run01": {
+      "lines": 4,
+      "head": "1e941767b7457650641302bde6044e79f36a7a276d068088a34255c88826f246"
+    },
+    "02/run02": {
+      "lines": 25,
+      "head": "099d04648cce6ec446d994e0c30e01aed92967ca6014221c874bef5313d14dc5"
+    },
+    "03/v1/debug01": {
+      "lines": 293,
+      "head": "9473ece13048d2548476d4aa7abce9a8f4b71e6234c5ddda1727be2bb1073e87"
+    },
+    "03/v2/debug02": {
+      "lines": 418,
+      "head": "8ee4e784de7e40df8ee0d19e55bdfa43c15b432f67d760cba343785048ca02e0"
+    },
+    "03/formal": {
+      "lines": 419,
+      "head": "5eb92ab12e581438d686399258edccfae24ae30f4922f3952f0407f18bf296af"
+    }
+  },
+  "segmented": 404739110100,
+  "continuous": 1024657063900,
+  "prep_ns": 1635018523100,
+  "wait_applied": 0,
+  "static": {
+    "files": 13,
+    "all_call_nodes": 2123,
+    "mapped": 795,
+    "bound": 794,
+    "partial": [
+      [
+        "protocol",
+        119,
+        "self.j.emit"
+      ]
+    ],
+    "review_list": 44,
+    "pairs": [
+      "empty/geometry_ops.analytic_state",
+      "empty/geometry_ops.lower_closed",
+      "empty/geometry_ops.planar_inverse",
+      "empty/legacy_terms.distance_components_from_points",
+      "empty/legacy_terms.geometry",
+      "empty/legacy_terms.inverse",
+      "empty/proof.bound",
+      "empty/proof.assemble"
+    ],
+    "wire": {
+      "loaded": [
+        "files"
+      ],
+      "end": [
+        "count"
+      ],
+      "child": [
+        "argv",
+        "child",
+        "parent"
+      ],
+      "raw": [
+        "data",
+        "name"
+      ],
+      "reserve": [
+        "binding"
+      ],
+      "received": [
+        "binding",
+        "ticket"
+      ],
+      "entered": [
+        "binding",
+        "ticket"
+      ],
+      "start": [
+        "binding",
+        "ticket"
+      ],
+      "return": [
+        "binding",
+        "data",
+        "ticket"
+      ],
+      "ack": [
+        "binding",
+        "data",
+        "ticket"
+      ]
+    }
+  },
+  "budgets": [
+    {
+      "name": "最小",
+      "units": 16,
+      "trees": 13,
+      "estimate_s": 343,
+      "unit_caps_s": 400,
+      "extra_caps_s": 420,
+      "cap_s": 820,
+      "stages": {
+        "E1": [
+          2,
+          76,
+          22,
+          2
+        ],
+        "E2": [
+          3,
+          60,
+          15,
+          2
+        ],
+        "E3": [
+          4,
+          88,
+          50,
+          4
+        ],
+        "E4": [
+          4,
+          100,
+          24,
+          4
+        ],
+        "E5": [
+          2,
+          40,
+          10,
+          0
+        ],
+        "E6": [
+          1,
+          36,
+          12,
+          1
+        ]
+      }
+    },
+    {
+      "name": "完整",
+      "units": 78,
+      "trees": 65,
+      "estimate_s": 908,
+      "unit_caps_s": 1832,
+      "extra_caps_s": 618,
+      "cap_s": 2450,
+      "stages": {
+        "E1": [
+          2,
+          76,
+          22,
+          2
+        ],
+        "E2": [
+          25,
+          510,
+          146,
+          23
+        ],
+        "E3": [
+          15,
+          418,
+          218,
+          15
+        ],
+        "E4": [
+          22,
+          500,
+          122,
+          22
+        ],
+        "E5": [
+          11,
+          220,
+          55,
+          0
+        ],
+        "E6": [
+          3,
+          108,
+          36,
+          3
+        ]
+      }
+    },
+    {
+      "name": "含条件",
+      "units": 86,
+      "trees": 73,
+      "estimate_s": 1038,
+      "unit_caps_s": 2084,
+      "extra_caps_s": 686,
+      "cap_s": 2770,
+      "stages": {
+        "E1": [
+          2,
+          76,
+          22,
+          2
+        ],
+        "E2": [
+          25,
+          510,
+          146,
+          23
+        ],
+        "E3": [
+          15,
+          418,
+          218,
+          15
+        ],
+        "E4": [
+          22,
+          500,
+          122,
+          22
+        ],
+        "E5": [
+          11,
+          220,
+          55,
+          0
+        ],
+        "E6": [
+          3,
+          108,
+          36,
+          3
+        ],
+        "补正": [
+          8,
+          252,
+          96,
+          8
+        ]
+      }
+    }
+  ],
+  "request_counts": {
+    "P01": 192,
+    "P02": 193
+  }
+}

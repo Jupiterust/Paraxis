@@ -1,0 +1,69 @@
+{
+  "prior_D_common_s": 17.8958966,
+  "D_common_before_report_s": 26.0684777,
+  "repair_before_report_s": 8.1725811,
+  "kind_counts_before_receipt": {
+    "D_empty": 5,
+    "circle_frame": 9,
+    "spherical_closure": 1,
+    "wheel_material_geometry": 1,
+    "lower_proxy": 1,
+    "crank_closure": 4,
+    "frozen_component_proxy": 2,
+    "closure_error": 3,
+    "D_repair_input_read": 1,
+    "D_repair_schema_test": 1,
+    "D_repair_report": 1
+  },
+  "expected_error_lock": {
+    "event": "D_synthetic_error_blocked",
+    "pack": "D",
+    "sub": "common",
+    "run": "8432a13928b24ede9fa2ab1bf081b057",
+    "at_ns": 125724120954300,
+    "signed": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF",
+    "key": "合成传播失败",
+    "raw_sha256": "936A0107B4F18E7F108F75E194985E244C00DB5A544BDFECE17FA70B6EBB01E0",
+    "parent_id": "1f48f300347c42058f15380342f56f2f",
+    "geometry_passed": false,
+    "issue": "ValueError: 14 mm offset map lacks local contraction evidence"
+  },
+  "watchdog_processes": [
+    2792,
+    28528
+  ],
+  "watchdog_signed_exit": 0,
+  "worker_returns": [
+    {
+      "run": "c860c8fa66e7448cbad6f49e5265bb97",
+      "elapsed_s": 2.7428411,
+      "code": 0,
+      "intentional_timeout": false
+    },
+    {
+      "run": "1d5c26b4b75e41ce9b77b2261bf00284",
+      "elapsed_s": 3.82482,
+      "code": 1,
+      "intentional_timeout": true
+    },
+    {
+      "run": "8432a13928b24ede9fa2ab1bf081b057",
+      "elapsed_s": 1.3066175,
+      "code": 0,
+      "intentional_timeout": false
+    }
+  ],
+  "historical_unchanged": {
+    "交付指纹.json": "33EAE7545856D998E490D576DC0F8A3C5D62E8A6F6F783C4EA3C6F7FD2893EA1",
+    "D包独立几何持久流水.jsonl": "EBEE0C866EF66160B68CED7782FA926428340EB33F523F57C000EBC6B1571935",
+    "尾段持久回执.json": "91EFE587A3244E727EAC87D073AB7559FA4E90C2FEEF6A87D659FC9EAF6BED73"
+  },
+  "original_manifest_verified": 12,
+  "preserved_D_F0_original_slot": "7198dff5ae804469ab73afbcbb0b0a70",
+  "new_D_geometries": 0,
+  "new_roots": 0,
+  "new_LP": 0,
+  "new_CAD": 0,
+  "round_6_used": 12523,
+  "round_6_remaining": 11477
+}

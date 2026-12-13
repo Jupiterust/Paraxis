@@ -1,0 +1,90 @@
+Traceback (most recent call last):
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\解析雅可比与底层计量补正_待三方审核\B包受监督恢复\entry.py", line 216, in <module>
+    main()
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\解析雅可比与底层计量补正_待三方审核\B包受监督恢复\entry.py", line 201, in main
+    return supervised_import()
+           ^^^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\解析雅可比与底层计量补正_待三方审核\B包受监督恢复\entry.py", line 76, in supervised_import
+    context=load()
+            ^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\解析雅可比与底层计量补正_待三方审核\B包受监督恢复\recovery_runtime.py", line 117, in load
+    p,r,version,ctx=geom_common.recovery()
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\legacy.py", line 52, in recovery
+    return f.recovery()
+           ^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\f_ctx.py", line 7, in recovery
+    p,r,ve=module()
+           ^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\legacy.py", line 41, in module
+    import phase3 as p
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\phase3.py", line 35, in <module>
+    import n16_model as m
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16十二轴整机与双侧卸载\n16_model.py", line 16, in <module>
+    import hp_load as hp
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7水平足板_第二阶段配载诊断\hp_load.py", line 37, in <module>
+    import jm_handoff as jm
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-AA2工程裕量与实体交接\jm_handoff.py", line 2, in <module>
+    from jm_paths import *
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-AA2工程裕量与实体交接\jm_paths.py", line 2, in <module>
+    from jm_core import *
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-AA2工程裕量与实体交接\jm_core.py", line 19, in <module>
+    import aa2_review as p
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7原布置AA2双侧连续接续\aa2_review.py", line 2, in <module>
+    from aa2_dense import *
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7原布置AA2双侧连续接续\aa2_dense.py", line 2, in <module>
+    from aa2_unload import *
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7原布置AA2双侧连续接续\aa2_unload.py", line 2, in <module>
+    from aa2_model import *
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7原布置AA2双侧连续接续\aa2_model.py", line 21, in <module>
+    import endpoint_model as e
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7带足踝质量单足端点与驱动布置\endpoint_model.py", line 21, in <module>
+    import real_contact as rc
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7真实足踝机构双侧回代\real_contact.py", line 2, in <module>
+    from real_model import *
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7真实足踝机构双侧回代\real_model.py", line 26, in <module>
+    import unload_model as u
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7双侧单足连续卸载\unload_model.py", line 24, in <module>
+    import tail_core as t
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_OC_PE收尾扩展与足踝最低力矩\tail_core.py", line 15, in <module>
+    import x_core as x
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_OC_PE有限扩展网格与足踝联合裕量\x_core.py", line 17, in <module>
+    import grid_core as g
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_组合1附近OC_PE定向局部网格\grid_core.py", line 18, in <module>
+    import center_core as c
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_C021中心化质量与五杆有限几何\center_core.py", line 20, in <module>
+    import joint_core as j
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_腿部与足踝联合力矩可行域\joint_core.py", line 9, in <module>
+    import single_core as s
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_单足承载理论可行域\single_core.py", line 22, in <module>
+    import top_model as top
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_足踝机械拓扑有限筛选\top_model.py", line 16, in <module>
+    import ank_common as n
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_足踝力学需求反求\ank_common.py", line 25, in <module>
+    import r62a_common as a
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_R6-2A单足卸载\r62a_common.py", line 20, in <module>
+    import r62_detailed as d
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_R6-2有界分级筛选\r62_detailed.py", line 13, in <module>
+    import r62_model as m
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_R6-2有界分级筛选\r62_model.py", line 16, in <module>
+    import paraxis_round4_lateral as lat
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\paraxis_round4_lateral.py", line 13, in <module>
+    import paraxis_staged_paths as p
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\paraxis_staged_paths.py", line 18, in <module>
+    d=s.f.designs()['N0372']
+      ^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\paraxis_foot_requirements.py", line 30, in designs
+    return {'N0372':paths.read_designs()['N0372'],
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\paraxis_contact_paths.py", line 31, in read_designs
+    c_z,tilt=flat_controls(d,np.deg2rad(row[13:15]),pitch)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\paraxis_contact_paths.py", line 52, in flat_controls
+    p,_,_=m.leg_geometry(d,m.orientations(np.asarray(phi)[None,:]))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\paraxis_contact_model.py", line 68, in leg_geometry
+    def leg_geometry(d,q):
+    
+  File "E:\Paraxis\first_stage_Spherical_5R_mechanism\足轮双构型联合优化\方案B\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\解析雅可比与底层计量补正_待三方审核\B包受监督恢复\recovery_runtime.py", line 54, in trace
+    raise Rejected(f"unreserved primitive: {route}")
+recovery_gate.Rejected: unreserved primitive: ('paraxis_contact_model.py', 'leg_geometry')
