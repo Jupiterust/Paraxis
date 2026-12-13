@@ -1,0 +1,30 @@
+{
+  "archive": "Paraxis_F0-F1_G0_历史计量补充与监督器v3_独立审核.zip",
+  "bytes": 973475,
+  "SHA256": "B2C4DEBEE305BA37E95D0C9638D6E059D5074458BB3008216DF8AC3ABB641AC1",
+  "manifest_sha256": "7808B1468F64106D3BD02808C573797809C99B92DCF232EBF613C79B2DE153D0",
+  "registered": 92,
+  "zip_members": 93,
+  "zip_crc_and_all_registered_hashes_verified": true,
+  "historical_chains_verified": 5,
+  "static_python_files": 13,
+  "registered_historical_originals": 59,
+  "work": "仅历史计量、源码补正、静态检查、编制和打包；本次无正式执行时钟启动或预算重置",
+  "start_observed_ns": 326518965127100,
+  "start_observed_wall": "2026-12-13T11:04:55.519946+08:00",
+  "previous_06_cutoff_ns": 325057505581500,
+  "pre_start_unclassified_ns_same_domain": 1461459545600,
+  "new_empty": 0,
+  "real_reservations": 0,
+  "real_evaluations": 0,
+  "account": [
+    12530,
+    24000
+  ],
+  "release_seconds": 0,
+  "unresolved": "本次附件首读至首采样及本回执尾段未独立测量；旧停审起止未获证明。保留工时并交JP裁定，不自动排除，不核发余量。",
+  "end_observed_ns": 327267084264000,
+  "end_wall": "2026-12-13T11:17:23.639323+08:00",
+  "preparation_observed_ns": 748119136900,
+  "continuous_from_run01_ns_if_same_domain_no_exclusions": 3234235746400
+}

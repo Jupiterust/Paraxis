@@ -1,0 +1,796 @@
+﻿文件,行,调用,定义,行号,检查,绑定形状(默认值占位None),源码签名
+continuity,5,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,10,ns,continuity.ns,4,已静态确认,(x),x
+continuity,32,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,39,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,40,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,43,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,45,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,46,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,49,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,50,charges,continuity.charges,7,已静态确认,(book),book
+continuity,50,charges,continuity.charges,7,已静态确认,(book),book
+continuity,51,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,53,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,55,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,57,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,58,ns,continuity.ns,4,已静态确认,(x),x
+continuity,58,ns,continuity.ns,4,已静态确认,(x),x
+continuity,60,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,62,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,12,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,13,ns,continuity.ns,4,已静态确认,(x),x
+continuity,13,ns,continuity.ns,4,已静态确认,(x),x
+continuity,15,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,48,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,17,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,18,ns,continuity.ns,4,已静态确认,(x),x
+continuity,20,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,24,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,26,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,35,ns,continuity.ns,4,已静态确认,(x),x
+continuity,43,sha,protocol.sha,10,已静态确认,(b),b
+continuity,57,ns,continuity.ns,4,已静态确认,(x),x
+continuity,62,sha,protocol.sha,10,已静态确认,(b),b
+continuity,28,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+continuity,43,enc,protocol.enc,9,已静态确认,(x),x
+continuity,62,enc,protocol.enc,9,已静态确认,(x),x
+empty/geometry_ops,3,native,ports.native,110,已静态确认,(kind),kind
+empty/geometry_ops,7,native,ports.native,110,已静态确认,(kind),kind
+empty/geometry_ops,11,native,ports.native,110,已静态确认,(kind),kind
+empty/geometry_ops,5,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+empty/geometry_ops,6,synthetic,payload.synthetic,4,已静态确认,"(kind, marker)","kind, marker"
+empty/geometry_ops,9,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+empty/geometry_ops,10,synthetic,payload.synthetic,4,已静态确认,"(kind, marker)","kind, marker"
+empty/geometry_ops,13,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+empty/geometry_ops,14,synthetic,payload.synthetic,4,已静态确认,"(kind, marker)","kind, marker"
+empty/legacy_terms,3,native,ports.native,110,已静态确认,(kind),kind
+empty/legacy_terms,7,native,ports.native,110,已静态确认,(kind),kind
+empty/legacy_terms,11,native,ports.native,110,已静态确认,(kind),kind
+empty/legacy_terms,5,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+empty/legacy_terms,6,synthetic,payload.synthetic,4,已静态确认,"(kind, marker)","kind, marker"
+empty/legacy_terms,9,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+empty/legacy_terms,10,synthetic,payload.synthetic,4,已静态确认,"(kind, marker)","kind, marker"
+empty/legacy_terms,13,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+empty/legacy_terms,14,synthetic,payload.synthetic,4,已静态确认,"(kind, marker)","kind, marker"
+empty/proof,3,native,ports.native,110,已静态确认,(kind),kind
+empty/proof,7,native,ports.native,110,已静态确认,(kind),kind
+empty/proof,5,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+empty/proof,6,synthetic,payload.synthetic,4,已静态确认,"(kind, marker)","kind, marker"
+empty/proof,9,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+empty/proof,10,synthetic,payload.synthetic,4,已静态确认,"(kind, marker)","kind, marker"
+guarded/geometry_ops,24,native,ports.native,110,已静态确认,(kind),kind
+guarded/geometry_ops,38,native,ports.native,110,已静态确认,(kind),kind
+guarded/geometry_ops,70,native,ports.native,110,已静态确认,(kind),kind
+guarded/geometry_ops,26,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+guarded/geometry_ops,40,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+guarded/geometry_ops,47,planar_inverse,guarded/geometry_ops.planar_inverse,25,已静态确认,"(rel, normals, par)","rel, normals, par, *, _v3_permit"
+guarded/geometry_ops,68,h.distance_components_from_points,guarded/legacy_terms.distance_components_from_points,387,已静态确认,"(design, world, hip)","design, world, hip, *, _v3_permit"
+guarded/geometry_ops,72,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+guarded/geometry_ops,75,h.upper_drive,guarded/legacy_terms.upper_drive,498,已静态确认,"(q, groups_deg, phase_rad)","q, groups_deg, phase_rad"
+guarded/geometry_ops,84,restore,guarded/geometry_ops.restore,77,已静态确认,(z),z
+guarded/geometry_ops,91,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/geometry_ops,115,analytic_state,guarded/geometry_ops.analytic_state,71,已静态确认,"(v, R, orig, par)","v, R, orig, par, *, _v3_permit"
+guarded/geometry_ops,116,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/geometry_ops,137,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/geometry_ops,139,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/geometry_ops,141,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/geometry_ops,142,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/geometry_ops,31,circ,guarded/geometry_ops.circ,17,已静态确认,"(d, n, b, c, j)","d, n, b, c, j"
+guarded/geometry_ops,33,circ,guarded/geometry_ops.circ,17,已静态确认,"(d, n, b, c, j)","d, n, b, c, j"
+guarded/geometry_ops,44,unit,guarded/geometry_ops.unit,14,已静态确认,(v),v
+guarded/geometry_ops,44,unit,guarded/geometry_ops.unit,14,已静态确认,(v),v
+guarded/geometry_ops,51,unit,guarded/geometry_ops.unit,14,已静态确认,(v),v
+guarded/geometry_ops,52,unit,guarded/geometry_ops.unit,14,已静态确认,(v),v
+guarded/geometry_ops,60,unit,guarded/geometry_ops.unit,14,已静态确认,(v),v
+guarded/geometry_ops,74,h.differentiate_leg,guarded/legacy_terms.differentiate_leg,429,已静态确认,"(design, q, points, hip, normal, world_from_body)","design, q, points, hip, normal, world_from_body"
+guarded/geometry_ops,94,lower_closed,guarded/geometry_ops.lower_closed,39,已静态确认,"(target, idx, orig, R, par, psi)","target, idx, orig, R, par, psi, *, _v3_permit"
+guarded/geometry_ops,107,lower_closed,guarded/geometry_ops.lower_closed,39,已静态确认,"(target, idx, orig, R, par, psi)","target, idx, orig, R, par, psi, *, _v3_permit"
+guarded/geometry_ops,114,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/geometry_ops,120,h.inverse,guarded/legacy_terms.inverse,38,已静态确认,"(g, q, load=None)","g, q, load=None, *, _v3_permit"
+guarded/geometry_ops,121,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/geometry_ops,124,h.independent,guarded/legacy_terms.independent,101,已静态确认,"(g, q, theta, Q)","g, q, theta, Q"
+guarded/geometry_ops,131,h.geometry,guarded/legacy_terms.geometry,292,已静态确认,"(g, f, k, peer, n=None)","g, f, k, peer, n=1025, *, _v3_permit"
+guarded/geometry_ops,132,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/geometry_ops,46,unit,guarded/geometry_ops.unit,14,已静态确认,(v),v
+guarded/geometry_ops,97,unit,guarded/geometry_ops.unit,14,已静态确认,(v),v
+guarded/geometry_ops,123,h.rx,guarded/legacy_terms.rx,17,已静态确认,(angle),angle
+guarded/geometry_ops,123,h.ry,guarded/legacy_terms.ry,21,已静态确认,(angle),angle
+guarded/geometry_ops,65,unit,guarded/geometry_ops.unit,14,已静态确认,(v),v
+guarded/geometry_ops,65,unit,guarded/geometry_ops.unit,14,已静态确认,(v),v
+guarded/geometry_ops,128,h.pins,guarded/legacy_terms.pins,272,已静态确认,"(g, f, k)","g, f, k"
+guarded/legacy_terms,37,native,ports.native,110,已静态确认,(kind),kind
+guarded/legacy_terms,291,native,ports.native,110,已静态确认,(kind),kind
+guarded/legacy_terms,386,native,ports.native,110,已静态确认,(kind),kind
+guarded/legacy_terms,31,coordinates,guarded/legacy_terms.coordinates,25,已静态确认,"(q, side)","q, side"
+guarded/legacy_terms,39,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+guarded/legacy_terms,42,points,guarded/legacy_terms.points,30,已静态确认,"(q, g, side)","q, g, side"
+guarded/legacy_terms,102,physical_coords,guarded/legacy_terms.physical_coords,86,已静态确认,"(q, g, theta)","q, g, theta"
+guarded/legacy_terms,169,overlap_radial,guarded/legacy_terms.overlap_radial,145,已静态确认,"(w, v, a, limit)","w, v, a, limit"
+guarded/legacy_terms,181,overlap_radial,guarded/legacy_terms.overlap_radial,145,已静态确认,"(w, v, a, limit)","w, v, a, limit"
+guarded/legacy_terms,204,xy_polygon_sdf,guarded/legacy_terms.xy_polygon_sdf,191,已静态确认,"(q, poly)","q, poly"
+guarded/legacy_terms,239,coordinates,guarded/legacy_terms.coordinates,25,已静态确认,"(q, side)","q, side"
+guarded/legacy_terms,273,coordinates,guarded/legacy_terms.coordinates,25,已静态确认,"(q, side)","q, side"
+guarded/legacy_terms,276,coordinates,guarded/legacy_terms.coordinates,25,已静态确认,"(q, side)","q, side"
+guarded/legacy_terms,277,points,guarded/legacy_terms.points,30,已静态确认,"(q, g, side)","q, g, side"
+guarded/legacy_terms,293,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+guarded/legacy_terms,297,obstacle_list,guarded/legacy_terms.obstacle_list,212,已静态确认,"(g, f, peer)","g, f, peer"
+guarded/legacy_terms,388,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+guarded/legacy_terms,432,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,433,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,441,spherical_ray,guarded/legacy_terms.spherical_ray,416,已静态确认,(q),q
+guarded/legacy_terms,442,spherical_ray,guarded/legacy_terms.spherical_ray,416,已静态确认,(q),q
+guarded/legacy_terms,443,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,444,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,452,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,460,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,461,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,462,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,476,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,480,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,481,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,482,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,484,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,492,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,493,near,guarded/legacy_terms.near,411,已静态确认,"(actual, expected, tolerance, label)","actual, expected, tolerance, label"
+guarded/legacy_terms,28,ry,guarded/legacy_terms.ry,21,已静态确认,(angle),angle
+guarded/legacy_terms,28,rx,guarded/legacy_terms.rx,17,已静态确认,(angle),angle
+guarded/legacy_terms,172,unit,guarded/legacy_terms.unit,14,已静态确认,(v),v
+guarded/legacy_terms,247,extrude_sdf,guarded/legacy_terms.extrude_sdf,203,已静态确认,"(q, poly, zmin, zmax)","q, poly, zmin, zmax"
+guarded/legacy_terms,308,min_witness,guarded/legacy_terms.min_witness,257,已静态确认,"(xs, n, measure, radius, tag, seg, r, store, allow=None)","xs, n, measure, radius, tag, seg, r, store, allow=()"
+guarded/legacy_terms,309,min_witness,guarded/legacy_terms.min_witness,257,已静态确认,"(xs, n, measure, radius, tag, seg, r, store, allow=None)","xs, n, measure, radius, tag, seg, r, store, allow=()"
+guarded/legacy_terms,321,coordinates,guarded/legacy_terms.coordinates,25,已静态确认,"(q, side)","q, side"
+guarded/legacy_terms,490,columns_cross,guarded/legacy_terms.columns_cross,426,已静态确认,"(left, right)","left, right"
+guarded/legacy_terms,182,without_inner,guarded/legacy_terms.without_inner,161,已静态确认,"(outer, inner)","outer, inner"
+guarded/legacy_terms,241,cylinder_sdf,guarded/legacy_terms.cylinder_sdf,135,已静态确认,"(P, center, axis, low, high, radius, inner=None)","P, center, axis, low, high, radius, inner=0.0"
+guarded/legacy_terms,246,box_sdf,guarded/legacy_terms.box_sdf,208,已静态确认,"(p, o, b)","p, o, b"
+guarded/legacy_terms,251,coordinates,guarded/legacy_terms.coordinates,25,已静态确认,"(q, side)","q, side"
+guarded/legacy_terms,253,extrude_sdf,guarded/legacy_terms.extrude_sdf,203,已静态确认,"(q, poly, zmin, zmax)","q, poly, zmin, zmax"
+guarded/legacy_terms,307,projection,guarded/legacy_terms.projection,167,已静态确认,"(wheel, a, up, start, end, epsilon)","wheel, a, up, start, end, epsilon"
+guarded/legacy_terms,331,min_witness,guarded/legacy_terms.min_witness,257,已静态确认,"(xs, n, measure, radius, tag, seg, r, store, allow=None)","xs, n, measure, radius, tag, seg, r, store, allow=()"
+guarded/legacy_terms,339,min_witness,guarded/legacy_terms.min_witness,257,已静态确认,"(xs, n, measure, radius, tag, seg, r, store, allow=None)","xs, n, measure, radius, tag, seg, r, store, allow=()"
+guarded/legacy_terms,340,min_witness,guarded/legacy_terms.min_witness,257,已静态确认,"(xs, n, measure, radius, tag, seg, r, store, allow=None)","xs, n, measure, radius, tag, seg, r, store, allow=()"
+guarded/legacy_terms,454,columns_cross,guarded/legacy_terms.columns_cross,426,已静态确认,"(left, right)","left, right"
+guarded/legacy_terms,238,unit,guarded/legacy_terms.unit,14,已静态确认,(v),v
+guarded/legacy_terms,319,min_witness,guarded/legacy_terms.min_witness,257,已静态确认,"(xs, n, measure, radius, tag, seg, r, store, allow=None)","xs, n, measure, radius, tag, seg, r, store, allow=()"
+guarded/legacy_terms,325,min_witness,guarded/legacy_terms.min_witness,257,已静态确认,"(xs, n, measure, radius, tag, seg, r, store, allow=None)","xs, n, measure, radius, tag, seg, r, store, allow=()"
+guarded/legacy_terms,486,columns_cross,guarded/legacy_terms.columns_cross,426,已静态确认,"(left, right)","left, right"
+guarded/legacy_terms,226,unit,guarded/legacy_terms.unit,14,已静态确认,(v),v
+guarded/legacy_terms,361,unit,guarded/legacy_terms.unit,14,已静态确认,(v),v
+guarded/legacy_terms,361,unit,guarded/legacy_terms.unit,14,已静态确认,(v),v
+guarded/legacy_terms,343,pair_distance,guarded/legacy_terms.pair_distance,123,已静态确认,"(a, b, c, d)","a, b, c, d"
+guarded/proof,22,eye,guarded/proof.eye,21,已静态确认,(k),k
+guarded/proof,23,eye,guarded/proof.eye,21,已静态确认,(k),k
+guarded/proof,99,native,ports.native,110,已静态确认,(kind),kind
+guarded/proof,308,native,ports.native,110,已静态确认,(kind),kind
+guarded/proof,21,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,32,unit,guarded/proof.unit,30,已静态确认,(x),x
+guarded/proof,40,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,43,unit,guarded/proof.unit,30,已静态确认,(x),x
+guarded/proof,44,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,47,eye,guarded/proof.eye,21,已静态确认,(k),k
+guarded/proof,66,Hcolumns,guarded/proof.Hcolumns,36,已静态确认,"(u, v, R, rest, d, sg, i)","u, v, R, rest, d, sg, i"
+guarded/proof,67,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,67,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,71,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,101,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+guarded/proof,113,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,114,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,116,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,117,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,118,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,121,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,127,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,132,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,139,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,155,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,159,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,164,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,172,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,173,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,176,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,179,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,182,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,183,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,184,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,186,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,186,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,187,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,189,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,191,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,200,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,201,Hcolumns,guarded/proof.Hcolumns,36,已静态确认,"(u, v, R, rest, d, sg, i)","u, v, R, rest, d, sg, i"
+guarded/proof,202,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,204,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,204,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,205,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,207,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,209,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,234,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,235,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,235,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,267,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,270,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,271,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,287,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,293,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,294,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,295,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,310,consume,ports.consume,91,已静态确认,"(kind, entry, marker)","kind, entry, marker"
+guarded/proof,20,skew,guarded/proof.skew,17,已静态确认,(v),v
+guarded/proof,27,lo,guarded/proof.lo,12,已静态确认,(x),x
+guarded/proof,27,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,28,ln,guarded/proof.ln,27,已静态确认,(x),x
+guarded/proof,30,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,33,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,40,ray,guarded/proof.ray,29,已静态确认,"(p, t)","p, t"
+guarded/proof,40,ray,guarded/proof.ray,29,已静态确认,"(p, t)","p, t"
+guarded/proof,41,unit,guarded/proof.unit,30,已静态确认,(x),x
+guarded/proof,44,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,54,dunit,guarded/proof.dunit,31,已静态确认,"(x, dx)","x, dx"
+guarded/proof,66,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,66,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,66,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,66,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,102,mechanics,guarded/proof.mechanics,60,已静态确认,"(z, raw, i)","z, raw, i"
+guarded/proof,109,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,113,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,120,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,130,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,135,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,145,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,147,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,149,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,161,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,163,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,183,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,183,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,184,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,184,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,196,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,197,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,204,inf,guarded/proof.inf,15,已静态确认,(M),M
+guarded/proof,204,inf,guarded/proof.inf,15,已静态确认,(M),M
+guarded/proof,206,inf,guarded/proof.inf,15,已静态确认,(M),M
+guarded/proof,208,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,214,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,224,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,239,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,239,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,239,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,240,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,243,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,250,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,262,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,262,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,266,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,283,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,285,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,314,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,323,sobound,guarded/proof.sobound,107,已静态确认,"(z, w, rep, i)","z, w, rep, i"
+guarded/proof,325,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/proof,326,nproof,guarded/proof.nproof,231,已静态确认,"(z, w, m, i)","z, w, m, i"
+guarded/proof,328,save,ports.save,33,已静态确认,"(name, value)","name, value"
+guarded/proof,343,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,345,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,14,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,43,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,48,dray,guarded/proof.dray,34,已静态确认,"(p, t, dp, dt)","p, t, dp, dt"
+guarded/proof,48,dray,guarded/proof.dray,34,已静态确认,"(p, t, dp, dt)","p, t, dp, dt"
+guarded/proof,49,dunit,guarded/proof.dunit,31,已静态确认,"(x, dx)","x, dx"
+guarded/proof,71,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,71,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,75,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,98,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,109,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,109,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,120,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,131,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,132,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,162,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,181,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,182,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,188,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,200,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,202,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,218,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,220,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,225,enclosure,guarded/proof.enclosure,28,已静态确认,(x),x
+guarded/proof,226,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,226,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,226,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,226,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,226,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,227,lo,guarded/proof.lo,12,已静态确认,(x),x
+guarded/proof,227,lo,guarded/proof.lo,12,已静态确认,(x),x
+guarded/proof,227,enclosure,guarded/proof.enclosure,28,已静态确认,(x),x
+guarded/proof,227,lo,guarded/proof.lo,12,已静态确认,(x),x
+guarded/proof,227,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,228,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,228,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,228,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,228,enclosure,guarded/proof.enclosure,28,已静态确认,(x),x
+guarded/proof,228,enclosure,guarded/proof.enclosure,28,已静态确认,(x),x
+guarded/proof,228,enclosure,guarded/proof.enclosure,28,已静态确认,(x),x
+guarded/proof,228,enclosure,guarded/proof.enclosure,28,已静态确认,(x),x
+guarded/proof,230,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,230,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,230,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,256,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,264,lo,guarded/proof.lo,12,已静态确认,(x),x
+guarded/proof,272,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,272,lo,guarded/proof.lo,12,已静态确认,(x),x
+guarded/proof,272,enclosure,guarded/proof.enclosure,28,已静态确认,(x),x
+guarded/proof,318,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,320,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,322,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,330,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,337,proxy_check,guarded/proof.proxy_check,273,已静态确认,"(z, w, i, allm, alln)","z, w, i, allm, alln"
+guarded/proof,24,skew,guarded/proof.skew,17,已静态确认,(v),v
+guarded/proof,24,skew,guarded/proof.skew,17,已静态确认,(v),v
+guarded/proof,24,skew,guarded/proof.skew,17,已静态确认,(v),v
+guarded/proof,51,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,74,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,74,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,75,skew,guarded/proof.skew,17,已静态确认,(v),v
+guarded/proof,114,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,134,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,145,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,183,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,184,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,185,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,204,eye,guarded/proof.eye,21,已静态确认,(k),k
+guarded/proof,227,lo,guarded/proof.lo,12,已静态确认,(x),x
+guarded/proof,227,lo,guarded/proof.lo,12,已静态确认,(x),x
+guarded/proof,227,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,229,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,229,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,229,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,229,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,230,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,230,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,255,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,255,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,259,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,259,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,286,ln,guarded/proof.ln,27,已静态确认,(x),x
+guarded/proof,317,chk,guarded/proof.chk,25,已静态确认,"(pred, msg)","pred, msg"
+guarded/proof,15,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,41,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,49,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,49,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,55,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,55,cross,guarded/proof.cross,20,已静态确认,"(a, b)","a, b"
+guarded/proof,56,skew,guarded/proof.skew,17,已静态确认,(v),v
+guarded/proof,56,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,74,skew,guarded/proof.skew,17,已静态确认,(v),v
+guarded/proof,74,skew,guarded/proof.skew,17,已静态确认,(v),v
+guarded/proof,75,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,114,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,124,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,132,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,160,rot,guarded/proof.rot,24,已静态确认,"(a, t)","a, t"
+guarded/proof,162,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,182,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,199,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,199,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,200,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,228,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,230,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,250,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,258,ln,guarded/proof.ln,27,已静态确认,(x),x
+guarded/proof,258,ln,guarded/proof.ln,27,已静态确认,(x),x
+guarded/proof,258,ln,guarded/proof.ln,27,已静态确认,(x),x
+guarded/proof,258,lo,guarded/proof.lo,12,已静态确认,(x),x
+guarded/proof,258,ln,guarded/proof.ln,27,已静态确认,(x),x
+guarded/proof,56,skew,guarded/proof.skew,17,已静态确认,(v),v
+guarded/proof,126,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,138,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,147,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,175,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,183,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,184,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,189,vnorm,guarded/proof.vnorm,16,已静态确认,(v),v
+guarded/proof,198,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,198,up,guarded/proof.up,11,已静态确认,(x),x
+guarded/proof,229,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,229,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,229,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,229,maxa,guarded/proof.maxa,14,已静态确认,(v),v
+guarded/proof,230,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,238,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,259,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,259,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,147,mag,guarded/proof.mag,13,已静态确认,(x),x
+guarded/proof,183,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,184,mid,guarded/proof.mid,10,已静态确认,(a),a
+guarded/proof,230,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,229,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,229,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,229,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+guarded/proof,229,ball,guarded/proof.ball,7,已静态确认,"(x, e=None)","x, e=0"
+jobguard,10,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,11,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,12,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,13,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,14,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,15,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,16,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,17,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,18,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,19,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,20,api,jobguard.api,8,已静态确认,"(name, ret, *args)","name, ret, *args"
+jobguard,34,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,39,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,44,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,56,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,58,self.check,jobguard.Guard.check,55,已静态确认,(),self
+jobguard,59,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,60,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,62,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,64,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,65,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,71,self.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+jobguard,95,self.check,jobguard.Guard.check,55,已静态确认,(),self
+jobguard,105,self.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+jobguard,111,self.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+jobguard,111,self.verify,jobguard.Guard.verify,113,已静态确认,(),self
+jobguard,114,count,jobguard.count,32,已静态确认,(job),job
+jobguard,114,members,jobguard.members,37,已静态确认,(job),job
+jobguard,115,self.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+jobguard,116,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,122,self.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+jobguard,131,self.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+jobguard,131,self.verify,jobguard.Guard.verify,113,已静态确认,(),self
+jobguard,103,birth,jobguard.birth,42,已静态确认,(h),h
+jobguard,104,self.check,jobguard.Guard.check,55,已静态确认,(),self
+jobguard,107,self.check,jobguard.Guard.check,55,已静态确认,(),self
+jobguard,108,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,110,self.check,jobguard.Guard.check,55,已静态确认,(),self
+jobguard,119,self.check,jobguard.Guard.check,55,已静态确认,(),self
+jobguard,119,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,120,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,121,self.check,jobguard.Guard.check,55,已静态确认,(),self
+jobguard,125,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,126,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,128,birth,jobguard.birth,42,已静态确认,(h),h
+jobguard,130,self.check,jobguard.Guard.check,55,已静态确认,(),self
+jobguard,134,self.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+jobguard,136,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,138,self.direct,jobguard.Guard.direct,72,已静态确认,"(pid, h)","self, pid, h"
+jobguard,71,count,jobguard.count,32,已静态确认,(job),job
+jobguard,78,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,91,self.direct,jobguard.Guard.direct,72,已静态确认,"(pid, h)","self, pid, h"
+jobguard,93,self.direct,jobguard.Guard.direct,72,已静态确认,"(pid, h)","self, pid, h"
+jobguard,102,self.direct,jobguard.Guard.direct,72,已静态确认,"(pid, h)","self, pid, h"
+jobguard,129,self.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+jobguard,69,self.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+jobguard,145,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,145,birth,jobguard.birth,42,已静态确认,(h),h
+jobguard,147,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,161,self.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+jobguard,168,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,179,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,89,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,125,members,jobguard.members,37,已静态确认,(job),job
+jobguard,143,self.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+jobguard,143,self.direct,jobguard.Guard.direct,72,已静态确认,"(pid, h)","self, pid, h"
+jobguard,144,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+jobguard,149,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,149,self.direct,jobguard.Guard.direct,72,已静态确认,"(pid, h)","self, pid, h"
+jobguard,149,self.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+jobguard,154,members,jobguard.members,37,已静态确认,(job),job
+jobguard,154,count,jobguard.count,32,已静态确认,(job),job
+jobguard,162,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,169,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,172,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,172,self.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+jobguard,176,ok,jobguard.ok,29,已静态确认,(value),value
+jobguard,180,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,184,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,158,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+jobguard,158,self.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+jobguard,177,self.note,jobguard.Guard.note,53,已静态确认,"(category, exc)","self, category, exc"
+payload,5,ports.body_entered,ports.body_entered,101,已静态确认,(marker),marker
+payload,13,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+payload,19,go.analytic_state,empty/geometry_ops.analytic_state,4,已静态确认,"(v, R, orig, par)","v, R, orig, par, *, _v3_permit"
+payload,24,ports.save,ports.save,33,已静态确认,"(name, value)","name, value"
+payload,25,proof.assemble,empty/proof.assemble,8,已静态确认,"(z, raw)","z, raw, *, _v3_permit"
+payload,26,ports.save,ports.save,33,已静态确认,"(name, value)","name, value"
+payload,27,proof.bound,empty/proof.bound,4,已静态确认,"(z, w, report)","z, w, report, *, _v3_permit"
+payload,28,ports.save,ports.save,33,已静态确认,"(name, value)","name, value"
+payload,29,ports.save,ports.save,33,已静态确认,"(name, value)","name, value"
+payload,9,geometry_ops.planar_inverse,empty/geometry_ops.planar_inverse,12,已静态确认,"(rel, normals, par)","rel, normals, par, *, _v3_permit"
+payload,10,legacy_terms.distance_components_from_points,empty/legacy_terms.distance_components_from_points,4,已静态确认,"(design, world, hip)","design, world, hip, *, _v3_permit"
+payload,17,digest,protocol.digest,28,已静态确认,(x),x
+payload,18,go.lower_closed,empty/geometry_ops.lower_closed,8,已静态确认,"(target, idx, orig, R, par, psi)","target, idx, orig, R, par, psi, *, _v3_permit"
+payload,20,lt.inverse,empty/legacy_terms.inverse,12,已静态确认,"(g, q, load=None)","g, q, load=None, *, _v3_permit"
+payload,21,lt.geometry,empty/legacy_terms.geometry,8,已静态确认,"(g, f, k, peer, n=None)","g, f, k, peer, n=1025, *, _v3_permit"
+payload,24,capsule,protocol.capsule,81,已静态确认,"(key, hashes)","key, hashes"
+ports,10,session.check,ports.Session.check,44,已静态确认,(),self
+ports,14,request,protocol.request,71,已静态确认,(msg),msg
+ports,14,enc,protocol.enc,9,已静态确认,(x),x
+ports,15,session.check,ports.Session.check,44,已静态确认,(),self
+ports,17,session.check,ports.Session.check,44,已静态确认,(),self
+ports,19,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,21,response,protocol.response,76,已静态确认,"(op, v)","op, v"
+ports,21,sha,protocol.sha,10,已静态确认,(b),b
+ports,22,session.check,ports.Session.check,44,已静态确认,(),self
+ports,35,ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+ports,35,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,43,plan,protocol.plan,29,已静态确认,(),
+ports,45,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,46,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,53,self.check,ports.Session.check,44,已静态确认,(),self
+ports,54,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,55,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,57,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,58,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,74,ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+ports,75,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,76,self.check,ports.Session.check,44,已静态确认,(),self
+ports,76,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,77,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,78,self.check,ports.Session.check,44,已静态确认,(),self
+ports,78,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,81,self.check,ports.Session.check,44,已静态确认,(),self
+ports,82,self.body,ports.dispatch,129,已静态确认,"(protected, args, kw, marker, tag)","protected, args, kw, marker, tag"
+ports,83,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,84,freeze,protocol.freeze,11,已静态确认,(x),x
+ports,84,sha,protocol.sha,10,已静态确认,(b),b
+ports,85,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,86,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,88,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,89,self.check,ports.Session.check,44,已静态确认,(),self
+ports,93,session.check,ports.Session.check,44,已静态确认,(),self
+ports,94,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,98,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,99,session.check,ports.Session.check,44,已静态确认,(),self
+ports,103,session.check,ports.Session.check,44,已静态确认,(),self
+ports,104,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,105,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,106,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,107,session.check,ports.Session.check,44,已静态确认,(),self
+ports,113,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,117,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,131,session.check,ports.Session.check,44,已静态确认,(),self
+ports,132,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,133,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,24,poison,ports.poison,25,已静态确认,(exc),exc
+ports,36,poison,ports.poison,25,已静态确认,(exc),exc
+ports,49,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,50,self._invoke,ports.Session._invoke,52,已静态确认,"(kind, entry, sig, protected, args, kw)","self, kind, entry, sig, protected, args, kw"
+ports,62,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,64,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,67,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,70,digest,protocol.digest,28,已静态确认,(x),x
+ports,84,enc,protocol.enc,9,已静态确认,(x),x
+ports,88,ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+ports,100,poison,ports.poison,25,已静态确认,(exc),exc
+ports,105,ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+ports,108,poison,ports.poison,25,已静态确认,(exc),exc
+ports,135,poison,ports.poison,25,已静态确认,(exc),exc
+ports,35,sha,protocol.sha,10,已静态确认,(b),b
+ports,51,poison,ports.poison,25,已静态确认,(exc),exc
+ports,65,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,77,ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+ports,85,ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+ports,86,ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+ports,120,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,122,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+ports,123,session.invoke,ports.Session.invoke,47,已静态确认,"(kind, entry, sig, protected, args, kw)","self, kind, entry, sig, protected, args, kw"
+ports,20,sha,protocol.sha,10,已静态确认,(b),b
+ports,35,enc,protocol.enc,9,已静态确认,(x),x
+ports,124,poison,ports.poison,25,已静态确认,(exc),exc
+ports,31,enc,protocol.enc,9,已静态确认,(x),x
+ports,62,digest,protocol.digest,28,已静态确认,(x),x
+protocol,28,sha,protocol.sha,10,已静态确认,(b),b
+protocol,44,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,73,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,74,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,96,digest,protocol.digest,28,已静态确认,(x),x
+protocol,15,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,20,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,25,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,28,enc,protocol.enc,9,已静态确认,(x),x
+protocol,43,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,50,store,protocol.store,41,已静态确认,"(path, data)","path, data"
+protocol,78,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,100,plan,protocol.plan,29,已静态确认,(),
+protocol,104,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,105,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,117,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,119,self.j.emit,protocol.Journal.emit,51,部分静态确认,dynamic unpack,"self, event, **kw"
+protocol,121,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,124,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,126,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,131,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,133,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,140,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,190,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,190,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,192,self.j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+protocol,192,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,193,self.j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+protocol,193,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,195,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,197,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,198,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,199,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,208,enc,protocol.enc,9,已静态确认,(x),x
+protocol,208,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,209,store,protocol.store,41,已静态确认,"(path, data)","path, data"
+protocol,210,self.j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+protocol,210,sha,protocol.sha,10,已静态确认,(b),b
+protocol,210,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,211,sha,protocol.sha,10,已静态确认,(b),b
+protocol,213,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,214,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,215,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,216,self.j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+protocol,18,freeze,protocol.freeze,11,已静态确认,(x),x
+protocol,28,freeze,protocol.freeze,11,已静态确认,(x),x
+protocol,53,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,79,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,80,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,110,self.abort,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+protocol,113,self.j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+protocol,136,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,139,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,143,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,144,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,145,self.binding,protocol.Kernel.binding,123,已静态确认,"(i, h)","self, i, h"
+protocol,146,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,156,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,167,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,177,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,183,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,184,self.commit,protocol.Kernel.commit,116,已静态确认,"(n, event, **kw)","self, n, event, **kw"
+protocol,185,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,205,capsule,protocol.capsule,81,已静态确认,"(key, hashes)","key, hashes"
+protocol,17,freeze,protocol.freeze,11,已静态确认,(x),x
+protocol,63,sha,protocol.sha,10,已静态确认,(b),b
+protocol,133,self.top,protocol.Kernel.top,122,已静态确认,(),self
+protocol,148,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,149,self.sequence,protocol.Kernel.sequence,130,已静态确认,(i),"self, i"
+protocol,149,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,152,sha,protocol.sha,10,已静态确认,(b),b
+protocol,154,self.commit,protocol.Kernel.commit,116,已静态确认,"(n, event, **kw)","self, n, event, **kw"
+protocol,158,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,159,self.sequence,protocol.Kernel.sequence,130,已静态确认,(i),"self, i"
+protocol,159,self.check,protocol.Kernel.check,103,已静态确认,(),self
+protocol,164,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,165,self.commit,protocol.Kernel.commit,116,已静态确认,"(n, event, **kw)","self, n, event, **kw"
+protocol,169,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,170,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,172,enc,protocol.enc,9,已静态确认,(x),x
+protocol,172,sha,protocol.sha,10,已静态确认,(b),b
+protocol,173,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,174,store,protocol.store,41,已静态确认,"(path, data)","path, data"
+protocol,175,self.commit,protocol.Kernel.commit,116,已静态确认,"(n, event, **kw)","self, n, event, **kw"
+protocol,179,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,180,self.commit,protocol.Kernel.commit,116,已静态确认,"(n, event, **kw)","self, n, event, **kw"
+protocol,181,self.commit,protocol.Kernel.commit,116,已静态确认,"(n, event, **kw)","self, n, event, **kw"
+protocol,188,self.fail,protocol.Kernel.fail,106,已静态确认,(why),"self, why"
+protocol,203,sha,protocol.sha,10,已静态确认,(b),b
+protocol,204,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,208,enc,protocol.enc,9,已静态确认,(x),x
+protocol,210,sha,protocol.sha,10,已静态确认,(b),b
+protocol,21,freeze,protocol.freeze,11,已静态确认,(x),x
+protocol,59,enc,protocol.enc,9,已静态确认,(x),x
+protocol,61,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,62,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,126,fixture_input,protocol.fixture_input,84,已静态确认,(row),row
+protocol,146,enc,protocol.enc,9,已静态确认,(x),x
+protocol,146,enc,protocol.enc,9,已静态确认,(x),x
+protocol,152,enc,protocol.enc,9,已静态确认,(x),x
+protocol,161,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+protocol,162,self.commit,protocol.Kernel.commit,116,已静态确认,"(n, event, **kw)","self, n, event, **kw"
+protocol,154,sha,protocol.sha,10,已静态确认,(b),b
+protocol,156,enc,protocol.enc,9,已静态确认,(x),x
+protocol,156,enc,protocol.enc,9,已静态确认,(x),x
+protocol,167,self.top,protocol.Kernel.top,122,已静态确认,(),self
+protocol,173,enc,protocol.enc,9,已静态确认,(x),x
+protocol,173,freeze,protocol.freeze,11,已静态确认,(x),x
+supervisor,10,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,13,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,14,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,15,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,16,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,17,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,19,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,23,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,26,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,27,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,33,Journal,protocol.Journal.__init__,46,已静态确认,"(folder, identity, deadline, previous=None)","self, folder, identity, deadline, previous='0' * 64"
+supervisor,34,Guard,jobguard.Guard.__init__,48,已静态确认,"(deadline, emit, lead=None)","self, deadline, emit, lead=GUARD"
+supervisor,39,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,30,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,32,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,47,j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+supervisor,48,g.check,jobguard.Guard.check,55,已静态确认,(),self
+supervisor,49,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,51,j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+supervisor,52,g.check,jobguard.Guard.check,55,已静态确认,(),self
+supervisor,55,g.check,jobguard.Guard.check,55,已静态确认,(),self
+supervisor,58,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,66,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,67,j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+supervisor,68,g.check,jobguard.Guard.check,55,已静态确认,(),self
+supervisor,70,g.arm,jobguard.Guard.arm,57,已静态确认,(),self
+supervisor,71,g.check,jobguard.Guard.check,55,已静态确认,(),self
+supervisor,72,g.spawn,jobguard.Guard.spawn,94,已静态确认,"(worker, err)","self, worker, err"
+supervisor,74,g.launch,jobguard.Guard.launch,117,已静态确认,(),self
+supervisor,76,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,78,Kernel,protocol.Kernel.__init__,98,已静态确认,"(j, identity, abort, guard, rootquota)","self, j, identity, abort, guard, rootquota"
+supervisor,79,k.begin,protocol.Kernel.begin,189,已静态确认,(),self
+supervisor,114,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,115,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,155,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,156,j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+supervisor,157,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,158,store,protocol.store,41,已静态确认,"(path, data)","path, data"
+supervisor,159,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,27,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,42,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,44,g.check,jobguard.Guard.check,55,已静态确认,(),self
+supervisor,45,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,53,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,87,request,protocol.request,71,已静态确认,(msg),msg
+supervisor,88,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,89,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,90,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,91,j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+supervisor,111,response,protocol.response,76,已静态确认,"(op, v)","op, v"
+supervisor,121,g.finish,jobguard.Guard.finish,132,已静态确认,(abnormal),"self, abnormal"
+supervisor,138,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,144,store,protocol.store,41,已静态确认,"(path, data)","path, data"
+supervisor,145,j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+supervisor,158,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,10,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,33,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,47,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,51,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,86,g.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+supervisor,86,j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+supervisor,90,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,95,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,96,j.emit,protocol.Journal.emit,51,已静态确认,"(event, **kw)","self, event, **kw"
+supervisor,135,k.fail,protocol.Kernel.fail,106,已静态确认,(why),"self, why"
+supervisor,144,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,148,store,protocol.store,41,已静态确认,"(path, data)","path, data"
+supervisor,163,store,protocol.store,41,已静态确认,"(path, data)","path, data"
+supervisor,30,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,33,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,66,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,98,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,99,g.child,jobguard.Guard.child,123,已静态确认,"(pid, parent)","self, pid, parent"
+supervisor,103,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,124,g.fire,jobguard.Guard.fire,79,已静态确认,(reason),"self, reason"
+supervisor,145,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,148,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,163,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,66,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,104,k.save,protocol.Kernel.save,194,已静态确认,"(name, data)","self, name, data"
+supervisor,145,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,106,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,107,k.complete,protocol.Kernel.complete,212,已静态确认,(),self
+supervisor,109,demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+supervisor,110,k.transition,protocol.Kernel.transition,141,已静态确认,"(op, b, ticket=None, data=None)","self, op, b, ticket=None, data=None"
+supervisor,148,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,163,sha,protocol.sha,10,已静态确认,(b),b
+supervisor,148,enc,protocol.enc,9,已静态确认,(x),x
+supervisor,163,enc,protocol.enc,9,已静态确认,(x),x
+worker,48,protocol.demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+worker,52,protocol.demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+worker,53,protocol.demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+worker,63,payload.launch,payload.launch,12,已静态确认,"(mode, source)","mode, source"
+worker,64,protocol.demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+worker,65,protocol.demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+worker,68,isolated,worker.isolated,7,已静态确认,(cfg),cfg
+worker,53,ports.ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+worker,65,ports.ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+worker,58,protocol.demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+worker,59,protocol.demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"
+worker,59,ports.ask,ports.ask,8,已静态确认,"(op, **kw)","op, **kw"
+worker,61,protocol.demand,protocol.demand,7,已静态确认,"(b, msg)","b, msg"

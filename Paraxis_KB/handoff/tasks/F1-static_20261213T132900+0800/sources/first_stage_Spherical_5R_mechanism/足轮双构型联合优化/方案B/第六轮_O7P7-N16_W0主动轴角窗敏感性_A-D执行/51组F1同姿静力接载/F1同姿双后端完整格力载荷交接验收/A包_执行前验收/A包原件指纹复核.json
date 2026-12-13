@@ -1,0 +1,3808 @@
+{
+  "交付指纹.json": {
+    "expected": {
+      "bytes": 3203,
+      "sha256": "3379EA306EDB77ABF1065B4ED908B56E3053519DEF706EA14E081FAC244E2434"
+    },
+    "actual": {
+      "bytes": 3203,
+      "sha256": "3379EA306EDB77ABF1065B4ED908B56E3053519DEF706EA14E081FAC244E2434"
+    },
+    "matched": true
+  },
+  "51组入口与授权指纹.json": {
+    "expected": {
+      "bytes": 23493,
+      "sha256": "B1B21C9222A1FD9563C862B3E25BA32A6F067A99AA4FC3AA59965B3BF62ED5F3"
+    },
+    "actual": {
+      "bytes": 23493,
+      "sha256": "B1B21C9222A1FD9563C862B3E25BA32A6F067A99AA4FC3AA59965B3BF62ED5F3"
+    },
+    "matched": true
+  },
+  "51组静力停点与调用账.json": {
+    "expected": {
+      "bytes": 3294,
+      "sha256": "F662145C9A523D15CA4B203EAA763E3EED634367BAA399FE579E20FC6471240A"
+    },
+    "actual": {
+      "bytes": 3294,
+      "sha256": "F662145C9A523D15CA4B203EAA763E3EED634367BAA399FE579E20FC6471240A"
+    },
+    "matched": true
+  },
+  "C-Z_LP矩阵与格序.npz": {
+    "expected": {
+      "bytes": 242967,
+      "sha256": "E2A722EB7F6584DAC5E85E5AFB9C5FFAAD46F32FF16AB92F57B5199F4032E2E7"
+    },
+    "actual": {
+      "bytes": 242967,
+      "sha256": "E2A722EB7F6584DAC5E85E5AFB9C5FFAAD46F32FF16AB92F57B5199F4032E2E7"
+    },
+    "matched": true
+  },
+  "C-Z_求解原量.json": {
+    "expected": {
+      "bytes": 211,
+      "sha256": "58E738B605436D387E32DF8ED97ED0B7205DE676565302816AB55388859605C3"
+    },
+    "actual": {
+      "bytes": 211,
+      "sha256": "58E738B605436D387E32DF8ED97ED0B7205DE676565302816AB55388859605C3"
+    },
+    "matched": true
+  },
+  "C_同姿冻结力学矩阵.npz": {
+    "expected": {
+      "bytes": 105287,
+      "sha256": "3AF01406D0145BEE2996B068AC4597036A25A919FCF65A5E45A9AD2798DDD54B"
+    },
+    "actual": {
+      "bytes": 105287,
+      "sha256": "3AF01406D0145BEE2996B068AC4597036A25A919FCF65A5E45A9AD2798DDD54B"
+    },
+    "matched": true
+  },
+  "D_同姿冻结力学矩阵.npz": {
+    "expected": {
+      "bytes": 101569,
+      "sha256": "316A650C37C8698AD38AA1EC3E60A7CCD9F88730C92DE61747E25194D64BD4BA"
+    },
+    "actual": {
+      "bytes": 101569,
+      "sha256": "316A650C37C8698AD38AA1EC3E60A7CCD9F88730C92DE61747E25194D64BD4BA"
+    },
+    "matched": true
+  },
+  "deliver.py": {
+    "expected": {
+      "bytes": 7498,
+      "sha256": "C6255186FA8D5B4602095D57CD0E9EF66832F59A6336605B81D621ED69FEEE88"
+    },
+    "actual": {
+      "bytes": 7498,
+      "sha256": "C6255186FA8D5B4602095D57CD0E9EF66832F59A6336605B81D621ED69FEEE88"
+    },
+    "matched": true
+  },
+  "entry_lp.py": {
+    "expected": {
+      "bytes": 11491,
+      "sha256": "E35306E19BDCCCCA3025AF1BE2458EFA17898A43E70195647D7197D7B32FD4BF"
+    },
+    "actual": {
+      "bytes": 11491,
+      "sha256": "E35306E19BDCCCCA3025AF1BE2458EFA17898A43E70195647D7197D7B32FD4BF"
+    },
+    "matched": true
+  },
+  "F1同姿质量与支承接口原量.json": {
+    "expected": {
+      "bytes": 66565,
+      "sha256": "A61B87F9869AC4AC976957A81A06039C28B1A9FC29BD51D0835969F571C21231"
+    },
+    "actual": {
+      "bytes": 66565,
+      "sha256": "A61B87F9869AC4AC976957A81A06039C28B1A9FC29BD51D0835969F571C21231"
+    },
+    "matched": true
+  },
+  "F1静力入口验收.json": {
+    "expected": {
+      "bytes": 30004,
+      "sha256": "31937800F4258576B0ADDFAED9E77255BA9AECCF8857D7AB87F03C825A057DFA"
+    },
+    "actual": {
+      "bytes": 30004,
+      "sha256": "31937800F4258576B0ADDFAED9E77255BA9AECCF8857D7AB87F03C825A057DFA"
+    },
+    "matched": true
+  },
+  "fixed_inputs.py": {
+    "expected": {
+      "bytes": 7578,
+      "sha256": "78A1C33E3B9EA1AF006318E0D367325BEF2B27078A7A57132E622A83EC88ACC4"
+    },
+    "actual": {
+      "bytes": 7578,
+      "sha256": "78A1C33E3B9EA1AF006318E0D367325BEF2B27078A7A57132E622A83EC88ACC4"
+    },
+    "matched": true
+  },
+  "mechanics.py": {
+    "expected": {
+      "bytes": 13277,
+      "sha256": "0B371A27E1AC907AD8A380BD370B48DFB8FDC42E304F9CF06D0EBF58C310762F"
+    },
+    "actual": {
+      "bytes": 13277,
+      "sha256": "0B371A27E1AC907AD8A380BD370B48DFB8FDC42E304F9CF06D0EBF58C310762F"
+    },
+    "matched": true
+  },
+  "meter_lp.py": {
+    "expected": {
+      "bytes": 3424,
+      "sha256": "9282195180C52AB3AE23A5A639498AF7D7B6F7F056B9FDDF6D8EDCDB7C5971B0"
+    },
+    "actual": {
+      "bytes": 3424,
+      "sha256": "9282195180C52AB3AE23A5A639498AF7D7B6F7F056B9FDDF6D8EDCDB7C5971B0"
+    },
+    "matched": true
+  },
+  "static_lp.py": {
+    "expected": {
+      "bytes": 9760,
+      "sha256": "D9F5550FA658F28C2DB8C3171C5A74A55C1F18919B18FEF11F3A227B16B8F11A"
+    },
+    "actual": {
+      "bytes": 9760,
+      "sha256": "D9F5550FA658F28C2DB8C3171C5A74A55C1F18919B18FEF11F3A227B16B8F11A"
+    },
+    "matched": true
+  },
+  "supervise_lp.py": {
+    "expected": {
+      "bytes": 2708,
+      "sha256": "2C62E73D9CCDB1A713D534441DA920D9A3AEF3D8BA781D9E7326808242D5E7BD"
+    },
+    "actual": {
+      "bytes": 2708,
+      "sha256": "2C62E73D9CCDB1A713D534441DA920D9A3AEF3D8BA781D9E7326808242D5E7BD"
+    },
+    "matched": true
+  },
+  "联合审核报告.md": {
+    "expected": {
+      "bytes": 3055,
+      "sha256": "A1C2949724BF29E39B65D18F662BE252847B462F89038309A5860EB05CE7AD6A"
+    },
+    "actual": {
+      "bytes": 3055,
+      "sha256": "A1C2949724BF29E39B65D18F662BE252847B462F89038309A5860EB05CE7AD6A"
+    },
+    "matched": true
+  },
+  "首次静力预检_未调用LP\\51组入口与授权指纹.json": {
+    "expected": {
+      "bytes": 23493,
+      "sha256": "B2EF57C74870116FBE04D040925114546546EA8B9C3B310C7599E64D7ADDC159"
+    },
+    "actual": {
+      "bytes": 23493,
+      "sha256": "B2EF57C74870116FBE04D040925114546546EA8B9C3B310C7599E64D7ADDC159"
+    },
+    "matched": true
+  },
+  "首次静力预检_未调用LP\\C_同姿冻结力学矩阵.npz": {
+    "expected": {
+      "bytes": 105287,
+      "sha256": "3AF01406D0145BEE2996B068AC4597036A25A919FCF65A5E45A9AD2798DDD54B"
+    },
+    "actual": {
+      "bytes": 105287,
+      "sha256": "3AF01406D0145BEE2996B068AC4597036A25A919FCF65A5E45A9AD2798DDD54B"
+    },
+    "matched": true
+  },
+  "首次静力预检_未调用LP\\D_同姿冻结力学矩阵.npz": {
+    "expected": {
+      "bytes": 101569,
+      "sha256": "316A650C37C8698AD38AA1EC3E60A7CCD9F88730C92DE61747E25194D64BD4BA"
+    },
+    "actual": {
+      "bytes": 101569,
+      "sha256": "316A650C37C8698AD38AA1EC3E60A7CCD9F88730C92DE61747E25194D64BD4BA"
+    },
+    "matched": true
+  },
+  "首次静力预检_未调用LP\\entry_lp.py": {
+    "expected": {
+      "bytes": 11050,
+      "sha256": "848C517AF08906D8631AB77657A3EEAB96F062B43CBDA9EBBA9D5034F02E6EFF"
+    },
+    "actual": {
+      "bytes": 11050,
+      "sha256": "848C517AF08906D8631AB77657A3EEAB96F062B43CBDA9EBBA9D5034F02E6EFF"
+    },
+    "matched": true
+  },
+  "首次静力预检_未调用LP\\F1同姿质量与支承接口原量.json": {
+    "expected": {
+      "bytes": 66565,
+      "sha256": "A61B87F9869AC4AC976957A81A06039C28B1A9FC29BD51D0835969F571C21231"
+    },
+    "actual": {
+      "bytes": 66565,
+      "sha256": "A61B87F9869AC4AC976957A81A06039C28B1A9FC29BD51D0835969F571C21231"
+    },
+    "matched": true
+  },
+  "首次静力预检_未调用LP\\F1静力入口验收.json": {
+    "expected": {
+      "bytes": 30005,
+      "sha256": "4EFAF8F24F268BF151504947BFE6A49DCEFA01BB6C9D6610DA5B7CA60AAD5DAB"
+    },
+    "actual": {
+      "bytes": 30005,
+      "sha256": "4EFAF8F24F268BF151504947BFE6A49DCEFA01BB6C9D6610DA5B7CA60AAD5DAB"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\交付指纹.json": {
+    "expected": {
+      "bytes": 1128,
+      "sha256": "7215EC686DF5678761608A647CF7D4235F833497CFE70972D779635E06C74739"
+    },
+    "actual": {
+      "bytes": 1128,
+      "sha256": "7215EC686DF5678761608A647CF7D4235F833497CFE70972D779635E06C74739"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\C-Z固定三列_入口核验.json": {
+    "expected": {
+      "bytes": 40965,
+      "sha256": "82C89C2EA651905278534D690A73EBF890C758481D81FF9E380A3EBAC59C51F3"
+    },
+    "actual": {
+      "bytes": 40965,
+      "sha256": "82C89C2EA651905278534D690A73EBF890C758481D81FF9E380A3EBAC59C51F3"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\C-Z固定三列_完整格力与承力验收.json": {
+    "expected": {
+      "bytes": 149988,
+      "sha256": "22E084EEF27C519DFCC680176E47AEBD82EF765CC02DC1F1BDB4F7EBE7C95E58"
+    },
+    "actual": {
+      "bytes": 149988,
+      "sha256": "22E084EEF27C519DFCC680176E47AEBD82EF765CC02DC1F1BDB4F7EBE7C95E58"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\C-Z固定三列_执行账.json": {
+    "expected": {
+      "bytes": 1258,
+      "sha256": "734749C647DB2ED1E0B48837BE32061B5D3F1F9D152EB64E96370E5C0612DD7B"
+    },
+    "actual": {
+      "bytes": 1258,
+      "sha256": "734749C647DB2ED1E0B48837BE32061B5D3F1F9D152EB64E96370E5C0612DD7B"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\C-Z固定三列_补正向量与误差分项.json": {
+    "expected": {
+      "bytes": 82729,
+      "sha256": "056B74BACFB9FFD4B284C54D7104A72ED79078E646BE514213907C004C17AF03"
+    },
+    "actual": {
+      "bytes": 82729,
+      "sha256": "056B74BACFB9FFD4B284C54D7104A72ED79078E646BE514213907C004C17AF03"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\deliver.py": {
+    "expected": {
+      "bytes": 8115,
+      "sha256": "90298C0B2FC5C0A3607FA2EB157E7E95A05523A033E41EE0351F2394AD2143AF"
+    },
+    "actual": {
+      "bytes": 8115,
+      "sha256": "90298C0B2FC5C0A3607FA2EB157E7E95A05523A033E41EE0351F2394AD2143AF"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\fixed_entry.py": {
+    "expected": {
+      "bytes": 12535,
+      "sha256": "C949F56EA66C24DAC33624178567417FB13DCF3614DB0D4EC4845EE9032129C3"
+    },
+    "actual": {
+      "bytes": 12535,
+      "sha256": "C949F56EA66C24DAC33624178567417FB13DCF3614DB0D4EC4845EE9032129C3"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\supervise.py": {
+    "expected": {
+      "bytes": 2236,
+      "sha256": "6CF8D6516C3DA94AA51C7B0EB669A2047353F24C972FCB5494BAFEDC6B27C89B"
+    },
+    "actual": {
+      "bytes": 2236,
+      "sha256": "6CF8D6516C3DA94AA51C7B0EB669A2047353F24C972FCB5494BAFEDC6B27C89B"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\联合审核报告.md": {
+    "expected": {
+      "bytes": 2928,
+      "sha256": "D22A8EDCDA58BC0465A0131932573B6A07336DB85164AA26FF36AFDF76DBD024"
+    },
+    "actual": {
+      "bytes": 2928,
+      "sha256": "D22A8EDCDA58BC0465A0131932573B6A07336DB85164AA26FF36AFDF76DBD024"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\交付指纹.json": {
+    "expected": {
+      "bytes": 1856,
+      "sha256": "1112AA89532F29FD8BB88DC303AF641BA813BD1CE5CDAE05E553E9490929EED0"
+    },
+    "actual": {
+      "bytes": 1856,
+      "sha256": "1112AA89532F29FD8BB88DC303AF641BA813BD1CE5CDAE05E553E9490929EED0"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\11553条工作不等式回验.csv": {
+    "expected": {
+      "bytes": 334281,
+      "sha256": "FAEF932F5BC9CD245287D640E37F9951111A4414A4D6CCB4F18E26AA8CCB3F5A"
+    },
+    "actual": {
+      "bytes": 334281,
+      "sha256": "FAEF932F5BC9CD245287D640E37F9951111A4414A4D6CCB4F18E26AA8CCB3F5A"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\1440格接触误差回验.csv": {
+    "expected": {
+      "bytes": 153601,
+      "sha256": "2544F0F86C9EECA7025F5A69E9A0A1639615FB568935A431B415A36E7ACB15BA"
+    },
+    "actual": {
+      "bytes": 153601,
+      "sha256": "2544F0F86C9EECA7025F5A69E9A0A1639615FB568935A431B415A36E7ACB15BA"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\4321个工作变量边界回验.csv": {
+    "expected": {
+      "bytes": 283901,
+      "sha256": "0FA3AA94D32591BB292F068BBAC911B0E7E61F252E07F6AA120271969609005A"
+    },
+    "actual": {
+      "bytes": 283901,
+      "sha256": "0FA3AA94D32591BB292F068BBAC911B0E7E61F252E07F6AA120271969609005A"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\C-P定姿回验_入口核验.json": {
+    "expected": {
+      "bytes": 89495,
+      "sha256": "70C74618C0D38689879DCE973B2524443F0EE231195DE522D541C6879F77D4E2"
+    },
+    "actual": {
+      "bytes": 89495,
+      "sha256": "70C74618C0D38689879DCE973B2524443F0EE231195DE522D541C6879F77D4E2"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\C-P定姿回验_唯一格力与误差.json": {
+    "expected": {
+      "bytes": 161856,
+      "sha256": "DE582143C48A586F64559C594FAEBC40B28653CBBD9F00A39512D34F4FE04CBF"
+    },
+    "actual": {
+      "bytes": 161856,
+      "sha256": "DE582143C48A586F64559C594FAEBC40B28653CBBD9F00A39512D34F4FE04CBF"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\C-P定姿回验_完整约束及接口.json": {
+    "expected": {
+      "bytes": 23628,
+      "sha256": "831A04BFB82A3BDC5A7A2C89DD970E7626F102ED24FB7C825215286A9477763B"
+    },
+    "actual": {
+      "bytes": 23628,
+      "sha256": "831A04BFB82A3BDC5A7A2C89DD970E7626F102ED24FB7C825215286A9477763B"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\C-P定姿回验_执行账.json": {
+    "expected": {
+      "bytes": 548,
+      "sha256": "7644FC7CF9F57F18B3AFEA569368DA01828DCBF831575BBC5F9C747D09F0DB06"
+    },
+    "actual": {
+      "bytes": 548,
+      "sha256": "7644FC7CF9F57F18B3AFEA569368DA01828DCBF831575BBC5F9C747D09F0DB06"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\C-P定姿回验持久流水.jsonl": {
+    "expected": {
+      "bytes": 964,
+      "sha256": "22A505578082B0CC2667CAD4FC15C831F3C32A98E3A1406276C419DD30812044"
+    },
+    "actual": {
+      "bytes": 964,
+      "sha256": "22A505578082B0CC2667CAD4FC15C831F3C32A98E3A1406276C419DD30812044"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\close_review.py": {
+    "expected": {
+      "bytes": 9264,
+      "sha256": "671E7585D47DC51694D40ACF31A308085B82CECF1EC21879201A8EB25B5F3BDA"
+    },
+    "actual": {
+      "bytes": 9264,
+      "sha256": "671E7585D47DC51694D40ACF31A308085B82CECF1EC21879201A8EB25B5F3BDA"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\JP本轮授权摘录.md": {
+    "expected": {
+      "bytes": 677,
+      "sha256": "379F27B43B7EBB3C8E44AB92DCBD9FCBF5FBBBC67A041642EC39C1C07DA435AF"
+    },
+    "actual": {
+      "bytes": 677,
+      "sha256": "379F27B43B7EBB3C8E44AB92DCBD9FCBF5FBBBC67A041642EC39C1C07DA435AF"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\verify_04.py": {
+    "expected": {
+      "bytes": 15889,
+      "sha256": "3CC6B6AF6076BEE345A4F775BE8307655534CC948549597301BF35C302A02652"
+    },
+    "actual": {
+      "bytes": 15889,
+      "sha256": "3CC6B6AF6076BEE345A4F775BE8307655534CC948549597301BF35C302A02652"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\单次格力生成预占.json": {
+    "expected": {
+      "bytes": 383,
+      "sha256": "BEE2F4FA1BA0C7030878ABDB5D5301EAF3B807C3C97DCDA20EA2CCADF11BD407"
+    },
+    "actual": {
+      "bytes": 383,
+      "sha256": "BEE2F4FA1BA0C7030878ABDB5D5301EAF3B807C3C97DCDA20EA2CCADF11BD407"
+    },
+    "matched": true
+  },
+  "C-P固定比例0p4单次定姿回验\\联合审核报告.md": {
+    "expected": {
+      "bytes": 2985,
+      "sha256": "CD1D785099A9397FDDEF3266A2A2D29F5648D4010939F475772A67AD83C15F21"
+    },
+    "actual": {
+      "bytes": 2985,
+      "sha256": "CD1D785099A9397FDDEF3266A2A2D29F5648D4010939F475772A67AD83C15F21"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\交付指纹.json": {
+    "expected": {
+      "bytes": 1916,
+      "sha256": "FD77083BA1E207023AFF487BFB3F79A2BDF60556D0A40C592492690E2BB0B4B6"
+    },
+    "actual": {
+      "bytes": 1916,
+      "sha256": "FD77083BA1E207023AFF487BFB3F79A2BDF60556D0A40C592492690E2BB0B4B6"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\close_review.py": {
+    "expected": {
+      "bytes": 8107,
+      "sha256": "26CE2FCBB60C077252D1531ED436EC6BE5E2E09A5AA9C74EC02242025360EE06"
+    },
+    "actual": {
+      "bytes": 8107,
+      "sha256": "26CE2FCBB60C077252D1531ED436EC6BE5E2E09A5AA9C74EC02242025360EE06"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\D-Z零LP静力回验持久流水.jsonl": {
+    "expected": {
+      "bytes": 1221,
+      "sha256": "388185CF4A94D9F40450DB583589E9CEF060C712E306F0F1B45F0600B02DBA58"
+    },
+    "actual": {
+      "bytes": 1221,
+      "sha256": "388185CF4A94D9F40450DB583589E9CEF060C712E306F0F1B45F0600B02DBA58"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\D-Z静力回验_11552条工作不等式.csv": {
+    "expected": {
+      "bytes": 562552,
+      "sha256": "7A09641E8C05D283444652113905E085C0B4DCDD775F060007026FE05586E103"
+    },
+    "actual": {
+      "bytes": 562552,
+      "sha256": "7A09641E8C05D283444652113905E085C0B4DCDD775F060007026FE05586E103"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\D-Z静力回验_4321个变量边界.csv": {
+    "expected": {
+      "bytes": 411412,
+      "sha256": "B7D41622E5B33F899CF9498B7DED2F0EDE007D066436EFC7D55E5E746C4F7ADD"
+    },
+    "actual": {
+      "bytes": 411412,
+      "sha256": "B7D41622E5B33F899CF9498B7DED2F0EDE007D066436EFC7D55E5E746C4F7ADD"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\D-Z静力回验_一次执行预占.json": {
+    "expected": {
+      "bytes": 280,
+      "sha256": "5F4068D8442416C35406B242AB0B9CE4CA593C71340EF7257864D203C2CB4F43"
+    },
+    "actual": {
+      "bytes": 280,
+      "sha256": "5F4068D8442416C35406B242AB0B9CE4CA593C71340EF7257864D203C2CB4F43"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\D-Z静力回验_入口核验.json": {
+    "expected": {
+      "bytes": 70105,
+      "sha256": "35B1537E421863C1355686F26D6AA413C58B4433431D8E5C365653663C2417C2"
+    },
+    "actual": {
+      "bytes": 70105,
+      "sha256": "35B1537E421863C1355686F26D6AA413C58B4433431D8E5C365653663C2417C2"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\D-Z静力回验_完整约束及承力验收.json": {
+    "expected": {
+      "bytes": 185301,
+      "sha256": "9D2026227334657B4BC3A63A5F9E1633A88621F34DB288EFDDB1C4C585C65695"
+    },
+    "actual": {
+      "bytes": 185301,
+      "sha256": "9D2026227334657B4BC3A63A5F9E1633A88621F34DB288EFDDB1C4C585C65695"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\D-Z静力回验_执行账.json": {
+    "expected": {
+      "bytes": 306,
+      "sha256": "8F1D94D32E59A24FD3364115AEF3DBD689B0FAD3DEF2BF8B5C9121988F0DE15F"
+    },
+    "actual": {
+      "bytes": 306,
+      "sha256": "8F1D94D32E59A24FD3364115AEF3DBD689B0FAD3DEF2BF8B5C9121988F0DE15F"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\D-Z静力回验_补正向量与误差.json": {
+    "expected": {
+      "bytes": 117092,
+      "sha256": "3E85EC0F91276B91F53DB8BCF9BD3EE967889AD656B73674B865FE5B2A5D08E2"
+    },
+    "actual": {
+      "bytes": 117092,
+      "sha256": "3E85EC0F91276B91F53DB8BCF9BD3EE967889AD656B73674B865FE5B2A5D08E2"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\D-Z静力回验_逐格接触力与压力摩擦.csv": {
+    "expected": {
+      "bytes": 181619,
+      "sha256": "4E9742F5675F47C8CC19B9E961CCE8DD5D77CE0D23227BA2F44B8065402FB68D"
+    },
+    "actual": {
+      "bytes": 181619,
+      "sha256": "4E9742F5675F47C8CC19B9E961CCE8DD5D77CE0D23227BA2F44B8065402FB68D"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\JP本轮授权摘录.md": {
+    "expected": {
+      "bytes": 809,
+      "sha256": "6C971CD4D297871B97B3CCBA0EC7C124E44B6660C86FDE848D2C12D9E5282A73"
+    },
+    "actual": {
+      "bytes": 809,
+      "sha256": "6C971CD4D297871B97B3CCBA0EC7C124E44B6660C86FDE848D2C12D9E5282A73"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\verify_once.py": {
+    "expected": {
+      "bytes": 13459,
+      "sha256": "C70E3E9B7D0070D4BEFEFD9BC208D9CD1D63549ABFAD0CF027933B6B5DD4617C"
+    },
+    "actual": {
+      "bytes": 13459,
+      "sha256": "C70E3E9B7D0070D4BEFEFD9BC208D9CD1D63549ABFAD0CF027933B6B5DD4617C"
+    },
+    "matched": true
+  },
+  "D-Z同键零LP静力回验\\联合审核报告.md": {
+    "expected": {
+      "bytes": 2897,
+      "sha256": "49F6CCFE01B305C248890BFC34AA96DED21E11A8B2C105AC5D553CCEFB3B1F13"
+    },
+    "actual": {
+      "bytes": 2897,
+      "sha256": "49F6CCFE01B305C248890BFC34AA96DED21E11A8B2C105AC5D553CCEFB3B1F13"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\交付指纹.json": {
+    "expected": {
+      "bytes": 1691,
+      "sha256": "5DC4926155124474656A2367B9F8A10B855A05B2D4319849EE330C003E398AFE"
+    },
+    "actual": {
+      "bytes": 1691,
+      "sha256": "5DC4926155124474656A2367B9F8A10B855A05B2D4319849EE330C003E398AFE"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\close_review.py": {
+    "expected": {
+      "bytes": 6435,
+      "sha256": "C8CD5EFEE387301E4E30D7BCC74EFE4F7922AA2D9865FE3917DC80A1A02751FA"
+    },
+    "actual": {
+      "bytes": 6435,
+      "sha256": "C8CD5EFEE387301E4E30D7BCC74EFE4F7922AA2D9865FE3917DC80A1A02751FA"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\D-P_全部工作行与边界误差.npz": {
+    "expected": {
+      "bytes": 251368,
+      "sha256": "8776EAD73EA9CC61159CA25C8CC5B8894B2044F982FA8D7C577C07B145D933EB"
+    },
+    "actual": {
+      "bytes": 251368,
+      "sha256": "8776EAD73EA9CC61159CA25C8CC5B8894B2044F982FA8D7C577C07B145D933EB"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\D-P_完整正载验收.json": {
+    "expected": {
+      "bytes": 337657,
+      "sha256": "65B150A4E29B227927E9F909214C0AF4475BE0838A54B004595307E71A16D6B5"
+    },
+    "actual": {
+      "bytes": 337657,
+      "sha256": "65B150A4E29B227927E9F909214C0AF4475BE0838A54B004595307E71A16D6B5"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\D-P_补正向量与误差.json": {
+    "expected": {
+      "bytes": 154829,
+      "sha256": "A311DB6DBE980903B935AFA72FD502D89BF5515A255B870DCD045465667F6AE5"
+    },
+    "actual": {
+      "bytes": 154829,
+      "sha256": "A311DB6DBE980903B935AFA72FD502D89BF5515A255B870DCD045465667F6AE5"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\D-P同键回验_一次执行预占.json": {
+    "expected": {
+      "bytes": 310,
+      "sha256": "F25A84E15DB8ECE5BFD77F86DA6FCED1CD82DCF9E3CEB708B3446C28335A1130"
+    },
+    "actual": {
+      "bytes": 310,
+      "sha256": "F25A84E15DB8ECE5BFD77F86DA6FCED1CD82DCF9E3CEB708B3446C28335A1130"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\D-P同键回验_入口核验.json": {
+    "expected": {
+      "bytes": 76079,
+      "sha256": "022CCBE7D03C659FD9049C4B1893B72E2436CE06A6CFB0375137FA5A3A66CAD7"
+    },
+    "actual": {
+      "bytes": 76079,
+      "sha256": "022CCBE7D03C659FD9049C4B1893B72E2436CE06A6CFB0375137FA5A3A66CAD7"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\D-P同键回验_调用账.json": {
+    "expected": {
+      "bytes": 643,
+      "sha256": "6776E919D8DEF909AC69C8586AD7F5903D83257FA9CA2E5B13E513FF412203FE"
+    },
+    "actual": {
+      "bytes": 643,
+      "sha256": "6776E919D8DEF909AC69C8586AD7F5903D83257FA9CA2E5B13E513FF412203FE"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\D-P同键回验流水.jsonl": {
+    "expected": {
+      "bytes": 1057,
+      "sha256": "FE96DBBFE0492D36AE4D841714EA8D93493D62DEF1CAE979F6BE91D957C565DA"
+    },
+    "actual": {
+      "bytes": 1057,
+      "sha256": "FE96DBBFE0492D36AE4D841714EA8D93493D62DEF1CAE979F6BE91D957C565DA"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\JP本轮授权摘录.md": {
+    "expected": {
+      "bytes": 546,
+      "sha256": "4A0641950A47ADE15F3AE93CAB44DB4F1DF9C185A4CEAF6D8B7DCD2F3D27A140"
+    },
+    "actual": {
+      "bytes": 546,
+      "sha256": "4A0641950A47ADE15F3AE93CAB44DB4F1DF9C185A4CEAF6D8B7DCD2F3D27A140"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\review_once.py": {
+    "expected": {
+      "bytes": 8624,
+      "sha256": "9CFDCF9CEB52C0C251158265B6D9A8B45BC706BECC018BE5C9EB38383233BA22"
+    },
+    "actual": {
+      "bytes": 8624,
+      "sha256": "9CFDCF9CEB52C0C251158265B6D9A8B45BC706BECC018BE5C9EB38383233BA22"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\合成配置序列化验收.json": {
+    "expected": {
+      "bytes": 941,
+      "sha256": "9E863DBC02233E17F159B57EA9B8EF1738C2294CBE78687F68C00A0301B3C43F"
+    },
+    "actual": {
+      "bytes": 941,
+      "sha256": "9E863DBC02233E17F159B57EA9B8EF1738C2294CBE78687F68C00A0301B3C43F"
+    },
+    "matched": true
+  },
+  "D-P同键零LP静力回验\\联合审核报告.md": {
+    "expected": {
+      "bytes": 2234,
+      "sha256": "41C237B8124A468171C5B663AD0C72B8DF7AE12817CCC1694A50043FE7926A93"
+    },
+    "actual": {
+      "bytes": 2234,
+      "sha256": "41C237B8124A468171C5B663AD0C72B8DF7AE12817CCC1694A50043FE7926A93"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\交付指纹.json": {
+    "expected": {
+      "bytes": 2137,
+      "sha256": "AB84830032FF3BB72BEA9E5E1289763F9CD14047112D650C7C5460B2625D1EFB"
+    },
+    "actual": {
+      "bytes": 2137,
+      "sha256": "AB84830032FF3BB72BEA9E5E1289763F9CD14047112D650C7C5460B2625D1EFB"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\D-P_入口核验.json": {
+    "expected": {
+      "bytes": 74403,
+      "sha256": "B9FF2AD609984A0438DCF18A322DE901AB87076BB3BD0F7117DD5A62298F9A0B"
+    },
+    "actual": {
+      "bytes": 74403,
+      "sha256": "B9FF2AD609984A0438DCF18A322DE901AB87076BB3BD0F7117DD5A62298F9A0B"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\D-P_原生控制台.txt": {
+    "expected": {
+      "bytes": 4813,
+      "sha256": "8389FA26707032622557194DB8CEB8ED2C24A6AEA66120E467940EA27E9141B2"
+    },
+    "actual": {
+      "bytes": 4813,
+      "sha256": "8389FA26707032622557194DB8CEB8ED2C24A6AEA66120E467940EA27E9141B2"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\D-P_原矩阵与格序.npz": {
+    "expected": {
+      "bytes": 238436,
+      "sha256": "81E471B49CA84FE9022801D6A9102DCAD4F7A10BFC839B584EF84510708C6678"
+    },
+    "actual": {
+      "bytes": 238436,
+      "sha256": "81E471B49CA84FE9022801D6A9102DCAD4F7A10BFC839B584EF84510708C6678"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\D-P_外层时钟.jsonl": {
+    "expected": {
+      "bytes": 781,
+      "sha256": "9448534B25406A3694BFE1C70CCBC241DB5790216E4CD2E4F9CE48A17A627F14"
+    },
+    "actual": {
+      "bytes": 781,
+      "sha256": "9448534B25406A3694BFE1C70CCBC241DB5790216E4CD2E4F9CE48A17A627F14"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\D-P_外层监督回执.json": {
+    "expected": {
+      "bytes": 895,
+      "sha256": "928F61AFD9C900E8063CDE520C5D77CC73D73747AF8C69BF631DCD1ECC3679DB"
+    },
+    "actual": {
+      "bytes": 895,
+      "sha256": "928F61AFD9C900E8063CDE520C5D77CC73D73747AF8C69BF631DCD1ECC3679DB"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\D-P_求解原量.json": {
+    "expected": {
+      "bytes": 1049590,
+      "sha256": "A83185A6B24C75FC32AA12850A61F6431EB383EFE1D8B3DD68AF45A926F6A0CF"
+    },
+    "actual": {
+      "bytes": 1049590,
+      "sha256": "A83185A6B24C75FC32AA12850A61F6431EB383EFE1D8B3DD68AF45A926F6A0CF"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\D-P_调用流水.jsonl": {
+    "expected": {
+      "bytes": 1104,
+      "sha256": "E1118BDCC9DB3262261A8361B16F9E1ACB09F61DF69256A4470D9D2FE1F646A5"
+    },
+    "actual": {
+      "bytes": 1104,
+      "sha256": "E1118BDCC9DB3262261A8361B16F9E1ACB09F61DF69256A4470D9D2FE1F646A5"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\D-P_调用账.json": {
+    "expected": {
+      "bytes": 1109,
+      "sha256": "C71678F6569DFB0CA10BBB930C962591C2B10BAC642BA0F4D188B93F850A2C0B"
+    },
+    "actual": {
+      "bytes": 1109,
+      "sha256": "C71678F6569DFB0CA10BBB930C962591C2B10BAC642BA0F4D188B93F850A2C0B"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\JP本轮授权摘录.md": {
+    "expected": {
+      "bytes": 754,
+      "sha256": "03A8B80150C59EC1EF7076D645A98C970E155D4145432A8DE5A4E746FDD06985"
+    },
+    "actual": {
+      "bytes": 754,
+      "sha256": "03A8B80150C59EC1EF7076D645A98C970E155D4145432A8DE5A4E746FDD06985"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\report.py": {
+    "expected": {
+      "bytes": 11053,
+      "sha256": "469D8A5677B7D0E23D61D858DEC49CC8241EB3FE6A9A9AC15A351C24C35A8500"
+    },
+    "actual": {
+      "bytes": 11053,
+      "sha256": "469D8A5677B7D0E23D61D858DEC49CC8241EB3FE6A9A9AC15A351C24C35A8500"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\watchdog.py": {
+    "expected": {
+      "bytes": 6916,
+      "sha256": "F8D602FE59E7662ED68F73393549798A5F43A0D4E413734EC58D1B2A0C59445C"
+    },
+    "actual": {
+      "bytes": 6916,
+      "sha256": "F8D602FE59E7662ED68F73393549798A5F43A0D4E413734EC58D1B2A0C59445C"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\worker.py": {
+    "expected": {
+      "bytes": 19552,
+      "sha256": "3CE1FE0CCBF230E283CD0C301FA297A704D6B5898F8FF721010AD2D3E83B41EC"
+    },
+    "actual": {
+      "bytes": 19552,
+      "sha256": "3CE1FE0CCBF230E283CD0C301FA297A704D6B5898F8FF721010AD2D3E83B41EC"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\实案监督放行.json": {
+    "expected": {
+      "bytes": 276,
+      "sha256": "72BBB158E9774DE5202DD374CAF05379AC8052933B52DA29AD0B80E66EA52037"
+    },
+    "actual": {
+      "bytes": 276,
+      "sha256": "72BBB158E9774DE5202DD374CAF05379AC8052933B52DA29AD0B80E66EA52037"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\工作进程就绪.json": {
+    "expected": {
+      "bytes": 64,
+      "sha256": "2A0F84EB18FC17272710AF980752F95089E0733D227A586A9A0719E7071FB04A"
+    },
+    "actual": {
+      "bytes": 64,
+      "sha256": "2A0F84EB18FC17272710AF980752F95089E0733D227A586A9A0719E7071FB04A"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\执行前封存_report.py": {
+    "expected": {
+      "bytes": 9777,
+      "sha256": "C941AF2AE14A89940C4C0DEFDE9E90780ED526753852CE8667A4E8F67F19EAF3"
+    },
+    "actual": {
+      "bytes": 9777,
+      "sha256": "C941AF2AE14A89940C4C0DEFDE9E90780ED526753852CE8667A4E8F67F19EAF3"
+    },
+    "matched": true
+  },
+  "D-P原预留槽独立正载\\联合审核报告.md": {
+    "expected": {
+      "bytes": 1909,
+      "sha256": "492A58B1701663A7D25727053123B0251942AC9A94B0500B9D39B7C905E883B0"
+    },
+    "actual": {
+      "bytes": 1909,
+      "sha256": "492A58B1701663A7D25727053123B0251942AC9A94B0500B9D39B7C905E883B0"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\交付指纹.json": {
+    "expected": {
+      "bytes": 1993,
+      "sha256": "527D7FE3F5459F9EC30DA40970C8A637C0C14F366374B386F08C956F5EF7B486"
+    },
+    "actual": {
+      "bytes": 1993,
+      "sha256": "527D7FE3F5459F9EC30DA40970C8A637C0C14F366374B386F08C956F5EF7B486"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\C-P_入口核验.json": {
+    "expected": {
+      "bytes": 65701,
+      "sha256": "3E146A03975835FABC985B22801DC4BAEAC2D7541D1592CD2B015049FEE5F1D8"
+    },
+    "actual": {
+      "bytes": 65701,
+      "sha256": "3E146A03975835FABC985B22801DC4BAEAC2D7541D1592CD2B015049FEE5F1D8"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\C-P_原生控制台.txt": {
+    "expected": {
+      "bytes": 1577,
+      "sha256": "A0CE38FFFE20FA4DA9B84EB90B8C7E44446833D520320999CC6FC72ABA067E77"
+    },
+    "actual": {
+      "bytes": 1577,
+      "sha256": "A0CE38FFFE20FA4DA9B84EB90B8C7E44446833D520320999CC6FC72ABA067E77"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\C-P_原矩阵与格序.npz": {
+    "expected": {
+      "bytes": 244680,
+      "sha256": "6992D66F6C98CAB91630B81E3AC8073C63B1B10A83264BA8F56F883D9CDAE915"
+    },
+    "actual": {
+      "bytes": 244680,
+      "sha256": "6992D66F6C98CAB91630B81E3AC8073C63B1B10A83264BA8F56F883D9CDAE915"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\C-P_外层时钟.jsonl": {
+    "expected": {
+      "bytes": 781,
+      "sha256": "268715F610ABA0FB461F75F5655F6BD18C0A218B63D453B382259737E862292D"
+    },
+    "actual": {
+      "bytes": 781,
+      "sha256": "268715F610ABA0FB461F75F5655F6BD18C0A218B63D453B382259737E862292D"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\C-P_外层监督回执.json": {
+    "expected": {
+      "bytes": 895,
+      "sha256": "305B9849203555D11546846AE0CAFBED9A6267EDA4E91A4F4BC0E70131109ADC"
+    },
+    "actual": {
+      "bytes": 895,
+      "sha256": "305B9849203555D11546846AE0CAFBED9A6267EDA4E91A4F4BC0E70131109ADC"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\C-P_求解原量.json": {
+    "expected": {
+      "bytes": 385,
+      "sha256": "4166AB542D394BD3163CAEE9AF8C7E70B179243B282B732BCB9344C8B2BC46A3"
+    },
+    "actual": {
+      "bytes": 385,
+      "sha256": "4166AB542D394BD3163CAEE9AF8C7E70B179243B282B732BCB9344C8B2BC46A3"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\C-P_调用流水.jsonl": {
+    "expected": {
+      "bytes": 1046,
+      "sha256": "C05CA043A36275DC2A1D3DCADE7D79C0E9989DAE0060CBA855F51CA8BD3CF004"
+    },
+    "actual": {
+      "bytes": 1046,
+      "sha256": "C05CA043A36275DC2A1D3DCADE7D79C0E9989DAE0060CBA855F51CA8BD3CF004"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\C-P_调用账.json": {
+    "expected": {
+      "bytes": 910,
+      "sha256": "B9917DA849347C03BFF77A48815A8F325FBB3F9398AC7979288C27EFE45CEE30"
+    },
+    "actual": {
+      "bytes": 910,
+      "sha256": "B9917DA849347C03BFF77A48815A8F325FBB3F9398AC7979288C27EFE45CEE30"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\JP本轮授权摘录.md": {
+    "expected": {
+      "bytes": 760,
+      "sha256": "4686640E3F36C766D7EFD46387D7008508AFAE38F72B546D1DCC690DC07847DB"
+    },
+    "actual": {
+      "bytes": 760,
+      "sha256": "4686640E3F36C766D7EFD46387D7008508AFAE38F72B546D1DCC690DC07847DB"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\report.py": {
+    "expected": {
+      "bytes": 6648,
+      "sha256": "4E7285DDC74917758F6B7AB23F35BFD468D0E386D272817A49B3A6C7A951A726"
+    },
+    "actual": {
+      "bytes": 6648,
+      "sha256": "4E7285DDC74917758F6B7AB23F35BFD468D0E386D272817A49B3A6C7A951A726"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\watchdog.py": {
+    "expected": {
+      "bytes": 6928,
+      "sha256": "949682420B718660029C93EEADF4C4B98D3259C0DA3A7EFC3F932DC4955BA4F3"
+    },
+    "actual": {
+      "bytes": 6928,
+      "sha256": "949682420B718660029C93EEADF4C4B98D3259C0DA3A7EFC3F932DC4955BA4F3"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\worker.py": {
+    "expected": {
+      "bytes": 13009,
+      "sha256": "7B849BBC4C35DC268490885626DE7D3602DEF24254D838404FE6112FF0649CAD"
+    },
+    "actual": {
+      "bytes": 13009,
+      "sha256": "7B849BBC4C35DC268490885626DE7D3602DEF24254D838404FE6112FF0649CAD"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\实案监督放行.json": {
+    "expected": {
+      "bytes": 276,
+      "sha256": "E412B4C928337B90BB2AACAC6B8D022FEB97CE199C89B199DDF0156443F46F4B"
+    },
+    "actual": {
+      "bytes": 276,
+      "sha256": "E412B4C928337B90BB2AACAC6B8D022FEB97CE199C89B199DDF0156443F46F4B"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\工作进程就绪.json": {
+    "expected": {
+      "bytes": 64,
+      "sha256": "4353BDE02937CBAB3B5E8E6AE591BABE0D422D2FE8FF75A32E58C5F766B2F47B"
+    },
+    "actual": {
+      "bytes": 64,
+      "sha256": "4353BDE02937CBAB3B5E8E6AE591BABE0D422D2FE8FF75A32E58C5F766B2F47B"
+    },
+    "matched": true
+  },
+  "C-P原预留槽正载查询\\联合审核报告.md": {
+    "expected": {
+      "bytes": 1320,
+      "sha256": "ACDFFA80AF5F275547FD9DBD764D892063757D94C451DAA1AB69D92238ED6FC0"
+    },
+    "actual": {
+      "bytes": 1320,
+      "sha256": "ACDFFA80AF5F275547FD9DBD764D892063757D94C451DAA1AB69D92238ED6FC0"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\交付指纹.json": {
+    "expected": {
+      "bytes": 3067,
+      "sha256": "165584767DDE348047AC3A6442AEC3A3DA42762B2F864676CF9F4380A5C0E196"
+    },
+    "actual": {
+      "bytes": 3067,
+      "sha256": "165584767DDE348047AC3A6442AEC3A3DA42762B2F864676CF9F4380A5C0E196"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\JP本轮授权摘录.md": {
+    "expected": {
+      "bytes": 879,
+      "sha256": "E89BE5E964802EAE1521640BCA588E11D395A582C2D39B825410E5A608CD038C"
+    },
+    "actual": {
+      "bytes": 879,
+      "sha256": "E89BE5E964802EAE1521640BCA588E11D395A582C2D39B825410E5A608CD038C"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\locate_rejection.py": {
+    "expected": {
+      "bytes": 2030,
+      "sha256": "BCFDF37E49D252C9C9A72DE2C6EB5FA8CD071D7D9256CC8B4C0A86DEB2407D5D"
+    },
+    "actual": {
+      "bytes": 2030,
+      "sha256": "BCFDF37E49D252C9C9A72DE2C6EB5FA8CD071D7D9256CC8B4C0A86DEB2407D5D"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\report.py": {
+    "expected": {
+      "bytes": 8664,
+      "sha256": "BED506D16640EF7316EB91C7C9704BD32DE583D0020B5DEA6B738D2B21147B86"
+    },
+    "actual": {
+      "bytes": 8664,
+      "sha256": "BED506D16640EF7316EB91C7C9704BD32DE583D0020B5DEA6B738D2B21147B86"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\watchdog.py": {
+    "expected": {
+      "bytes": 6956,
+      "sha256": "8B6C7D0943B3C685058A49FA403C5410CFB9842BD997E1273B4D2C7CE7C6F074"
+    },
+    "actual": {
+      "bytes": 6956,
+      "sha256": "8B6C7D0943B3C685058A49FA403C5410CFB9842BD997E1273B4D2C7CE7C6F074"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\worker.py": {
+    "expected": {
+      "bytes": 14389,
+      "sha256": "03C14D4316EAEA9174B8E2665A25498C1B539F5CFBD34039C64D2BC12A470FF5"
+    },
+    "actual": {
+      "bytes": 14389,
+      "sha256": "03C14D4316EAEA9174B8E2665A25498C1B539F5CFBD34039C64D2BC12A470FF5"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\实案监督放行.json": {
+    "expected": {
+      "bytes": 295,
+      "sha256": "BA44E057B08CAD45FE6236FF898C70754CF8920AE5B1CDECCD3A826C3460F05E"
+    },
+    "actual": {
+      "bytes": 295,
+      "sha256": "BA44E057B08CAD45FE6236FF898C70754CF8920AE5B1CDECCD3A826C3460F05E"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\工作进程就绪.json": {
+    "expected": {
+      "bytes": 64,
+      "sha256": "26C1E1CCE6FA95229BCAF711C54B151C50073C2C11D2E7809AF46316036A8C09"
+    },
+    "actual": {
+      "bytes": 64,
+      "sha256": "26C1E1CCE6FA95229BCAF711C54B151C50073C2C11D2E7809AF46316036A8C09"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\执行时封存_report.py": {
+    "expected": {
+      "bytes": 8027,
+      "sha256": "79E23CE677AA18ADA9CA31E6C3E466D68C11FC3E8FC69D502A5968D8BBC67F26"
+    },
+    "actual": {
+      "bytes": 8027,
+      "sha256": "79E23CE677AA18ADA9CA31E6C3E466D68C11FC3E8FC69D502A5968D8BBC67F26"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_1393维冻结矩阵.npz": {
+    "expected": {
+      "bytes": 134107,
+      "sha256": "526AE1BB833864AE61F87E3F1433400CCDF4EE6F3273AE1ECCE25695D5A0754D"
+    },
+    "actual": {
+      "bytes": 134107,
+      "sha256": "526AE1BB833864AE61F87E3F1433400CCDF4EE6F3273AE1ECCE25695D5A0754D"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_入口核验.json": {
+    "expected": {
+      "bytes": 105868,
+      "sha256": "71A0B149C8F9629E04DB72AFD19241322C19C9CB5293D45F4825194B4299F21B"
+    },
+    "actual": {
+      "bytes": 105868,
+      "sha256": "71A0B149C8F9629E04DB72AFD19241322C19C9CB5293D45F4825194B4299F21B"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_原格序未校正向量.json": {
+    "expected": {
+      "bytes": 40225,
+      "sha256": "9182A1F33054A61C0AD2B46EA0510F0E5B33EB7763A51CA29E7E9540853625B7"
+    },
+    "actual": {
+      "bytes": 40225,
+      "sha256": "9182A1F33054A61C0AD2B46EA0510F0E5B33EB7763A51CA29E7E9540853625B7"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_原生控制台.txt": {
+    "expected": {
+      "bytes": 2048,
+      "sha256": "18190E66112A30FD5B0C775B5020E39AF8DA15A3EDC80C7A64C04A36FD5CFD99"
+    },
+    "actual": {
+      "bytes": 2048,
+      "sha256": "18190E66112A30FD5B0C775B5020E39AF8DA15A3EDC80C7A64C04A36FD5CFD99"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_原矩阵逐项误差.npz": {
+    "expected": {
+      "bytes": 6685,
+      "sha256": "2977306BB4A8F2FFE9E25B8FF326C667CF2D9D28F6F21E5A6B77DEAC65F10A2C"
+    },
+    "actual": {
+      "bytes": 6685,
+      "sha256": "2977306BB4A8F2FFE9E25B8FF326C667CF2D9D28F6F21E5A6B77DEAC65F10A2C"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_外层时钟.jsonl": {
+    "expected": {
+      "bytes": 802,
+      "sha256": "8C27E9C57A68763273621AF5DBC4E389741CC6B2F68082D1DBF0713FB9DCE5A4"
+    },
+    "actual": {
+      "bytes": 802,
+      "sha256": "8C27E9C57A68763273621AF5DBC4E389741CC6B2F68082D1DBF0713FB9DCE5A4"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_外层监督回执.json": {
+    "expected": {
+      "bytes": 897,
+      "sha256": "B0FF53B1013C096E2CCAC15372E8EDF3E0498D3E7375391B4FB3678551D733A3"
+    },
+    "actual": {
+      "bytes": 897,
+      "sha256": "B0FF53B1013C096E2CCAC15372E8EDF3E0498D3E7375391B4FB3678551D733A3"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_完整正载验收.json": {
+    "expected": {
+      "bytes": 148320,
+      "sha256": "E8A1837497C3F38216D42D1AA5CEDB523E60128D3E9C5E27024DFD8BC84A645C"
+    },
+    "actual": {
+      "bytes": 148320,
+      "sha256": "E8A1837497C3F38216D42D1AA5CEDB523E60128D3E9C5E27024DFD8BC84A645C"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_工作上界超限定位.json": {
+    "expected": {
+      "bytes": 1001,
+      "sha256": "2ABD470DA43AD72EE9FFC6C7092DCFAF9143087A58E82FFB858F7E5314BDB02D"
+    },
+    "actual": {
+      "bytes": 1001,
+      "sha256": "2ABD470DA43AD72EE9FFC6C7092DCFAF9143087A58E82FFB858F7E5314BDB02D"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_求解原量.json": {
+    "expected": {
+      "bytes": 97828,
+      "sha256": "75FACADFA0B04B577C6E6D58FCA41778970EF386EEDC8DB64D67D994839FE005"
+    },
+    "actual": {
+      "bytes": 97828,
+      "sha256": "75FACADFA0B04B577C6E6D58FCA41778970EF386EEDC8DB64D67D994839FE005"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_补正向量与误差.json": {
+    "expected": {
+      "bytes": 80199,
+      "sha256": "119033E73F4B01544956C4B28CCFDD850961B2317266D0C253945FF22FCDB81C"
+    },
+    "actual": {
+      "bytes": 80199,
+      "sha256": "119033E73F4B01544956C4B28CCFDD850961B2317266D0C253945FF22FCDB81C"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_调用流水.jsonl": {
+    "expected": {
+      "bytes": 1929,
+      "sha256": "AEF0002EF134EA0E606A9F111892B44FAC6544A183B76800A0B82BA84348CAD0"
+    },
+    "actual": {
+      "bytes": 1929,
+      "sha256": "AEF0002EF134EA0E606A9F111892B44FAC6544A183B76800A0B82BA84348CAD0"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\替代C-P_调用账.json": {
+    "expected": {
+      "bytes": 1091,
+      "sha256": "041957D64FF540AC61A5C618179D59829BA991F821B85298C054E395C522DE55"
+    },
+    "actual": {
+      "bytes": 1091,
+      "sha256": "041957D64FF540AC61A5C618179D59829BA991F821B85298C054E395C522DE55"
+    },
+    "matched": true
+  },
+  "C-P双足法向化简单次替代实案\\联合审核报告.md": {
+    "expected": {
+      "bytes": 2863,
+      "sha256": "FD78B92053D6C7C79AAD078A32D6D2384B7C1A0BE454410B22BF59543E4C86D2"
+    },
+    "actual": {
+      "bytes": 2863,
+      "sha256": "FD78B92053D6C7C79AAD078A32D6D2384B7C1A0BE454410B22BF59543E4C86D2"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\交付指纹.json": {
+    "expected": {
+      "bytes": 1910,
+      "sha256": "5D8A19523EB718AE6D3D16E85A461B629B909D435AB625DAB041A0FAE7302575"
+    },
+    "actual": {
+      "bytes": 1910,
+      "sha256": "5D8A19523EB718AE6D3D16E85A461B629B909D435AB625DAB041A0FAE7302575"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\C-Z替代_入口验收.json": {
+    "expected": {
+      "bytes": 31617,
+      "sha256": "147A72E7E2E1294ED3B1F671B711DCEA7136E11354992E3C7205F2DEB0354E7A"
+    },
+    "actual": {
+      "bytes": 31617,
+      "sha256": "147A72E7E2E1294ED3B1F671B711DCEA7136E11354992E3C7205F2DEB0354E7A"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\C-Z替代_原格序未校正向量.json": {
+    "expected": {
+      "bytes": 40157,
+      "sha256": "85D10109B2A30837F75E877AA0C7FFB3F5AF2A9D7B07998746EFF7616300C420"
+    },
+    "actual": {
+      "bytes": 40157,
+      "sha256": "85D10109B2A30837F75E877AA0C7FFB3F5AF2A9D7B07998746EFF7616300C420"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\C-Z替代_原约束及接口验收.json": {
+    "expected": {
+      "bytes": 222600,
+      "sha256": "0D48A3DE6AB8285F0B3259CA953DD961AB18B18B7BE8610EB4C5AD348FB7C115"
+    },
+    "actual": {
+      "bytes": 222600,
+      "sha256": "0D48A3DE6AB8285F0B3259CA953DD961AB18B18B7BE8610EB4C5AD348FB7C115"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\C-Z替代_拒绝向量边界及承力诊断.json": {
+    "expected": {
+      "bytes": 13871,
+      "sha256": "86004C86A7BF29AEA8DFA4C4C33F0A78173D7D75448FE4A4361182FE3034494D"
+    },
+    "actual": {
+      "bytes": 13871,
+      "sha256": "86004C86A7BF29AEA8DFA4C4C33F0A78173D7D75448FE4A4361182FE3034494D"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\C-Z替代_求解原量.json": {
+    "expected": {
+      "bytes": 50338,
+      "sha256": "27683F58EEF1941B2DC08195E96A75036BDDB4541AA647A1CC909F4CCC08612A"
+    },
+    "actual": {
+      "bytes": 50338,
+      "sha256": "27683F58EEF1941B2DC08195E96A75036BDDB4541AA647A1CC909F4CCC08612A"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\C-Z替代_计量账.json": {
+    "expected": {
+      "bytes": 1853,
+      "sha256": "E4D23F0DBCEB7068F74362F629D86F6DD6FA7012C3F991FBFCE857F790BE8241"
+    },
+    "actual": {
+      "bytes": 1853,
+      "sha256": "E4D23F0DBCEB7068F74362F629D86F6DD6FA7012C3F991FBFCE857F790BE8241"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\close_diagnostic.py": {
+    "expected": {
+      "bytes": 1211,
+      "sha256": "0A7AFCD4EFBD9BD131A33644FB49B5E8360B3BEC6C3243C2DB3A1F5CAF0A2669"
+    },
+    "actual": {
+      "bytes": 1211,
+      "sha256": "0A7AFCD4EFBD9BD131A33644FB49B5E8360B3BEC6C3243C2DB3A1F5CAF0A2669"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\deliver.py": {
+    "expected": {
+      "bytes": 8581,
+      "sha256": "B82467DFA3E44EE6DA0389E648402EB0C2C18F592B534D9BB4D8ACC929501590"
+    },
+    "actual": {
+      "bytes": 8581,
+      "sha256": "B82467DFA3E44EE6DA0389E648402EB0C2C18F592B534D9BB4D8ACC929501590"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\diagnose.py": {
+    "expected": {
+      "bytes": 3521,
+      "sha256": "39F0915314DD3640E6C8CAF8A7D8C22081C72003CDE7FDDB2DDE9E61E5EF735D"
+    },
+    "actual": {
+      "bytes": 3521,
+      "sha256": "39F0915314DD3640E6C8CAF8A7D8C22081C72003CDE7FDDB2DDE9E61E5EF735D"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\entry.py": {
+    "expected": {
+      "bytes": 11002,
+      "sha256": "968F8F51FBDDB12E3B5F9738DB5156ED337727D13CB3880844159BB1531A43E2"
+    },
+    "actual": {
+      "bytes": 11002,
+      "sha256": "968F8F51FBDDB12E3B5F9738DB5156ED337727D13CB3880844159BB1531A43E2"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\gate.py": {
+    "expected": {
+      "bytes": 5400,
+      "sha256": "D1AFBE1954AC2A8008A629F82FE750DB3ADEC9BC331A2641954EFAD505C39A4E"
+    },
+    "actual": {
+      "bytes": 5400,
+      "sha256": "D1AFBE1954AC2A8008A629F82FE750DB3ADEC9BC331A2641954EFAD505C39A4E"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\supervise.py": {
+    "expected": {
+      "bytes": 3491,
+      "sha256": "CCE26CFA80FB0979E1C1E80D6E4B851B40E5811098529E25947C776AC4625B3C"
+    },
+    "actual": {
+      "bytes": 3491,
+      "sha256": "CCE26CFA80FB0979E1C1E80D6E4B851B40E5811098529E25947C776AC4625B3C"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\执行时封存_deliver.py": {
+    "expected": {
+      "bytes": 6470,
+      "sha256": "4AD54F049D2652689439E5ADC702A75FC9D3203B72516C8B5FEC04E99FA57A22"
+    },
+    "actual": {
+      "bytes": 6470,
+      "sha256": "4AD54F049D2652689439E5ADC702A75FC9D3203B72516C8B5FEC04E99FA57A22"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\联合审核报告.md": {
+    "expected": {
+      "bytes": 3076,
+      "sha256": "172AACFED5E582C09D22D9FECFBC63F594C5DDEDF5EEB4466C4FDD4865803F09"
+    },
+    "actual": {
+      "bytes": 3076,
+      "sha256": "172AACFED5E582C09D22D9FECFBC63F594C5DDEDF5EEB4466C4FDD4865803F09"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\交付指纹.json": {
+    "expected": {
+      "bytes": 1328,
+      "sha256": "E75D66D2E40C905F5335CF446D5C12BDE669E05883137688E582649317187DCE"
+    },
+    "actual": {
+      "bytes": 1328,
+      "sha256": "E75D66D2E40C905F5335CF446D5C12BDE669E05883137688E582649317187DCE"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\D-Z_JP本轮授权摘录.md": {
+    "expected": {
+      "bytes": 653,
+      "sha256": "C78D70E3429FC4B2047509654B14F3D15FC31F68098FC4520ED76D8091619643"
+    },
+    "actual": {
+      "bytes": 653,
+      "sha256": "C78D70E3429FC4B2047509654B14F3D15FC31F68098FC4520ED76D8091619643"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\D-Z_LP矩阵与格序.npz": {
+    "expected": {
+      "bytes": 236967,
+      "sha256": "EBA93C5C50DF7D451B6E81FB48296B16E74E83CB469830120289832183358828"
+    },
+    "actual": {
+      "bytes": 236967,
+      "sha256": "EBA93C5C50DF7D451B6E81FB48296B16E74E83CB469830120289832183358828"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\D-Z_入口锁定.json": {
+    "expected": {
+      "bytes": 41997,
+      "sha256": "DE492C7FE636BD4EBA527D013C00D14545A6BF45F3DBF82CDC73BB7D0119949C"
+    },
+    "actual": {
+      "bytes": 41997,
+      "sha256": "DE492C7FE636BD4EBA527D013C00D14545A6BF45F3DBF82CDC73BB7D0119949C"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\D-Z_求解原量.json": {
+    "expected": {
+      "bytes": 579328,
+      "sha256": "5DB98392FF1C8EB1311E9F388F899C3B02B45CD09E0B3603D32F6A38912BE1CA"
+    },
+    "actual": {
+      "bytes": 579328,
+      "sha256": "5DB98392FF1C8EB1311E9F388F899C3B02B45CD09E0B3603D32F6A38912BE1CA"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\D-Z_调用账.json": {
+    "expected": {
+      "bytes": 2053,
+      "sha256": "94010A3879571F8AC38F8397D409199A0B76E6AD5EF8B5899093681B1226776F"
+    },
+    "actual": {
+      "bytes": 2053,
+      "sha256": "94010A3879571F8AC38F8397D409199A0B76E6AD5EF8B5899093681B1226776F"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\deliver.py": {
+    "expected": {
+      "bytes": 7398,
+      "sha256": "FD511EA07B87C28DD9A9FB1AE146AADE1A902D8DD0482B35BE8933559BB95992"
+    },
+    "actual": {
+      "bytes": 7398,
+      "sha256": "FD511EA07B87C28DD9A9FB1AE146AADE1A902D8DD0482B35BE8933559BB95992"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\run_dz.py": {
+    "expected": {
+      "bytes": 13116,
+      "sha256": "0800B06245052FA2216ED06526A13A092D7CF2885984F8C7F08199CCBD500C29"
+    },
+    "actual": {
+      "bytes": 13116,
+      "sha256": "0800B06245052FA2216ED06526A13A092D7CF2885984F8C7F08199CCBD500C29"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\supervise.py": {
+    "expected": {
+      "bytes": 2817,
+      "sha256": "75010A0035096B52024DC380BF1CAF30BF5F1B61089F94CACBE3A2682B9B4E72"
+    },
+    "actual": {
+      "bytes": 2817,
+      "sha256": "75010A0035096B52024DC380BF1CAF30BF5F1B61089F94CACBE3A2682B9B4E72"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\执行前封存_deliver.py": {
+    "expected": {
+      "bytes": 6111,
+      "sha256": "F74C8EB6D2C1CFE60603E412CF2ABF38BB024DA9033FDA7EC04853E71B3025EB"
+    },
+    "actual": {
+      "bytes": 6111,
+      "sha256": "F74C8EB6D2C1CFE60603E412CF2ABF38BB024DA9033FDA7EC04853E71B3025EB"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\联合审核报告.md": {
+    "expected": {
+      "bytes": 1566,
+      "sha256": "5B968BE49255BE3F5939B7E414A968D31659E44A90056D4581535814018F1EA2"
+    },
+    "actual": {
+      "bytes": 1566,
+      "sha256": "5B968BE49255BE3F5939B7E414A968D31659E44A90056D4581535814018F1EA2"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\交付指纹.json": {
+    "expected": {
+      "bytes": 2334,
+      "sha256": "1CF74B491726A56DE7456D78E897AAD19CF41E7DA233BF6B0F70826EFAF1926B"
+    },
+    "actual": {
+      "bytes": 2334,
+      "sha256": "1CF74B491726A56DE7456D78E897AAD19CF41E7DA233BF6B0F70826EFAF1926B"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\JP本轮授权摘录.md": {
+    "expected": {
+      "bytes": 867,
+      "sha256": "CBC476D3F43AC2657600BC76CF5A15CAFC2CB84890DBD5A188CEFE285115580A"
+    },
+    "actual": {
+      "bytes": 867,
+      "sha256": "CBC476D3F43AC2657600BC76CF5A15CAFC2CB84890DBD5A188CEFE285115580A"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\recover_saved_prefix.py": {
+    "expected": {
+      "bytes": 2637,
+      "sha256": "BF89D79393503F51D47AC021B5E1F572B495E0456BEF2F0C4B93B9514F18A8CC"
+    },
+    "actual": {
+      "bytes": 2637,
+      "sha256": "BF89D79393503F51D47AC021B5E1F572B495E0456BEF2F0C4B93B9514F18A8CC"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\report.py": {
+    "expected": {
+      "bytes": 8313,
+      "sha256": "E5A92F7E3E73CA332B3505665EDE057B0F9B4C4909D42B4439604F73506CCD7A"
+    },
+    "actual": {
+      "bytes": 8313,
+      "sha256": "E5A92F7E3E73CA332B3505665EDE057B0F9B4C4909D42B4439604F73506CCD7A"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\watchdog.py": {
+    "expected": {
+      "bytes": 6955,
+      "sha256": "02DD0A0A7D2E708C5074D86AAB800B0AB4EDD0883E29F4BFE2F6F7A7116B2976"
+    },
+    "actual": {
+      "bytes": 6955,
+      "sha256": "02DD0A0A7D2E708C5074D86AAB800B0AB4EDD0883E29F4BFE2F6F7A7116B2976"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\worker.py": {
+    "expected": {
+      "bytes": 13565,
+      "sha256": "46A76DE42FF74591B8A2BC30D627AAD34681FEF11CDD015829F0E58C751AFE1D"
+    },
+    "actual": {
+      "bytes": 13565,
+      "sha256": "46A76DE42FF74591B8A2BC30D627AAD34681FEF11CDD015829F0E58C751AFE1D"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\实案监督放行.json": {
+    "expected": {
+      "bytes": 301,
+      "sha256": "089F5314C7C34FF76E69F5E6E02D36E66A9BAE32D8B27DCAC046081F592B6E81"
+    },
+    "actual": {
+      "bytes": 301,
+      "sha256": "089F5314C7C34FF76E69F5E6E02D36E66A9BAE32D8B27DCAC046081F592B6E81"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\工作进程就绪.json": {
+    "expected": {
+      "bytes": 63,
+      "sha256": "94895147D3D54A383BD159C173DA207049973DB60CBFB36AB276A949D1EBDA68"
+    },
+    "actual": {
+      "bytes": 63,
+      "sha256": "94895147D3D54A383BD159C173DA207049973DB60CBFB36AB276A949D1EBDA68"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\执行时封存_report.py": {
+    "expected": {
+      "bytes": 6682,
+      "sha256": "DE6A3B4F3C2FFCC8BF9B4DAC4F7092FE810F70D47B84468749A94B76EA99EC7F"
+    },
+    "actual": {
+      "bytes": 6682,
+      "sha256": "DE6A3B4F3C2FFCC8BF9B4DAC4F7092FE810F70D47B84468749A94B76EA99EC7F"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\替代D-Z_入口核验.json": {
+    "expected": {
+      "bytes": 63404,
+      "sha256": "6D5852249C2A5A3E657EF30CB8BB06567D042EB66A7D5F004DAB63AC92932B6C"
+    },
+    "actual": {
+      "bytes": 63404,
+      "sha256": "6D5852249C2A5A3E657EF30CB8BB06567D042EB66A7D5F004DAB63AC92932B6C"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\替代D-Z_原生控制台.txt": {
+    "expected": {
+      "bytes": 5619,
+      "sha256": "46A96186D2D6FA8327DA4D47C3B19000CAEB54C9C626B259E6133E912AAC1BBD"
+    },
+    "actual": {
+      "bytes": 5619,
+      "sha256": "46A96186D2D6FA8327DA4D47C3B19000CAEB54C9C626B259E6133E912AAC1BBD"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\替代D-Z_外层时钟.jsonl": {
+    "expected": {
+      "bytes": 806,
+      "sha256": "5CBC8432FAB53C850E7C304477512BCD1C171491557B93C0AEF712F689040E08"
+    },
+    "actual": {
+      "bytes": 806,
+      "sha256": "5CBC8432FAB53C850E7C304477512BCD1C171491557B93C0AEF712F689040E08"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\替代D-Z_外层监督回执.json": {
+    "expected": {
+      "bytes": 895,
+      "sha256": "098BFC78561D0EE98ABFB010C457B5F159A3AD9372630A9DFCBECCE6FCCA9A2F"
+    },
+    "actual": {
+      "bytes": 895,
+      "sha256": "098BFC78561D0EE98ABFB010C457B5F159A3AD9372630A9DFCBECCE6FCCA9A2F"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\替代D-Z_求解原量.json.writing": {
+    "expected": {
+      "bytes": 779814,
+      "sha256": "64E11E7A0F969D900DE59047C75FC5B62359FCC1BFDD7C7D7C92BFEAA278886E"
+    },
+    "actual": {
+      "bytes": 779814,
+      "sha256": "64E11E7A0F969D900DE59047C75FC5B62359FCC1BFDD7C7D7C92BFEAA278886E"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\替代D-Z_求解原量_恢复前缀.json": {
+    "expected": {
+      "bytes": 870035,
+      "sha256": "17A671A0F0F97517B465759FA1E9A2F676DA345CF1AE65E7F1CBF3D78031F151"
+    },
+    "actual": {
+      "bytes": 870035,
+      "sha256": "17A671A0F0F97517B465759FA1E9A2F676DA345CF1AE65E7F1CBF3D78031F151"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\替代D-Z_调用流水.jsonl": {
+    "expected": {
+      "bytes": 689,
+      "sha256": "F65F714C245A39187D7DD244DF5CA8473E81C8164894305D4F0949F0513600B1"
+    },
+    "actual": {
+      "bytes": 689,
+      "sha256": "F65F714C245A39187D7DD244DF5CA8473E81C8164894305D4F0949F0513600B1"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\替代D-Z_调用账.json": {
+    "expected": {
+      "bytes": 1185,
+      "sha256": "8B6DA2A868AE59FCC75DE84A16388448053B55C630E8DD43F379068D62EBB5D4"
+    },
+    "actual": {
+      "bytes": 1185,
+      "sha256": "8B6DA2A868AE59FCC75DE84A16388448053B55C630E8DD43F379068D62EBB5D4"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交单次替代实案\\联合审核报告.md": {
+    "expected": {
+      "bytes": 1760,
+      "sha256": "5D4298670E180642821CC6C0345C27A00D3810C0CB09F4DE7D475511E2665072"
+    },
+    "actual": {
+      "bytes": 1760,
+      "sha256": "5D4298670E180642821CC6C0345C27A00D3810C0CB09F4DE7D475511E2665072"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\交付指纹.json": {
+    "expected": {
+      "bytes": 6184,
+      "sha256": "610BC7BB935AA3EA719F3F7A15968692E0A22638AE1F7CBC94EE8228FD7FBDDB"
+    },
+    "actual": {
+      "bytes": 6184,
+      "sha256": "610BC7BB935AA3EA719F3F7A15968692E0A22638AE1F7CBC94EE8228FD7FBDDB"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\archive_patch.py": {
+    "expected": {
+      "bytes": 2860,
+      "sha256": "463937B4F24C004BE0085CC3F5BCF95E0370CB539423E57808CA2CE1C02E0F1C"
+    },
+    "actual": {
+      "bytes": 2860,
+      "sha256": "463937B4F24C004BE0085CC3F5BCF95E0370CB539423E57808CA2CE1C02E0F1C"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\check_archives.py": {
+    "expected": {
+      "bytes": 8703,
+      "sha256": "0B5955C94604FDA3B9EE201E2C887AE1938C4872127C31D7F88A3B0AC83E5472"
+    },
+    "actual": {
+      "bytes": 8703,
+      "sha256": "0B5955C94604FDA3B9EE201E2C887AE1938C4872127C31D7F88A3B0AC83E5472"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\close_review.py": {
+    "expected": {
+      "bytes": 6623,
+      "sha256": "A2D25C26ABB4646BB92E03BE24FC3C7A9C2DF7DBB4C268085C1E77F95D3AB8C7"
+    },
+    "actual": {
+      "bytes": 6623,
+      "sha256": "A2D25C26ABB4646BB92E03BE24FC3C7A9C2DF7DBB4C268085C1E77F95D3AB8C7"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\test_archive_patch.py": {
+    "expected": {
+      "bytes": 3822,
+      "sha256": "6F81FE02C726728A7E11234F0563ECDDCF70C909902D719BF9D240C4FE660000"
+    },
+    "actual": {
+      "bytes": 3822,
+      "sha256": "6F81FE02C726728A7E11234F0563ECDDCF70C909902D719BF9D240C4FE660000"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\原档证据及计数字段裁定.json": {
+    "expected": {
+      "bytes": 11372,
+      "sha256": "E9DA87D2F049342D8AECF4CD25091B1CF289670309E50BC82CA9A0D27D0EF67D"
+    },
+    "actual": {
+      "bytes": 11372,
+      "sha256": "E9DA87D2F049342D8AECF4CD25091B1CF289670309E50BC82CA9A0D27D0EF67D"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\broken_auxiliary\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 344,
+      "sha256": "345EAA49508F5E59390D61FDD373E224E8D550A8FE1A717A611E38DE26C0F53A"
+    },
+    "actual": {
+      "bytes": 344,
+      "sha256": "345EAA49508F5E59390D61FDD373E224E8D550A8FE1A717A611E38DE26C0F53A"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\frontend_crossover_nonzero\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\frontend_crossover_nonzero\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 390,
+      "sha256": "F7D5D435690B1121FCBEF9B6A084D4C8E7E811F159B3A045B469AFE60FEDFB7B"
+    },
+    "actual": {
+      "bytes": 390,
+      "sha256": "F7D5D435690B1121FCBEF9B6A084D4C8E7E811F159B3A045B469AFE60FEDFB7B"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\frontend_null\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\frontend_null\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 404,
+      "sha256": "6D6DA22118AF6C4F0ABF7A3804242A4A65A2503696E135E248F096BCEFE23F7F"
+    },
+    "actual": {
+      "bytes": 404,
+      "sha256": "6D6DA22118AF6C4F0ABF7A3804242A4A65A2503696E135E248F096BCEFE23F7F"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\invalid_bool\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\invalid_bool\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 404,
+      "sha256": "6D6DA22118AF6C4F0ABF7A3804242A4A65A2503696E135E248F096BCEFE23F7F"
+    },
+    "actual": {
+      "bytes": 404,
+      "sha256": "6D6DA22118AF6C4F0ABF7A3804242A4A65A2503696E135E248F096BCEFE23F7F"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\limit_500\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\limit_500\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 345,
+      "sha256": "516E5C4814D5009E43D1135DB82FE8CAF05DFE978AEEE18E39F5EBDB58A87B07"
+    },
+    "actual": {
+      "bytes": 345,
+      "sha256": "516E5C4814D5009E43D1135DB82FE8CAF05DFE978AEEE18E39F5EBDB58A87B07"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\limit_501\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\limit_501\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 388,
+      "sha256": "AF4D0CBA030A42A497A4A6C667BCD42B998F1F2D840EB8564D421F213D53ABAA"
+    },
+    "actual": {
+      "bytes": 388,
+      "sha256": "AF4D0CBA030A42A497A4A6C667BCD42B998F1F2D840EB8564D421F213D53ABAA"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\missing_crossover_nit\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\missing_crossover_nit\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 401,
+      "sha256": "6F8D9CA5059E9A058A52307EE26D7F50B8207D3A1846ED9A05D603F6DF51901F"
+    },
+    "actual": {
+      "bytes": 401,
+      "sha256": "6F8D9CA5059E9A058A52307EE26D7F50B8207D3A1846ED9A05D603F6DF51901F"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\missing_frontend_legacy_card_zero\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\missing_frontend_legacy_card_zero\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 404,
+      "sha256": "6D6DA22118AF6C4F0ABF7A3804242A4A65A2503696E135E248F096BCEFE23F7F"
+    },
+    "actual": {
+      "bytes": 404,
+      "sha256": "6D6DA22118AF6C4F0ABF7A3804242A4A65A2503696E135E248F096BCEFE23F7F"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\missing_ipm_nit\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\missing_ipm_nit\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 394,
+      "sha256": "F62567DF02041F4B2B12A7E27BF6BC16D5607A14B1042E4E350363DBEFE3192C"
+    },
+    "actual": {
+      "bytes": 394,
+      "sha256": "F62567DF02041F4B2B12A7E27BF6BC16D5607A14B1042E4E350363DBEFE3192C"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\missing_simplex_nit\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\missing_simplex_nit\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 399,
+      "sha256": "48BCAE932E3158BE51BDF79D306D5C508270DB2B5BBBF9C429952FC35C05F32F"
+    },
+    "actual": {
+      "bytes": 399,
+      "sha256": "48BCAE932E3158BE51BDF79D306D5C508270DB2B5BBBF9C429952FC35C05F32F"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\native_crossover_nonzero\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\native_crossover_nonzero\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 387,
+      "sha256": "A053E4473948311E5DAE24D1CA055DE7D86EF51F469F2214F203E44801F2638B"
+    },
+    "actual": {
+      "bytes": 387,
+      "sha256": "A053E4473948311E5DAE24D1CA055DE7D86EF51F469F2214F203E44801F2638B"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\native_simplex_nonzero\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\native_simplex_nonzero\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 385,
+      "sha256": "F6ADE45026BBD4D7973CE4E17A99E0117DC4E1ACAAB62B486C6326546A179877"
+    },
+    "actual": {
+      "bytes": 385,
+      "sha256": "F6ADE45026BBD4D7973CE4E17A99E0117DC4E1ACAAB62B486C6326546A179877"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\no_vector\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\no_vector\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 370,
+      "sha256": "6A693945E390B1931BD360018A98832A346350CA68021E4CE08A5C1BE6561B86"
+    },
+    "actual": {
+      "bytes": 370,
+      "sha256": "6A693945E390B1931BD360018A98832A346350CA68021E4CE08A5C1BE6561B86"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\nonoptimal\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\nonoptimal\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 399,
+      "sha256": "89BBD1A5D3478A35CEEA3A4B470682452607807499BDFEB19A5BF16F4A79B6A8"
+    },
+    "actual": {
+      "bytes": 399,
+      "sha256": "89BBD1A5D3478A35CEEA3A4B470682452607807499BDFEB19A5BF16F4A79B6A8"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\normal\\auxiliary_options.json": {
+    "expected": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "actual": {
+      "bytes": 145,
+      "sha256": "DCEF24DC6047BF257A09D0592BF1F7BE6E98AF5EC16661572DA321CAB8D1AA5E"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\normal\\raw_and_counters.json": {
+    "expected": {
+      "bytes": 344,
+      "sha256": "345EAA49508F5E59390D61FDD373E224E8D550A8FE1A717A611E38DE26C0F53A"
+    },
+    "actual": {
+      "bytes": 344,
+      "sha256": "345EAA49508F5E59390D61FDD373E224E8D550A8FE1A717A611E38DE26C0F53A"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\合成归档验收\\ObjSense双向测试.json": {
+    "expected": {
+      "bytes": 184,
+      "sha256": "3C099B985EB38E2654937CEB6FD4BA4A2B05D114A7882478DD5532DA3C355E9A"
+    },
+    "actual": {
+      "bytes": 184,
+      "sha256": "3C099B985EB38E2654937CEB6FD4BA4A2B05D114A7882478DD5532DA3C355E9A"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\序列化及关口合成结果.json": {
+    "expected": {
+      "bytes": 4454,
+      "sha256": "61424D5F3F6A5B3FD2DE595A72599DA12A1606EFCAB436B8B45FDB4750535E39"
+    },
+    "actual": {
+      "bytes": 4454,
+      "sha256": "61424D5F3F6A5B3FD2DE595A72599DA12A1606EFCAB436B8B45FDB4750535E39"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\日志证据拒绝合成对照.json": {
+    "expected": {
+      "bytes": 200,
+      "sha256": "DEFA251E76F0DF6294D756593ED4A38A9749B2BFDF687B0769651565DF821ABB"
+    },
+    "actual": {
+      "bytes": 200,
+      "sha256": "DEFA251E76F0DF6294D756593ED4A38A9749B2BFDF687B0769651565DF821ABB"
+    },
+    "matched": true
+  },
+  "D-Z零LP归档补正与证据复核\\联合审核报告.md": {
+    "expected": {
+      "bytes": 3709,
+      "sha256": "E8CE71ABBB0F4416402600193A1A53137460D409C9EB96783E7A83F7190E36D7"
+    },
+    "actual": {
+      "bytes": 3709,
+      "sha256": "E8CE71ABBB0F4416402600193A1A53137460D409C9EB96783E7A83F7190E36D7"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_C-Z固定三列同键算术补正_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2445,
+      "sha256": "38461FC520B79B0F52CAD92B301B9EFA67771877ED5417AEA51324AAAA5A1B77"
+    },
+    "actual": {
+      "bytes": 2445,
+      "sha256": "38461FC520B79B0F52CAD92B301B9EFA67771877ED5417AEA51324AAAA5A1B77"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_C-P固定比例0p4单次定姿回验_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2893,
+      "sha256": "72B43D689136635DFD1550359A8D9F15D8E14E7A03D95B18D9573C280947466E"
+    },
+    "actual": {
+      "bytes": 2893,
+      "sha256": "72B43D689136635DFD1550359A8D9F15D8E14E7A03D95B18D9573C280947466E"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_D-Z零LP归档补正与等价运行证据_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2658,
+      "sha256": "50008EF3515B82C9C8463C82B33F81FB8952CE69D7CA01C7F093946AB670E456"
+    },
+    "actual": {
+      "bytes": 2658,
+      "sha256": "50008EF3515B82C9C8463C82B33F81FB8952CE69D7CA01C7F093946AB670E456"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_D-Z同键零LP静力回验_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 3167,
+      "sha256": "5B6157CDC5D63C7D1C13DA5BFC83896580A2CD3D41C122DDBDAFFD8C5BFA6D80"
+    },
+    "actual": {
+      "bytes": 3167,
+      "sha256": "5B6157CDC5D63C7D1C13DA5BFC83896580A2CD3D41C122DDBDAFFD8C5BFA6D80"
+    },
+    "matched": true
+  },
+  "分析Agent1_D-P同键零LP静力回验_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2739,
+      "sha256": "91575B06571188B7701162FA52964C5C85B7E01494C8EA67BD816F16703020C3"
+    },
+    "actual": {
+      "bytes": 2739,
+      "sha256": "91575B06571188B7701162FA52964C5C85B7E01494C8EA67BD816F16703020C3"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1_C-Z固定三列一次同键算术补正_JP原始授权登记.md": {
+    "expected": {
+      "bytes": 1657,
+      "sha256": "A8C5682BDE32BBA6E395AB8EAE487E3C547322AA6167FC081526FC1804ACACF3"
+    },
+    "actual": {
+      "bytes": 1657,
+      "sha256": "A8C5682BDE32BBA6E395AB8EAE487E3C547322AA6167FC081526FC1804ACACF3"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_C-Z零LP校正基诊断_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2518,
+      "sha256": "B5F82085DBE6F591B9912BCCDABB67CE11E187F670702329C9B7C3826F04972C"
+    },
+    "actual": {
+      "bytes": 2518,
+      "sha256": "B5F82085DBE6F591B9912BCCDABB67CE11E187F670702329C9B7C3826F04972C"
+    },
+    "matched": true
+  },
+  "C-Z法向化简单次替代LP\\C-Z替代LP持久流水.jsonl": {
+    "expected": {
+      "bytes": 1965814,
+      "sha256": "BAB77361A0F4D30331DC07E3752D53095D834C00FD8619D1CB6FEFAF0444F711"
+    },
+    "actual": {
+      "bytes": 1965814,
+      "sha256": "BAB77361A0F4D30331DC07E3752D53095D834C00FD8619D1CB6FEFAF0444F711"
+    },
+    "matched": true
+  },
+  "C-Z零LP校正基诊断\\交付指纹.json": {
+    "expected": {
+      "bytes": 827,
+      "sha256": "21230C4196E9DCFC9ED934B4F9A13E707C742F17BF273E110CEF715DA67A06FD"
+    },
+    "actual": {
+      "bytes": 827,
+      "sha256": "21230C4196E9DCFC9ED934B4F9A13E707C742F17BF273E110CEF715DA67A06FD"
+    },
+    "matched": true
+  },
+  "C-Z零LP校正基诊断\\校正基只读诊断.json": {
+    "expected": {
+      "bytes": 11131,
+      "sha256": "81F25F32FB627452EAD7F13F96830EE8C57C7A87F0990EE8EC6AD5C696A27392"
+    },
+    "actual": {
+      "bytes": 11131,
+      "sha256": "81F25F32FB627452EAD7F13F96830EE8C57C7A87F0990EE8EC6AD5C696A27392"
+    },
+    "matched": true
+  },
+  "C-Z零LP校正基诊断\\basis_diagnostic.py": {
+    "expected": {
+      "bytes": 12777,
+      "sha256": "D2A1E08938A17560B82FA4B3ED99562728465BC85AC1765EBE39DB2744445290"
+    },
+    "actual": {
+      "bytes": 12777,
+      "sha256": "D2A1E08938A17560B82FA4B3ED99562728465BC85AC1765EBE39DB2744445290"
+    },
+    "matched": true
+  },
+  "C-Z零LP校正基诊断\\verify_diagnostic.py": {
+    "expected": {
+      "bytes": 2400,
+      "sha256": "869AF466E427417796916FC9C0C124217E2983786A3CACC46D9FB789B9C43BA8"
+    },
+    "actual": {
+      "bytes": 2400,
+      "sha256": "869AF466E427417796916FC9C0C124217E2983786A3CACC46D9FB789B9C43BA8"
+    },
+    "matched": true
+  },
+  "C-Z零LP校正基诊断\\原格序工作边界逐列账.csv": {
+    "expected": {
+      "bytes": 428336,
+      "sha256": "68CD6E3C41E25FF644255D0BFDEA01B4E8270554D40542B2285E94A8F82D0D88"
+    },
+    "actual": {
+      "bytes": 428336,
+      "sha256": "68CD6E3C41E25FF644255D0BFDEA01B4E8270554D40542B2285E94A8F82D0D88"
+    },
+    "matched": true
+  },
+  "C-Z零LP校正基诊断\\独立算术复核.json": {
+    "expected": {
+      "bytes": 568,
+      "sha256": "535CDFACFEEEAF7E9F9B1BB5BDD72C7A0B50ED72F690158E37EF4BF296552B29"
+    },
+    "actual": {
+      "bytes": 568,
+      "sha256": "535CDFACFEEEAF7E9F9B1BB5BDD72C7A0B50ED72F690158E37EF4BF296552B29"
+    },
+    "matched": true
+  },
+  "C-Z零LP校正基诊断\\联合审核报告.md": {
+    "expected": {
+      "bytes": 3922,
+      "sha256": "60508C46A3E891C6DAEDA1A11E4EA0B1C84153288BFECEF35CF94227E4D9941A"
+    },
+    "actual": {
+      "bytes": 3922,
+      "sha256": "60508C46A3E891C6DAEDA1A11E4EA0B1C84153288BFECEF35CF94227E4D9941A"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组F1同键C-Z法向化简_单次替代LP_JP原始执行授权登记.md": {
+    "expected": {
+      "bytes": 1553,
+      "sha256": "1596D8BDB6EAC3C77D2DFFAAB6AB3D30912C79ED74A490D2E7DDD17736C2190C"
+    },
+    "actual": {
+      "bytes": 1553,
+      "sha256": "1596D8BDB6EAC3C77D2DFFAAB6AB3D30912C79ED74A490D2E7DDD17736C2190C"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_C-Z法向化简补正与单次替代槽_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2661,
+      "sha256": "DE6662F0719FD1DFA7291BCE1AE1C8E2FCDC8143831E1D22CD9AC3618584B767"
+    },
+    "actual": {
+      "bytes": 2661,
+      "sha256": "DE6662F0719FD1DFA7291BCE1AE1C8E2FCDC8143831E1D22CD9AC3618584B767"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\51组_F1双足定姿准静态接载_四槽JP原始执行授权登记.md": {
+    "expected": {
+      "bytes": 2218,
+      "sha256": "AF2103B8D3B3354C1F095E2F3DC016183BD6EC48FAE6DCCAA744FD7C8AB518E3"
+    },
+    "actual": {
+      "bytes": 2218,
+      "sha256": "AF2103B8D3B3354C1F095E2F3DC016183BD6EC48FAE6DCCAA744FD7C8AB518E3"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_D-F1独立几何结项与51组静力放行意见_v1.0.md": {
+    "expected": {
+      "bytes": 2600,
+      "sha256": "6D0F720BCEDF2A9E6E5D7B9261780541CE0EF864A3C0579D07B39AC4C79C236F"
+    },
+    "actual": {
+      "bytes": 2600,
+      "sha256": "6D0F720BCEDF2A9E6E5D7B9261780541CE0EF864A3C0579D07B39AC4C79C236F"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\交付指纹.json": {
+    "expected": {
+      "bytes": 8683,
+      "sha256": "B218F64756B479D3C03303811819551A5A933AA42736FA510C1E2BA20490CA09"
+    },
+    "actual": {
+      "bytes": 8683,
+      "sha256": "B218F64756B479D3C03303811819551A5A933AA42736FA510C1E2BA20490CA09"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\A_允许依赖预期索引.json": {
+    "expected": {
+      "bytes": 440272,
+      "sha256": "A90F9E551A0B16AE6BFD3FCB0421C327A874504313D261282EABB29F4ED8192B"
+    },
+    "actual": {
+      "bytes": 440272,
+      "sha256": "A90F9E551A0B16AE6BFD3FCB0421C327A874504313D261282EABB29F4ED8192B"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\A_冻结直接原件.json": {
+    "expected": {
+      "bytes": 37007,
+      "sha256": "210B65DBD6810730A3A6C5CA3DF34A2C6C0772CD58BB4201F197E7CAAACB8192"
+    },
+    "actual": {
+      "bytes": 37007,
+      "sha256": "210B65DBD6810730A3A6C5CA3DF34A2C6C0772CD58BB4201F197E7CAAACB8192"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_正式研究提案_v1.1_待三方联合审核.md": {
+    "expected": {
+      "bytes": 18587,
+      "sha256": "8D18A5A3C91DC49FB83A6505C4FB8B132D9F5EA91DA2C9644084EAFA2CC48B9C"
+    },
+    "actual": {
+      "bytes": 18587,
+      "sha256": "8D18A5A3C91DC49FB83A6505C4FB8B132D9F5EA91DA2C9644084EAFA2CC48B9C"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\三方结项记录_W0双向足轮切换_R1_F1技术停点_v1.0.md": {
+    "expected": {
+      "bytes": 1650,
+      "sha256": "A68F610551864877B5190716E5B4557A92CE5C473E3AD06C3B83A3D7EC72CAA3"
+    },
+    "actual": {
+      "bytes": 1650,
+      "sha256": "A68F610551864877B5190716E5B4557A92CE5C473E3AD06C3B83A3D7EC72CAA3"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\分析Agent1_W0双向足轮切换_A-D联合审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2917,
+      "sha256": "4AC181312D2F89CB85E4FB54DEC5858528A5D8A49DF4D1DE4FBE2AD45B4AB102"
+    },
+    "actual": {
+      "bytes": 2917,
+      "sha256": "4AC181312D2F89CB85E4FB54DEC5858528A5D8A49DF4D1DE4FBE2AD45B4AB102"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\W0_A-D三方联合审核报告.md": {
+    "expected": {
+      "bytes": 4836,
+      "sha256": "FC8D5D1F2C5E68C84B5C704111063D2CE51EC9CBC1DF50B73D4F4AF7BE143BF4"
+    },
+    "actual": {
+      "bytes": 4836,
+      "sha256": "FC8D5D1F2C5E68C84B5C704111063D2CE51EC9CBC1DF50B73D4F4AF7BE143BF4"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\A_两路线起点与锁定节点.json": {
+    "expected": {
+      "bytes": 33385,
+      "sha256": "56F5ED3DBB1744ABE28F3CA736933370F452D87B1D1CAC262EFBD43545678719"
+    },
+    "actual": {
+      "bytes": 33385,
+      "sha256": "56F5ED3DBB1744ABE28F3CA736933370F452D87B1D1CAC262EFBD43545678719"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_R1_有限几何原窗排除.json": {
+    "expected": {
+      "bytes": 1437,
+      "sha256": "0D649AC4A4F997C18A00FB11DB33AE2D87E8311C614477559B180ADFABE2EA13"
+    },
+    "actual": {
+      "bytes": 1437,
+      "sha256": "0D649AC4A4F997C18A00FB11DB33AE2D87E8311C614477559B180ADFABE2EA13"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_F1_唯一目标几何.json": {
+    "expected": {
+      "bytes": 29431,
+      "sha256": "54A84D446A92D69C644A50F9E60843224BBC4DFA7FA972DD60D98C249BE4E55B"
+    },
+    "actual": {
+      "bytes": 29431,
+      "sha256": "54A84D446A92D69C644A50F9E60843224BBC4DFA7FA972DD60D98C249BE4E55B"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_F1_八腿轴归档窗校验.csv": {
+    "expected": {
+      "bytes": 463,
+      "sha256": "131FC85125DFC915927CDA466EF893CBC8CCF389DB9B3ED573161E7130B4BEC8"
+    },
+    "actual": {
+      "bytes": 463,
+      "sha256": "131FC85125DFC915927CDA466EF893CBC8CCF389DB9B3ED573161E7130B4BEC8"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\B_F1_冻结接口注册.json": {
+    "expected": {
+      "bytes": 437,
+      "sha256": "60C06EC945DAC3A4FC12D9CC00895EAE748C4BFF343033D5310C6855CD013DEB"
+    },
+    "actual": {
+      "bytes": 437,
+      "sha256": "60C06EC945DAC3A4FC12D9CC00895EAE748C4BFF343033D5310C6855CD013DEB"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\active_geometry.py": {
+    "expected": {
+      "bytes": 2258,
+      "sha256": "09F0359008BA3EF76ADA2BD90B7FB70F41BA63D3F68A53977B7BFC0BB6444EFA"
+    },
+    "actual": {
+      "bytes": 2258,
+      "sha256": "09F0359008BA3EF76ADA2BD90B7FB70F41BA63D3F68A53977B7BFC0BB6444EFA"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\外层最终封账.json": {
+    "expected": {
+      "bytes": 533,
+      "sha256": "A6A0E153D5ABCD26042E20A8CD8D457951D698C935B96F7F75F13775C3748918"
+    },
+    "actual": {
+      "bytes": 533,
+      "sha256": "A6A0E153D5ABCD26042E20A8CD8D457951D698C935B96F7F75F13775C3748918"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\执行总账与停点.json": {
+    "expected": {
+      "bytes": 2979,
+      "sha256": "A8C0CF1CF5846416BD288C9CBC72FB11CFBB8D42922D97B64DA98CE45FE2BA37"
+    },
+    "actual": {
+      "bytes": 2979,
+      "sha256": "A8C0CF1CF5846416BD288C9CBC72FB11CFBB8D42922D97B64DA98CE45FE2BA37"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0整机姿态窗口与接触顺序_双向足轮切换路径联合重构_A-D正式执行任务书_v1.0_待三方签批.md": {
+    "expected": {
+      "bytes": 36075,
+      "sha256": "021A1CD66F3FCE0152B69FB122364E863D902CF4F45A5B4A14B318554AC6686C"
+    },
+    "actual": {
+      "bytes": 36075,
+      "sha256": "021A1CD66F3FCE0152B69FB122364E863D902CF4F45A5B4A14B318554AC6686C"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\同帧见证\\C_L_080_初筛_x.json": {
+    "expected": {
+      "bytes": 614229,
+      "sha256": "79ED17703694C1821696F4D800781243095A36ABD5420FB666A54697D2E61EFF"
+    },
+    "actual": {
+      "bytes": 614229,
+      "sha256": "79ED17703694C1821696F4D800781243095A36ABD5420FB666A54697D2E61EFF"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\逐帧\\A_C_000.json": {
+    "expected": {
+      "bytes": 244584,
+      "sha256": "BBA6CDE1E93F3A215D45FF04F6EA05773997B1E5FE0C07381786FFBE212C17B9"
+    },
+    "actual": {
+      "bytes": 244584,
+      "sha256": "BBA6CDE1E93F3A215D45FF04F6EA05773997B1E5FE0C07381786FFBE212C17B9"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3_route.py": {
+    "expected": {
+      "bytes": 10286,
+      "sha256": "9CD5A70959AFB626A49EBF5064197C15D17D0556C159E73C6223C46D29D6165A"
+    },
+    "actual": {
+      "bytes": 10286,
+      "sha256": "9CD5A70959AFB626A49EBF5064197C15D17D0556C159E73C6223C46D29D6165A"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\A_四轮物理卡.json": {
+    "expected": {
+      "bytes": 17451,
+      "sha256": "0B8AE61A6021D7B0837BF2E4856E873CB7C97254AC46BF8A88D273F7235290B0"
+    },
+    "actual": {
+      "bytes": 17451,
+      "sha256": "0B8AE61A6021D7B0837BF2E4856E873CB7C97254AC46BF8A88D273F7235290B0"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0原关节角窗内右足纵向新落点可行域与准静态接载验证_正式研究提案_v1.0_待三方联合审核.md": {
+    "expected": {
+      "bytes": 16138,
+      "sha256": "AAC8C670745E4737B9463B54A771D5ABB5B70A4893C76999E398C3CF8D7678FB"
+    },
+    "actual": {
+      "bytes": 16138,
+      "sha256": "AAC8C670745E4737B9463B54A771D5ABB5B70A4893C76999E398C3CF8D7678FB"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-1基线回归\\R6-1_旧模型原样回归报告.md": {
+    "expected": {
+      "bytes": 7531,
+      "sha256": "B62F1577C64D5B2C8D5BD65650E6991438898158A3DDB1189A16BEDEBF98DA8D"
+    },
+    "actual": {
+      "bytes": 7531,
+      "sha256": "B62F1577C64D5B2C8D5BD65650E6991438898158A3DDB1189A16BEDEBF98DA8D"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_组合1附近OC与PE定向局部网格专项_正式任务书_v1.0_待三方签批.md": {
+    "expected": {
+      "bytes": 10059,
+      "sha256": "2D5EDC98B3F2198F4BA746FDA63BF5676FA4E44ACCB86FC9738AEA260BBFA007"
+    },
+    "actual": {
+      "bytes": 10059,
+      "sha256": "2D5EDC98B3F2198F4BA746FDA63BF5676FA4E44ACCB86FC9738AEA260BBFA007"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_OC与PE收尾扩展及足踝最低力矩需求专项_正式任务书_v1.0_待三方签批.md": {
+    "expected": {
+      "bytes": 7826,
+      "sha256": "D0CEED7E8E5BFADA0A8E08DF064F7E0624E53FA8C22CE38DE86EA0A34D5C8A1E"
+    },
+    "actual": {
+      "bytes": 7826,
+      "sha256": "D0CEED7E8E5BFADA0A8E08DF064F7E0624E53FA8C22CE38DE86EA0A34D5C8A1E"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\Paraxis_O7P7-N16阶段II三方审核报告.md": {
+    "expected": {
+      "bytes": 8727,
+      "sha256": "16A310D0F84DFDCBB765490EE58A33FF2E9672B9EE5573FE5D5A556D866B0FE2"
+    },
+    "actual": {
+      "bytes": 8727,
+      "sha256": "16A310D0F84DFDCBB765490EE58A33FF2E9672B9EE5573FE5D5A556D866B0FE2"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7固定足印双足Roll耦合与运动学可行域\\Paraxis_固定足印Roll耦合_三方审核报告.md": {
+    "expected": {
+      "bytes": 13029,
+      "sha256": "2749146782EAFC8A5D6E249C12125FE46F07394D1E261F5BBAC325689CCFF578"
+    },
+    "actual": {
+      "bytes": 13029,
+      "sha256": "2749146782EAFC8A5D6E249C12125FE46F07394D1E261F5BBAC325689CCFF578"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_W0主动轴角窗敏感性_v1.1_三方提案签批与任务书编制交接.md": {
+    "expected": {
+      "bytes": 1849,
+      "sha256": "04DFFDC28D3A273611DA8ED24D5EFE50B6B3C2055296AA4F07D05476C9BA7CC8"
+    },
+    "actual": {
+      "bytes": 1849,
+      "sha256": "04DFFDC28D3A273611DA8ED24D5EFE50B6B3C2055296AA4F07D05476C9BA7CC8"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\BC_首选两向粗扫_零偏差.json": {
+    "expected": {
+      "bytes": 268772,
+      "sha256": "A3853B1951EECE8701FEB25D8ECCED5EE814E3FDF27B5C8653613ED06285714F"
+    },
+    "actual": {
+      "bytes": 268772,
+      "sha256": "A3853B1951EECE8701FEB25D8ECCED5EE814E3FDF27B5C8653613ED06285714F"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16整机800_450双向足轮切换_阶段III\\phase3.py": {
+    "expected": {
+      "bytes": 8169,
+      "sha256": "D73F20B16A51322070127EA6FC3123FC5F947EDE654D87D3D94479EEA3AD4218"
+    },
+    "actual": {
+      "bytes": 8169,
+      "sha256": "D73F20B16A51322070127EA6FC3123FC5F947EDE654D87D3D94479EEA3AD4218"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\f_ctx.py": {
+    "expected": {
+      "bytes": 3523,
+      "sha256": "38824050DB38C95CE7D4127B3315A34D7B8B3BFC4406FABEBC439BA31D40C5AC"
+    },
+    "actual": {
+      "bytes": 3523,
+      "sha256": "38824050DB38C95CE7D4127B3315A34D7B8B3BFC4406FABEBC439BA31D40C5AC"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\D_冻结输入终检.json": {
+    "expected": {
+      "bytes": 133433,
+      "sha256": "8F0B6090CDA4D8C872B8344223AA1C46C31992A4391925B12C90E4769C7AFD33"
+    },
+    "actual": {
+      "bytes": 133433,
+      "sha256": "8F0B6090CDA4D8C872B8344223AA1C46C31992A4391925B12C90E4769C7AFD33"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0双向足轮切换联合重构_A-D执行\\b_f1_final.py": {
+    "expected": {
+      "bytes": 4008,
+      "sha256": "332DD3E41D4FBE6E1044183E6530CB67467E7F8C54B29D4BED1480732BB9C305"
+    },
+    "actual": {
+      "bytes": 4008,
+      "sha256": "332DD3E41D4FBE6E1044183E6530CB67467E7F8C54B29D4BED1480732BB9C305"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7固定足印双足Roll耦合与运动学可行域\\readback.py": {
+    "expected": {
+      "bytes": 27696,
+      "sha256": "12731C7EE782BDE6D61B16EA300B3E81C52E3BDAC820885EBBECF43D23930B44"
+    },
+    "actual": {
+      "bytes": 27696,
+      "sha256": "12731C7EE782BDE6D61B16EA300B3E81C52E3BDAC820885EBBECF43D23930B44"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双侧单足连续卸载\\unload_model.py": {
+    "expected": {
+      "bytes": 12971,
+      "sha256": "D81A0044FD5BCDD701C3A8DB073075313AC1DD46DC38BC58693F8BEDDF057855"
+    },
+    "actual": {
+      "bytes": 12971,
+      "sha256": "D81A0044FD5BCDD701C3A8DB073075313AC1DD46DC38BC58693F8BEDDF057855"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_单足承载理论可行域\\single_core.py": {
+    "expected": {
+      "bytes": 16523,
+      "sha256": "D763E668DCF858D700E9E188F8A862F7849B15DB63459704324C37B4DFF083B7"
+    },
+    "actual": {
+      "bytes": 16523,
+      "sha256": "D763E668DCF858D700E9E188F8A862F7849B15DB63459704324C37B4DFF083B7"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2有界分级筛选\\r62_detailed.py": {
+    "expected": {
+      "bytes": 32558,
+      "sha256": "C797CE8F5AE32D8A57C3CDA466731D630C30CF91F5A9EA72B66CE9B8B9A1304A"
+    },
+    "actual": {
+      "bytes": 32558,
+      "sha256": "C797CE8F5AE32D8A57C3CDA466731D630C30CF91F5A9EA72B66CE9B8B9A1304A"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_round4_lateral.py": {
+    "expected": {
+      "bytes": 9626,
+      "sha256": "CE1DE77FF8D7A537B9D2C1C32838DDCE87DC5B130284101B10DF075D1562CB6E"
+    },
+    "actual": {
+      "bytes": 9626,
+      "sha256": "CE1DE77FF8D7A537B9D2C1C32838DDCE87DC5B130284101B10DF075D1562CB6E"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_stage_b_ankle.py": {
+    "expected": {
+      "bytes": 16116,
+      "sha256": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F"
+    },
+    "actual": {
+      "bytes": 16116,
+      "sha256": "4481D647443641CCFB7359A9D3D882562B55BA1335D010D587E7005A3474D82F"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\paraxis_contact_model.py": {
+    "expected": {
+      "bytes": 12184,
+      "sha256": "C995CA5D905AEDDF46FB9D870D51DA0BE1343CDE22631552F55B07AC9BF249BE"
+    },
+    "actual": {
+      "bytes": 12184,
+      "sha256": "C995CA5D905AEDDF46FB9D870D51DA0BE1343CDE22631552F55B07AC9BF249BE"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\search_footwheel.py": {
+    "expected": {
+      "bytes": 10011,
+      "sha256": "9A14CD68EDDE2707F179AF5D619262D8583C7D25884B06C63836DD3C7BCE522F"
+    },
+    "actual": {
+      "bytes": 10011,
+      "sha256": "9A14CD68EDDE2707F179AF5D619262D8583C7D25884B06C63836DD3C7BCE522F"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\A0_签批附录34项指纹.json": {
+    "expected": {
+      "bytes": 15498,
+      "sha256": "D7FC8A96BFFC29ABDD95345BE3BD370BD7210EB38D3849140416FAEA055230A0"
+    },
+    "actual": {
+      "bytes": 15498,
+      "sha256": "D7FC8A96BFFC29ABDD95345BE3BD370BD7210EB38D3849140416FAEA055230A0"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16十二轴整机与双侧卸载\\n16_model.py": {
+    "expected": {
+      "bytes": 19962,
+      "sha256": "D819777177AD8E166960B81F560162D467E5704B0DE793A760075CD1AE617D92"
+    },
+    "actual": {
+      "bytes": 19962,
+      "sha256": "D819777177AD8E166960B81F560162D467E5704B0DE793A760075CD1AE617D92"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\phase2_a.py": {
+    "expected": {
+      "bytes": 13328,
+      "sha256": "0EB2260C24511EEEB9457E994B670A677423BD0934374BA47BB69773835EBCD7"
+    },
+    "actual": {
+      "bytes": 13328,
+      "sha256": "0EB2260C24511EEEB9457E994B670A677423BD0934374BA47BB69773835EBCD7"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16单足支撑十二轴力矩可行域_阶段II\\phase2_d.py": {
+    "expected": {
+      "bytes": 12696,
+      "sha256": "010746AC98423B62E7CE0DF57FEC4DB329367B1C1DB91C5A14E855CF2D812207"
+    },
+    "actual": {
+      "bytes": 12696,
+      "sha256": "010746AC98423B62E7CE0DF57FEC4DB329367B1C1DB91C5A14E855CF2D812207"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7双电机并联差动主动足踝候选\\differential.py": {
+    "expected": {
+      "bytes": 8837,
+      "sha256": "1731CE65910F6CF557F715512A7F2DBBB958B03A2EC9BCC9A83611E67B3A7442"
+    },
+    "actual": {
+      "bytes": 8837,
+      "sha256": "1731CE65910F6CF557F715512A7F2DBBB958B03A2EC9BCC9A83611E67B3A7442"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_CPE指定安装区高置同轴双驱动联合优化\\cpe_drive.py": {
+    "expected": {
+      "bytes": 62161,
+      "sha256": "6658E1D003EBE669306CB872AEC13BDFF60815DCA3BB4F86B3E61EE5B41A92B9"
+    },
+    "actual": {
+      "bytes": 62161,
+      "sha256": "6658E1D003EBE669306CB872AEC13BDFF60815DCA3BB4F86B3E61EE5B41A92B9"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_任务书待联合审核\\Paraxis_O7P7-N16_W0主动轴角窗敏感性_右足纵向落点可行域与准静态接载联合研究_A-D正式执行任务书_v1.0_待三方签批.md": {
+    "expected": {
+      "bytes": 32610,
+      "sha256": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF"
+    },
+    "actual": {
+      "bytes": 32610,
+      "sha256": "053D66897514EF7E6A06BB7A97CDCF057989857F9A67ACC4810B44FA6DA213FF"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\D-F0单次替代实案\\D-F0_独核裁定.json": {
+    "expected": {
+      "bytes": 34391,
+      "sha256": "4FFE4426DF78E44C917AF9B31CC0ED4A259243DBE310CBAB69473547BB44EB12"
+    },
+    "actual": {
+      "bytes": 34391,
+      "sha256": "4FFE4426DF78E44C917AF9B31CC0ED4A259243DBE310CBAB69473547BB44EB12"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\D-F1原预留槽\\D-F1_独核裁定.json": {
+    "expected": {
+      "bytes": 34790,
+      "sha256": "C76056C5326C082D4F455D1352F2319E0217EC1E55475AA52DAAC0BF1A8B5171"
+    },
+    "actual": {
+      "bytes": 34790,
+      "sha256": "C76056C5326C082D4F455D1352F2319E0217EC1E55475AA52DAAC0BF1A8B5171"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\D-F1原预留槽\\D-F1原预留槽持久流水.jsonl": {
+    "expected": {
+      "bytes": 1854392,
+      "sha256": "911D30D9EBBA2B22387660A9E1D07593DA47EA194DE62588A64D60E819CD1B55"
+    },
+    "actual": {
+      "bytes": 1854392,
+      "sha256": "911D30D9EBBA2B22387660A9E1D07593DA47EA194DE62588A64D60E819CD1B55"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\D-F1原预留槽\\交付指纹.json": {
+    "expected": {
+      "bytes": 2022,
+      "sha256": "7AECD3459B90C3D5A0F456F0A8AF4E9613F694DEB889D0EC1A75A6578E4452B4"
+    },
+    "actual": {
+      "bytes": 2022,
+      "sha256": "7AECD3459B90C3D5A0F456F0A8AF4E9613F694DEB889D0EC1A75A6578E4452B4"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\D-F1原预留槽\\D-F1_独立原始几何.json": {
+    "expected": {
+      "bytes": 32507,
+      "sha256": "6E3A47004229FDD9A53F462660BF80E847B00F83B59FFDC160FC4475A062CB83"
+    },
+    "actual": {
+      "bytes": 32507,
+      "sha256": "6E3A47004229FDD9A53F462660BF80E847B00F83B59FFDC160FC4475A062CB83"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\D包独立几何\\D-F1原预留槽\\D原生输入与入口验收.json": {
+    "expected": {
+      "bytes": 945846,
+      "sha256": "DE8732882925148CF0C390BD0237B8BC9B2E59310BC4FBBDFE912AA84D50F4AD"
+    },
+    "actual": {
+      "bytes": 945846,
+      "sha256": "DE8732882925148CF0C390BD0237B8BC9B2E59310BC4FBBDFE912AA84D50F4AD"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_C021中心化质量与五杆有限几何\\CAD电机中心映射.json": {
+    "expected": {
+      "bytes": 17401,
+      "sha256": "C23FA0757E6C31901E1FED32145804C586E3CFB4B79E76C56B89BA3DB0BD5FDE"
+    },
+    "actual": {
+      "bytes": 17401,
+      "sha256": "C23FA0757E6C31901E1FED32145804C586E3CFB4B79E76C56B89BA3DB0BD5FDE"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7真实足踝机构双侧回代\\项目签批_冻结候选与运行登记.json": {
+    "expected": {
+      "bytes": 53450,
+      "sha256": "A34134D13D1BF6A9BAF277E3E2FF7A9F936386BD074AEB89780637286787CD03"
+    },
+    "actual": {
+      "bytes": 53450,
+      "sha256": "A34134D13D1BF6A9BAF277E3E2FF7A9F936386BD074AEB89780637286787CD03"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第一阶段SolidWorks\\HP_板件变化与质量对照.csv": {
+    "expected": {
+      "bytes": 1046,
+      "sha256": "783CA41430EBEE806BBEDE5B2D713B101C7A3B1C7B1A6B5EDCC676B7B861A29B"
+    },
+    "actual": {
+      "bytes": 1046,
+      "sha256": "783CA41430EBEE806BBEDE5B2D713B101C7A3B1C7B1A6B5EDCC676B7B861A29B"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\解析雅可比与底层计量补正_待三方审核\\analytic_state.py": {
+    "expected": {
+      "bytes": 7642,
+      "sha256": "024F289D879C15EB074F7D26CC2226F2FB7F756FCB74DFD1821EDB5A3279BE27"
+    },
+    "actual": {
+      "bytes": 7642,
+      "sha256": "024F289D879C15EB074F7D26CC2226F2FB7F756FCB74DFD1821EDB5A3279BE27"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\解析雅可比与底层计量补正_待三方审核\\synthetic_cases.py": {
+    "expected": {
+      "bytes": 3247,
+      "sha256": "B9DF45DCAED02098BA00347F451323F3137F4E762097C19A9FC3300DC8CB8F4B"
+    },
+    "actual": {
+      "bytes": 3247,
+      "sha256": "B9DF45DCAED02098BA00347F451323F3137F4E762097C19A9FC3300DC8CB8F4B"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7水平足板_第二阶段配载诊断\\hp_load.py": {
+    "expected": {
+      "bytes": 36237,
+      "sha256": "AD725A1CD75F282237CC4D590002716870BC1C09706C67AD1F312D7B38359237"
+    },
+    "actual": {
+      "bytes": 36237,
+      "sha256": "AD725A1CD75F282237CC4D590002716870BC1C09706C67AD1F312D7B38359237"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_R6-2有界分级筛选\\r62_model.py": {
+    "expected": {
+      "bytes": 14881,
+      "sha256": "62CAAFD99E79A91D8E459C78D3F193141620E03F4CF3F99BF28AED3870C21DAA"
+    },
+    "actual": {
+      "bytes": 14881,
+      "sha256": "62CAAFD99E79A91D8E459C78D3F193141620E03F4CF3F99BF28AED3870C21DAA"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_C021中心化质量与五杆有限几何\\center_core.py": {
+    "expected": {
+      "bytes": 14658,
+      "sha256": "B031B095CA1D08B1A55276FE484DF1D2517FAD8AA304EA82A9B5515AB635E52A"
+    },
+    "actual": {
+      "bytes": 14658,
+      "sha256": "B031B095CA1D08B1A55276FE484DF1D2517FAD8AA304EA82A9B5515AB635E52A"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7真实足踝机构双侧回代\\real_model.py": {
+    "expected": {
+      "bytes": 18499,
+      "sha256": "283565107DB5BED7FEAF5C6DFDB96E21A66F0C222610D079374D2AEE96E877CF"
+    },
+    "actual": {
+      "bytes": 18499,
+      "sha256": "283565107DB5BED7FEAF5C6DFDB96E21A66F0C222610D079374D2AEE96E877CF"
+    },
+    "matched": true
+  },
+  "C-P零LP载荷转移比例诊断\\交付指纹.json": {
+    "expected": {
+      "bytes": 1109,
+      "sha256": "9A5745E1CA6F4CA5ACFF17445B2DF5485265701B442DC748FC7DB82F3AD7C9A5"
+    },
+    "actual": {
+      "bytes": 1109,
+      "sha256": "9A5745E1CA6F4CA5ACFF17445B2DF5485265701B442DC748FC7DB82F3AD7C9A5"
+    },
+    "matched": true
+  },
+  "C-P零LP载荷转移比例诊断\\载荷转移比例与误差机读.json": {
+    "expected": {
+      "bytes": 95735,
+      "sha256": "16801922E0DB6D2997C623E536808EE87B9FEA8E7F8FD4135646277EFC862675"
+    },
+    "actual": {
+      "bytes": 95735,
+      "sha256": "16801922E0DB6D2997C623E536808EE87B9FEA8E7F8FD4135646277EFC862675"
+    },
+    "matched": true
+  },
+  "C-P零LP载荷转移比例诊断\\diagnose_ratio.py": {
+    "expected": {
+      "bytes": 16343,
+      "sha256": "5E5F598824FFA0E3A0B6752FEBF4031D7D6CEA89DB5B60E6D5DB49A0C77248BD"
+    },
+    "actual": {
+      "bytes": 16343,
+      "sha256": "5E5F598824FFA0E3A0B6752FEBF4031D7D6CEA89DB5B60E6D5DB49A0C77248BD"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_C-P零LP载荷转移比例诊断_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2586,
+      "sha256": "0234118ED0EC5DFAE7F69F008ADB339C862EF934F79893F263205230FF64CD96"
+    },
+    "actual": {
+      "bytes": 2586,
+      "sha256": "0234118ED0EC5DFAE7F69F008ADB339C862EF934F79893F263205230FF64CD96"
+    },
+    "matched": true
+  },
+  "C-Z法向化简补正验收\\static_lp_candidate.py": {
+    "expected": {
+      "bytes": 10219,
+      "sha256": "BA36A69BB0B6E3DC0078E75321DDD45407207518394CE93B200FC8D365FD005E"
+    },
+    "actual": {
+      "bytes": 10219,
+      "sha256": "BA36A69BB0B6E3DC0078E75321DDD45407207518394CE93B200FC8D365FD005E"
+    },
+    "matched": true
+  },
+  "C-P零LP载荷转移比例诊断\\close_review.py": {
+    "expected": {
+      "bytes": 8467,
+      "sha256": "599984E5F3B4325163D9E7FB0EDFB9EF448E02440DFCC31374BEB845C62A280C"
+    },
+    "actual": {
+      "bytes": 8467,
+      "sha256": "599984E5F3B4325163D9E7FB0EDFB9EF448E02440DFCC31374BEB845C62A280C"
+    },
+    "matched": true
+  },
+  "C-P零LP载荷转移比例诊断\\JP本轮授权摘录.md": {
+    "expected": {
+      "bytes": 835,
+      "sha256": "20E8A5CAD43A7CC18402CCDFE90D2324C8D82FF29E1814256CA7A95DCE84EFF2"
+    },
+    "actual": {
+      "bytes": 835,
+      "sha256": "20E8A5CAD43A7CC18402CCDFE90D2324C8D82FF29E1814256CA7A95DCE84EFF2"
+    },
+    "matched": true
+  },
+  "C-P零LP载荷转移比例诊断\\port_affine.py": {
+    "expected": {
+      "bytes": 2731,
+      "sha256": "1EC71EA89EBF2074BA988C8120BCA93AD53157AE365BB77AA0A0662C1F02C782"
+    },
+    "actual": {
+      "bytes": 2731,
+      "sha256": "1EC71EA89EBF2074BA988C8120BCA93AD53157AE365BB77AA0A0662C1F02C782"
+    },
+    "matched": true
+  },
+  "C-P零LP载荷转移比例诊断\\原工作行与边界比例系数.csv": {
+    "expected": {
+      "bytes": 657313,
+      "sha256": "FB93278331E8C764D737F418FA1717BE7D42C3708265DFF8663C1C817E54130E"
+    },
+    "actual": {
+      "bytes": 657313,
+      "sha256": "FB93278331E8C764D737F418FA1717BE7D42C3708265DFF8663C1C817E54130E"
+    },
+    "matched": true
+  },
+  "C-P零LP载荷转移比例诊断\\比例条件独立算术复核.json": {
+    "expected": {
+      "bytes": 511,
+      "sha256": "19AA21FF7A2703A5AB5E42A4C5F3246763454359F5AA6C70EA5D43665FABDDB0"
+    },
+    "actual": {
+      "bytes": 511,
+      "sha256": "19AA21FF7A2703A5AB5E42A4C5F3246763454359F5AA6C70EA5D43665FABDDB0"
+    },
+    "matched": true
+  },
+  "C-P零LP载荷转移比例诊断\\联合审核报告.md": {
+    "expected": {
+      "bytes": 3967,
+      "sha256": "BCB2121F1442434AC66BD0F1EF4DB7364DA1A550F06BC2AF361FB7C7E5CB61D8"
+    },
+    "actual": {
+      "bytes": 3967,
+      "sha256": "BCB2121F1442434AC66BD0F1EF4DB7364DA1A550F06BC2AF361FB7C7E5CB61D8"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_C-P双足法向化简替代槽停点_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2855,
+      "sha256": "EDA7FEDE25C7EEB984AD7AD47569191A2F067E3361E75047B7F791F9B6CAC341"
+    },
+    "actual": {
+      "bytes": 2855,
+      "sha256": "EDA7FEDE25C7EEB984AD7AD47569191A2F067E3361E75047B7F791F9B6CAC341"
+    },
+    "matched": true
+  },
+  "C-Z固定三列同键算术补正\\C-Z固定三列持久流水.jsonl": {
+    "expected": {
+      "bytes": 1972485,
+      "sha256": "1C463C0B625C5AB2B10051EEEFB40539995D82B4EC4857CD942B29FE14D08CC7"
+    },
+    "actual": {
+      "bytes": 1972485,
+      "sha256": "1C463C0B625C5AB2B10051EEEFB40539995D82B4EC4857CD942B29FE14D08CC7"
+    },
+    "matched": true
+  },
+  "D-Z原预留槽独立零载\\D-Z原预留槽持久流水.jsonl": {
+    "expected": {
+      "bytes": 1980484,
+      "sha256": "29D27902D488076941B0A7B8FDE597B0092F1C7562F8D75F24F8B1DFF841DF38"
+    },
+    "actual": {
+      "bytes": 1980484,
+      "sha256": "29D27902D488076941B0A7B8FDE597B0092F1C7562F8D75F24F8B1DFF841DF38"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\交付指纹.json": {
+    "expected": {
+      "bytes": 2943,
+      "sha256": "907113D7254083C0406A5D1C4BA3261495C175C2BE09BCBFD3ECD021B04A4DF3"
+    },
+    "actual": {
+      "bytes": 2943,
+      "sha256": "907113D7254083C0406A5D1C4BA3261495C175C2BE09BCBFD3ECD021B04A4DF3"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\25秒空数据复验回执.json": {
+    "expected": {
+      "bytes": 3515,
+      "sha256": "149B5D1BA9368566608B6B058551AF9974E74E4D726A8A3F7D19DAC615A75FF1"
+    },
+    "actual": {
+      "bytes": 3515,
+      "sha256": "149B5D1BA9368566608B6B058551AF9974E74E4D726A8A3F7D19DAC615A75FF1"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\empty_watchdog.py": {
+    "expected": {
+      "bytes": 12352,
+      "sha256": "28B68F7B1D74F5AF11AE64FDB1435C96EDAD891F7AF0828BA6B8F9C955628C1C"
+    },
+    "actual": {
+      "bytes": 12352,
+      "sha256": "28B68F7B1D74F5AF11AE64FDB1435C96EDAD891F7AF0828BA6B8F9C955628C1C"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\25秒空数据提前终止流水.jsonl": {
+    "expected": {
+      "bytes": 1707,
+      "sha256": "2C1400E0ACCB98C3CCC63F160D1369B05C114035ED36E7DB6BCD8DE74DAE334E"
+    },
+    "actual": {
+      "bytes": 1707,
+      "sha256": "2C1400E0ACCB98C3CCC63F160D1369B05C114035ED36E7DB6BCD8DE74DAE334E"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\taskkill原始输出.txt": {
+    "expected": {
+      "bytes": 522,
+      "sha256": "82A8444597650D5F03A9BEF5BF9E81BF099E94AE038634CA1D0F162A8D776EDA"
+    },
+    "actual": {
+      "bytes": 522,
+      "sha256": "82A8444597650D5F03A9BEF5BF9E81BF099E94AE038634CA1D0F162A8D776EDA"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\verify_and_report.py": {
+    "expected": {
+      "bytes": 6688,
+      "sha256": "09CE2AF972DCA43B08FC813D0FA7608A55F14BE94759B8A761C0ABE69ACE342D"
+    },
+    "actual": {
+      "bytes": 6688,
+      "sha256": "09CE2AF972DCA43B08FC813D0FA7608A55F14BE94759B8A761C0ABE69ACE342D"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\入口预检未发出定时终止请求\\25秒空数据复验回执.json": {
+    "expected": {
+      "bytes": 1842,
+      "sha256": "29333AC507055A71D189C928E752076450E337AC91C51B83B6FD1BDA5D901695"
+    },
+    "actual": {
+      "bytes": 1842,
+      "sha256": "29333AC507055A71D189C928E752076450E337AC91C51B83B6FD1BDA5D901695"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\入口预检未发出定时终止请求\\25秒空数据提前终止流水.jsonl": {
+    "expected": {
+      "bytes": 665,
+      "sha256": "F99DB93AE1161BA02E4E238F9F88355DCE791065408595E3AE770914D681D0B7"
+    },
+    "actual": {
+      "bytes": 665,
+      "sha256": "F99DB93AE1161BA02E4E238F9F88355DCE791065408595E3AE770914D681D0B7"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\入口预检未发出定时终止请求\\empty_watchdog.py": {
+    "expected": {
+      "bytes": 11197,
+      "sha256": "8531CD5681AD4A084F0C578C6EEFED178B6192466B0E6D0927E1E49F37C4DED1"
+    },
+    "actual": {
+      "bytes": 11197,
+      "sha256": "8531CD5681AD4A084F0C578C6EEFED178B6192466B0E6D0927E1E49F37C4DED1"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\入口预检未发出定时终止请求\\空数据工人进程树已受控.json": {
+    "expected": {
+      "bytes": 24,
+      "sha256": "FE535C34F46A8B2BB1F5E097FC6B775E91E61393D46B7493D959E5556D8DA98F"
+    },
+    "actual": {
+      "bytes": 24,
+      "sha256": "FE535C34F46A8B2BB1F5E097FC6B775E91E61393D46B7493D959E5556D8DA98F"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\入口预检未发出定时终止请求\\空根进程控制台.txt": {
+    "expected": {
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "actual": {
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\入口预检未发出定时终止请求\\空进程登记_0.json": {
+    "expected": {
+      "bytes": 78,
+      "sha256": "FE0EAEFF222A68B57293A09BC099AA8A171F1529C551750F405189D243AE22D9"
+    },
+    "actual": {
+      "bytes": 78,
+      "sha256": "FE0EAEFF222A68B57293A09BC099AA8A171F1529C551750F405189D243AE22D9"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\入口预检未发出定时终止请求\\空进程登记_1.json": {
+    "expected": {
+      "bytes": 78,
+      "sha256": "8A8C29EB01C110558B35049A1E5CE4E23A37646728CBED7B3D5488B950A0DF3A"
+    },
+    "actual": {
+      "bytes": 78,
+      "sha256": "8A8C29EB01C110558B35049A1E5CE4E23A37646728CBED7B3D5488B950A0DF3A"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\入口预检未发出定时终止请求\\空进程登记_2.json": {
+    "expected": {
+      "bytes": 77,
+      "sha256": "74B659F7244F76DDDF3E1B6B079C1B38B2AD3833ED6543F70DAADE81FE4846C2"
+    },
+    "actual": {
+      "bytes": 77,
+      "sha256": "74B659F7244F76DDDF3E1B6B079C1B38B2AD3833ED6543F70DAADE81FE4846C2"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\空数据工人进程树已受控.json": {
+    "expected": {
+      "bytes": 24,
+      "sha256": "C0A4D30972D1C8EF897CCA29CCE6175E858E9F89D23DFD65C5C39161F1B1EE03"
+    },
+    "actual": {
+      "bytes": 24,
+      "sha256": "C0A4D30972D1C8EF897CCA29CCE6175E858E9F89D23DFD65C5C39161F1B1EE03"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\空根进程控制台.txt": {
+    "expected": {
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "actual": {
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\空进程登记_0.json": {
+    "expected": {
+      "bytes": 78,
+      "sha256": "05D22AAABBF877AF58517CFF694C42484083AC3C22AB0FE5F225F49774802902"
+    },
+    "actual": {
+      "bytes": 78,
+      "sha256": "05D22AAABBF877AF58517CFF694C42484083AC3C22AB0FE5F225F49774802902"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\空进程登记_1.json": {
+    "expected": {
+      "bytes": 78,
+      "sha256": "18DDB7B1535E027BEC18497EC5C51407B16CF4DFCAEC84A0BE178D68D6ACF559"
+    },
+    "actual": {
+      "bytes": 78,
+      "sha256": "18DDB7B1535E027BEC18497EC5C51407B16CF4DFCAEC84A0BE178D68D6ACF559"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\空进程登记_2.json": {
+    "expected": {
+      "bytes": 77,
+      "sha256": "AD163ACB52AE793F37B55F1B7FEAA48595DE9D7A61D96D16A75361FCAE043BAF"
+    },
+    "actual": {
+      "bytes": 77,
+      "sha256": "AD163ACB52AE793F37B55F1B7FEAA48595DE9D7A61D96D16A75361FCAE043BAF"
+    },
+    "matched": true
+  },
+  "D-Z关闭回交方案25秒空数据复验\\联合审核报告.md": {
+    "expected": {
+      "bytes": 1899,
+      "sha256": "3B9A72FBBA953ED563EB90022701F055A463C666F2E2F630B96BB21D44A2B5D6"
+    },
+    "actual": {
+      "bytes": 1899,
+      "sha256": "3B9A72FBBA953ED563EB90022701F055A463C666F2E2F630B96BB21D44A2B5D6"
+    },
+    "matched": true
+  },
+  "E:\\Paraxis\\first_stage_Spherical_5R_mechanism\\足轮双构型联合优化\\方案B\\第六轮_O7P7-N16_W0主动轴角窗敏感性_A-D执行\\分析Agent1_D-Z关闭回交方案25秒空数据复验_独立审核意见_v1.0.md": {
+    "expected": {
+      "bytes": 2099,
+      "sha256": "61BC034A0CD46901C4CF2D67C021CA0CE0A83FFF9AB7EFEE1BE1D8B56642F3A6"
+    },
+    "actual": {
+      "bytes": 2099,
+      "sha256": "61BC034A0CD46901C4CF2D67C021CA0CE0A83FFF9AB7EFEE1BE1D8B56642F3A6"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\交付指纹.json": {
+    "expected": {
+      "bytes": 2433,
+      "sha256": "5423213318B3F6BA9A3D462839A2B8EB504896890A33096BBFA124EDC0CC79E0"
+    },
+    "actual": {
+      "bytes": 2433,
+      "sha256": "5423213318B3F6BA9A3D462839A2B8EB504896890A33096BBFA124EDC0CC79E0"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\25秒空数据看门狗流水.jsonl": {
+    "expected": {
+      "bytes": 1153,
+      "sha256": "E998DC8CE7C56E8DB27975BA609E2D773758F11A159A6A7A37320FE84826844A"
+    },
+    "actual": {
+      "bytes": 1153,
+      "sha256": "E998DC8CE7C56E8DB27975BA609E2D773758F11A159A6A7A37320FE84826844A"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\3aba78248315438c9e794a61d6ac1764.stdout.stderr.txt": {
+    "expected": {
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "actual": {
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\3aba78248315438c9e794a61d6ac1764.stdout.txt": {
+    "expected": {
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "actual": {
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\audit_and_report.py": {
+    "expected": {
+      "bytes": 10200,
+      "sha256": "467BBD54E36FC38C2AC81922DA3E652B10011171872882C866EA93E1F6E918E7"
+    },
+    "actual": {
+      "bytes": 10200,
+      "sha256": "467BBD54E36FC38C2AC81922DA3E652B10011171872882C866EA93E1F6E918E7"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\D-Z回交诊断机读结论.json": {
+    "expected": {
+      "bytes": 3530,
+      "sha256": "F3425A3CF7F894B261EFAE53E8E57E92219437FAC8ABAF56A549E16CE735C488"
+    },
+    "actual": {
+      "bytes": 3530,
+      "sha256": "F3425A3CF7F894B261EFAE53E8E57E92219437FAC8ABAF56A549E16CE735C488"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\mock_and_watchdog.py": {
+    "expected": {
+      "bytes": 4362,
+      "sha256": "63C19333F361420738D84D1B7F4E38BF408A1C3E79550F5E0AAA045D6357CFAC"
+    },
+    "actual": {
+      "bytes": 4362,
+      "sha256": "63C19333F361420738D84D1B7F4E38BF408A1C3E79550F5E0AAA045D6357CFAC"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\native-fixture-console.txt": {
+    "expected": {
+      "bytes": 17123,
+      "sha256": "699A90BDED4113EE6C7F071E23CF35DB743259F7DEB5D59C800282306975E8CD"
+    },
+    "actual": {
+      "bytes": 17123,
+      "sha256": "699A90BDED4113EE6C7F071E23CF35DB743259F7DEB5D59C800282306975E8CD"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\native-fixture-preliminary-console.txt": {
+    "expected": {
+      "bytes": 17472,
+      "sha256": "2817E95DE32BAE35B883B37AB87882B4C56A3DDF7B6762CC428C4ED893B826D6"
+    },
+    "actual": {
+      "bytes": 17472,
+      "sha256": "2817E95DE32BAE35B883B37AB87882B4C56A3DDF7B6762CC428C4ED893B826D6"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\synthetic_ipx.py": {
+    "expected": {
+      "bytes": 5827,
+      "sha256": "F75D4944365E218FC12973893F09E56DA4F98537D8AC4E4D6E87811048CD1C42"
+    },
+    "actual": {
+      "bytes": 5827,
+      "sha256": "F75D4944365E218FC12973893F09E56DA4F98537D8AC4E4D6E87811048CD1C42"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\原生HiGHS合成结果.json": {
+    "expected": {
+      "bytes": 8897,
+      "sha256": "24157BDDDB2C73623E0D68D0A52316ED817123592C0875671B0342B2C0CCC880"
+    },
+    "actual": {
+      "bytes": 8897,
+      "sha256": "24157BDDDB2C73623E0D68D0A52316ED817123592C0875671B0342B2C0CCC880"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\原生合成首次零时限断言.py": {
+    "expected": {
+      "bytes": 5797,
+      "sha256": "FB0C26AAEF025F64D4333413A82C711072E2A2AA254DFE1BA94BD815E1D28803"
+    },
+    "actual": {
+      "bytes": 5797,
+      "sha256": "FB0C26AAEF025F64D4333413A82C711072E2A2AA254DFE1BA94BD815E1D28803"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\合成基元摸底.json": {
+    "expected": {
+      "bytes": 4251,
+      "sha256": "C3C074390D510A05D4C4CA506110AD9DAD65D64C3673DEB3B512F40C0E457C2F"
+    },
+    "actual": {
+      "bytes": 4251,
+      "sha256": "C3C074390D510A05D4C4CA506110AD9DAD65D64C3673DEB3B512F40C0E457C2F"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\空数据子孙 PID.jsonl": {
+    "expected": {
+      "bytes": 40,
+      "sha256": "A8C09E5DD2043360B62EEEEAB451F7B8229E342E161F43208D5E39F857063381"
+    },
+    "actual": {
+      "bytes": 40,
+      "sha256": "A8C09E5DD2043360B62EEEEAB451F7B8229E342E161F43208D5E39F857063381"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\空数据边界与看门狗验收.json": {
+    "expected": {
+      "bytes": 1226,
+      "sha256": "8B2C630AAB20EE438F9B1F450F9322461900DD0DBF694F8E99AD6DCE3C556772"
+    },
+    "actual": {
+      "bytes": 1226,
+      "sha256": "8B2C630AAB20EE438F9B1F450F9322461900DD0DBF694F8E99AD6DCE3C556772"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\联合审核报告.md": {
+    "expected": {
+      "bytes": 4591,
+      "sha256": "A2870626300D5D24D7573DDB63314BF72ECD8B10FC7FCF485D502F588F72B4C9"
+    },
+    "actual": {
+      "bytes": 4591,
+      "sha256": "A2870626300D5D24D7573DDB63314BF72ECD8B10FC7FCF485D502F588F72B4C9"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\边界模拟持久流水.jsonl": {
+    "expected": {
+      "bytes": 62368,
+      "sha256": "82ACF9C3607C18357927FE0302CCECB99604E2060B615AAAF4225223E2A893F1"
+    },
+    "actual": {
+      "bytes": 62368,
+      "sha256": "82ACF9C3607C18357927FE0302CCECB99604E2060B615AAAF4225223E2A893F1"
+    },
+    "matched": true
+  },
+  "D-Z回交硬限只读诊断\\首次后端日志路径预检.py": {
+    "expected": {
+      "bytes": 5759,
+      "sha256": "E861561EC37C3BD0A554A2EA7B4EEF03AE9057CDDC48C547ECB3AD224DD3C77A"
+    },
+    "actual": {
+      "bytes": 5759,
+      "sha256": "E861561EC37C3BD0A554A2EA7B4EEF03AE9057CDDC48C547ECB3AD224DD3C77A"
+    },
+    "matched": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "calls": 1,
+  "reserved": [
+    {
+      "event": "reserve",
+      "monotonic_ns": 133732742657300,
+      "run": "e907c83636b24263b08ce6d3f8689d0f",
+      "key": "D-Z-replacement-crossover-off",
+      "id": "27643955d6b2462e88dd8eceb1a643ee",
+      "physical_key": "A/F1/+16mm/W0/51",
+      "replaces_original": "98b11b2124dd41f8a11244f4431f7e32",
+      "matrix_sha256": "EBA93C5C50DF7D451B6E81FB48296B16E74E83CB469830120289832183358828",
+      "method": "highs-ipm",
+      "run_crossover": "off",
+      "max_ipm_iterations": 500,
+      "solver_time_limit_s": 21.3915229,
+      "request_at_ns": 133754734156100,
+      "deadline_ns": 133756734156100
+    }
+  ],
+  "passed": false,
+  "round_total": 12527,
+  "remaining": 11473,
+  "run_crossover": "off",
+  "native_control_log_proves_no_crossover": true,
+  "recovered_raw_prefix_sha256": "17A671A0F0F97517B465759FA1E9A2F676DA345CF1AE65E7F1CBF3D78031F151",
+  "original_certificate_started": false,
+  "recovery_additional_LP": 0,
+  "sealed": [
+    "C-P",
+    "D-P"
+  ],
+  "previous_D_Z_preserved": true,
+  "prior_ledger_hash": {
+    "bytes": 1980484,
+    "sha256": "29D27902D488076941B0A7B8FDE597B0092F1C7562F8D75F24F8B1DFF841DF38"
+  }
+}

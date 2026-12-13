@@ -1,0 +1,285 @@
+{
+  "method": "2026-12-13 分析 Agent 1。原件逐字节、SHA-256、归档数值和有理指令表核对，未执行研究。所有活动文件取本次 KB 更新前版本。",
+  "base": "26bdd234e6ba6571a47ff3fde97bf8a10931382e",
+  "artifacts": [
+    {
+      "name": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/Paraxis_O7P7-N16_F0至F1连续接续_首批阶段0及阶段1正式执行任务书_v1.0_待三方联合审核.md",
+      "bytes": 25333,
+      "sha256": "B6016AFAF7D01E64C8C726B78A2CF41E5EF04FA950AD333BF6AE2D6333177184"
+    },
+    {
+      "name": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/规范附件指纹.csv",
+      "bytes": 1941,
+      "sha256": "F82CCFEFAB2268B0BDB57F44833C12C42406621B153443808E52A629D604F4A7"
+    },
+    {
+      "name": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/Paraxis_O7P7-N16_F0至F1连续运动学与准静态承载接续_正式研究提案技术补正_v1.1.md",
+      "bytes": 21192,
+      "sha256": "49B9AB9B86B48BBFBA60525F46F581E2DFF43BDAC2A564CFED50414EFBCE480F"
+    },
+    {
+      "name": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/Paraxis_F0-F1_首批阶段0及1_提案补正及任务书v1.0_三方独立审核.zip",
+      "bytes": 5596687,
+      "sha256": "B968E3234564BA6311FF2BA10377BC1693E71DA732DB4134F3E5B898A03A41AC"
+    },
+    {
+      "name": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/交付文件路径字节与SHA256.csv",
+      "bytes": 6991,
+      "sha256": "F0000DECB8822FA83E8F1A4450E71E83726384832E740A95F0995EF5B051CA58"
+    },
+    {
+      "name": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_任务书待联合审核/Paraxis_F0至F1首批_技术补正与执行送审_v1.0/包内成员指纹.csv",
+      "bytes": 30164,
+      "sha256": "63692CFEC49FCC82F6ADF625F9FA799CE839881533802C6510B50FE3C8E97BCE"
+    }
+  ],
+  "zip_members": 274,
+  "payload": 273,
+  "unique_mapped_members": 253,
+  "original105": 105,
+  "rows": 292,
+  "expected_matches": 251,
+  "no_dual_expectation": [
+    "X04",
+    "X05",
+    "X06",
+    "X07",
+    "X08",
+    "V10A1",
+    "V10A2",
+    "V10A3",
+    "V10A4",
+    "live-START_HERE",
+    "live-CURRENT_STATE",
+    "live-BASELINE",
+    "live-WORKFLOW",
+    "LOG01",
+    "LOG02",
+    "LOG03",
+    "LOG04",
+    "LOG05",
+    "LOG06",
+    "LOG07",
+    "LOG08",
+    "LOG09",
+    "LOG10",
+    "LOG11",
+    "LOG12",
+    "LOG13",
+    "LOG14",
+    "LOG15",
+    "LOG16",
+    "LOG17",
+    "LOG18",
+    "LOG19",
+    "LOG20",
+    "LOG21",
+    "LOG22",
+    "LOG23",
+    "LOG24",
+    "LOG25",
+    "LOG26",
+    "LOG27",
+    "LOG28"
+  ],
+  "previous": [
+    "KB-CURRENT_STATE"
+  ],
+  "binary_hash_only": [
+    "B-B共同E0接口缓存",
+    "REST05",
+    "REST07"
+  ],
+  "delivery": 23,
+  "norm": 15,
+  "axis_rows": 24,
+  "node_keys": [
+    "R6/O7P7-N16/W0/F0-F1/v1/51/K00",
+    "R6/O7P7-N16/W0/F0-F1/v1/51/K08",
+    "R6/O7P7-N16/W0/F0-F1/v1/51/K01",
+    "R6/O7P7-N16/W0/F0-F1/v1/51/K02",
+    "R6/O7P7-N16/W0/F0-F1/v1/51/K03",
+    "R6/O7P7-N16/W0/F0-F1/v1/51/K04",
+    "R6/O7P7-N16/W0/F0-F1/v1/51/K05",
+    "R6/O7P7-N16/W0/F0-F1/v1/51/K06",
+    "R6/O7P7-N16/W0/F0-F1/v1/51/K07"
+  ],
+  "tape_lines": 3265,
+  "historical_parent_slots": 11,
+  "legacy_per_slot": 29,
+  "tables": {
+    "交付文件路径字节与SHA256.csv": 23,
+    "六维约束及解析导数索引.csv": 11,
+    "包内成员指纹.csv": 273,
+    "单点误差传播及判据表.csv": 13,
+    "后续G2_S_J研究依赖表.csv": 9,
+    "失败停点及封存表.csv": 23,
+    "底层原语计量表.csv": 11,
+    "物理轴及符号映射表.csv": 24,
+    "硬行与工程证据分级表.csv": 20,
+    "端点证据覆盖矩阵.csv": 16,
+    "节点与执行槽清单.csv": 9,
+    "规范附件指纹.csv": 15,
+    "输入依赖及SHA256清单.csv": 292,
+    "预算及墙钟监督表.csv": 11
+  },
+  "hash_only_expected": [
+    "LOG15",
+    "LOG17",
+    "LOG18",
+    "LOG19",
+    "LOG20",
+    "LOG21",
+    "LOG22"
+  ],
+  "no_prior_sha": [
+    "X04",
+    "X05",
+    "X06",
+    "X07",
+    "X08",
+    "V10A1",
+    "V10A2",
+    "V10A3",
+    "V10A4",
+    "live-START_HERE",
+    "live-CURRENT_STATE",
+    "live-BASELINE",
+    "live-WORKFLOW",
+    "LOG01",
+    "LOG02",
+    "LOG03",
+    "LOG04",
+    "LOG05",
+    "LOG06",
+    "LOG07",
+    "LOG08",
+    "LOG09",
+    "LOG10",
+    "LOG11",
+    "LOG12",
+    "LOG13",
+    "LOG14",
+    "LOG16",
+    "LOG23",
+    "LOG24",
+    "LOG25",
+    "LOG26",
+    "LOG27",
+    "LOG28"
+  ],
+  "roll_call": {
+    "F0L": {
+      "signed_deg": [
+        20.93802061036982,
+        17.9438219554184
+      ],
+      "signs": [
+        1.0,
+        -1.0
+      ],
+      "branch": [
+        1.0,
+        1.0
+      ],
+      "eye_mm": [
+        315.7064308802319,
+        315.7064308802319
+      ]
+    },
+    "F0R": {
+      "signed_deg": [
+        18.062276729385523,
+        20.87371968355948
+      ],
+      "signs": [
+        -1.0,
+        1.0
+      ],
+      "branch": [
+        1.0,
+        1.0
+      ],
+      "eye_mm": [
+        315.7064308802319,
+        315.7064308802319
+      ]
+    },
+    "F1L": {
+      "signed_deg": [
+        20.93802061036982,
+        17.9438219554184
+      ],
+      "signs": [
+        1.0,
+        -1.0
+      ],
+      "branch": [
+        1.0,
+        1.0
+      ],
+      "eye_mm": [
+        315.7064308802319,
+        315.7064308802319
+      ]
+    },
+    "F1R": {
+      "signed_deg": [
+        17.975754616071292,
+        20.650803374136228
+      ],
+      "signs": [
+        -1.0,
+        1.0
+      ],
+      "branch": [
+        1.0,
+        1.0
+      ],
+      "eye_mm": [
+        315.7064308802319,
+        315.7064308802319
+      ]
+    }
+  },
+  "history_L1": {
+    "group": "foot",
+    "max_deg": "19.981223580447544",
+    "note": "E0各轴装配θ=0；归档最值不含止挡、连续运动和安全预留",
+    "X04_stop": "未知；逐条物理外向轴、E0 装配参考",
+    "X04_limits": "腿轴 ±49°，腿 θ 80–100°；N16 不继承腿轴角窗"
+  },
+  "TR118_e0": [
+    "C-L-balanced-2/L/000",
+    [
+      [
+        "C",
+        "D",
+        "P",
+        "E",
+        "W",
+        "A"
+      ],
+      [
+        "C",
+        "D",
+        "P",
+        "E",
+        "W",
+        "A"
+      ]
+    ]
+  ],
+  "E4_E3_m": [
+    [
+      0.0,
+      1.2524279988102016e-08,
+      2.3179007532792006e-09
+    ],
+    [
+      0.0,
+      1.1722894099897019e-08,
+      2.1647029377347415e-09
+    ]
+  ]
+}

@@ -1,0 +1,825 @@
+--- v3/continuity.py
++++ v3.1/continuity.py
+@@ -1,42 +1,63 @@
+-"""Integer-ns continuity rules. No clock initialization, persistent store or grant here."""
++"""Pure integer ledger checks. External authenticated store required. No self-grant."""
+ from protocol import demand,enc,sha
+ N=10**9
+-def charge(spans):
+- # Total and stage waiting have independent approvals.
+- g0=total=0;last={}
+- for x in spans:
+-  domain=x['domain'];a=x['start'];b=x['end']
+-  demand(isinstance(a,int) and isinstance(b,int) and b>=a,'span')
+-  demand(domain not in last or last[domain]==a,'gap or duplicate')
+-  last[domain]=b
+-  amount=b-a
+-  for key in ('g0','total'):
+-   waits=x[key+'_waits'];cur=a;w=0
+-   for left,right,approval in waits:
+-    demand(cur<=left<right<=b and approval and x['clearance'][approval][key] and
+-           x['clearance'][approval]['interval']==[left,right] and x['clearance'][approval]['empty_sealed'],'wait')
+-    cur=right;w+=right-left
+-   n=max(x['floor_ns'],amount-w)
+-   if key=='g0':g0+=n
+-   else:total+=n
+- return g0,total
++def ns(x):
++ demand(type(x) is int and x>=0,'invalid ns')
++ return x
++def charges(book):
++ # Segments form a complete partition from signed genesis to anchor.
++ at=book['genesis'];seen={at[0]};used=set();paid={};stage={}
++ ns(at[1])
++ for x in book['segments']:
++  demand(x['from']==at,'missing prefix or gap')
++  a,b=x['from'],x['to'];ns(a[1]);ns(b[1])
++  t=x['type'];key=x['group']
++  demand(key in book['floors'] and x['stage']==book['floors'][key]['stage'],'floor identity')
++  if a[0]!=b[0]:
++   demand(t=='bridge' and b[0] not in seen and x['evidence'] and x['upper_proved'] is True,'bridge missing')
++   seen.add(b[0]);cost=ns(x['upper_ns'])
++  else:
++   demand(b[1]>a[1] and t in ('charge','wait','prep','other_formal'),'unexplained')
++   cost=b[1]-a[1]
++   if t!='charge':
++    ident=x['approval']
++    demand(ident not in used,'duplicate exclusion')
++    auth=book['exclusions'][ident]
++    demand(auth['span']==[a,b] and auth['type']==t and auth['JP'] and auth['evidence']
++        and auth['sealed_empty'] is True and auth['no_mixed_cost'] is True,'unverified')
++    if t!='wait':demand(auth['ledger_ref'] and auth['partition_proved'] is True,'external account')
++    used.add(ident);cost=0
++  paid[key]=paid.get(key,0)+cost
++  at=b
++ demand(at==book['anchor'] and paid.keys()==book['floors'].keys(),'incomplete segments')
++ for key,cost in paid.items():
++  f=book['floors'][key];name=f['stage']
++  stage[name]=stage.get(name,0)+max(ns(f['minimum_ns']),cost)
++ return stage,sum(stage.values())
+ def deadlines(seal,approved,authorizer,consume,now,domain):
+- # External authority must independently authenticate signed records and sequence.
+- demand(authorizer(approved) is True,'JP verification')
+- demand(seal['state']=='AWAITING_REVIEW' and seal['tree_empty'] and seal['closed'] and
+-        not seal['inflight'] and seal['dispatch_off'] and seal['tail'] and seal['stop_reason'],'unsealed')
+- demand(approved['prior_sha']==sha(enc(seal)) and approved['tail']==seal['tail'] and
+-        approved['prior_run']==seal['run'] and approved['run']!=seal['run'],'chain')
+- demand(approved['next_program'] and approved['input_version'] and approved['domain']==domain,'version')
+- demand(approved['total_policy_confirmed'] and approved['resolved_history'],'unresolved')
+- if domain!=seal['domain']:
+-  demand(approved['domain_bridge'] and approved['domain_bridge']['sealed_segments'],'domain')
+- demand(approved['remaining_quota']==seal['remaining_quota'],'quota change')
+- g,t=approved['used_through_resume_ns']
+- demand(seal['g0_ns']<=g<900*N and seal['total_ns']<=t<2700*N,'budget')
+- anchor=approved['resume_start_ns']
+- demand(approved['anchor_domain']==domain and anchor<=now,'anchor')
+- limits=(anchor+900*N-g,anchor+2700*N-t)
+- demand(min(limits)-now>7*N,'insufficient guard')
+- demand(consume(approved['id'],approved['prior_sha']) is True,'already consumed')
++ # authorizer verifies externally signed chain, trusted origin, floors, partition and all linked evidence.
++ demand(authorizer(seal,approved) is True,'authority')
++ demand(seal['state']=='AWAITING_REVIEW' and seal['tree_empty'] is True and seal['closed'] is True
++        and seal['inflight'] is False and seal['dispatch_off'] is True and seal['tail'] and seal['stop_reason'],'unsealed')
++ prior=approved['prior_sha']
++ demand(prior==sha(enc(seal)) and approved['tail']==seal['tail'] and approved['prior_run']==seal['run'],'chain')
++ old=seal['book'];book=approved['book']
++ demand(approved['resolved_history'] is True and approved['next_program'] and approved['input_version'],'version')
++ demand(old['genesis']==book['genesis'] and book['segments'][:len(old['segments'])]==old['segments'],'lost prefix')
++ for k in ('floors','exclusions'):
++  demand(all(book[k][i]==v for i,v in old[k].items()),'rewritten history')
++ demand(old['anchor']==seal['closed_at'] and old['anchor'][0]==seal['domain'],'prior close')
++ a,t=charges(old);b,total=charges(book)
++ demand(seal['used_ns']==[a,t] and approved['used_ns']==[b,total] and total>=t
++        and all(b[i]>=n for i,n in a.items()),'counter regression')
++ demand(approved['remaining_quota']==seal['remaining_quota'] and
++        approved['used_slots']==seal['used_slots'],'quota change')
++ demand(approved['run'] not in seal['runs'] and seal['run'] in seal['runs'] and
++        approved['id'] not in seal['leases'],'replay')
++ anchor=book['anchor'][1];demand(book['anchor'][0]==domain and anchor<=ns(now),'anchor')
++ phase=seal['phase'];cap=ns(seal['limits'][phase]);limit=ns(seal['limits']['total'])
++ limits=(anchor+cap-b[phase],anchor+limit-total)
++ demand(min(limits)-now>7*N,'guard')
++ # atomic external CAS binds expected tip + run + lease + exact request; no refund on failure
++ demand(consume(prior,approved['id'],approved['run'],sha(enc(approved))) is True,'lease')
+  return limits
+--- v3/jobguard.py
++++ v3.1/jobguard.py
+@@ -58,11 +58,11 @@
+   self.check()
+   demand(c.sizeof(Accounting)==48 and Accounting.active.offset==40 and c.sizeof(Limits)==144,'ABI')
+   self.job=ok(create(None,None))
+-  a=Limits();a.flags=0x2000
++  a=Limits();a.flags=0x2000|8;a.max=2
+   ok(setinfo(self.job,9,c.byref(a),c.sizeof(a)))
+   b=Limits();n=U()
+   ok(query(self.job,9,c.byref(b),c.sizeof(b),c.byref(n)))
+-  demand(b.flags&0x3800==0x2000,'breakaway')
++  demand(b.flags&0x3808==0x2008 and b.max==2,'breakaway')
+   def timer():
+    while not self.done.wait(max(0,(self.due-now())/1e9)):
+     if now()>=self.due:
+@@ -88,14 +88,14 @@
+      if not rc:raise c.WinError(err)
+     except BaseException as e:self.note('job',e)
+    for pid,(h,_,joined) in tuple(self.members.items()):
+-    if not joined or self.errors:self.direct(pid,h)
++    self.direct(pid,h)
+    if self.p is not None and self.p.pid not in self.members:
+     self.direct(self.p.pid,int(self.p._handle))
+  def spawn(self,worker,err):
+   self.check()
+   # Timer can fire during Popen. No resume allowed until identity + assignment.
+   self.p=subprocess.Popen([sys.executable,'-I','-S','-B','-X','utf8',str(worker)],
+-     creationflags=0x0000000C,cwd=worker.parent,stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=err)
++     close_fds=True,creationflags=0x0000000C,cwd=worker.parent,stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=err)
+   p=self.p;h=int(p._handle);pid=p.pid
+   with self.mu:
+    self.primary=pid;self.members[pid]=(h,0,False)
+@@ -113,22 +113,22 @@
+  def verify(self):
+   a=count(self.job);m=members(self.job)
+   self.emit('tree_check',account=a,ids=m)
+-  demand(a['active']==len(m)==len(self.members) and set(m)==set(self.members),'census')
++  demand(a['total']==a['active']==len(m)==len(self.members) and set(m)==set(self.members),'census')
+  def launch(self):
+   with self.mu:
+    self.check();demand(self.assigned,'not in job')
+    demand(resume(self.members[self.primary][0])==0,'resume')
+    self.check()
+   self.emit('resumed',pid=self.primary)
+- def child(self,pid):
++ def child(self,pid,parent):
+   with self.mu:
+-   demand(pid not in self.members and pid in members(self.job),'unknown child')
+-   h=ok(op(0x1000|0x100000,False,pid))
++   demand(parent==self.primary and len(self.members)==1 and pid not in self.members and pid in members(self.job),'unknown child')
++   h=ok(op(0x1000|0x100000|0x0001,False,pid))
+    self.members[pid]=(h,0,True)
+    b=birth(h);self.members[pid]=(h,b,True)
+    if self.stop.is_set() or now()>=self.due:self.fire('late descendant')
+    self.check()
+-  self.emit('descendant',pid=pid,creation=b);self.verify()
++  self.emit('descendant',pid=pid,creation=b,parent=parent,access=0x101001);self.verify()
+  def finish(self,abnormal):
+   # Emergency cleanup never requires successful serialization or a healthy log.
+   if abnormal or self.stop.is_set():self.fire('finally')
+@@ -155,7 +155,9 @@
+       self.evidence=dict(ids=m,account=a,at=now(),expected=sum(int(x[2]) for x in self.members.values()))
+       if not m and a['active']==0:break
+      except BaseException as e:
+-      self.note('final_census',e);self.fire('no census');break
++      self.note('final_census',e);self.fire('no census')
++      if now()>=end or sum(x[0]=='final_census' for x in self.errors)>=3:break
++      continue
+      self.fire('remaining')
+      if now()>=end:self.note('remaining',TimeoutError());break
+      time.sleep(.005)
+@@ -177,6 +179,9 @@
+     try:ok(close(self.job))
+     except BaseException as e:self.note('close job',e)
+    self.job=None
++   if self.p and self.p.returncode is not None:
++    try:self.p._handle.Close()
++    except BaseException as e:self.note('primary_handle',e)
+   confirm=now()
+   a=self.evidence
+   proved=bool(a and not self.errors and not a['ids'] and a['account']['active']==0 and
+--- v3/payload.py
++++ v3.1/payload.py
+@@ -2,6 +2,7 @@
+ import ports
+ from protocol import demand,digest
+ def synthetic(kind,marker):
++ ports.body_entered(marker)
+  tag=ports.session.p[marker[0]]['tag']
+  if kind=='lower_closed':
+   import geometry_ops,legacy_terms
+@@ -9,13 +10,8 @@
+   legacy_terms.distance_components_from_points({},[],[],_slot=tag)
+  return dict(empty=True,kind=kind,tag=tag)
+ def launch(mode,source):
+- demand(mode in ('EMPTY','CASE'),'mode')
++ demand(mode=='EMPTY' and source is None,'case disabled')
+  import geometry_ops as go,legacy_terms as lt,proof
+- if mode=='CASE':
+-  # Only a separately approved source adapter may supply the verified G0 context.
+-  demand(source is not None,'no case adapter')
+-  return go.run(source.context,source.index)
+- demand(source is None,'empty source')
+  for i in range(8):
+   sample=['empty',i//2]
+   ports.target=digest(sample)
+@@ -23,5 +19,11 @@
+  go.analytic_state({},[],[],{},_slot='LR')
+  for side in 'LR':lt.inverse(dict(side=side),[],_slot=side)
+  for side in 'LR':lt.geometry(dict(side=side),{},{},{},n=1025,_slot=side)
+- ports.save('original',dict(normal=['left','right'],passed=False))
+- proof.assemble({},{},_slot='LR');proof.bound({},{},{},_slot='LR')
++ from protocol import capsule
++ s=ports.session
++ raw=ports.save('original',capsule(s.identity['key'],[s.outputs[i] for i in range(29)]))
++ proof.assemble({},{},_slot='LR')
++ ports.save('derivatives',dict(result=s.outputs[29],original=raw,adjudicated=False))
++ proof.bound({},{},{},_slot='LR')
++ h=ports.save('bounds',dict(result=s.outputs[30],original=raw,adjudicated=False))
++ ports.save('verdict',dict(empty_only=True,bounds=h,adjudicated=True))
+--- v3/ports.py
++++ v3.1/ports.py
+@@ -3,26 +3,55 @@
+ from protocol import demand,plan,digest,enc,freeze,sha,clock
+ session=None
+ target=None
++from protocol import request,response
++import json
+ def ask(op,**kw):
+- data=enc(dict(op=op,pid=os.getpid(),tid=threading.get_native_id(),**kw))
+- sys.stdout.buffer.write(data+b'\n');sys.stdout.buffer.flush()
+- ans=sys.stdin.buffer.readline()
+- demand(ans,'ack lost')
+- import json
+- return json.loads(ans)
++ try:
++  session.check()
++  session.seq+=1
++  req=dict(op=op,pid=os.getpid(),tid=threading.get_native_id(),seq=session.seq,
++           previous=session.previous,received_ns=session.received,checked=clock(),**kw)
++  request(req);data=enc(req)
++  session.check();sys.stdout.buffer.write(data+b'\n');sys.stdout.buffer.flush()
++  raw=sys.stdin.buffer.readline(4097);session.received=clock()
++  session.check()
++  ans=json.loads(raw)
++  demand(set(ans)=={'value','seq','due','op','request_sha'} and ans['due']==session.due and
++         ans['op']==op and ans['seq']==session.seq and ans['request_sha']==sha(data),'wrong response')
++  response(op,ans['value']);session.previous=sha(raw)
++  session.check();return ans['value']
++ except BaseException as exc:
++  poison(exc);raise
++def poison(exc):
++ if session is not None:
++  session.poison=True
++  # One-way notification only. No permission request and no retransmission.
++  if not session.reported.is_set():
++   session.reported.set()
++   try:os.write(1,enc(dict(op='STOP',reason=type(exc).__name__,ns=clock()))+b'\n')
++   except BaseException:pass
+ def save(name,value):
+- data=freeze(value);demand(ask('raw',name=name,data=data)==sha(enc(data)),'raw mismatch')
++ try:
++  h=ask('raw',name=name,data=value);demand(h==sha(enc(value)),'raw mismatch');return h
++ except BaseException as exc:poison(exc);raise
+ class Session:
+  def __init__(self,config,body):
+   self.identity=config['binding'];self.due=config['due'];self.i=0
+   self.stack=[];self.pending=None;self.poison=False;self.handoff=None
++  self.reported=threading.Event();self.seq=0;self.previous='';self.received=0;self.outputs={}
+   self.owner=(os.getpid(),threading.get_native_id())
+   self.p=plan();self.body=body
+  def check(self):
+   demand(not self.poison and self.owner==(os.getpid(),threading.get_native_id()),'owner')
+   demand(clock()<self.due,'worker due')
+  def invoke(self,kind,entry,sig,protected,args,kw):
++  try:
++   demand(sys._getframe(1).f_code is registry[entry].__code__,'use public gate')
++   return self._invoke(kind,entry,sig,protected,args,kw)
++  except BaseException as exc:poison(exc);raise
++ def _invoke(self,kind,entry,sig,protected,args,kw):
+   self.check()
++  demand(sys._getframe(1).f_code is Session.invoke.__code__,'private')
+   demand(self.pending is None and self.i<len(self.p),'pending or exhausted')
+   i=self.i;row=self.p[i];tag=str(kw.pop('_slot'))
+   demand(kind==row['kind'] and tag==row['tag'],'declared role')
+@@ -48,31 +77,59 @@
+   demand(ask('start',binding=b,ticket=ticket)==ticket,'start lost')
+   self.check();demand(fingerprint()==b['input_sha'],'changed after start')
+   self.pending=None;self.stack.append(i);self.i+=1
+-  self.handoff=(i,kind,entry,ticket)
++  self.handoff=(i,kind,entry,ticket,b,fingerprint)
++  self.check()
+   value=self.body(protected,args,kw,self.handoff,tag)
+   demand(self.handoff is None and self.stack[-1]==i,'inner guard')
+   data=freeze(value);out=sha(enc(data))
+   demand(ask('return',binding=b,ticket=ticket,data=data)==out,'return lost')
+   demand(ask('ack',binding=b,ticket=ticket,data=out)=='sealed','seal lost')
++  self.outputs[i]=out
++  demand(ask('received',binding=b,ticket=ticket),'seal receipt')
+   self.stack.pop();self.check()
+   return value
+ def consume(kind,entry,marker):
+- session.check()
+- demand(marker and marker==session.handoff and marker[:3]==(session.stack[-1],kind,entry),'unlicensed body')
+- session.handoff=None
++ try:
++  session.check()
++  demand(marker is not None and marker is session.handoff and
++         marker[:3]==(session.stack[-1],kind,entry),'unlicensed body')
++  session.handoff=None
++  b=marker[4]
++  demand(marker[5]()==b['input_sha'],'input changed')
++  session.check()
++ except BaseException as exc:poison(exc);raise
++def body_entered(marker):
++ try:
++  session.check()
++  demand(session.handoff is None and marker[0]==session.stack[-1],'entry')
++  demand(ask('entered',binding=marker[4],ticket=marker[3]),'entry proof')
++  demand(marker[5]()==marker[4]['input_sha'],'mutated')
++  session.check()
++ except BaseException as exc:poison(exc);raise
++registry={}
+ def native(kind):
+  def decorate(fn):
+   raw=inspect.signature(fn)
+   demand('_v3_permit' in raw.parameters,'missing internal guard')
+   sig=raw.replace(parameters=[x for x in raw.parameters.values() if x.name!='_v3_permit'])
+   entry=fn.__module__+'.'+fn.__name__
++  owner=session
++  demand(owner is not None and entry not in registry,'unregistered body')
+   def gate(*a,**k):
+-   try:return session.invoke(kind,entry,sig,fn,a,k)
+-   except BaseException:
+-    if session is not None:session.poison=True
+-    raise
++   try:
++    demand(session is owner and registry[entry] is gate and session.bound,'stale gate')
++    caller=sys._getframe(1)
++    demand(caller.f_code in session.callsites[entry] and caller.f_globals is sys.modules['payload'].__dict__,'unregistered caller')
++    return session.invoke(kind,entry,sig,fn,a,k)
++   except BaseException as exc:poison(exc);raise
+   gate.__name__=fn.__name__
++  registry[entry]=gate
+   return gate
+  return decorate
+ def dispatch(protected,args,kw,marker,tag):
+- return protected(*args,**kw,_v3_permit=marker)
++ try:
++  session.check()
++  demand(sys._getframe(1).f_code is Session._invoke.__code__,'dispatcher')
++  demand(marker is session.handoff and marker[4]['tag']==tag,'dispatch')
++  return protected(*args,**kw,_v3_permit=marker)
++ except BaseException as exc:poison(exc);raise
+--- v3/protocol.py
++++ v3.1/protocol.py
+@@ -1,4 +1,4 @@
+-"""v3. Static review candidate. Single writer, no free-form job admission."""
++"""v3.1. Static review candidate. Single writer, no free-form job admission."""
+ import hashlib,json,os,time,math,threading,types,inspect,struct,sys
+ from pathlib import Path
+ from collections import Counter
+@@ -64,34 +64,67 @@
+     return clock()
+    except BaseException:
+     self.bad=True;raise
++# Closed request vocabulary. No application object crosses this boundary.
++FIELDS={'loaded':'files','child':'child argv parent','raw':'name data','end':'count',
++ 'reserve':'binding','start':'binding ticket','entered':'binding ticket',
++ 'return':'binding ticket data','ack':'binding ticket data','received':'binding ticket'}
++def request(msg):
++ op=msg['op']
++ demand(set(msg)==set(FIELDS[op].split())|{'op','pid','tid','seq','previous','checked','received_ns'},'request shape')
++ demand(all(type(msg[k]) is int for k in ('pid','tid','seq','checked','received_ns')),'request type')
++ return op
++def response(op,v):
++ if op in ('raw','reserve','start','return'):
++  demand(type(v) is str and len(v)==64 and bytes.fromhex(v).hex()==v,'digest reply')
++ elif op=='ack':demand(v=='sealed','seal reply')
++ else:demand(op in ('loaded','child','entered','received','end') and v is True,'reply type')
++def capsule(key,hashes):
++ return dict(schema='EMPTY31',key=key,adjudicated=False,sides=['L','R'],sources=hashes,
++             rounds=4,fixture='bilateral',plate=['empty-L','empty-R'])
++def fixture_input(row):
++ kind=row['kind'];tag=row['tag']
++ if kind=='lower_closed':
++  i=int(tag);fn='geometry_ops.lower_closed';args=dict(target=['empty',i//2],idx=i,orig=[],R=[],par={},psi=[])
++ elif kind=='planar_inverse':fn='geometry_ops.planar_inverse';args=dict(rel=[],normals=[],par={})
++ elif kind=='proxy_from_points':fn='legacy_terms.distance_components_from_points';args=dict(design={},world=[],hip=[])
++ elif kind=='analytic_state':fn='geometry_ops.analytic_state';args=dict(v={},R=[],orig=[],par={})
++ elif kind=='n16_inverse':fn='legacy_terms.inverse';args=dict(g=dict(side=tag),q=[],load=None)
++ elif kind=='n16_proxy':fn='legacy_terms.geometry';args=dict(g=dict(side=tag),f={},k={},peer={},n=1025)
++ elif kind=='assemble':fn='proof.assemble';args=dict(z={},raw={})
++ elif kind=='bound':fn='proof.bound';args=dict(z={},raw={},report={})
++ else:raise PermissionError(kind)
++ return digest((fn,kind,tag,args))
+ class Kernel:
+  def __init__(self,j,identity,abort,guard,rootquota):
+   self.j=j;self.ident=identity;self.abort=abort;self.guard=guard
+   self.p=plan();self.stack=[];self.nodes={};self.used=Counter();self.limits=Counter(x['kind'] for x in self.p)
+   self.pos=0;self.pending=None;self.closing=None;self.dead=False;self.rootquota=rootquota
+-  self.stage='UNUSED';self.faults=[];self.raw=set();self.owner=threading.get_ident()
++  self.stage='UNUSED';self.faults=[];self.raw={};self.owner=threading.get_ident()
+  def check(self):
+   demand(threading.get_ident()==self.owner and not self.dead and not self.j.bad,'stopped/foreign')
+-  demand(clock()+self.guard<self.j.deadline,'deadline')
++  demand(clock()<self.j.deadline-self.guard,'deadline')
+  def fail(self,why):
++  if self.dead:return
+   self.dead=True;self.stage='SEALED_FAILED'
+   self.faults.append(('protocol',repr(why)))
+   try:self.abort('protocol')
+   except BaseException as ex:self.faults.append(('cleanup',repr(ex)))
+-  for i,n in list(self.nodes.items())[::-1]:
+-   if n['state']=='SEALED':continue
+-   s=n['state']
+-   n['state']={'RESERVING':'RESERVATION_FAILED','RESERVED':'START_FAILED',
+-     'STARTED':'INTERRUPTED','RETURNING':'RETURN_FAILED','RETURNED_DURABLE':'ACK_LOST',
+-     'ACKNOWLEDGED':'SEALED_FAILED'}[s]
+-   try:self.j.emit(n['state'],**n['bind'],faults=list(self.faults))
+-   except BaseException as ex:self.faults.append(('log',repr(ex)))
+-  try:self.j.emit('SEALED_FAILED',states={i:n['state'] for i,n in self.nodes.items()},faults=list(self.faults))
++  # Never infer a negative from stale memory. Disk chain is authoritative.
++  try:self.j.emit('HALT',faults=list(self.faults),last_verified=self.j.head,
++                  unconfirmed='UNKNOWN',all_remaining='FROZEN')
+   except BaseException as ex:self.faults.append(('log',repr(ex)))
++ def commit(self,n,event,**kw):
++  demand(not (set(n['bind']) & set(kw)) and 'event' not in n['bind'] and 'event' not in kw,'reserved journal fields')
++  n['intent']=event
++  self.j.emit(event,**n['bind'],**kw)
++  n['state']=event;n.pop('intent')
++  self.check()
+  def top(self):return self.stack[-1] if self.stack else -1
+  def binding(self,i,h):
+   demand(type(i)==int and 0<=i<len(self.p) and type(h)==str and len(h)==64 and bytes.fromhex(h).hex()==h,'index/hash')
+-  item=self.p[i];pa=item['parent_index']
++  item=self.p[i]
++  demand(self.ident['mode']=='EMPTY' and h==fixture_input(item),'not public test data')
++  pa=item['parent_index']
+   return dict(item,**self.ident,op_id=self.ident['slot']+'.'+str(i),
+    parent=self.nodes[pa]['bind']['op_id'] if pa>=0 else self.ident['slot'],input_sha=h)
+  def sequence(self,i):
+@@ -100,10 +133,11 @@
+   demand(self.top()==pa,'wrong parent')
+   if pa>=0:
+    ancestor=self.nodes[pa]
+-   demand(ancestor['state']=='STARTED' and ancestor['bind']['tag']==p['tag']
++   demand(ancestor['state']=='ENTERED' and ancestor['bind']['tag']==p['tag']
+      and ancestor['bind']['kind']==p['parent_type'],'ancestor')
+   for k in range(i):
+-   demand(self.nodes[k]['state']==('STARTED' if k in self.stack else 'SEALED'),'sibling order')
++   demand(self.nodes[k]['state']==('ENTERED' if k in self.stack else 'DELIVERED'),'sibling order')
++  demand(len(self.raw)==max(0,i-28),'raw order')
+  def transition(self,op,b,ticket=None,data=None):
+   try:
+    self.check()
+@@ -117,32 +151,39 @@
+     n=self.nodes[i]=dict(bind=b.copy(),state='RESERVING',ticket=None)
+     token=sha(enc([b,os.urandom(32).hex()]))
+     n['ticket']=token
+-    self.j.emit('RESERVED',**b,before=before,after=before-1,ticket_hash=sha(token.encode()))
+-    n['state']='RESERVED';self.check()
++    self.commit(n,'RESERVED',before=before,after=before-1,ticket_hash=sha(token.encode()))
+     return token
+-   n=self.nodes[i];demand(n['ticket']==ticket and enc(n['bind'])==enc(b),'stale or changed')
+-   if op=='start':
+-    demand(n['state']=='RESERVED' and self.pending==i,'not sole pending')
++   n=self.nodes[i];demand(type(ticket)==str and n['ticket']==ticket and enc(n['bind'])==enc(b),'stale or changed')
++   if op in ('start','entered'):
++    demand(self.pending==i,'not sole pending')
+     self.sequence(i);self.check()
+-    self.j.emit('STARTED',**b);self.check()
+-    n['state']='STARTED';self.stack.append(i);self.pos+=1;self.pending=None
+-    return ticket
++    if op=='start':
++     demand(n['state']=='RESERVED','replay')
++     self.commit(n,'START_DECIDED')
++     return ticket
++    demand(n['state']=='START_DECIDED','no start')
++    self.commit(n,'ENTERED');self.stack.append(i);self.pos+=1;self.pending=None
++    return True
+    demand(self.top()==i and self.pending is None,'wrong stack')
+    if op=='return':
+-    demand(n['state']=='STARTED' and self.closing is None,'return order')
+-    demand(all(k in self.nodes and self.nodes[k]['state']=='SEALED' for k,p in enumerate(self.p) if p['parent_index']==i),'missing child')
+-    self.closing=i;n['state']='RETURNING'
++    demand(n['state']=='ENTERED' and self.closing is None,'return order')
++    demand(all(k in self.nodes and self.nodes[k]['state']=='DELIVERED' for k,p in enumerate(self.p) if p['parent_index']==i),'missing child')
++    self.closing=i
+     payload=enc(data);o=sha(payload)
++    demand(payload==enc(freeze(dict(empty=True,kind=b['kind'],tag=b['tag']))),'empty return')
+     store(self.j.dir/('return_%02d.json'%i),payload)
+-    self.j.emit('RETURNED_DURABLE',**b,output_sha=o)
+-    n.update(state='RETURNED_DURABLE',out=o);self.check()
++    n['out']=o;self.commit(n,'RETURNED_DURABLE',output_sha=o)
+     return o
+-   demand(op=='ack' and n['state']=='RETURNED_DURABLE' and self.closing==i and data==n['out'],'ack digest')
+-   self.j.emit('ACKNOWLEDGED',**b,output_sha=data);n['state']='ACKNOWLEDGED'
+-   self.check();self.j.emit('SEALED',**b,output_sha=data)
+-   self.check();self.j.emit('after_child_flush',**b,output_sha=data)
+-   n['state']='SEALED';n['ticket']=None;self.stack.pop();self.closing=None;self.check()
+-   return 'sealed'
++   demand(self.closing==i,'not closing')
++   if op=='ack':
++    demand(n['state']=='RETURNED_DURABLE' and data==n['out'],'ack digest')
++    self.commit(n,'ACKNOWLEDGED',output_sha=data)
++    self.commit(n,'SEALED',output_sha=data)
++    return 'sealed'
++   demand(op=='received' and n['state']=='SEALED','missing seal receipt')
++   self.commit(n,'DELIVERED',output_sha=n['out'])
++   n['ticket']=None;self.stack.pop();self.closing=None;self.check()
++   return True
+   except BaseException as ex:
+    self.fail(ex);raise
+  def begin(self):
+@@ -152,12 +193,24 @@
+   self.j.emit('root_started');self.check();self.stage='STARTED'
+  def save(self,name,data):
+   self.check()
+-  demand(self.stage=='STARTED' and name.isidentifier() and name not in self.raw,'raw')
+-  b=enc(data);store(self.j.dir/('raw_'+name+'.json'),b);self.raw.add(name)
+-  self.j.emit('raw_durable',name=name,output_sha=sha(b));self.check()
++  r=len(self.raw)
++  demand(self.stage=='STARTED' and r<4 and name==('original','derivatives','bounds','verdict')[r],'name/order')
++  demand(not self.stack and self.pending is None and self.closing is None and self.pos==min(31,29+r),'raw phase')
++  demand(all(self.nodes[i]['state']=='DELIVERED' for i in range(self.pos)),'open return')
++  if r==0:
++   hashes=[]
++   for i in range(29):
++    h=sha((self.j.dir/('return_%02d.json'%i)).read_bytes())
++    demand(h==self.nodes[i]['out'],'raw digest');hashes.append(h)
++   expected=capsule(self.ident['key'],hashes)
++  elif r<3:expected=dict(result=self.nodes[28+r]['out'],original=self.raw['original'],adjudicated=False)
++  else:expected=dict(empty_only=True,bounds=self.raw['bounds'],adjudicated=True)
++  b=enc(data);demand(b==enc(expected),'raw content')
++  store(self.j.dir/('raw_'+name+'.json'),b)
++  self.j.emit('raw_durable',name=name,output_sha=sha(b));self.raw[name]=sha(b);self.check()
+   return sha(b)
+  def complete(self):
+   self.check()
+   demand(self.pos==len(self.nodes)==31 and self.used==self.limits and not self.stack and self.pending is None and self.closing is None,'incomplete')
+-  demand('original' in self.raw and all(n['state']=='SEALED' for n in self.nodes.values()),'raw or open')
++  demand(len(self.raw)==4 and all(n['state']=='DELIVERED' for n in self.nodes.values()),'raw or open')
+   self.stage='CALLS_SEALED';self.j.emit(self.stage,used=dict(self.used))
+--- v3/supervisor.py
++++ v3.1/supervisor.py
+@@ -1,22 +1,29 @@
+ """Review source, no CLI authorization. One writer. Caller must provide an independently
+ approved admission verifier and externally attested remaining clock account."""
+ from pathlib import Path
+-import sys,queue,threading,json,os,time,traceback
+-from protocol import demand,Kernel,Journal,enc,sha,store,clock,GUARD
++import subprocess,sys,queue,threading,json,os,time,traceback
++from protocol import demand,Kernel,Journal,enc,sha,store,clock,GUARD,request,response
+ from jobguard import Guard
+ ROOT=Path(__file__).resolve().parent
+ def serve(spec,approve,claim):
+  start=clock()
++ demand(spec['runtime']==sys.version and spec['python']==sha(Path(sys.executable).read_bytes()),'interpreter')
++ argv=[sys.executable,'-I','-S','-B','-c',
++  'import sys,time;sys.stdout.buffer.write(b"READY");sys.stdout.buffer.flush();sys.exit(0) if sys.stdin.buffer.read(1)==b"Q" else time.sleep(240)']
++ demand(argv==spec['argv'],'child identity')
+  demand(__debug__ and sys.flags.isolated and sys.flags.no_site and sys.dont_write_bytecode,'isolation')
+  demand(spec['mode']=='EMPTY' and spec['key'].startswith('EMPTY/'),'sealed')
+  demand(spec['child'] in ('normal','abort','timeout','none'),'child')
+  demand(approve(spec) is True,'external signed manifest')
+  ident={k:spec[k] for k in ('run','key','slot','mode','version','program')}
+- D=min(spec['total'],spec['phase'],spec['parent_deadline'],start+120_000_000_000)
++ demand(all(type(spec[n]) is int for n in ('unit_start','total','phase','parent_deadline','guard','unit_cap_ns')) and
++        spec['unit_start']<=start and 0<spec['unit_cap_ns']<=120_000_000_000,'unit clock')
++ D=min(spec['total'],spec['phase'],spec['parent_deadline'],spec['unit_start']+spec['unit_cap_ns'])
+  lead=max(GUARD,spec['guard']);due=D-lead
+  demand(clock()<due,'deadline')
+  folder=Path(spec['folder']);folder.mkdir(exist_ok=False)
+  files=spec['files']
++ demand(set(files)=={'protocol.py','ports.py','payload.py','jobguard.py','worker.py','supervisor.py','empty/geometry_ops.py','empty/legacy_terms.py','empty/proof.py'},'allowlist')
+  demand(sha((ROOT/'supervisor.py').read_bytes())==ident['program'],'parent')
+  for name,x in files.items():
+   path=(ROOT/name).resolve()
+@@ -29,13 +36,21 @@
+   errors.append((cat,type(exc).__name__,clock()))
+   try:errors.append((cat+' detail',traceback.format_exc(),clock()))
+   except BaseException:pass
++ demand(g.due==due and g.deadline==D,'one guard')
+  def reply(value):
++  generated=clock()
+   b=enc(value)+b'\n'
+   with g.mu:
+-   g.check()
++   g.check();checked=clock()
+    demand(len(b)<=4096,'oversized permit')
+   # Worker also refuses after due. No blocking pipe writes under watchdog lock.
+-  proc.stdin.write(b);proc.stdin.flush()
++  j.emit('prepared',generated=generated,checked=checked,message=sha(b))
++  g.check();sent=clock()
++  demand(sent<due and proc.stdin.write(b)==len(b),'partial write')
++  proc.stdin.flush();done=clock()
++  j.emit('write_return',message=sha(b),send_begin=sent,send_end=done)
++  g.check()
++  return sha(b),sent
+  def get():
+   g.check()
+   msg=rx.get(timeout=max(.001,(due-clock())/1e9))
+@@ -49,40 +64,53 @@
+   finally:rx.put(None)
+  try:
+   demand(claim(ident,sha(enc(spec)),D) is True,'single-use slot')
+-  j.emit('unit',start=start,due=due,guard=lead,before=1,after=0,dependencies=files)
++  j.emit('unit',start=spec['unit_start'],supervisor_entered=start,due=due,guard=lead,before=1,after=0,dependencies=files)
++  g.check()
+   err=(folder/'stderr.txt').open('xb')
+-  g.arm(due)
++  g.arm()
++  g.check()
+   proc=g.spawn(ROOT/'worker.py',err)
+   threading.Thread(target=read_pipe,daemon=True).start()
+   g.launch()
+   who=get()
+-  demand(who['pid']==proc.pid and type(who['tid'])==int and who['tid']>0,'identity')
++  demand(set(who)=={'pid','tid'} and who['pid']==proc.pid and type(who['tid'])==int and who['tid']>0,'identity')
+   binding=dict(ident,pid=proc.pid,tid=who['tid'])
+   k=Kernel(j,binding,g.fire,lead,1)
+   k.begin()
+   allowed={n:files[n] for n in names}
+-  reply(dict(binding=binding,key=spec['key'],due=due,read=allowed,mode=spec['mode'],child=spec['child']))
+-  loaded=False;child=False
++  reply(dict(argv=argv,python=spec['python'],runtime=spec['runtime'],binding=binding,key=spec['key'],due=due,read=allowed,mode=spec['mode'],child=spec['child']))
++  loaded=False;child=False;seq=0;previous='';last_send=0
+   while True:
+-   msg=get();op=msg.pop('op')
+-   demand((msg.pop('pid'),msg.pop('tid'))==(proc.pid,who['tid']),'worker identity')
++   msg=get()
++   if msg.get('op')=='STOP':
++    g.fire('worker poison');j.emit('poison',detail=msg);raise PermissionError('worker')
++   op=request(msg);seq+=1
++   demand(msg['seq']==seq and msg['previous']==previous and last_send<=msg['received_ns']<=msg['checked']<=clock()<due,'wire order')
++   demand((msg['pid'],msg['tid'])==(proc.pid,who['tid']),'worker identity')
++   ref=sha(enc(msg))
++   j.emit('worker_seen',request_sha=ref,wire_seq=seq,request_op=op,
++          previous_reply=previous,worker_received=msg['received_ns'],worker_checked=msg['checked'],
++          child_index=msg.get('binding',{}).get('i'))
+    if op=='loaded':
+-    demand(not loaded and msg['files']=={str((ROOT/n).resolve()).casefold():x for n,x in allowed.items()},'module set')
+-    j.emit('loaded',files=allowed);loaded=True;reply(True);continue
+-   demand(loaded,'load first')
+-   if op=='child':
+-    demand(not child and spec['child']!='none','child order')
+-    g.child(msg['child']);child=True
++    demand(not loaded and msg['files']==allowed,'module set')
++    j.emit('loaded',files=allowed);loaded=True;value=True
++   elif op=='child':
++    demand(loaded and not child and spec['child']!='none' and msg['argv']==argv,'child order')
++    g.child(msg['child'],msg['parent']);child=True
+     if spec['child']=='abort':raise InterruptedError('tree challenge')
+-    reply(True);continue
+-   demand(child==(spec['child']!='none'),'child missing')
+-   if op=='raw':
+-    reply(k.save(msg['name'],msg['data']));continue
+-   if op=='end':
+-    demand(msg['count']==31,'end count')
+-    k.complete();reply(True);break
+-   demand(op in ('reserve','start','return','ack'),'operation')
+-   b=msg.pop('binding');reply(k.transition(op,b,**msg))
++    value=True
++   else:
++    demand(loaded and child==(spec['child']!='none'),'setup')
++    if op=='raw':value=k.save(msg['name'],msg['data'])
++    elif op=='end':
++     demand(msg['count']==31,'end count')
++     k.complete();value=True
++    else:
++     demand(op in ('reserve','start','entered','return','ack','received'),'operation')
++     value=k.transition(op,msg['binding'],msg.get('ticket'),msg.get('data'))
++   response(op,value)
++   previous,last_send=reply(dict(seq=seq,op=op,due=due,request_sha=ref,value=value))
++   if op=='end':break
+   demand(proc.wait(timeout=max(.001,(due-clock())/1e9))==0,'worker exit')
+   demand(rx.get(timeout=1) is None,'late input')
+  except BaseException as exc:
+@@ -101,6 +129,8 @@
+     for pipe in (g.p.stdin,g.p.stdout):
+      if pipe and not pipe.closed:pipe.close()
+   except BaseException as exc:record('pipe cleanup',exc)
++  if ev and (len(g.exits)!=1+int(spec['child']!='none') or any(x['exit']!=0 for x in g.exits)):
++   errors.append(('abnormal members',clock()))
+   if k and not k.dead and (errors or not ev or ev['stopped'] or not ev['exit_proved']):
+    try:k.fail(RuntimeError('failed shutdown'))
+    except BaseException as exc:record('protocol seal',exc)
+@@ -108,12 +138,13 @@
+    demand(ev and ev['exit_proved'] and not g.errors,'exit proof')
+   except BaseException as exc:record('unproved',exc)
+   bundle=dict(errors=errors,root_state=k.stage if k else 'NO_KERNEL',evidence=ev,termination=g.receipts,exits=g.exits,census=g.evidence,
+-    guard_errors=g.errors,ledger_failed=j.bad,faults=k.faults if k else [],states=k.nodes if k else {})
++    guard_errors=g.errors,ledger_failed=j.bad,faults=k.faults if k else [],memory_advisory={i:{a:x for a,x in n.items() if a!='ticket'} for i,n in k.nodes.items()} if k else {},
++    journal_head=j.head,unconfirmed='UNKNOWN')
+   try:
+    store(folder/'exit.json',enc(bundle))
+    j.emit('tree_close',output_sha=sha(enc(bundle)),confirmed=bool(ev and ev['exit_proved']))
+   except BaseException as exc:record('log',exc)
+-  if errors or j.bad or (k and k.dead) or g.stop.is_set() or clock()>=D:
++  if not ev or not ev['exit_proved'] or errors or j.bad or (k and k.dead) or g.stop.is_set() or clock()>=D:
+    try:store(Path(spec['emergency'])/(sha(enc(ident))+'.json'),enc(bundle))
+    except BaseException as exc:
+     record('emergency',exc)
+@@ -122,7 +153,7 @@
+    raise RuntimeError('CLOSED_FAILED',errors,g.errors)
+  try:
+   demand(k and k.stage=='CALLS_SEALED','completion')
+-  after=j.emit('sealed',used=dict(k.used))
++  after=j.emit('inner_sealed',used=dict(k.used))
+   demand(after<D,'late write')
+   store(folder/'after_flush.json',enc(dict(after_ns=after,head=j.head,deadline=D)))
+   demand(clock()<D,'tail')
+--- v3/worker.py
++++ v3.1/worker.py
+@@ -1,48 +1,68 @@
+-"""Isolated worker. No switch capable of granting a real run in this revision."""
+-import sys,os,threading,time,hashlib,json,subprocess,inspect,types,math,struct
++"""Empty only. Dedicated trusted interpreter; no OS isolation claim."""
++import sys,os,threading,time,hashlib,json,subprocess,inspect,types,math,struct,collections
+ from pathlib import Path
+ ROOT=Path(__file__).resolve().parent
++CHILD=[sys.executable,'-I','-S','-B','-c',
++ 'import sys,time;sys.stdout.buffer.write(b"READY");sys.stdout.buffer.flush();sys.exit(0) if sys.stdin.buffer.read(1)==b"Q" else time.sleep(240)']
+ def isolated(cfg):
+- mode=cfg['mode']
+- if mode!='EMPTY' or not cfg['key'].startswith('EMPTY/'):raise PermissionError('case authority absent')
+- if not (sys.flags.no_site and sys.flags.isolated and sys.dont_write_bytecode and __debug__):
+-  raise PermissionError('environment')
+- base=ROOT/('empty' if mode=='EMPTY' else 'guarded')
+- allow={str((ROOT/n).resolve()).casefold():h for n,h in cfg['read'].items()}
++ if set(cfg)!={'mode','key','read','child','binding','due','argv','python','runtime'}:raise ValueError('schema')
++ if cfg['mode']!='EMPTY' or not cfg['key'].startswith('EMPTY/'):raise PermissionError('sealed')
++ if not (sys.flags.no_site and sys.flags.isolated and sys.dont_write_bytecode and __debug__):raise PermissionError('isolation')
++ if cfg['argv']!=CHILD or sys.version!=cfg['runtime'] or hashlib.sha256(Path(sys.executable).read_bytes()).hexdigest()!=cfg['python']:raise PermissionError('image')
++ def timely():
++  if time.perf_counter_ns()>=cfg['due']:raise TimeoutError('expired')
++ timely()
++ names=['protocol.py','ports.py','payload.py','empty/geometry_ops.py','empty/legacy_terms.py','empty/proof.py']
++ if set(names)!=set(cfg['read']):raise PermissionError('allowlist')
++ paths={n:(ROOT/n).resolve() for n in names}
++ if any(not p.is_relative_to(ROOT) for p in paths.values()):raise PermissionError('path')
++ blobs={n:p.read_bytes() for n,p in paths.items()}
++ if {n:hashlib.sha256(v).hexdigest() for n,v in blobs.items()}!=cfg['read']:raise PermissionError('hash')
++ if any(p.stem in sys.modules for p in paths.values()):raise PermissionError('cache')
++ units=[compile(blobs[n],str(p),'exec',dont_inherit=True) for n,p in paths.items()]
++ sys.path[:]=[]
++ state={'armed':False,'spawned':False,'dead':False}
++ def deny(event):
++  state['dead']=True
++  if 'ports' in sys.modules and hasattr(sys.modules['ports'],'poison'):
++   sys.modules['ports'].poison(PermissionError(event))
++  raise PermissionError(event)
+  def hook(event,args):
+-  if event=='open' and not isinstance(args[0],int):
+-   name=os.path.normcase(os.path.abspath(os.fsdecode(args[0]))).casefold()
+-   if name not in allow or args[2]&(os.O_WRONLY|os.O_RDWR|os.O_TRUNC|os.O_CREAT):raise PermissionError(name)
+-  if event in ('pickle.find_class','marshal.loads','ctypes.dlopen','os.system','os.startfile'):
+-   raise PermissionError(event)
++  if event=='exec':
++   if not units or args[0] is not units[0]:deny(event)
++   units.pop(0)
++  if event=='open' and type(args[0]) is not int:deny(event)
++  if event in ('compile','import','pickle.find_class','marshal.loads','ctypes.dlopen','os.system','os.startfile','os.spawn','sys.settrace','sys.setprofile'):deny(event)
+   if event=='subprocess.Popen':
+-   if cfg['child'] not in ('normal','abort','timeout') or args[0]!=sys.executable:raise PermissionError(event)
++   if not state['armed'] or state['spawned'] or tuple(args)!=(sys.executable,subprocess.list2cmdline(CHILD),None,None):deny(event)
++   state['armed']=False;state['spawned']=True;timely()
+  sys.addaudithook(hook)
+- class Fence:
+-  def find_spec(self,name,path=None,target=None):
+-   if name not in ('ports','protocol','payload','geometry_ops','legacy_terms','proof'):raise PermissionError(name)
+- sys.meta_path.insert(0,Fence());sys.path[:]=[str(base),str(ROOT)]
+- for f,h in allow.items():
+-  if hashlib.sha256(Path(f).read_bytes()).hexdigest()!=h:raise PermissionError(f)
++ for n,p in paths.items():
++  timely()
++  m=types.ModuleType(p.stem);m.__file__=str(p);sys.modules[p.stem]=m
++  exec(units[0],m.__dict__)
++  if p.stem=='ports':
++   m.session=m.Session(cfg,m.dispatch);m.session.bound=False
+  import ports,protocol,payload
+- ports.session=ports.Session(cfg,ports.dispatch)
++ s=ports.session
++ protocol.demand(not state['dead'] and len(ports.registry)==8 and not units,'registry')
++ s.callsites={name:{(payload.synthetic if name.endswith(('.planar_inverse','.distance_components_from_points')) else payload.launch).__code__} for name in ports.registry}
++ s.bound=True
+  b=cfg['binding']
+- protocol.demand(os.getpid()==b['pid'] and threading.get_native_id()==b['tid'],'thread identity')
+- import geometry_ops,legacy_terms,proof
+- provenance={str(Path(m.__file__).resolve()).casefold() for m in
+-     (ports,protocol,payload,geometry_ops,legacy_terms,proof)}
+- protocol.demand(provenance==set(allow),'unexpected modules')
+- protocol.demand(ports.ask('loaded',files=allow),'import')
++ protocol.demand(s.owner==(b['pid'],b['tid']),'thread identity')
++ protocol.demand(ports.ask('loaded',files=cfg['read']),'loaded')
+  if cfg['child']!='none':
+-  p=subprocess.Popen([sys.executable,'-I','-S','-B','-c',
+-    'import sys,time;sys.stdout.buffer.write(b"READY");sys.stdout.buffer.flush();sys.exit(0) if sys.stdin.buffer.read(1)==b"Q" else time.sleep(240)'],
+-    creationflags=8,stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+-  protocol.demand(p.stdout.read(5)==b'READY' and ports.ask('child',child=p.pid),'child')
+-  if cfg['child']=='normal':
+-   a,e=p.communicate(b'Q',timeout=4);protocol.demand(p.returncode==0 and not a and not e,'child exit')
+-  else:time.sleep(240);raise TimeoutError('watchdog missed')
+- payload.launch(mode,None)
+- protocol.demand(ports.ask('end',count=ports.session.i),'seal')
++  timely();state['armed']=True
++  with subprocess.Popen(CHILD,executable=sys.executable,creationflags=8,close_fds=True,
++       stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE) as p:
++   protocol.demand(state['spawned'] and p.stdout.read(5)==b'READY','child ready')
++   protocol.demand(ports.ask('child',child=p.pid,argv=CHILD,parent=os.getpid()),'child registration')
++   if cfg['child']=='normal':
++    a,e=p.communicate(b'Q',timeout=4);protocol.demand(p.returncode==0 and not a and not e,'child exit')
++   else:time.sleep(240);raise TimeoutError('watchdog missed')
++ payload.launch(cfg['mode'],None)
++ protocol.demand(not state['dead'] and state['spawned']==(cfg['child']!='none'),'child count')
++ protocol.demand(ports.ask('end',count=s.i),'seal')
+ if __name__=='__main__':
+  sys.stdout.write(json.dumps(dict(pid=os.getpid(),tid=threading.get_native_id()))+'\n');sys.stdout.flush()
+  isolated(json.loads(sys.stdin.buffer.readline()))

@@ -1,0 +1,33 @@
+{
+  "origin": "14_测试覆盖矩阵.csv",
+  "hash": "4CE05BB2AE00D58B69CD2BEB022F16E3A5998D71A5D8924C82B106A1EFB86E28",
+  "alternatives": [
+    {
+      "name": "最小",
+      "units": 16,
+      "trees": 13,
+      "estimate_s": 343,
+      "unit_caps_s": 400,
+      "extra_caps_s": 420,
+      "cap_s": 820
+    },
+    {
+      "name": "完整",
+      "units": 78,
+      "trees": 65,
+      "estimate_s": 908,
+      "unit_caps_s": 1832,
+      "extra_caps_s": 618,
+      "cap_s": 2450
+    },
+    {
+      "name": "含条件",
+      "units": 86,
+      "trees": 73,
+      "estimate_s": 1038,
+      "unit_caps_s": 2084,
+      "extra_caps_s": 686,
+      "cap_s": 2770
+    }
+  ]
+}

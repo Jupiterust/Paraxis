@@ -1,0 +1,44 @@
+{
+  "verified_chains": {
+    "01/run01": {
+      "lines": 4,
+      "head": "1e941767b7457650641302bde6044e79f36a7a276d068088a34255c88826f246"
+    },
+    "02/run02": {
+      "lines": 25,
+      "head": "099d04648cce6ec446d994e0c30e01aed92967ca6014221c874bef5313d14dc5"
+    },
+    "03/v1/debug01": {
+      "lines": 293,
+      "head": "9473ece13048d2548476d4aa7abce9a8f4b71e6234c5ddda1727be2bb1073e87"
+    },
+    "03/v2/debug02": {
+      "lines": 418,
+      "head": "8ee4e784de7e40df8ee0d19e55bdfa43c15b432f67d760cba343785048ca02e0"
+    },
+    "03/formal": {
+      "lines": 419,
+      "head": "5eb92ab12e581438d686399258edccfae24ae30f4922f3952f0407f18bf296af"
+    }
+  },
+  "parts_ns": [
+    378032000,
+    464903730300,
+    201832500,
+    244434359000,
+    1412442000,
+    17701331200,
+    120932033700,
+    5555462100,
+    120463441100,
+    48674400000
+  ],
+  "segmented_ns": 404739110100,
+  "continuous_ns": 1024657063900,
+  "not_approved_wait_ns": 619917953800,
+  "prep3": 748119136900,
+  "unclassified_if_same_clock_ns": 6265241998900,
+  "v31_start": 333532326262900,
+  "approved_wait_applied_ns": 0,
+  "dispatch_ns": 0
+}
