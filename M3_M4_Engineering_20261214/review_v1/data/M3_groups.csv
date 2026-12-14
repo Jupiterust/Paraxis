@@ -1,0 +1,14 @@
+﻿group,title,math_g,math_points,CAD_leaves,CAD_roles,CAD_default_g,physical_g,source,boundary
+leg_drive,腿电机,6240.00,L.M1|L.M2|L.M3|L.M4|R.M1|R.M2|R.M3|R.M4,8,L.M3|L.M2|L.M1|L.M4|R.M3|R.M2|R.M1|R.M4,2823.91480445879408000,,,八台称量边界及线缆，排除另计法兰
+links,平面杆系,1381.39749172021056000,L_OC|L_OD|L_CPE|L_DP|R_OC|R_OD|R_CPE|R_DP,14,L.CPE|R.CPE|L.DP|R.DP|L.OC|R.OC|L.CPE_other|R.CPE_other|L.OD|R.OD|L.C|R.C|L.P|R.P,461.828376500373242000,,,杆、分叉、C/P 铰接组件分开称量
+main,主轮总成,2000.0,L_WM|R_WM,4,L.wheel|R.wheel|L.hub|R.hub,1303.9532898901292000,,,胎、毂、驱动和轴承明确整套包含关系
+aux,辅助轮总成,460.00,L_WA|R_WA,4,L.aux_wheel|R.aux_wheel|L.aux_axle|R.aux_axle,438.694326698295770000,,,轮体及轴，按 W0 左右各一
+retained,足踝保留件,440.000000000000022000,L_CPE_seat_and_axis_bearings|L_Roll_Pitch_carrier_bearings|L_sole_side_seat|L_Yaw_key_and_stops|L_encoders_wires_fasteners|R_CPE_seat_and_axis_bearings|R_Roll_Pitch_carrier_bearings|R_sole_side_seat|R_Yaw_key_and_stops|R_encoders_wires_fasteners,16,L.CPE_seat|R.CPE_seat|L.sole_pedestal|R.sole_pedestal|L.Pitch_axis|R.Pitch_axis|L.carrier|R.carrier|L.Roll_axis|R.Roll_axis|L.yaw_key|R.yaw_key|L.Pitch_bearing_positive|R.Pitch_bearing_positive|L.Roll_bearing_positive|R.Roll_bearing_positive,194.9897491445308964000,,,座、载架、轴、抗转、足部编码器及线束紧固件
+plate,足板,347.2000,L_add A sole|R_add A sole,2,L.footplate|R.footplate,288.000,,,实板开槽、覆盖层及固定边界
+drive,N16 驱动,840.00,L_驱动1|L_驱动2|R_驱动1|R_驱动2,8,L.N1_case|L.N2_case|R.N2_case|R.N1_case|L.N1_shaft|L.N2_shaft|R.N1_shaft|R.N2_shaft,22.1073875033113788000,,,按交付边界含减速器，输出轴与支承归属逐件裁定
+crank,曲柄,80.00,L_曲柄1|L_曲柄2|R_曲柄1|R_曲柄2,4,L.N2_crank|L.N1_crank|R.N2_crank|R.N1_crank,3.6945129606215972000,,,含法兰时排除驱动侧重计
+rod,长杆组件,160.00,L_长杆1|L_长杆2|R_长杆1|R_长杆2,20,L.N2_rod|L.N1_rod|R.N1_rod|R.N2_rod|L.N2_Veye|L.N2_Ueye|L.N1_Veye|L.N1_Ueye|R.N1_Ueye|R.N1_Veye|R.N2_Ueye|R.N2_Veye|L.N2_Upin|L.N2_Vpin|L.N1_Vpin|L.N1_Upin|R.N1_Vpin|R.N1_Upin|R.N2_Vpin|R.N2_Upin,74.23335749833244968000,,,管、Joint、销、轴承及锁止件逐项拆分，主机侧销按实际宿主转列
+bridge,桥及支承,160.00,L_支承桥|R_支承桥,12,L.bridge_cross|R.bridge_cross|L.N1_near|L.N1_far|L.N2_near|L.N2_far|R.N1_far|R.N2_near|R.N2_far|R.N1_near|L.bridge|R.bridge,16.83893662324129268000,,,共壳仅一次，扣除已在驱动内的支承
+clamp,夹具,60.00,L_夹具|R_夹具,4,L.clamp2|L.clamp1|R.clamp2|R.clamp1,2.2619467105846528000,,,两脚为一足一组，紧固件按归属计一次
+battery,电池,650.00,battery,0,,,,,电芯、保护板、封装、接头边界
+body,机身及未单列件,2181.4025082797883000,remaining_chassis,17,L.G2_L1|R.G2_L1|L.G2_L4|R.G2_L4|Body.hip_reference|L.L1|R.L1|L.L4|R.L4|L.L2|R.L2|L.L3|R.L3|L.G2_L2|R.G2_L2|L.G2_L3|R.G2_L3,368.560823631091648000,,,上部球面连杆及法兰、骨架、电控、非足部线束与紧固件逐项拆分，余额不可充作实测

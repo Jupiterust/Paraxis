@@ -1,0 +1,13 @@
+variable,nominal_value,unit,source_or_status,uncertainty_interval,correlation_group,required_next_evidence
+mathematical_total_mass,15,kg,mathematical ideal baseline,not applicable,model_reference,keep separate from physical mass
+deduplicated_CAD_mass_default_density,5.999077514,kg,read_only SolidWorks default density,unknown,all_default_density,material assignment and density verification
+leg_actuator_mass,0.780,kg_per_unit,measured reference from materials audit,unknown,leg_actuator_batch,serial measurement and cable boundary
+ankle_actuator_mass_target,0.220_to_0.250,kg_per_unit,engineering target,not a measured interval,ankle_actuator_batch,selected model and measured assembly mass
+carbon_tube_density,,kg_per_m3,unknown,unknown,carbon_tube_batch,material certificate or measured linear density
+carbon_tube_linear_mass,,kg_per_m,unknown,unknown,carbon_tube_batch,OD_ID_net_length_and_measurement
+joint_mass,,kg_per_unit,unknown,unknown,joint_batch,CNC model and post-machining measurement
+pin_mass,,kg_per_unit,JP trial geometry only,unknown,pin_batch,actual steel grade geometry and measurement
+bearing_mass,,kg_per_unit,unknown,unknown,bearing_batch,model quantity and measured mass
+battery_electronics_wiring_mass,,kg,unknown,unknown,system_mass_batch,system BOM and scale measurement
+mass_center_of_gravity,,mm,derived only after mass closure,unknown,all_physical_components,common geometry and correlated component masses
+inertia_tensor,,kg_m2,derived only after mass closure,unknown,all_physical_components,component inertias and shared density correlations

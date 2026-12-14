@@ -1,6 +1,12 @@
 # Paraxis 当前状态快照
 
-## 最新进度 · 2026-12-14 · M3/M4 质量预算与 N16 组件设计准备已批准
+## 最新进度 · 2026-12-14 · M3 质量预算与 M4 N16 组件设计输入
+
+截至 event:m34-inputs-v1-20261214。[复核报告及勘误](../M3_M4_Engineering_20261214/review_v1/REPORT.md) · [登记增量](../M3_M4_Engineering_20261214/M3_M4_UPDATE.md) · [分组](../M3_M4_Engineering_20261214/review_v1/data/M3_groups.csv) · [情景](../M3_M4_Engineering_20261214/review_v1/data/M3_cases.csv) · [接口](../M3_M4_Engineering_20261214/review_v1/data/M4_interfaces.csv) · [载荷](../M3_M4_Engineering_20261214/review_v1/data/M4_J_ranges.csv)。
+
+数学 50 点与 CAD 113 实例分列。W0 两主轮、两辅轮，轴承采购数量未知，双剪待证。单驱 220–250 g 时每足 650 g 内留给外围 210–150 g。若其他件不变，四驱替换情景为 15.04–15.16 kg。下一步先核驱动交付边界、管长与接头、支承跨距和称量。J 17 段及含 S0/S1 的 7 份定姿记录沿用 15 kg 模型。无实物质量或强度放行。M5 未启动。累计显式工程计 21/96，含本批保守列支 9 项。CAD 54/88，数学 12,530/24,000，整机 0 晋级。以下历史余额与初表数量以本次勘误为准。
+
+## 前序记录 · 2026-12-14 · M3/M4 质量预算与 N16 组件设计准备已批准
 
 截至 event:m3-m4-preparation-20261214。[M3/M4 回执](../M3_M4_Engineering_20261214/M3_M4_REPORT.md) · [M3 质量预算](../M3_M4_Engineering_20261214/M3_mass_budget.csv) · [M4 N16 接口清单](../M3_M4_Engineering_20261214/M4_N16_interface_inputs.csv)。
 
@@ -9,7 +15,7 @@ JP 已批准 M3 与 M4 并行推进。本阶段只完成输入冻结、质量边
 M2 的默认密度几何质量约 5.999078 kg，局部 16 件材料试算为 6.031343 kg。碳管、轴承、Joint 实体、执行器、轮组、电池、电控、线束和紧固件仍未形成真实质量闭环。15 kg 继续作为数学理想质量，不作为工程实物质量。
 
 
-## 最新进度 · 2026-12-14 · M1–M2 十一态只读提取及局部材料试算
+## 前序记录 · 2026-12-14 · M1–M2 十一态只读提取及局部材料试算
 
 截至 event:m2-trial-20261214。[A1 复核与计量](../M0_M2_Engineering_20261214/M2_recovery/REPORT.md) · [JP 材料口径](../M0_M2_Engineering_20261214/M2_recovery/JP.md) · [去重 BOM](../M0_M2_Engineering_20261214/M2_recovery/material_BOM.csv) · [CAD 原值](../M0_M2_Engineering_20261214/M2_recovery/SW_mass.csv) · [试算](../M0_M2_Engineering_20261214/M2_recovery/trial_mass.csv)。
 

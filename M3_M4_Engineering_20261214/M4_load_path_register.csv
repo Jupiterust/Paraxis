@@ -1,0 +1,9 @@
+component_family,load_path,known_constraint,missing_design_input,verification_method,status
+carbon_long_rod,axial_and_bending_load_between N16 eye centers,eye_center_distance 315.706430880232 mm,OD_ID_net_length_lap_and end_fittings,manufacturing drawing plus measured mass,pending
+eye_joint,transfers rod-end force into pin and actuator bracket,trial envelope only,fillet thickness bore edge distance and alloy temper,CAD read-only geometry review plus later structural analysis,pending
+pin,transfers double-shear force through eye and joint,trial diameter 6 mm length 12 mm,actual shear span fit retention and tolerance,interface drawing and later pin stress check,pending
+bearing,transfers crank support reaction,none frozen,model static rating preload seal and mass,manufacturer data and fit review,pending
+crank,transfers motor torque to linkage,24 mm radius and 135 deg phase,hub bore keyway fillet and material,CAD interface review and later torque check,pending
+ankle_actuator,produces pitch and roll input through differential linkage,120 mm output center distance and 14 mm directed offset,selected motor reducer mount and continuous torque,manufacturer data and later torque verification,pending
+anti_rotation,reacts parasitic yaw and rod-end rotation,yaw lock in mathematical model,guide geometry clearance and wear surface,interface drawing and physical prototype check,pending
+high_mount,closes actuator support load path,high-position installation,bracket thickness fasteners and body interface,CAD interface review and later structural analysis,pending
