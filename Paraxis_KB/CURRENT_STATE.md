@@ -1,5 +1,14 @@
 # Paraxis 当前状态快照
 
+## 最新进度 · 2026-12-14 · M3/M4 质量预算与 N16 组件设计准备已批准
+
+截至 event:m3-m4-preparation-20261214。[M3/M4 回执](../M3_M4_Engineering_20261214/M3_M4_REPORT.md) · [M3 质量预算](../M3_M4_Engineering_20261214/M3_mass_budget.csv) · [M4 N16 接口清单](../M3_M4_Engineering_20261214/M4_N16_interface_inputs.csv)。
+
+JP 已批准 M3 与 M4 并行推进。本阶段只完成输入冻结、质量边界、N16 接口和待补数据准备，未启动新的 CAD 读取、CAD 修改、结构求解或数学调用。M0–M2 已登记 CAD 逻辑读取 54/88、材料试算 12/12。按当前总规划，M3/M4 的剩余上限为 CAD 只读 34 次、显式工程操作 84 次，尚未消耗。
+
+M2 的默认密度几何质量约 5.999078 kg，局部 16 件材料试算为 6.031343 kg。碳管、轴承、Joint 实体、执行器、轮组、电池、电控、线束和紧固件仍未形成真实质量闭环。15 kg 继续作为数学理想质量，不作为工程实物质量。
+
+
 ## 最新进度 · 2026-12-14 · M1–M2 十一态只读提取及局部材料试算
 
 截至 event:m2-trial-20261214。[A1 复核与计量](../M0_M2_Engineering_20261214/M2_recovery/REPORT.md) · [JP 材料口径](../M0_M2_Engineering_20261214/M2_recovery/JP.md) · [去重 BOM](../M0_M2_Engineering_20261214/M2_recovery/material_BOM.csv) · [CAD 原值](../M0_M2_Engineering_20261214/M2_recovery/SW_mass.csv) · [试算](../M0_M2_Engineering_20261214/M2_recovery/trial_mass.csv)。
