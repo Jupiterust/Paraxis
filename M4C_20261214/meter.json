@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-14",
+  "scope": "M4-C C12R",
+  "design": {
+    "separate_from_legacy_readonly": true,
+    "attempts": [
+      {
+        "dir": "CAD_212040",
+        "pid": 8508,
+        "parts": 10,
+        "initial_mass_groups": 10,
+        "assembly_instances_inserted": 50,
+        "assembly_saves": 2,
+        "step": 1,
+        "result": "rejected_axis_mass"
+      },
+      {
+        "dir": "CAD_212334",
+        "pid": 16104,
+        "parts": 10,
+        "initial_mass_groups": 10,
+        "assembly_instances_inserted": 50,
+        "assembly_saves": 2,
+        "step": 1,
+        "result": "retained_digital_sample"
+      }
+    ],
+    "inspection_pid": 9916,
+    "inspect_build_error_before_launch": 1,
+    "postprocess": "A1 formula checks and local HTML rendering only"
+  },
+  "cad_readonly": {
+    "previous": 54,
+    "process_start_exit": 6,
+    "open": 5,
+    "assembly_members": 5,
+    "mass": 4,
+    "interference": 4,
+    "unique_part_groups_including_mesh": 10,
+    "total": 88,
+    "limit": 88
+  },
+  "explicit": {
+    "previous": 60,
+    "by_scope": {
+      "volume_and_mass": 10,
+      "budget": 1,
+      "combined_delta": 1,
+      "tube_limit": 1,
+      "local_gap": 2,
+      "loads": 2,
+      "angle_components": 1
+    },
+    "new": 18,
+    "traced": 78,
+    "held": 10,
+    "available": 8,
+    "limit": 96,
+    "unit": "engineering case or group, not individual arithmetic operators"
+  },
+  "math": {
+    "new": 0,
+    "used": 12530,
+    "limit": 24000,
+    "promotions": 0
+  }
+}

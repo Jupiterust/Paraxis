@@ -1,0 +1,37 @@
+{
+  "mass_g": 26.8603526588236,
+  "volume_mm3": 9525.835004379302,
+  "accessories_g": 0.5957029498218334,
+  "reserve_g": 1.2042970501781667,
+  "budget_g": 28.064649709001767,
+  "remaining_g": 1.9353502909982332,
+  "delta_g": 1.7818632909982348,
+  "combo_plus5pct_tube_plus008_each_g": 28.66355495178532,
+  "tube_cap_g_m": 36.9803842949497,
+  "ear_ring_axial_gap_at16_mm": 0.47237776158736855,
+  "collar_race_axial_gap_at16_mm": 0.18649711472159947,
+  "old_pin_distributed_770": 306.37326545189853,
+  "old_pin_center_770": 382.96658181487317,
+  "loads": [
+    {
+      "N": 765.8,
+      "pin_distributed_MPa": 265.09086053800723,
+      "pin_center_MPa": 341.26639517536563,
+      "shear_MPa": 30.47021385494336,
+      "ear_bearing_MPa": 47.8625,
+      "ear_net_MPa": 34.809090909090905,
+      "neck_MPa": 21.272222222222222,
+      "adhesive_avg_MPa": 1.423841768922587
+    },
+    {
+      "N": 770,
+      "pin_distributed_MPa": 266.5447409431517,
+      "pin_center_MPa": 343.13805730612637,
+      "shear_MPa": 30.637326545189854,
+      "ear_bearing_MPa": 48.125,
+      "ear_net_MPa": 35.0,
+      "neck_MPa": 21.38888888888889,
+      "adhesive_avg_MPa": 1.4316507731397128
+    }
+  ]
+}

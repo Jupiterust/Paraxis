@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="zh"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Paraxis · C12R 结构检查</title>
+<style>
+*{box-sizing:border-box}body{background:#eef2f3;color:#122b37;margin:auto;max-width:1440px;padding:3vw 4vw;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+header,nav,footer,.bar,button{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{border-top:3px solid #103343;padding-top:12px;letter-spacing:2px}h1{font-size:clamp(24px,3vw,42px);letter-spacing:0;margin:0}small,footer{color:#446273;font-size:13px;letter-spacing:0}
+main{display:grid;grid-template-columns:minmax(0,1fr) 298px;gap:16px;margin:24px 0}section,aside{background:white;overflow:hidden;border-radius:12px;padding:22px}aside{background:#143545;color:white}nav{justify-content:start}button{border:0;font:inherit;border-radius:6px;background:#e8eff1;padding:7px 13px;cursor:pointer;color:inherit}button.on{background:#127878;color:white}button:hover{outline:2px solid #40b2a5}
+canvas{width:100%;height:clamp(350px,53vh,620px);touch-action:none;cursor:grab;display:block;background:radial-gradient(ellipse,#e8f0f2,white 73%)}input{accent-color:#127878;flex:1}aside small{color:#b5d3dc}strong{font-size:35px;font-weight:600}aside button{background:none;width:100%;padding:5px 2px;border-bottom:1px solid #365364;border-radius:0;font-size:14px}aside i{width:11px;height:11px;display:inline-block;border-radius:3px;margin-right:9px}aside button.off{opacity:.35;text-decoration:line-through}footer{border-top:1px solid #a3bac2;padding-top:14px}b{color:#127878}div.tot{padding:12px 0 0;color:#a2e5da}.bar{margin-top:13px}.bar label{margin-right:8px}
+@media(max-width:850px){main{grid-template-columns:1fr}section{padding:12px}nav{font-size:13px}canvas{height:370px}}
+</style>
+<header><div><b>PARAXIS　 /　 N16　 +　 M4-C</b><h1>C12R　杆端装配</h1></div><div>315.7064 mm　·　双眼心距<br><small>SolidWorks 2026　/　10 种零件　/　25 个实例</small></div></header>
+<main><section><nav><button id=local class=on>U 端</button><button id=whole>全杆</button><button id=angle>偏摆 16°</button><button id=reset>复位</button></nav>
+<canvas id=cv></canvas>
+<div class=bar><label for=spread>拆解</label><input type=range id=spread min=0 max=100 value=60><output id=pct>60%</output></div>
+<div class=bar><small>拖动旋转 · 滚轮缩放 · 点击零件名称切换显隐</small><b id=legend>中立位</b></div></section>
+<aside><small>单套名义预算　/　含剩余预留</small><br><strong>28.065 g</strong>　 /　30 g
+<div class=bar><small>零件　　　全杆数量</small><small>小计 g</small></div><div id=list></div>
+<div class=tot>实体名义值　26.860 g<br>未建模预留　1.204 g</div><small>各项独立四舍五入，显隐不改变预算。</small></aside></main>
+<footer>实际零件网格与装配变换 · 拆解位移仅供观察 · 轴承与锁止件为代理几何<br>仅检查两个固定姿态。承载、装配公差、宿主连接和实物质量待证。</footer>
+<script>
+const mesh=__MESH__,poses=__POSE__,labels=['碳管','铝接头','轴承内圈','轴承外圈','销轴','隔套','耳板','外圈挡环','开口卡片','胶层'],qty=[1,2,2,2,2,4,4,2,4,2],grams=[8.7781,5.7907,2.6717,3.3283,3.0910,.57175,2.03309,.05802,.34135,.19634],colors=['364957','15a599','ccdadf','617588','adbdcf','efae48','528dc5','ff983e','344656','efe36b'],hide=new Set(),el=s=>document.getElementById(s),canvas=el('cv'),ctx=canvas.getContext('2d');
+let tilt=false,full=false,yaw=.34,pitch=.38,scale=1,drag=null,queue=false;
+for(let i=0;i<10;i++){let btn=document.createElement('button');btn.innerHTML='<span><i style="background:#'+colors[i]+'"></i>'+labels[i]+' × '+qty[i]+'</span><span>'+grams[i].toFixed(3)+'</span>';btn.onclick=()=>{if(hide.has(i))hide.delete(i);else hide.add(i);btn.classList.toggle('off',hide.has(i));update()};el('list').appendChild(btn)}
+function update(){if(!queue){queue=true;requestAnimationFrame(draw)}}
+function draw(){
+queue=false;
+let factor=Math.min(2,devicePixelRatio*1.5),w=canvas.width=Math.round(canvas.clientWidth*factor),h=canvas.height=Math.round(canvas.clientHeight*factor),im=ctx.createImageData(w,h),data=im.data,depth=new Float32Array(w*h).fill(-1e6),k=+el('spread').value/100;
+el('pct').value=Math.round(k*100)+'%';el('legend').textContent=tilt?'U +16°　V −16°':'中立位';
+const A=Math.cos(yaw),B=Math.sin(yaw),C=Math.cos(pitch),D=Math.sin(pitch),zoom=scale*(full?Math.min(w/390,h/165):Math.min(w/(57+k*28),h/(31+k*54))),mid=full?157.8532:10+k*7;
+for(const p of poses.slice(tilt?25:0,tilt?50:25)){
+const {i,end:e,s,real:m}=p;if(hide.has(i)||!full&&e<0)continue;
+let dx=full?0:k*[55,0,0,0,-22,0,0,0,0,27][i],dz=k*[0,0,-8,8,-26,13*s,19*s,12,26*s,0][i],v=mesh[i],col=parseInt(colors[i],16);
+for(let j=0;j<v.length;j+=9){
+let X=[],Y=[],Z=[];
+for(let l=j;l<j+9;l+=3){
+let x=v[l],y=v[l+1],z=v[l+2]+dz,u=x*m[0]+y*m[3]+z*m[6]+1000*m[9]-mid+dx,r=x*m[1]+y*m[4]+z*m[7]+1000*m[10],f=x*m[2]+y*m[5]+z*m[8]+1000*m[11],q=B*u+A*r;
+X.push(w*.5+(A*u-B*r)*zoom);Y.push(h*.5-(D*q+C*f)*zoom);Z.push((D*f-C*q)*zoom)}
+let ax=X[1]-X[0],ay=Y[1]-Y[0],az=Z[1]-Z[0],bx=X[2]-X[0],by=Y[2]-Y[0],bz=Z[2]-Z[0],nx=ay*bz-az*by,ny=az*bx-ax*bz,nz=ax*by-ay*bx;if(Math.abs(nz)<1e-7)continue;
+let inv=Math.sign(nz)/Math.hypot(nx,ny,nz),light=.49+.62*Math.max(0,inv*(-nx*.35-ny*.73+nz*.58))+.09*Math.max(0,nx*inv),glint=45*Math.pow(Math.max(0,inv*(-nx*.17-ny*.41+nz*.89)),24);
+let red=(col>>16)*light+glint,green=(col>>8&255)*light+glint,blue=(col&255)*light+glint;
+let x0=Math.max(0,Math.ceil(Math.min(...X))),x1=Math.min(w-1,Math.floor(Math.max(...X))),y0=Math.max(0,Math.ceil(Math.min(...Y))),y1=Math.min(h-1,Math.floor(Math.max(...Y)));
+for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){let b=((x-X[0])*by-(y-Y[0])*bx)/nz,c=((y-Y[0])*ax-(x-X[0])*ay)/nz;if(b<0||c<0||b+c>1)continue;let a=y*w+x,t=Z[0]+b*az+c*bz;if(t>depth[a]){depth[a]=t;a*=4;data[a]=red;data[a+1]=green;data[a+2]=blue;data[a+3]=255}}}}
+ctx.putImageData(im,0,0);canvas.dataset.ready='yes'}
+canvas.onpointerdown=e=>{drag=e;canvas.setPointerCapture(e.pointerId)};canvas.onpointermove=e=>{if(drag){yaw+=(e.clientX-drag.clientX)*.012;pitch+=(e.clientY-drag.clientY)*.012;drag=e;update()}};canvas.onpointerup=canvas.onpointercancel=()=>drag=null;
+canvas.onwheel=e=>{e.preventDefault();scale=Math.min(8,Math.max(.3,scale*Math.exp(-e.deltaY*.001)));update()};
+function mode(f){full=f;scale=1;yaw=f?.12:.34;pitch=.38;el('spread').value=f?0:60;el('whole').classList.toggle('on',f);el('local').classList.toggle('on',!f);update()}
+el('angle').onclick=()=>{tilt=!tilt;el('angle').classList.toggle('on',tilt);update()};el('whole').onclick=()=>mode(true);el('local').onclick=()=>mode(false);el('reset').onclick=()=>{if(tilt)el('angle').click();hide.clear();document.querySelectorAll('.off').forEach(b=>b.classList.remove('off'));mode(false)};
+el('spread').oninput=window.onresize=update;update()
+</script></html>
