@@ -1,0 +1,11 @@
+{
+  "task": "M0-M2_20261214",
+  "probe": "bom_top_level_scope",
+  "requested_assembly": "Paraxis_O7P7_N16_W0_11配置.SLDASM",
+  "requested_mode": "top_level_only:true",
+  "returned_assembly": "3D_PCB1_2026-12-14.step.SLDASM",
+  "returned_location": "E:\\MCP\\solidworks-mcp\\workspace\\Spherical_5R_Workspace\\3D_PCB1_2026-12-14.step.SLDASM",
+  "decision": "excluded_from_Paraxis_mass_account",
+  "reason": "unrelated document and server scope changed; Paraxis document could not be reopened under current allowed root",
+  "source_read_only": true
+}
