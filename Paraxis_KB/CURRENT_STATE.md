@@ -1,6 +1,12 @@
 # Paraxis 当前状态快照
 
-## 最新进度 · 2026-12-14 · M3 质量预算与 M4 N16 组件设计输入
+## 最新进度 · 2026-12-14 · M4-B 单套长杆初设筛选
+
+截至 event:m4b-v1-20261214。[JP 范围](../M4B_20261214/JP.md) · [审核与限制](../M4B_20261214/REPORT.md) · [尺寸与情景](../M4B_20261214/C12.html) · [四案分项](../M4B_20261214/result/assembled.csv)。
+
+C12 名义 29.8465 g，含 1.8 g 附件分配和两端叉耳。左一杆 765.80 N 仅适用于原 15 kg 指定移动段。理想全眼距等效 EI 门槛 7.7336 N·m²。未认证实物，未冻结型号，未放行采购、加工或 M5。优先核同件质量与弯曲刚度、耳座、双剪销弯曲、胶接及摆角。三位子 Agent 回传线索后中止，A1 接算。显式工程可追溯 60/96，另保留 10 项待核，未占用 26 项。CAD 54/88。数学 12,530/24,000，整机 0 晋级。
+
+## 前序记录 · 2026-12-14 · M3 质量预算与 M4 N16 组件设计输入
 
 截至 event:m34-inputs-v1-20261214。[复核报告及勘误](../M3_M4_Engineering_20261214/review_v1/REPORT.md) · [登记增量](../M3_M4_Engineering_20261214/M3_M4_UPDATE.md) · [分组](../M3_M4_Engineering_20261214/review_v1/data/M3_groups.csv) · [情景](../M3_M4_Engineering_20261214/review_v1/data/M3_cases.csv) · [接口](../M3_M4_Engineering_20261214/review_v1/data/M4_interfaces.csv) · [载荷](../M3_M4_Engineering_20261214/review_v1/data/M4_J_ranges.csv)。
 

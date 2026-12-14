@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paraxis · C12 试算</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.6 "Microsoft YaHei",sans-serif;background:#f1f5f8;color:#163348;max-width:1080px;margin:2em auto;padding:0 18px}h1{font-size:1.65em;margin:0}small{color:#386176}section{background:white;margin:16px 0;padding:20px;border-radius:12px}svg{width:100%;font:16px "Microsoft YaHei",sans-serif;fill:#163348}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{display:block;margin:6px 0}input{width:100%;accent-color:#007a74}b,output{font-variant-numeric:tabular-nums}output{float:right}strong{font-size:1.55em;color:#007166}.bad{color:#ac371e}button{cursor:pointer;background:#183f56;border:0;border-radius:8px;padding:8px 20px;color:white} @media(max-width:670px){.grid{display:block}body{font-size:14px}}</style>
+<small>PARAXIS　 /　 M4-B　 /　 C12　 ·　2026-12-14</small><h1>一套长杆的质量与稳定性</h1>
+<section><svg viewBox="0 0 950 318" role="img" aria-label="杆端侧视与双耳剖面概念图">
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="3" refY="3" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6Z" fill="#40586a"/></marker></defs>
+<text x="10" y="22" font-weight="bold">杆端侧视　·　两端对称，尺寸 mm</text>
+<g transform="translate(118 161) scale(10)" stroke="#134961" stroke-width=".14">
+<path fill="#aadbd9" d="M6.5,-4.5H11.5V-6H13V-5.35H29V-4.55H13V4.55H29V5.35H13V6H11.5V4.5H6.5Z"/>
+<circle r="8" fill="#aadbd9"/><circle r="6" fill="#cdd5e0"/><circle r="4" fill="#fff"/><circle r="2" fill="#de9954"/>
+<path fill="#263e53" d="M13,-6H40v.5H13z M13,5.5H40V6H13z"/>
+<path stroke-dasharray="1 .7" d="M-10,0H41M0,-10V10"/></g>
+<g fill="none" stroke="#40586a"><path d="M118 56V78M248 56V98M408 56V98M38 160V264M198 213V264M518 105H556M518 221H556"/>
+<path marker-start="url(#arr)" marker-end="url(#arr)" d="M121 65H245"/><path marker-start="url(#arr)" marker-end="url(#arr)" d="M251 65H405"/>
+<path marker-start="url(#arr)" marker-end="url(#arr)" d="M41 254H195"/><path marker-start="url(#arr)" marker-end="url(#arr)" d="M544 106V218"/></g>
+<text x="138" y="54">端距 13</text><text x="286" y="54">插入 16</text>
+<text x="65" y="281">铝眼 Ø16</text><text x="264" y="151">空心插芯 Ø10.7 / 9.1</text><text x="430" y="245">碳管 Ø12 / 11</text><text x="551" y="167">12</text>
+<path d="M600 15V293" stroke="#dae2e9"/><text x="630" y="22" font-weight="bold">销轴剖面　·　示意</text>
+<g stroke="#163348"><path fill="#aadbd9" d="M657 75H692V244H657Z M832 75H867V244H832Z"/>
+<path fill="#b8c6d5" d="M741 78H783V244H741Z"/><circle fill="#f0f5f9" cx="762" cy="161" r="56"/>
+<rect x="727" y="111" width="70" height="100" fill="#dae1e8"/><path fill="#a3b2bf" d="M692 123H727V199H692Z M797 123H832V199H797Z"/>
+<rect x="636" y="133" width="252" height="56" fill="#de9954"/></g>
+<path d="M695 61H829" stroke="#40586a" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="724" y="52">净距 10</text>
+<text x="706" y="167">销 Ø4 × 18</text><text x="631" y="270">耳厚 2.5　内圈宽 5　隔套各 2.5</text>
+<text x="10" y="310" fill="#796040">仅作尺寸沟通。未画出过渡圆角、胶层、挡圈和耳根，禁止用作加工图。</text></svg>
+眼心距 315.7064 mm。按两端各 13 mm 得碳管切长 289.7064 mm。插芯位于管内，长度不再扣除。</section>
+<div class="grid"><section><b>单套质量</b>
+<label>碳管线密度 g/m <output id="qv"></output><input type="range" id="q" min="25" max="37" step=".1" value="30.3"></label>
+<label>胶、锁止及过渡等 g <output id="av"></output><input type="range" id="a" min="0" max="4" step=".05" value="1.8"></label>
+<strong id="mass"></strong><div id="rest"></div>
+<small>含两轴承、两接头、两销、四隔套及四块耳板。其他零件沿用 C12 初算值。</small></section>
+<section><b>理想两端铰支柱</b>
+<label>假设有效弯曲模量 GPa <output id="Ev"></output><input type="range" id="E" min="20" max="80" step="1" value="40"></label>
+<label>截面 <select id="cross"><option>名义 12 / 11</option><option>薄壁情景 11.85 / 11.2</option></select></label>
+<strong id="load"></strong><div id="mult"></div><small>用全眼距作等效柱长。比值仅用于比较，未含局部屈曲、偏心、胶接与支承变形。</small></section></div>
+<button id="reset">恢复初始条件</button><p>两个情景可独立调整。实物壁厚、刚度和线密度相关，需在同一件上核实。40 GPa 仅为敏感性假设。</p>
+<script>
+const el=id=>document.getElementById(id)
+function show(){
+ const q=+el('q').value,a=+el('a').value,E=+el('E').value,[D,d]=el('cross').selectedIndex?[11.85,11.2]:[12,11]
+ const M=29.846513013649247+(q-30.3)*.289706430880232+a-1.8
+ const N=Math.PI**3*1000*E*(D**4-d**4)/(64*315.706430880232**2)
+ for(let id of ['q','a','E'])el(id+'v').value=el(id).value
+ el('mass').textContent=M.toFixed(3)+' g'
+ el('rest').textContent=(M>30?'超出 ':'剩余 ')+Math.abs(30-M).toFixed(3)+' g'
+ el('load').textContent=N.toFixed(2)+' N'
+ el('mult').textContent='与 765.80 N 的比值为 '+(N/765.80).toFixed(3)
+ el('mass').className=M>30?'bad':''
+ el('load').className=N<765.8?'bad':''
+}
+document.oninput=show;el('reset').onclick=()=>{for(const id of ['q','a','E'])el(id).value=el(id).defaultValue;el('cross').selectedIndex=0;show()};show()
+</script></html>
