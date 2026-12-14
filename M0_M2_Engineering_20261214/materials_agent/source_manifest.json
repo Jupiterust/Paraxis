@@ -1,0 +1,31 @@
+{
+  "audit_scope": "M0-M2 materials and mass source audit",
+  "hash_policy": "Source paths recorded. SHA-256 not recomputed in this child audit because the read-only file scan was interrupted by host approval timeouts.",
+  "sources": [
+    {
+      "id": "B05_material_evidence",
+      "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_B05长压杆杆端偏摆与高位支承适配/A_材料与能力证据.csv",
+      "purpose": "Carbon rod material evidence and limitations"
+    },
+    {
+      "id": "N16_mass_allocation",
+      "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_N16专用双驱动执行器设计需求反求/D_每轴每足双足质量分配.csv",
+      "purpose": "N16 mass allocation template"
+    },
+    {
+      "id": "N16_mass_card",
+      "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第六轮_N16专用双驱动执行器设计需求反求/D_质量分配与输入卡.md",
+      "purpose": "N16 mass assumptions and targets"
+    },
+    {
+      "id": "P0_mass_properties",
+      "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/SolidWorks/P0_02_质量惯量.csv",
+      "purpose": "Historical CAD mass and inertia output"
+    },
+    {
+      "id": "P0_quality_json",
+      "path": "first_stage_Spherical_5R_mechanism/足轮双构型联合优化/方案B/第五轮_实体与载荷联合/SolidWorks/P0_02_关节安装面与质量.json",
+      "purpose": "Historical CAD installation and mass source"
+    }
+  ]
+}

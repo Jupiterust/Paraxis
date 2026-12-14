@@ -1,0 +1,8 @@
+item,material,density,mass,source,status,risk
+腿部执行器,未闭环,未知,实测约0.780 kg/台,P0_02质量惯量.csv及项目基准,measured_mass_only,CAD默认密度与实测件身份未绑定
+N16足踝执行器,未选定,未知,历史理想210 g/台工程目标220-250 g/台,N16质量分配与输入卡,target_only,设计者待填字段为空
+中空碳纤维长杆,候选碳管铺层未定,参考1600 kg/m3仅为试算假设,未闭环,B05材料与能力证据.csv M02/M03,assumption_only,缺铺层有效EI轴压许用和层间数据
+CNC铝合金Joint,牌号热处理未定,未知,未闭环,制造路线与当前输入,missing,需材料卡和CAD实体
+钢制销轴,钢种热处理未定,未知,未闭环,制造路线与B05 M04,missing,需材料证明和剪切弯曲许用
+标准轴承,型号未锁定,未知,未闭环,B05 M01/M04,catalog_reference,目录径向额定不替代组合载荷和寿命验证
+历史CAD主要零件,未赋值,1000 kg/m3默认值,不可作为真实总装质量,P0_02质量惯量.csv,default_density,BOM父子层级和材料口径未闭合
