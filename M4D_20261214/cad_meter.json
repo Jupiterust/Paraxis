@@ -1,0 +1,44 @@
+{
+  "A": {
+    "pid": 47508,
+    "started": "2026-12-14T21:53:20.9282182+08:00",
+    "finished": "2026-12-14T21:56:39.9016408+08:00",
+    "created": 11,
+    "host_opens": 31,
+    "insertions": 204,
+    "reopen": 3,
+    "warnings": [
+      32,
+      32,
+      32
+    ],
+    "readback": 204,
+    "leaf_groups": 99,
+    "mesh_files": 42,
+    "assy_mass": 3,
+    "interference": 3,
+    "assemblies": 3,
+    "step": 2
+  },
+  "B": {
+    "pid": 13416,
+    "started": "2026-12-14T21:59:42.1791774+08:00",
+    "finished": "2026-12-14T22:02:43.6986185+08:00",
+    "created": 2,
+    "host_opens": 40,
+    "insertions": 204,
+    "reopen": 3,
+    "warnings": [
+      32,
+      32,
+      32
+    ],
+    "readback": 204,
+    "leaf_groups": 99,
+    "mesh_files": 42,
+    "assy_mass": 3,
+    "interference": 3,
+    "assemblies": 3,
+    "step": 2
+  }
+}

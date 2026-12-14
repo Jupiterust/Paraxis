@@ -1,0 +1,91 @@
+{
+  "metric": "M4-D isolated design / offline",
+  "mass_all_g": 31.605966833157854,
+  "crank_g": 4.229713608023006,
+  "rod_g": 27.376253225134846,
+  "reserve_stress_g": 1.2042970501781667,
+  "rod_plan_g": 28.580550275313012,
+  "rod_left_g": 1.419449724686988,
+  "all_plan_g": 32.81026388333602,
+  "foot_after_actual_cranks_g": 615.620527766672,
+  "foot_with_full_crank_slots_g": 647.161100550626,
+  "upper_ear_comparison_g": 29.59709727531301,
+  "limits": {
+    "U": {
+      "pin_abs_N": 94.49754176109505,
+      "outer_abs_N": 1.394295312688954,
+      "radial_hi_N": 759.3425569766937,
+      "tilt_hi_deg": 7.5237839512354086,
+      "equiv_trial_N": 853.8400987377887
+    },
+    "V": {
+      "pin_abs_N": 106.47498080294508,
+      "outer_abs_N": 1.39429531269593,
+      "radial_hi_N": 764.8110508612931,
+      "tilt_hi_deg": 13.774158687091765,
+      "equiv_trial_N": 789.6590607145795
+    }
+  },
+  "trial_gaps_mm": {
+    "stack_nom": 0.1999999999999993,
+    "stack_min": 0.1200000000000001,
+    "stack_max": 0.2800000000000007,
+    "outer_min": -0.029999999999999805,
+    "outer_max": 0.13999999999999924
+  },
+  "interference": [
+    {
+      "code": "A",
+      "stage": "M4D_F0_L.SLDASM",
+      "total": 37,
+      "host_host": 31,
+      "new_related": 6
+    },
+    {
+      "code": "A",
+      "stage": "M4D_S1_R.SLDASM",
+      "total": 37,
+      "host_host": 31,
+      "new_related": 6
+    },
+    {
+      "code": "A",
+      "stage": "M4D_F0_R.SLDASM",
+      "total": 37,
+      "host_host": 31,
+      "new_related": 6
+    },
+    {
+      "code": "B",
+      "stage": "M4Db_F0_L.SLDASM",
+      "total": 31,
+      "host_host": 31,
+      "new_related": 0
+    },
+    {
+      "code": "B",
+      "stage": "M4Db_S1_R.SLDASM",
+      "total": 31,
+      "host_host": 31,
+      "new_related": 0
+    },
+    {
+      "code": "B",
+      "stage": "M4Db_F0_R.SLDASM",
+      "total": 31,
+      "host_host": 31,
+      "new_related": 0
+    }
+  ],
+  "screen_pin": 0.7135288891357753,
+  "screen_seat": 2.0459848302383072,
+  "thrust_face_MPa": 12.279724282900991,
+  "ear_axial_bend_MPa": 168.11839074149225,
+  "ear_transverse_bend_MPa": 127.11541011545037,
+  "base_moment_Nm": 9.177732610335518,
+  "drive_nominal_engagement_mm": 2.6,
+  "drive_torque_interface_MPa": 49.97015481692162,
+  "adhesive_avg_MPa": 1.423841768922587,
+  "adhesive_ends_mm3": 163.6141453989563,
+  "groove_wall_mm": 1.6500000000000004
+}
