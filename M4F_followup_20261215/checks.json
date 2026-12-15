@@ -1,0 +1,208 @@
+{
+  "prior_backup": {
+    "source": "D:\\Paraxis_Backups\\git_20261215T085003+0800_767511911d_M4F_incremental",
+    "crc_sha256_count": 106,
+    "bundles": {
+      "M4F.bundle": "The bundle contains this ref:\n767511911d8322a099735cbb72c905d8f40e244d refs/heads/main\nThe bundle requires this ref:\n9d51f777dae66bba14310448850759210b3ed166 \nThe bundle uses this hash algorithm: sha1\n",
+      "M4F_latest.bundle": "The bundle contains this ref:\n707a6229caab0b7329c488ab4180026855d04200 HEAD\nThe bundle requires this ref:\n767511911d8322a099735cbb72c905d8f40e244d \nThe bundle uses this hash algorithm: sha1\n"
+    }
+  },
+  "database": {
+    "path": "E:\\Apps\\Solidwork\\SOLIDWORKS\\lang\\english\\sldmaterials\\solidworks materials.sldmat",
+    "sha256": "636ef75ffb10e8abf7529c910a50dc2cb0d73ce5112c9721e7e4de1824cf57c5",
+    "cards": {
+      "AISI 1045 Steel, cold drawn": {
+        "EX": "205000000000",
+        "NUXY": "0.29",
+        "ALPX": "0.0000115",
+        "DENS": "7850",
+        "SIGYLD": "530000000"
+      },
+      "6061-T6 (SS)": {
+        "EX": "69000000666.137253",
+        "NUXY": "0.330000",
+        "ALPX": "0.000024",
+        "DENS": "2700.000000",
+        "SIGYLD": "275000000.856262"
+      }
+    }
+  },
+  "cad": [
+    {
+      "time": "2026-12-15T10:25:26.2929764+08:00",
+      "op": "new_process",
+      "data": 20720
+    },
+    {
+      "time": "2026-12-15T10:29:03.6698199+08:00",
+      "op": "exit",
+      "data": true
+    },
+    {
+      "time": "2026-12-15T10:28:42.5112476+08:00",
+      "op": "reopen",
+      "data": {
+        "file": "E:\\Paraxis\\M4F_followup_20261215\\CAD_102526\\M4F2_F0_L.SLDASM",
+        "e": 0,
+        "w": 32
+      }
+    },
+    {
+      "time": "2026-12-15T10:28:44.8808948+08:00",
+      "op": "regen",
+      "data": {
+        "stage": "M4F2_F0_L.SLDASM",
+        "status": 0
+      }
+    },
+    {
+      "time": "2026-12-15T10:28:44.8999681+08:00",
+      "op": "mass",
+      "data": {
+        "stage": "M4F2_F0_L.SLDASM",
+        "n": 75,
+        "g": 1357.6011430218682,
+        "vol": 891526.1091305498,
+        "center_m": [
+          -0.08766525989513463,
+          -0.001596714005873417,
+          0.14348966393683021
+        ]
+      }
+    },
+    {
+      "time": "2026-12-15T10:28:46.5544561+08:00",
+      "op": "hits",
+      "data": {
+        "stage": "M4F2_F0_L.SLDASM",
+        "n": 0
+      }
+    },
+    {
+      "time": "2026-12-15T10:28:50.4899151+08:00",
+      "op": "reopen",
+      "data": {
+        "file": "E:\\Paraxis\\M4F_followup_20261215\\CAD_102526\\M4F2_S1_R.SLDASM",
+        "e": 0,
+        "w": 32
+      }
+    },
+    {
+      "time": "2026-12-15T10:28:52.2259883+08:00",
+      "op": "regen",
+      "data": {
+        "stage": "M4F2_S1_R.SLDASM",
+        "status": 0
+      }
+    },
+    {
+      "time": "2026-12-15T10:28:52.2383136+08:00",
+      "op": "mass",
+      "data": {
+        "stage": "M4F2_S1_R.SLDASM",
+        "n": 75,
+        "g": 1357.6011430218684,
+        "vol": 891526.1091305498,
+        "center_m": [
+          -0.0876786372039018,
+          -0.001593316433709437,
+          0.14350095856055728
+        ]
+      }
+    },
+    {
+      "time": "2026-12-15T10:28:53.9504323+08:00",
+      "op": "hits",
+      "data": {
+        "stage": "M4F2_S1_R.SLDASM",
+        "n": 0
+      }
+    },
+    {
+      "time": "2026-12-15T10:28:58.2069991+08:00",
+      "op": "reopen",
+      "data": {
+        "file": "E:\\Paraxis\\M4F_followup_20261215\\CAD_102526\\M4F2_F0_R.SLDASM",
+        "e": 0,
+        "w": 32
+      }
+    },
+    {
+      "time": "2026-12-15T10:29:00.2310487+08:00",
+      "op": "regen",
+      "data": {
+        "stage": "M4F2_F0_R.SLDASM",
+        "status": 0
+      }
+    },
+    {
+      "time": "2026-12-15T10:29:00.2488514+08:00",
+      "op": "mass",
+      "data": {
+        "stage": "M4F2_F0_R.SLDASM",
+        "n": 75,
+        "g": 1357.6011430218684,
+        "vol": 891526.1091305498,
+        "center_m": [
+          -0.08767526197392245,
+          -0.0016027366666001835,
+          0.14349927976822888
+        ]
+      }
+    },
+    {
+      "time": "2026-12-15T10:29:01.8902560+08:00",
+      "op": "hits",
+      "data": {
+        "stage": "M4F2_F0_R.SLDASM",
+        "n": 0
+      }
+    }
+  ],
+  "nonpositive": {
+    "footplate/roll": 38,
+    "footplate/rollb-1": 6,
+    "footplate/rollb1": 6,
+    "footplate/rcap": 6,
+    "N2_near/N2_washer": 6
+  },
+  "seat_min": {
+    "case": "leaf_00026.json_R",
+    "family": "plate",
+    "A": "footplate",
+    "B": "N1_V_Seat",
+    "mesh_mm": "0.21535346982829395",
+    "motion_mm": "0.07185627223915998",
+    "screen_mm": "0.14349719758913398"
+  },
+  "budget": {
+    "220": {
+      "inc": 623.8476462990378,
+      "exc": 666.6763340942654,
+      "inc_high": 625.0454567846049,
+      "inc_old_crank_reserve_high": 648.2172221492451
+    },
+    "235": {
+      "inc": 653.8476462990378,
+      "exc": 696.6763340942654,
+      "inc_high": 655.0454567846049,
+      "inc_old_crank_reserve_high": 678.2172221492451
+    },
+    "250": {
+      "inc": 683.8476462990378,
+      "exc": 726.6763340942654,
+      "inc_high": 685.0454567846049,
+      "inc_old_crank_reserve_high": 708.2172221492451
+    }
+  },
+  "inputs": {
+    "M4F_20261214/SHA256.txt": "c1da4fca2e28b16a65405a0bbc993ee64b82e29350753d28a3c396f8cefd9076",
+    "M4F_20261214/drive.csv": "f54ca44c8080b869ba15e603650a21dc8bf3493ac13d7c2f3314aa945d15004c",
+    "M4F_20261214/JP.md": "dadb8d4d604329017bea430bc4c5862037b1c8802fa48a85e6cfba312237d951",
+    "M3_M4_Engineering_20261214/review_v1/data/M3_cases.csv": "f6462a1b1d1a78def5b8ef404545bda8bc17430b1c680f1c535ca518f487d55a",
+    "M4E_20261214/contact_risk.csv": "6b7941b5e83f712587083e5aaa8ee45d9d713395bbfbdca1cb2add0f72b1b75b",
+    "M4E_20261214/BOM.csv": "ee535dfe81d3925056c5999c9f4949e63185b6bdc678ad4361c58af5c0aceb3c",
+    "M4C_20261214/template.html.in": "6738dcf9072055ab00a9d86551e279a974abc02acbc56eef9df8cd2d5591c62d",
+    "F0F1_S_01/contact.py": "c41b0b49213825cfa5e6658be05e3d10f514697b0f1db73e65d4b1511e027748"
+  }
+}
