@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4L_20261216\service\arms.py", line 1, in <module>
+    from base import *
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4L_20261216\service\base.py", line 1, in <module>
+    from merge12 import *
+  File "E:\Paraxis\M4K2R11_20261216\merge12.py", line 1, in <module>
+    from prep12 import *
+  File "E:\Paraxis\M4K2R11_20261216\prep12.py", line 1, in <module>
+    from prep11 import *
+  File "E:\Paraxis\M4K2R10_20261216\prep11.py", line 1, in <module>
+    from core10 import *
+  File "E:\Paraxis\M4K2R9_20261216\core10.py", line 1, in <module>
+    from core9 import *
+  File "E:\Paraxis\M4K2R8_20261216\core9.py", line 1, in <module>
+    from common8 import *
+  File "E:\Paraxis\M4K2R7_20261216\common8.py", line 1, in <module>
+    from load7 import *
+  File "E:\Paraxis\M4K2R6_20261216\load7.py", line 1, in <module>
+    from common7 import *
+  File "E:\Paraxis\M4K2R6_20261216\common7.py", line 1, in <module>
+    from merge6 import *
+  File "E:\Paraxis\M4K2R5_20261216\merge6.py", line 1, in <module>
+    from core6 import *
+  File "E:\Paraxis\M4K2R5_20261216\core6.py", line 1, in <module>
+    from five import *
+  File "E:\Paraxis\M4K2R4_20261216\five.py", line 2, in <module>
+    from cad4 import *
+  File "E:\Paraxis\M4K2R3_20261216\cad4.py", line 2, in <module>
+    from arms.belt4 import mk4
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4L_20261216\service\arms.py", line 4, in <module>
+    import baseL as parent
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4L_20261216\service\..\baseL.py", line 1, in <module>
+    from loc import *
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4L_20261216\service\..\loc.py", line 3, in <module>
+    base=Path(__file__).resolve().parent
+         ^^^^
+NameError: name 'Path' is not defined

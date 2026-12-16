@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\�ĵ�\ChatGPT\Paraxis\M4K2_20261216\assembly.py", line 49, in <module>
+    poses=json.loads((K/'K01.html').read_text().split(',poses=')[1].split(',cent=')[0])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\python_exe_doc\Lib\pathlib.py", line 1028, in read_text
+    return f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0x80 in position 1883: illegal multibyte sequence

@@ -1,0 +1,34 @@
+joint C 2 [62.36636351 71.91270196  0.        ]
+joint C 3 [62.36636351 71.91270196  0.        ]
+joint D 2 [67.45798693 88.67119036  0.        ]
+joint D 3 [67.45798693 88.67119036  0.        ]
+60 1.0625954018905759e-05
+K03_structure per-solid sum -1.6981516637315508e-07 volume_gate True
+76 0.02055481157731265
+K03 per-solid sum -0.030866476841538315 volume_gate False
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+ Step File Name : K03_structure.step(57713 ents)  Write  Done
+
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+ Step File Name : K03.step(235387 ents)  Write  Done
+

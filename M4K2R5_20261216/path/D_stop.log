@@ -1,0 +1,25 @@
+t 6.5 front/metal/remainder 27808.569396772564 37741.95050929707 33415.557819702 removed 1663.1166043884732 (1, True, 101.903) (1, True, 90.222)
+machined (1, True, 101.191) (1, True, 90.222)
+delta 0 -0.006294571379839908
+delta 1 0.014802999416133389
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+ Step File Name : P6D.step(38689 ents)  Write  Done
+
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R5_20261216\path\finish.py", line 10, in <module>
+    arr=export('P6D.step',parts)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R5_20261216\path\path6.py", line 18, in export
+    print('delta',i,vol(s)-vol(q),flush=True);assert abs(vol(s)-vol(q))<.01
+                                                     ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

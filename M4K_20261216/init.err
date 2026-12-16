@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K_20261216\rays.py", line 193, in <module>
+    runset('focus',[(i,1,m,di,fr,k,step,en) for i in [46,78,82] for m,di,fr,k,step,en in [('20/17',6,False,0,.125,0),('20/17',6,True,0,.125,0),('20/17',6,True,0,.0625,0),('16/10',6,True,0,.125,0),('22/19',6,True,0,.125,0),('20/17',6,True,1e6,.125,0),('20/17',6,True,3e5,.125,0),('20/17',6,True,0,.125,1),('20/17',12,True,0,.125,0),('22/19',12,True,0,.125,0)]])
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K_20261216\rays.py", line 189, in runset
+    r=run(src[i],step,'CPD',fit,mode=mode,pc=di,pd=di,free=fr,rootK=k,ends=en)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K_20261216\rays.py", line 53, in run
+    sr,=[i for i in stiff if i['mode']==mode and int(i['new'])==new]
+    ^^^
+ValueError: not enough values to unpack (expected 1, got 0)

@@ -1,0 +1,9 @@
+flex 0.0006296238885120968 slope 3.5107714914704315e-05
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R9_20261216\stiff10.py", line 26, in <module>
+    vals=[h.solve_part(j,chain[j],12,P0,ecc)for j in (392,398,401,408,414)for ecc in (0,1,-1)]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R9_20261216\thread\kernel.py", line 71, in solve_part
+    v=eq(sol.x,True);assert v['res']<1e-6,v
+                            ^^^^^^^^^^^^^
+AssertionError: {'row': 401, 'idx': 1313, 'sign': '-1', 'err': '-20', 'dead': -1, 'P': 1200, 'n': 12, 'ecc': 0, 'contact': np.float64(1.0000000000000002), 'arc': np.float64(1.0000000000000002), 'edge': np.float64(7.730459185134011), 'j': 0, 'bolt': np.float64(1333.5051474955308), 'pmax': np.float64(149.33409868534548), 'res': np.float64(7.90625829694136e-06)}

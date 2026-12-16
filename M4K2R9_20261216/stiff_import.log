@@ -1,0 +1,6 @@
+flex 0.0006296238885120968 slope 3.5107714914704315e-05
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R9_20261216\stiff10.py", line 21, in <module>
+    h.kb=1/(c+(l1/a(dia)+l2/a(tail,3))/210000)
+    ^^^^
+AttributeError: 'int' object has no attribute 'kb'

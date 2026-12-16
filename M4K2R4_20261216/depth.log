@@ -1,0 +1,11 @@
+True pair [(2, np.float64(138.74), np.float64(65.31)), (3, np.float64(152.26), np.float64(84.16)), (4, np.float64(165.16), np.float64(102.17)), (5, np.float64(177.56), np.float64(119.5))]
+True single [(2, np.float64(180.74), np.float64(107.31)), (3, np.float64(197.0), np.float64(128.9)), (4, np.float64(212.72), np.float64(149.74)), (5, np.float64(228.01), np.float64(169.94))]
+False pair [(2, np.float64(194.53), np.float64(122.85)), (3, np.float64(210.84), np.float64(144.41)), (4, np.float64(226.66), np.float64(165.29)), (5, np.float64(242.09), np.float64(185.57))]
+False single [(2, np.float64(261.45), np.float64(189.77)), (3, np.float64(280.28), np.float64(213.86)), (4, np.float64(298.94), np.float64(237.57)), (5, np.float64(317.39), np.float64(260.87))]
+pin {'tol': 0.02, 'arc': 0.25, 'F': 347.3818608912815, 'bearing': 48.06776239028744, 'bending': 184.2224140310922, 'ret': 0.30999999999999994, 'free': 0.009999999999999981}
+OC drift um [(20000, 29.55653270292713), (100000, 42.46844939772828)]
+key patch 1034.1544429970825 153721.5733729293
+foot 2 {'stick': 1311.25, 'ext': 422.8, 'shear': 199.51, 'sumF': 634.93, 'peak': 424.98, 'bearing': 49.19, 'bend': 43.9, 'singlePressure': 73.49, 'singleBend': 65.59}
+foot 5 {'stick': 1311.25, 'ext': 422.8, 'shear': 199.51, 'sumF': 634.93, 'peak': 634.93, 'bearing': 73.49, 'bend': 65.59, 'singlePressure': 73.49, 'singleBend': 65.59}
+challenge 2 {'stick': 3653.46, 'ext': 879.78, 'shear': 235.65, 'sumF': 2046.67, 'peak': 895.56, 'bearing': 103.65, 'bend': 92.52, 'singlePressure': 236.88, 'singleBend': 211.43}
+challenge 5 {'stick': 3653.46, 'ext': 879.78, 'shear': 235.65, 'sumF': 2046.67, 'peak': 1215.56, 'bearing': 140.69, 'bend': 125.57, 'singlePressure': 236.88, 'singleBend': 211.43}

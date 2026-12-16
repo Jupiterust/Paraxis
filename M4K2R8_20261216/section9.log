@@ -1,0 +1,12 @@
+C 6 [('foot', np.float64(108.09), 6.3), ('normal', np.float64(33.05), 6.3), ('challenge', np.float64(190.7), 6.3)]
+C 10.31 [('foot', np.float64(77.47), 11.5), ('normal', np.float64(24.99), 11.5), ('challenge', np.float64(144.57), 11.5)]
+C 17.1 [('foot', np.float64(66.88), 22.99), ('normal', np.float64(22.61), 22.99), ('challenge', np.float64(129.33), 22.99)]
+C 19 [('foot', np.float64(66.88), 22.99), ('normal', np.float64(22.61), 22.99), ('challenge', np.float64(129.33), 22.99)]
+C 23 [('foot', np.float64(72.64), 35.0), ('normal', np.float64(24.87), 35.0), ('challenge', np.float64(135.26), 35.0)]
+D 6 [('foot', np.float64(73.08), 8.4), ('normal', np.float64(45.35), 8.4), ('challenge', np.float64(140.77), 8.4)]
+D 10.31 [('foot', np.float64(64.42), 14.1), ('normal', np.float64(39.81), 14.1), ('challenge', np.float64(125.09), 14.1)]
+D 17.1 [('foot', np.float64(66.23), 22.01), ('normal', np.float64(40.35), 22.01), ('challenge', np.float64(127.4), 22.99)]
+D 19 [('foot', np.float64(66.23), 22.01), ('normal', np.float64(40.35), 22.01), ('challenge', np.float64(127.4), 22.99)]
+D 23 [('foot', np.float64(65.97), 23.1), ('normal', np.float64(40.3), 23.1), ('challenge', np.float64(128.1), 35.0)]
+D 54 [('foot', np.float64(66.93), 57.75), ('normal', np.float64(41.2), 57.75), ('challenge', np.float64(152.74), 57.75)]
+tool {'j': 'C', 'i': 2, 'k': 'B', 'n': 'insert', 'gap': 0.34999999999062936}

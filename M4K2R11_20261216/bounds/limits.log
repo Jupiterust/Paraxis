@@ -1,0 +1,8 @@
+{'arm': 2, 'group': 'challenge', 'P': 1250, 'reserve': 0, 'dev': np.float64(0.09108800171013832), 'dN': np.float64(113.86000213767291), 'corner': np.int64(12), 'signs': '--++--', 'h': 164, 'share': 0, 'sg': -1, 'lo5': np.float64(0.4941360131804551)}
+{'arm': 2, 'group': 'challenge', 'P': 1250, 'reserve': 0.25, 'dev': np.float64(0.07031624796689503), 'dN': np.float64(87.8953099586188), 'corner': np.int64(12), 'signs': '--++--', 'h': 164, 'share': 0, 'sg': -1, 'lo5': np.float64(0.4941360131804551)}
+{'arm': 2, 'group': 'challenge', 'P': 1250, 'reserve': 0.5, 'dev': np.float64(0.04951160571562505), 'dN': np.float64(61.889507144531315), 'corner': np.int64(12), 'signs': '--++--', 'h': 164, 'share': 0, 'sg': -1, 'lo5': np.float64(0.4941360131804551)}
+{'arm': 3, 'group': 'challenge', 'P': 1250, 'reserve': 0, 'dev': np.float64(0.09109957656239369), 'dN': np.float64(113.87447070299211), 'corner': np.int64(48), 'signs': '++----', 'h': 166, 'share': 0, 'sg': -1, 'lo5': np.float64(0.4957153345355634)}
+{'arm': 3, 'group': 'challenge', 'P': 1250, 'reserve': 0.25, 'dev': np.float64(0.07038633833905895), 'dN': np.float64(87.9829229238237), 'corner': np.int64(48), 'signs': '++----', 'h': 166, 'share': 0, 'sg': -1, 'lo5': np.float64(0.4957153345355634)}
+{'arm': 3, 'group': 'challenge', 'P': 1250, 'reserve': 0.5, 'dev': np.float64(0.04964424925191648), 'dN': np.float64(62.055311564895604), 'corner': np.int64(48), 'signs': '++----', 'h': 166, 'share': 0, 'sg': -1, 'lo5': np.float64(0.4957153345355634)}
+C arm 1408 24 2.0976465009425738e-10
+DP05 120 5.684341886080802e-14

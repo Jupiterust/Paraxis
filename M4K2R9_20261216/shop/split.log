@@ -1,0 +1,15 @@
+band missing 0 1.5987211554602254e-14
+band missing 1 1.4654943925052066e-14
+band missing 2 1.6431300764452317e-14
+band missing 3 1.4210854715202004e-14
+band missing 4 1.7763568394002505e-14
+band missing 5 1.3322676295501878e-14
+rho 1.5778409090909091
+{'group': 'foot', 'mu': 0.18, 'mode': 'tilt', 'P': np.float64(1392.680241682901), 'row': np.int64(265), 'j': np.int64(0), 'n': np.float64(-85.42032627901546), 'peak': np.float64(99.15718528457519), 'M': np.float64(2062.648173338972)}
+{'group': 'foot', 'mu': 0.18, 'mode': 'friction', 'P': np.float64(1943.5534932638743), 'row': np.int64(265), 'j': np.int64(0), 'n': np.float64(-85.42032627901546), 'peak': np.float64(99.15718528457519), 'M': np.float64(2062.648173338972)}
+{'group': 'challenge', 'mu': 0.18, 'mode': 'tilt', 'P': np.float64(3096.4446170641977), 'row': np.int64(174), 'j': np.int64(0), 'n': np.float64(350.87556107991327), 'peak': np.float64(208.55972299255308), 'M': np.float64(4332.071175266113)}
+{'group': 'challenge', 'mu': 0.18, 'mode': 'friction', 'P': np.float64(4255.109744800604), 'row': np.int64(174), 'j': np.int64(0), 'n': np.float64(350.87556107991327), 'peak': np.float64(208.55972299255308), 'M': np.float64(4332.071175266113)}
+{'group': 'Q1', 'mu': 0.18, 'mode': 'tilt', 'P': np.float64(858.1623609049441), 'row': np.int64(94), 'j': np.int64(0), 'n': np.float64(63.951717128297204), 'peak': np.float64(60.351519323442936), 'M': np.float64(1253.1380441862207)}
+{'group': 'Q1', 'mu': 0.18, 'mode': 'friction', 'P': np.float64(1193.448579368516), 'row': np.int64(94), 'j': np.int64(0), 'n': np.float64(63.951717128297204), 'peak': np.float64(60.351519323442936), 'M': np.float64(1253.1380441862207)}
+{'group': '450', 'mu': 0.18, 'mode': 'tilt', 'P': np.float64(448.05239347881377), 'row': np.int64(190), 'j': np.int64(0), 'n': np.float64(31.796557605095852), 'peak': np.float64(31.63366452436345), 'M': np.float64(656.7854864893833)}
+{'group': '450', 'mu': 0.18, 'mode': 'friction', 'P': np.float64(623.7949741697219), 'row': np.int64(190), 'j': np.int64(0), 'n': np.float64(31.796557605095852), 'peak': np.float64(31.63366452436345), 'M': np.float64(656.7854864893833)}

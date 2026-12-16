@@ -1,0 +1,28 @@
+ready
+L1 (np.float64(110.0), 'L2')
+axial25 {'motor': 'L1', 'neighbor': 'L2', 'probe': 'axial25', 'object': 'pcb', 'axialGap': np.float64(-8.400027999999992), 'mesh': 0.0}
+radial45 {'motor': 'L1', 'neighbor': 'L2', 'probe': 'radial45', 'object': 'heads', 'axialGap': np.float64(16.700000000000003), 'mesh': 16.700000000000003}
+plate25 {'motor': 'L1', 'neighbor': 'L2', 'probe': 'plate25', 'object': 'heads', 'axialGap': np.float64(-1.1999999999999886), 'mesh': 0.0}
+L2 (np.float64(110.0), 'L1')
+axial25 {'motor': 'L2', 'neighbor': 'L1', 'probe': 'axial25', 'object': 'pcb', 'axialGap': np.float64(-8.400028000000006), 'mesh': 0.0}
+radial45 {'motor': 'L2', 'neighbor': 'L1', 'probe': 'radial45', 'object': 'heads', 'axialGap': np.float64(16.700000000000017), 'mesh': 16.700000000000003}
+plate25 {'motor': 'L2', 'neighbor': 'L1', 'probe': 'plate25', 'object': 'heads', 'axialGap': np.float64(-1.1999999999999886), 'mesh': 0.0}
+L3 (np.float64(98.0), 'R4')
+axial25 {'motor': 'L3', 'neighbor': 'R4', 'probe': 'axial25', 'object': 'pcb', 'axialGap': np.float64(-14.700000000000003), 'mesh': 0.0}
+radial45 {'motor': 'L3', 'neighbor': 'R4', 'probe': 'radial45', 'object': 'heads', 'axialGap': np.float64(4.699999999999996), 'mesh': 4.699999999999996}
+plate25 {'motor': 'L3', 'neighbor': 'R4', 'probe': 'plate25', 'object': 'rear', 'axialGap': np.float64(-2.8000000000000043), 'mesh': 0.0}
+L4 None
+R1 (np.float64(110.0), 'R2')
+axial25 {'motor': 'R1', 'neighbor': 'R2', 'probe': 'axial25', 'object': 'pcb', 'axialGap': np.float64(-8.400028000000006), 'mesh': 0.0}
+radial45 {'motor': 'R1', 'neighbor': 'R2', 'probe': 'radial45', 'object': 'heads', 'axialGap': np.float64(16.700000000000017), 'mesh': 16.700000000000003}
+plate25 {'motor': 'R1', 'neighbor': 'R2', 'probe': 'plate25', 'object': 'heads', 'axialGap': np.float64(-1.1999999999999886), 'mesh': 0.0}
+R2 (np.float64(110.0), 'R1')
+axial25 {'motor': 'R2', 'neighbor': 'R1', 'probe': 'axial25', 'object': 'pcb', 'axialGap': np.float64(-8.400027999999992), 'mesh': 0.0}
+radial45 {'motor': 'R2', 'neighbor': 'R1', 'probe': 'radial45', 'object': 'heads', 'axialGap': np.float64(16.700000000000003), 'mesh': 16.700000000000003}
+plate25 {'motor': 'R2', 'neighbor': 'R1', 'probe': 'plate25', 'object': 'heads', 'axialGap': np.float64(-1.1999999999999886), 'mesh': 0.0}
+R3 None
+R4 (np.float64(98.0), 'L3')
+axial25 {'motor': 'R4', 'neighbor': 'L3', 'probe': 'axial25', 'object': 'pcb', 'axialGap': np.float64(-14.700000000000003), 'mesh': 0.0}
+radial45 {'motor': 'R4', 'neighbor': 'L3', 'probe': 'radial45', 'object': 'heads', 'axialGap': np.float64(4.699999999999996), 'mesh': 4.699999999999996}
+plate25 {'motor': 'R4', 'neighbor': 'L3', 'probe': 'plate25', 'object': 'rear', 'axialGap': np.float64(-2.8000000000000043), 'mesh': 0.0}
+hits 128

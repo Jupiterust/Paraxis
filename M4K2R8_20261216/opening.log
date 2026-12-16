@@ -1,0 +1,13 @@
+flex 0.0006296238885120968 slope 3.5107714914704315e-05
+{'row': 392, 'idx': 1312, 'sign': '-1', 'err': '-20', 'dead': 1, 'P': 1100, 'n': 12, 'ecc': 0, 'contact': np.float64(1.0000000000000002), 'edge': np.float64(-0.08520614057894323), 'j': 0, 'bolt': np.float64(1262.058525103928), 'pmax': np.float64(140.37018530921978), 'res': np.float64(9.094947017729282e-13)}
+{'row': 392, 'idx': 1312, 'sign': '-1', 'err': '-20', 'dead': 1, 'P': 1100, 'n': 12, 'ecc': 1, 'contact': np.float64(0.9999999999999999), 'edge': np.float64(1.0555972698799052), 'j': 0, 'bolt': np.float64(1266.5125419605524), 'pmax': np.float64(136.5674890330439), 'res': np.float64(7.783000910421833e-10)}
+{'row': 398, 'idx': 1312, 'sign': '-1', 'err': '-20', 'dead': 7, 'P': 1100, 'n': 12, 'ecc': 0, 'contact': np.float64(0.9979745370370371), 'edge': np.float64(-0.6390729576648577), 'j': 0, 'bolt': np.float64(1268.5112305134223), 'pmax': np.float64(139.81698857878817), 'res': np.float64(6.821210263296962e-13)}
+Traceback (most recent call last):
+{'row': 398, 'idx': 1312, 'sign': '-1', 'err': '-20', 'dead': 7, 'P': 1100, 'n': 12, 'ecc': 1, 'contact': np.float64(0.9999999999999999), 'edge': np.float64(0.4874459724357678), 'j': 0, 'bolt': np.float64(1273.0259917793428), 'pmax': np.float64(136.01830321264075), 'res': np.float64(2.6716406864579767e-12)}
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R8_20261216\opening9.py", line 53, in <module>
+    v=solve_part(i,r,n,P,ecc);out.append(v)
+      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R8_20261216\opening9.py", line 45, in solve_part
+    v=eq(sol.x,True);assert v['res']<1e-6,v
+                            ^^^^^^^^^^^^^
+AssertionError: {'row': 401, 'idx': 1313, 'sign': '-1', 'err': '-20', 'dead': -1, 'P': 900, 'n': 6, 'ecc': 1, 'contact': np.float64(0.8354334548022738), 'edge': np.float64(-14.383464455221933), 'j': 0, 'bolt': np.float64(1043.9987611126094), 'pmax': np.float64(127.20602844962806), 'res': np.float64(95.40204682729438)}

@@ -1,0 +1,13 @@
+loom {'motor': 'L1', 'step': 0, 'member': 'seatL1', 'd': 3.5}
+7352 474 [{'scene': 'E0', 'host': 'LM1_2', 'member': 'seatL1', 'method': 'mesh', 'd': 0.19999999999998863}, {'scene': 'E0', 'host': 'LM2_2', 'member': 'seatL2', 'method': 'mesh', 'd': 0.19999999999998863}, {'scene': 'E0', 'host': 'LM4_2', 'member': 'seatL4', 'method': 'mesh', 'd': 0.19999999999998863}, {'scene': 'E0', 'host': 'RM1_2', 'member': 'seatR1', 'method': 'mesh', 'd': 0.19999999999998863}]
+seatL1 {'scene': 'E0', 'host': 'LM1_2', 'member': 'seatL1', 'method': 'mesh', 'd': 0.19999999999998863}
+seatL2 {'scene': 'E0', 'host': 'LM2_2', 'member': 'seatL2', 'method': 'mesh', 'd': 0.19999999999998863}
+seatL3 {'scene': 'E0', 'host': 'LM3_2', 'member': 'seatL3', 'method': 'mesh', 'd': 0.20000000000000107}
+seatL4 {'scene': 'E0', 'host': 'LM4_2', 'member': 'seatL4', 'method': 'mesh', 'd': 0.19999999999998863}
+seatR1 {'scene': 'E0', 'host': 'RM1_2', 'member': 'seatR1', 'method': 'mesh', 'd': 0.19999999999998863}
+seatR2 {'scene': 'E0', 'host': 'RM2_2', 'member': 'seatR2', 'method': 'mesh', 'd': 0.19999999999998863}
+seatR3 {'scene': 'E0', 'host': 'RM3_2', 'member': 'seatR3', 'method': 'mesh', 'd': 0.19999999999998863}
+seatR4 {'scene': 'E0', 'host': 'RM4_2', 'member': 'seatR4', 'method': 'mesh', 'd': 0.20000000000000107}
+rail110 {'scene': 'E0', 'host': 'LM2_1', 'member': 'rail110', 'method': 'mesh', 'd': 4.832170353137206}
+rail170 {'scene': 'E0', 'host': 'LM4_1', 'member': 'rail170', 'method': 'mesh', 'd': 4.832182647221833}
+inside 45 16 0

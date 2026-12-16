@@ -1,0 +1,32 @@
+before 252.14241663014
+plate (1, True, 13.317) [-57.4, -42.1, -54.0, 57.4, -40.1, 54.0]
+Loose12 251.9540782179282 24.735008052170635 (1, True, 0.067)
+ok Loose12
+Lock12 251.95408500576178 24.735152167532725 (1, True, 0.067)
+ok Lock12
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+ Step File Name : Loose12.step(110600 ents)  Write  Done
+
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+ Step File Name : Lock12.step(119684 ents)  Write  Done
+

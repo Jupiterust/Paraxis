@@ -1,0 +1,2 @@
+K10 refined peak, upper increment probe, rate 2230.1561481709996 216.1007090133453 19.451753100968347
+AssertionError ties11.py L51, displacement origin should use q[0]/k+g[0]-delta[0]; initially used negative Lagrange multiplier (different reference).

@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="zh"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Paraxis · M4-L 机身集成</title>
+<style>body{margin:auto;background:#eff3f6;color:#113347;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;max-width:1500px;padding:2.5vw}header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:.65em}header{justify-content:space-between;border-top:4px solid;padding-top:15px}b,small{letter-spacing:.15em}h1{font-size:clamp(21px,2.3vw,38px);margin:.2em 0 .55em}section{display:grid;grid-template-columns:1fr 225px;gap:18px;margin-top:14px}main,aside{min-width:0;background:#fff;border:1px solid #d6dfe4;border-radius:14px;overflow:hidden}aside{padding:18px}canvas{display:block;width:100%;height:61vh;touch-action:none;cursor:grab}button{padding:8px 14px;font:inherit;cursor:pointer;border:1px solid #c3cdd1;background:white;color:inherit;border-radius:8px}.on{color:white;background:#12374b;border-color:#12374b}aside button{display:block;border:0;width:100%;text-align:left;padding:5px 0}i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:9px}.off{opacity:.3;text-decoration:line-through}p,footer{color:#527080;font-size:14px}footer{justify-content:space-between;margin:14px 0}strong{display:block;font-size:26px;margin-top:15px}hr{border:0;border-bottom:1px solid #d9e3e7}a{color:#057775}@media(max-width:760px){section{display:block}canvas{height:49vh}aside{margin-top:10px}aside button{width:48%;display:inline-block}}</style>
+<header><b>PARAXIS　 /　 M4-L　 /　 E0</b><small>工程候选　·　设计审查</small></header><h1>八机安装与机身双横梁</h1>
+<nav><button id=b>局部加强 B</button><button id=a>薄片 A</button>　<button id=whole>上部总成</button><button id=drive>八机</button><button id=frame>骨架</button><button id=side>端视</button><button id=reset>复位</button></nav>
+<section><main><canvas id=cv></canvas></main><aside>按部件显示<hr><div id=list></div><hr><strong id=mass></strong><small>净增质量 · 不含接头</small><p id=note></p><p>红色为线束代理。横梁与支耳按贴合展示。未设计锁紧件，未放行制造。</p></aside></section>
+<footer><span>拖动旋转　·　滚轮缩放　·　左右各四个机位</span><a href="REPORT.md">打开审核报告</a></footer>
+<script>
+const $=k=>document.getElementById(k),cv=$('cv'),ctx=cv.getContext('2d')
+const labels=['横梁','搭片与支耳','线束包络','球面臂与铰','上游杆与轴座','编码器板','打印余壳','法兰与支承','拉紧件与螺头'], colors=[0x166b82,0xe79226,0xc6364c,0x67879d,0x405065,0x168367,0x97a7b9,0x445260,0xc0a061]
+function dec(a,t){return new t(Uint8Array.from(atob(a),c=>c.charCodeAt(0)).buffer)}
+let items=(DATA).map(([k,i,t,x,j])=>[k,i,t,dec(x,Int16Array),dec(j,Uint32Array)])
+let hide=new Set(),mode='whole',tag='B',yaw,pitch,scale,drag,wait=false,buttons=[]
+labels.forEach((s,i)=>{let b=document.createElement('button');b.innerHTML='<i style="background:#'+colors[i].toString(16).padStart(6,'0')+'"></i>'+s;b.onclick=()=>{if(hide.has(i))hide.delete(i);else hide.add(i);update()};$('list').appendChild(b);buttons.push(b)})
+function update(){if(!wait){wait=true;requestAnimationFrame(draw)}}
+function draw(){wait=false;buttons.forEach((b,i)=>b.classList.toggle('off',hide.has(i)));for(let k of ['whole','drive','frame','side'])$(k).classList.toggle('on',mode===k)
+$('b').classList.toggle('on',!!tag);$('a').classList.toggle('on',!tag);$('mass').textContent=tag?'429.97 g':'284.68 g';$('note').textContent=tag?'B　八处局部厚弧，保留原六孔与工具口。':'A　2 mm 薄片接双耳，作为刚度对照。'
+let w=cv.width=Math.round(cv.clientWidth*1.4),h=cv.height=Math.round(cv.clientHeight*1.4),im=ctx.createImageData(w,h),data=im.data,depth=new Float32Array(w*h).fill(-1e9)
+let A=Math.cos(yaw),B=Math.sin(yaw),C=Math.cos(pitch),D=Math.sin(pitch),zoom=scale*Math.min(w/(mode=='side'?265:620),h/(mode=='whole'?515:mode=='side'?264:380))
+for(let [name,i,t,v,idx] of items){
+if(hide.has(i)||i==1&&t!==tag)continue
+let col=colors[i],vv=new Float32Array(v.length)
+for(let l=0;l<v.length;l+=3){
+let u=v[l]*.01+(mode=='whole'?14:12),r=v[l+1]*.01,f=v[l+2]*.01+(mode=='whole'?85:-10),q=B*u+A*r
+vv[l]=w*.5+(A*u-B*r)*zoom;vv[l+1]=h*.5-(D*q+C*f)*zoom;vv[l+2]=(D*f-C*q)*zoom}
+for(let m=0;m<idx.length;m+=3){
+let X=[],Y=[],Z=[]
+for(let k=m;k<m+3;k++){let l=3*idx[k];X.push(vv[l]);Y.push(vv[l+1]);Z.push(vv[l+2])}
+RASTER
+ctx.putImageData(im,0,0);cv.dataset.ready='ok'}
+cv.onpointerdown=e=>{drag=e;cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(drag){yaw+=(e.clientX-drag.clientX)*.008;pitch+=(e.clientY-drag.clientY)*.008;drag=e;update()}};cv.onpointerup=cv.onpointercancel=()=>drag=null;cv.onwheel=e=>{e.preventDefault();scale=Math.min(9,Math.max(.35,scale*Math.exp(-e.deltaY*.001)));update()}
+function show(){scale=1;hide=new Set(mode==='whole'?[]:mode==='frame'?[2,3,4,5,6,7,8]:[3,4]);yaw=mode==='side'?0:1.13;pitch=mode==='side'?0:.38;update()}
+for(let k of ['whole','frame','drive','side'])$(k).onclick=()=>{mode=k;show()};$('a').onclick=()=>{tag='';update()};$('b').onclick=()=>{tag='B';update()};$('reset').onclick=show;window.onresize=update;show()
+</script></html>

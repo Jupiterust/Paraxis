@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R11_20261216\solid12.py", line 15, in <module>
+    assert abs(vol(x)+vol(y)-2*common6(x,y))<1e-5
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

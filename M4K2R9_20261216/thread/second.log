@@ -1,0 +1,6 @@
+flex 0.0006296238885120968 slope 3.5107714914704315e-05
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R9_20261216\thread\upper10.py", line 12, in <module>
+    data=readcsv(root9/'chain.csv')
+                 ^^^^^
+NameError: name 'root9' is not defined

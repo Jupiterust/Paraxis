@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R5_20261216\contain6.py", line 2, in <module>
+    from OCP.TopTools import TopTools_ListOfShape
+ImportError: cannot import name 'TopTools_ListOfShape' from 'OCP.TopTools' (C:\Users\TX\AppData\Local\Temp\Paraxis_k3libs_20261216_101855\OCP\TopTools\__init__.py)

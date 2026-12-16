@@ -1,0 +1,13 @@
+flex 0.0006296238885120968 slope 3.5107714914704315e-05
+C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R10_20261216\exact11.py:38: RuntimeWarning: invalid value encountered in divide
+  shift=ecc*(Q/np.linalg.norm(Q,axis=1)[:,None]*.04-.9*diff)
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R10_20261216\mix11.py", line 20, in <module>
+    go('ref',j,e,-1,K,np.ones(6)*1200)
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R10_20261216\mix11.py", line 13, in go
+    d,w=h.case(j,data[j],P,e,kb)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4K2R10_20261216\exact11.py", line 44, in case
+    assert np.max(np.linalg.norm(shift,axis=1))<.56
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,13 @@
+dF 7.175722860252555e-11
+dM 8.866997361282227e-09
+lower half kg, net target N 2.68802512472 94.4109470529936
+foot max diff N 0.4831786770121653
+{'scene': 'S0', 'start': 704, 'end': 735, 'world_diff_N': np.float64(0.0005258278599444794), 'highest_M_case': 704, 'motor': 'L2', 'peak_M_Nmm': np.float64(21117.77472148657), 'paired_F_N': np.float64(136.44922409887087)}
+{'scene': 'F0', 'start': 544, 'end': 575, 'world_diff_N': np.float64(0.0005258278514356977), 'highest_M_case': 544, 'motor': 'L2', 'peak_M_Nmm': np.float64(21117.774600483895), 'paired_F_N': np.float64(136.44922374049145)}
+{'scene': 'leaf_00001.json', 'start': 0, 'end': 31, 'world_diff_N': np.float64(0.024761325194892235), 'highest_M_case': 0, 'motor': 'L2', 'peak_M_Nmm': np.float64(21108.5595766915), 'paired_F_N': np.float64(136.3942140832589)}
+worldFx -0.00047495061659930116 0.37241491682776484
+worldFy -4.0564318332769744e-05 0.08446193678591563
+worldFz 94.1149150532406 94.41116902459584
+Mx -3.915374691132456e-10 19.235533279071205
+My 202.3632984422452 643.5900127032248
+Mz -50.23000511941055 3.283275873400271e-10
