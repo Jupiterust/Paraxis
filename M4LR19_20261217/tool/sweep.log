@@ -1,0 +1,56 @@
+LC 1 ringFeed 1.195 
+LC 1 ringSeat 0.035 
+LC 1 ringClose 0.001 
+LC 1 tips 0.15 
+LC 1 arm7 0.0 LD_monobloc
+LC 1 arm5 1.5 
+LC 1 arm9 0.0 LW1,LD_monobloc
+LC -1 ringFeed 0.0 seatL1,seatL2
+LC -1 ringSeat 0.035 
+LC -1 ringClose 0.001 
+LC -1 tips 0.0 rail170
+LC -1 arm7 0.0 rail170
+LC -1 arm5 0.0 rail170
+LC -1 arm9 0.0 seatL1,seatL2,rail170
+LD 1 ringFeed 1.195 
+LD 1 ringSeat 0.035 
+LD 1 ringClose 0.001 
+LD 1 tips 0.15 
+LD 1 arm7 1.5 
+LD 1 arm5 1.5 
+LD 1 arm9 1.5 
+LD -1 ringFeed 0.0 LC_beam
+LD -1 ringSeat 0.035 
+LD -1 ringClose 0.001 
+LD -1 tips 0.0 LC_beam
+LD -1 arm7 0.0 LC_beam
+LD -1 arm5 0.0 LC_beam
+LD -1 arm9 0.0 LAC2,LC_beam,LW1,LC_monobloc
+RC 1 ringFeed 1.195 
+RC 1 ringSeat 0.035 
+RC 1 ringClose 0.001 
+RC 1 tips 0.15 
+RC 1 arm7 0.087 
+RC 1 arm5 1.5 
+RC 1 arm9 0.0 RW1,RD_monobloc
+RC -1 ringFeed 0.0 seatR1
+RC -1 ringSeat 0.035 
+RC -1 ringClose 0.001 
+RC -1 tips 0.0 rail170
+RC -1 arm7 0.0 rail170
+RC -1 arm5 0.0 rail170
+RC -1 arm9 0.0 seatR1,seatR2,rail170
+RD 1 ringFeed 1.195 
+RD 1 ringSeat 0.035 
+RD 1 ringClose 0.001 
+RD 1 tips 0.15 
+RD 1 arm7 1.5 
+RD 1 arm5 1.5 
+RD 1 arm9 1.5 
+RD -1 ringFeed 0.0 RC_beam
+RD -1 ringSeat 0.035 
+RD -1 ringClose 0.001 
+RD -1 tips 0.0 RC_beam
+RD -1 arm7 0.0 RC_beam
+RD -1 arm5 0.0 RC_beam
+RD -1 arm9 0.0 RC_beam,RW1,RC_monobloc

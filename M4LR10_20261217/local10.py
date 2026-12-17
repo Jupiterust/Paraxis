@@ -1,0 +1,44 @@
+from couple10 import *
+import csv,itertools
+from pathlib import Path
+# Check reaction and displacement on the original contact planes from the printed poses.
+for r in rd('frame/wing'):
+ b=float(r['b']);T=float(r['T'])/(2 if r['mode']=='pair'else 1)
+ hi=np.sqrt(2.245**2-2.05**2) if r['mode']=='biased' else b/2
+ y=np.linspace(hi-b,hi,4097)
+ p=T/np.trapezoid(np.sqrt(2.245**2-y*y)-2.05,y)
+ M=T*(.385 if r['style']=='R8' else .4875);th=.875 if r['style']=='R10' else .675
+ vm=np.sqrt((M/(b*th**2/6))**2+3*(1.5*T/(b*th))**2)
+ assert abs(p-float(r['p']))<.001 and abs(vm-float(r['vm']))<1e-8
+print('wing',len(rd('frame/wing')))
+# compare ring load by virtual work against axial stop displacements
+r=rd('hub/ring10')
+for tag in options:
+ d=np.load(tag+'.npz')
+ S=[t for t in r if t['tag']==tag]
+ a,b,q,W,z,D=[d[k]for k in ('a','b','q','W','z','drag')]
+ R=lambda k:np.array([float(t[k]) for t in S]).reshape(104,4).T
+ f2,f3=R('F2'),R('F3')
+ assert abs(W-f2-f3).max()<1e-8 and abs((q-f3)*z-D*abs(z)).max()<1e-7
+ loc=options[tag].get('loc',.05);free=options[tag].get('free',.58)
+ g1=np.array([loc,loc,free,free])[:,None];g2=np.array([free,free,loc,loc])[:,None]
+ assert abs(f2*(a+np.sign(f2)*g1)).max()<1e-7 and abs(f3*(b+np.sign(f3)*g2)).max()<1e-7
+ assert abs(R('ring')-np.maximum(np.maximum(f2,-f3),0)).max()<1e-8
+print('ring',len(r),max(float(t['ring'])for t in r))
+from scipy.linalg import eigvalsh
+d=np.load('arm/fineRC2_2.4.npz');M=d['M'];C=d['C']
+checks=[]
+for tag in ['QN','QS','RN','RS','RF','RE','edge41']:
+ a=np.load(tag+'.npz')
+ loads=np.concatenate([a['w'][0],a['w'][4]],axis=1)
+ peak=np.zeros(len(C))
+ for f in np.array_split(loads.T,13):
+  s=M@f.T
+  J2=np.sum(s[:,3:]**2,axis=1)+.5*((s[:,:3]-s[:,:3].mean(1,keepdims=True))**2).sum(1)
+  peak=np.maximum(peak,np.sqrt(3*J2.max(1)))
+ r=next(t for t in rd('arm/stress10') if t['model'].startswith('fineR') and t['tag']==tag)
+ assert abs(peak.max()-float(r['peak']))<1e-6 and abs(peak[C[:,1]<17].max()-float(r['eye']))<1e-6
+ checks.append(dict(tag=tag,peak=peak.max(),eye=peak[C[:,1]<17].max(),x=C[peak.argmax(),0],y=C[peak.argmax(),1]))
+wr('fineAudit',checks)
+print(checks[3])
+

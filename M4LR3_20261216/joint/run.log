@@ -1,0 +1,40 @@
+L3 110 752 [  -153.95986905    -74.16555008    -37.75756743 -11547.84645018
+   1821.03638982   8323.72410273]
+baseline wall_P=196.83 pin_B=319.32 pin_S=120.67 ear_P=78.98 root=82.21
+plate_only wall_P=133.0 pin_B=356.44 pin_S=120.67 ear_P=78.98 root=82.21
+bore_only wall_P=196.83 pin_B=266.64 pin_S=83.54 ear_P=78.98 root=82.21
+plate_bore wall_P=133.0 pin_B=297.65 pin_S=83.54 ear_P=78.98 root=82.21
+full wall_P=133.0 pin_B=252.4 pin_S=85.01 ear_P=109.59 root=119.77
+minus_unseated wall_P=197.48 pin_B=220.85 pin_S=85.01 ear_P=109.59 root=119.77
+plus_unseated wall_P=154.62 pin_B=252.4 pin_S=85.01 ear_P=109.59 root=119.77
+neither_plate wall_P=196.83 pin_B=220.85 pin_S=85.01 ear_P=109.59 root=119.77
+outer_04 wall_P=133.0 pin_B=297.65 pin_S=83.54 ear_P=107.7 root=125.53
+outer_08 wall_P=133.0 pin_B=341.48 pin_S=82.15 ear_P=105.91 root=131.16
+missing_0_0 wall_P=136.45 pin_B=257.35 pin_S=86.68 ear_P=111.74 root=291.76
+missing_0_1 wall_P=111.06 pin_B=210.0 pin_S=70.73 ear_P=91.18 root=274.92
+missing_1_0 wall_P=111.61 pin_B=211.89 pin_S=71.37 ear_P=92.0 root=200.71
+missing_1_1 wall_P=136.83 pin_B=259.3 pin_S=87.33 ear_P=112.59 root=206.34
+t2.2_d2.5 wall_P=133.0 pin_B=268.09 pin_S=98.67 ear_P=109.59 root=119.77
+t2.2_d3 wall_P=133.0 pin_B=302.26 pin_S=122.79 ear_P=109.59 root=119.77
+t2.4_d2 wall_P=133.0 pin_B=263.85 pin_S=84.63 ear_P=100.02 root=107.62
+t2.4_d2.5 wall_P=133.0 pin_B=280.25 pin_S=98.24 ear_P=100.02 root=107.62
+t2.4_d3 wall_P=133.0 pin_B=315.97 pin_S=122.25 ear_P=100.02 root=107.62
+t2.6_d2 wall_P=133.0 pin_B=275.21 pin_S=84.27 ear_P=91.92 root=97.63
+t2.6_d2.5 wall_P=133.0 pin_B=292.32 pin_S=97.81 ear_P=91.92 root=97.63
+t2.6_d3 wall_P=133.0 pin_B=329.57 pin_S=121.72 ear_P=91.92 root=97.63
+t3.0_d2.5 wall_P=133.0 pin_B=316.15 pin_S=96.97 ear_P=78.98 root=82.21
+t3.0_d3 wall_P=133.0 pin_B=356.44 pin_S=120.67 ear_P=78.98 root=82.21
+area and polar 180.67371279842226 8633.692884814765
+{'variant': 'h1.5_1.5_dr0.04_off0', 'plate': 0.5, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'n', 'value': np.float64(73.32710194086323), 'id': np.int64(756)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.5, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'y', 'value': np.float64(187.60822761162225), 'id': np.int64(752)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.5, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'N', 'value': np.float64(196.36352503380286), 'id': np.int64(752)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.5, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'Mt', 'value': np.float64(3805.0988430967363), 'id': np.int64(752)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.5, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'single_N', 'value': np.float64(440.8800855793435), 'id': np.int64(752)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.5, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'peak_MPa', 'value': np.float64(6.161970136097749), 'id': np.int64(752)}
+{'variant': 'h1.5_1.5_dr0.04_off0', 'plate': 0.7, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'n', 'value': np.float64(102.6579427172085), 'id': np.int64(756)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.7, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'y', 'value': np.float64(262.6515186562712), 'id': np.int64(752)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.7, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'N', 'value': np.float64(274.90893504732406), 'id': np.int64(752)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.7, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'Mt', 'value': np.float64(5327.138380335431), 'id': np.int64(752)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.7, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'single_N', 'value': np.float64(617.2321198110808), 'id': np.int64(752)}
+{'variant': 'h1.5_1.5_dr-0.04_off0', 'plate': 0.7, 'station': 'L3', 'angle': 110, 'side': np.float64(-1.0), 'metric': 'peak_MPa', 'value': np.float64(8.62675819053685), 'id': np.int64(752)}
+{'t': 2.2, 'bore': 2, 'plate': 2.92691414733444, 'pins_delta': 11.282637316286038, 'ear_removed': 6.843485865242039, 'delta': 7.366065598378439, 'revised_ear_removed': 5.443805865242039, 'revised_delta': 8.76574559837844}

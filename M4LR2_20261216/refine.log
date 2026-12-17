@@ -1,0 +1,11 @@
+3 1.85 128844
+pads [2240, 83, 77, 81, 87, 89, 87, 83, 81] 9.962627503679922e-13 559.4007240477561
+1 1.85 116601
+pads [2245, 87, 83, 83, 89, 85, 85, 89, 89] 3.4764584615907074e-12 437.1834972078159
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4LR2_20261216\flex.py", line 12, in seat
+    g.mesh.generate(3)
+  File "C:\Users\TX\AppData\Local\Temp\Paraxis_L01_1612\gmsh.py", line 2189, in generate
+    raise Exception(logger.getLastError())
+Exception: PLC Error:  A segment and a facet intersect at point

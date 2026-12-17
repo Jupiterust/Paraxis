@@ -1,0 +1,38 @@
+mass and cg 52.85665699837111 -19.954486572734183 -1.9362073542308103 87.05959967032118
+W CGcombined 6.89502380515402 -1.5006295264498817 -0.14560785187318606 132.319554025943 support -28.55868196769334 -68.56190781837542
+gravity mean 5.779397790978413 -2.331885888401403 Y imbalance + -0.005704372755016809
+eccentric -14.829912631213228 78.14030836482911 373.567188578668 2.122540844196977 91.90572431298057 0.5221916154146623
+eccentric -38.867249870916766 69.39143309855851 433.890891807927 2.4652891579995853 257.64373679325166 1.4638848681434753
+dt 0 min gaps 0.035 0.07 fixed side centered max 0.095 free axial 0.68 full play 0.18000000000000002 engaged 0.10999999999999996 to thin zone 0.07
+dt 40 min gaps 0.022948000000000003 0.057948000000000006 fixed side centered max 0.10705200000000001 free axial 0.5180800000000001 full play 0.204104 engaged 0.08589599999999997 to thin zone 0.04589600000000002
+at 40K 6.89502380515402 effective 10.702902432637952 gap opening 0.24077953693989684 tab combined 8.17351901392922 thin section 40.44969685440234 screw shear 3.901785320272184
+at 40K 20.685071415462062 effective 32.10870729791386 gap opening 0.7223386108196906 tab combined 24.52055704178766 thin section 121.34909056320703 screw shear 11.705355960816554
+pull trial 2.331885888401403 M2 tension 2.6391549572644912 thread 0.873249802036045 ear 14.830794250232922 head pull 0.6185519431088653
+pull trial 13.991315330408417 M2 tension 15.834929743586947 thread 5.23949881221627 ear 88.98476550139752 head pull 3.711311658653192
+pull trial 21.791315330408416 M2 tension 24.662723920417406 thread 8.160460120726349 ear 138.5927655013975 head pull 5.780325918847831
+dt 60 min gaps 0.016922000000000003 0.05192200000000001 fixed side centered max 0.113078 free axial 0.43712000000000006 full play 0.21615600000000001 engaged 0.07384399999999997 to thin zone 0.03384400000000001
+dt 80 min gaps 0.010896000000000003 0.045896000000000006 fixed side centered max 0.119104 free axial 0.35616000000000003 full play 0.22820800000000002 engaged 0.06179199999999996 to thin zone 0.021792000000000006
+tool 200 0.9999999999964202 186.97903635708252
+paths 260 2.165687287052016 128.6343127129583
+sweep 32736 0.6720150365329971 341.30000000000007
+touch 46 0.0 0.0
+{'tag': 'guide', 'dt': -60, 'mask': 6, 'cases': 52, 'rad': np.float64(-0.01581749201145699), 'ax': np.float64(0.07433376249084436), 'miss': np.int64(50), 'case': np.int64(710), 'side': -88, 'rail': 170}
+{'tag': 'guide', 'dt': -60, 'mask': 14, 'cases': 52, 'rad': np.float64(-0.015816701580373044), 'ax': np.float64(0.07433343784606272), 'miss': np.int64(50), 'case': np.int64(718), 'side': -88, 'rail': 170}
+{'tag': 'guide', 'dt': -40, 'mask': 6, 'cases': 52, 'rad': np.float64(0.00796912266040261), 'ax': np.float64(0.07709376249084429), 'miss': np.int64(0), 'case': np.int64(710), 'side': -88, 'rail': 110}
+{'tag': 'guide', 'dt': -40, 'mask': 14, 'cases': 52, 'rad': np.float64(0.007968503278039732), 'ax': np.float64(0.07709343784606268), 'miss': np.int64(0), 'case': np.int64(718), 'side': -88, 'rail': 110}
+{'tag': 'guide', 'dt': 0, 'mask': 6, 'cases': 52, 'rad': np.float64(0.026507737654287933), 'ax': np.float64(0.08261376249084419), 'miss': np.int64(0), 'case': np.int64(710), 'side': -88, 'rail': 110}
+{'tag': 'guide', 'dt': 0, 'mask': 14, 'cases': 52, 'rad': np.float64(0.0265071182719251), 'ax': np.float64(0.08261343784606266), 'miss': np.int64(0), 'case': np.int64(718), 'side': -88, 'rail': 110}
+{'tag': 'guide', 'dt': 40, 'mask': 6, 'cases': 52, 'rad': np.float64(0.03426965278231389), 'ax': np.float64(0.07771332292905934), 'miss': np.int64(0), 'case': np.int64(710), 'side': -88, 'rail': 170}
+{'tag': 'guide', 'dt': 40, 'mask': 14, 'cases': 52, 'rad': np.float64(0.034268442378090125), 'ax': np.float64(0.07771363176036183), 'miss': np.int64(0), 'case': np.int64(718), 'side': -88, 'rail': 170}
+{'tag': 'guide', 'dt': 60, 'mask': 6, 'cases': 52, 'rad': np.float64(0.01672102819423324), 'ax': np.float64(0.07495332292905889), 'miss': np.int64(0), 'case': np.int64(710), 'side': 88, 'rail': 170}
+{'tag': 'guide', 'dt': 60, 'mask': 14, 'cases': 52, 'rad': np.float64(0.01671694099288161), 'ax': np.float64(0.07495363176036147), 'miss': np.int64(0), 'case': np.int64(718), 'side': 88, 'rail': 170}
+{'tag': 'lock', 'dt': -60, 'mask': 6, 'cases': 52, 'rad': np.float64(-0.085817492011457), 'ax': np.float64(0.07433376249084436), 'miss': np.int64(52), 'case': np.int64(710), 'side': -88, 'rail': 170}
+{'tag': 'lock', 'dt': -60, 'mask': 14, 'cases': 52, 'rad': np.float64(-0.08581670158037305), 'ax': np.float64(0.07433343784606272), 'miss': np.int64(52), 'case': np.int64(718), 'side': -88, 'rail': 170}
+{'tag': 'lock', 'dt': -40, 'mask': 6, 'cases': 52, 'rad': np.float64(-0.05333473971787897), 'ax': np.float64(0.07709376249084429), 'miss': np.int64(52), 'case': np.int64(710), 'side': -88, 'rail': 170}
+{'tag': 'lock', 'dt': -40, 'mask': 14, 'cases': 52, 'rad': np.float64(-0.053333949286795065), 'ax': np.float64(0.07709343784606268), 'miss': np.int64(52), 'case': np.int64(718), 'side': -88, 'rail': 170}
+{'tag': 'lock', 'dt': 0, 'mask': 6, 'cases': 52, 'rad': np.float64(0.011630764869277051), 'ax': np.float64(0.08261376249084419), 'miss': np.int64(0), 'case': np.int64(710), 'side': -88, 'rail': 170}
+{'tag': 'lock', 'dt': 0, 'mask': 14, 'cases': 52, 'rad': np.float64(0.011631555300360995), 'ax': np.float64(0.08261343784606266), 'miss': np.int64(0), 'case': np.int64(718), 'side': -88, 'rail': 170}
+{'tag': 'lock', 'dt': 40, 'mask': 6, 'cases': 52, 'rad': np.float64(-0.029957798123863955), 'ax': np.float64(0.07771332292905934), 'miss': np.int64(52), 'case': np.int64(550), 'side': -88, 'rail': 110}
+{'tag': 'lock', 'dt': 40, 'mask': 14, 'cases': 52, 'rad': np.float64(-0.02996145817739755), 'ax': np.float64(0.07771363176036183), 'miss': np.int64(52), 'case': np.int64(558), 'side': -88, 'rail': 110}
+{'tag': 'lock', 'dt': 60, 'mask': 6, 'cases': 52, 'rad': np.float64(-0.052320550417441894), 'ax': np.float64(0.07495332292905889), 'miss': np.int64(52), 'case': np.int64(550), 'side': -88, 'rail': 110}
+{'tag': 'lock', 'dt': 60, 'mask': 14, 'cases': 52, 'rad': np.float64(-0.05232421047097553), 'ax': np.float64(0.07495363176036147), 'miss': np.int64(52), 'case': np.int64(558), 'side': -88, 'rail': 110}

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\�ĵ�\ChatGPT\Paraxis\M4LR4_20261216\make4.py", line 7, in <module>
+    from OCP.TColgp import TColgp_Array1OfPnt
+ImportError: cannot import name 'TColgp_Array1OfPnt' from 'OCP.TColgp' (C:\Users\TX\AppData\Local\Temp\Paraxis_K12_20261216_1609\OCP\TColgp\__init__.py)

@@ -1,0 +1,14 @@
+E0 370
+TypeError: Unregistered type : Bnd_Box::Limits
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4LR2_20261216\module\trace.py", line 43, in <module>
+    a=bbox(v,b)
+      ^^^^^^^^^
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4LR2_20261216\module\trace.py", line 27, in bbox
+    return np.array(b.Get()).reshape(2,3)
+                    ^^^^^^^
+TypeError: Unable to convert function return value to a Python type! The signature was
+	(self: OCP.OCP.Bnd.Bnd_Box) -> Bnd_Box::Limits

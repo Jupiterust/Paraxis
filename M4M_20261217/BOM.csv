@@ -1,0 +1,814 @@
+﻿id,STEP_index,category,name,state,g220,g230,accounted_by,position,model,material,detail,source
+seatL1,0,frame,seatL1,estimated,36.16143777431642,36.16143777431642,,seatL1,shape,Al,density,LR5/build5.py:7-8
+seatR1,1,frame,seatR1,estimated,36.16143777431645,36.16143777431645,,seatR1,shape,Al,density,LR5/build5.py:7-8
+seatL2,2,frame,seatL2,estimated,35.28887035318105,35.28887035318105,,seatL2,shape,Al,density,LR5/build5.py:7-8
+seatR2,3,frame,seatR2,estimated,35.28887035318106,35.28887035318106,,seatR2,shape,Al,density,LR5/build5.py:7-8
+seatL3,4,frame,seatL3,estimated,43.19405643381083,43.19405643381083,,seatL3,shape,Al,density,LR5/build5.py:7-8
+seatR3,5,frame,seatR3,estimated,43.19405643381082,43.19405643381082,,seatR3,shape,Al,density,LR5/build5.py:7-8
+seatL4,6,frame,seatL4,estimated,45.043391945303306,45.043391945303306,,seatL4,shape,Al,density,LR5/build5.py:7-8
+seatR4,7,frame,seatR4,estimated,45.043391945303306,45.043391945303306,,seatR4,shape,Al,density,LR5/build5.py:7-8
+rail110,8,frame,rail110,estimated,107.69006458915983,107.69006458915983,,rail110,shape,Al,density,LR5/build5.py:7-8
+pin_L1_110_0,9,frame,pin_L1_110_0,estimated,2.722107822625722,2.722107822625722,,pin_L1_110_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_L1_110_0,10,frame,sleeve_L1_110_0,estimated,0.8490865591398765,0.8490865591398765,,sleeve_L1_110_0,shape,Al,density,LR5/build5.py:7-8
+pin_L1_110_1,11,frame,pin_L1_110_1,estimated,2.7221078226257243,2.7221078226257243,,pin_L1_110_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_L1_110_1,12,frame,sleeve_L1_110_1,estimated,0.8490865591398774,0.8490865591398774,,sleeve_L1_110_1,shape,Al,density,LR5/build5.py:7-8
+pin_L2_110_0,13,frame,pin_L2_110_0,estimated,2.722107822625718,2.722107822625718,,pin_L2_110_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_L2_110_0,14,frame,sleeve_L2_110_0,estimated,0.8490865591398765,0.8490865591398765,,sleeve_L2_110_0,shape,Al,density,LR5/build5.py:7-8
+pin_L2_110_1,15,frame,pin_L2_110_1,estimated,2.7221078226257207,2.7221078226257207,,pin_L2_110_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_L2_110_1,16,frame,sleeve_L2_110_1,estimated,0.8490865591398769,0.8490865591398769,,sleeve_L2_110_1,shape,Al,density,LR5/build5.py:7-8
+pin_L3_110_0,17,frame,pin_L3_110_0,estimated,3.6684929745655617,3.6684929745655617,,pin_L3_110_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_L3_110_0,18,frame,sleeve_L3_110_0,estimated,0.8490865591398765,0.8490865591398765,,sleeve_L3_110_0,shape,Al,density,LR5/build5.py:7-8
+pin_L3_110_1,19,frame,pin_L3_110_1,estimated,3.6684929745655643,3.6684929745655643,,pin_L3_110_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_L3_110_1,20,frame,sleeve_L3_110_1,estimated,0.8490865591398773,0.8490865591398773,,sleeve_L3_110_1,shape,Al,density,LR5/build5.py:7-8
+pin_L4_110_0,21,frame,pin_L4_110_0,estimated,2.722107822625718,2.722107822625718,,pin_L4_110_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_L4_110_0,22,frame,sleeve_L4_110_0,estimated,0.8490865591398765,0.8490865591398765,,sleeve_L4_110_0,shape,Al,density,LR5/build5.py:7-8
+pin_L4_110_1,23,frame,pin_L4_110_1,estimated,2.7221078226257207,2.7221078226257207,,pin_L4_110_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_L4_110_1,24,frame,sleeve_L4_110_1,estimated,0.8490865591398769,0.8490865591398769,,sleeve_L4_110_1,shape,Al,density,LR5/build5.py:7-8
+pin_R1_110_0,25,frame,pin_R1_110_0,estimated,2.722107822625718,2.722107822625718,,pin_R1_110_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_R1_110_0,26,frame,sleeve_R1_110_0,estimated,0.8490865591398765,0.8490865591398765,,sleeve_R1_110_0,shape,Al,density,LR5/build5.py:7-8
+pin_R1_110_1,27,frame,pin_R1_110_1,estimated,2.722107822625722,2.722107822625722,,pin_R1_110_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_R1_110_1,28,frame,sleeve_R1_110_1,estimated,0.849086559139877,0.849086559139877,,sleeve_R1_110_1,shape,Al,density,LR5/build5.py:7-8
+pin_R2_110_0,29,frame,pin_R2_110_0,estimated,2.7221078226257207,2.7221078226257207,,pin_R2_110_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_R2_110_0,30,frame,sleeve_R2_110_0,estimated,0.8490865591398772,0.8490865591398772,,sleeve_R2_110_0,shape,Al,density,LR5/build5.py:7-8
+pin_R2_110_1,31,frame,pin_R2_110_1,estimated,2.7221078226257247,2.7221078226257247,,pin_R2_110_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_R2_110_1,32,frame,sleeve_R2_110_1,estimated,0.8490865591398774,0.8490865591398774,,sleeve_R2_110_1,shape,Al,density,LR5/build5.py:7-8
+pin_R3_110_0,33,frame,pin_R3_110_0,estimated,3.6684929745655572,3.6684929745655572,,pin_R3_110_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_R3_110_0,34,frame,sleeve_R3_110_0,estimated,0.8490865591398764,0.8490865591398764,,sleeve_R3_110_0,shape,Al,density,LR5/build5.py:7-8
+pin_R3_110_1,35,frame,pin_R3_110_1,estimated,3.66849297456556,3.66849297456556,,pin_R3_110_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_R3_110_1,36,frame,sleeve_R3_110_1,estimated,0.8490865591398765,0.8490865591398765,,sleeve_R3_110_1,shape,Al,density,LR5/build5.py:7-8
+pin_R4_110_0,37,frame,pin_R4_110_0,estimated,2.7221078226257203,2.7221078226257203,,pin_R4_110_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_R4_110_0,38,frame,sleeve_R4_110_0,estimated,0.8490865591398764,0.8490865591398764,,sleeve_R4_110_0,shape,Al,density,LR5/build5.py:7-8
+pin_R4_110_1,39,frame,pin_R4_110_1,estimated,2.7221078226257243,2.7221078226257243,,pin_R4_110_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_R4_110_1,40,frame,sleeve_R4_110_1,estimated,0.8490865591398773,0.8490865591398773,,sleeve_R4_110_1,shape,Al,density,LR5/build5.py:7-8
+rail170,41,frame,rail170,estimated,107.69006458935749,107.69006458935749,,rail170,shape,Al,density,LR5/build5.py:7-8
+pin_L1_170_0,42,frame,pin_L1_170_0,estimated,2.7221078226257256,2.7221078226257256,,pin_L1_170_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_L1_170_0,43,frame,sleeve_L1_170_0,estimated,0.8490865591398773,0.8490865591398773,,sleeve_L1_170_0,shape,Al,density,LR5/build5.py:7-8
+pin_L1_170_1,44,frame,pin_L1_170_1,estimated,2.7221078226257234,2.7221078226257234,,pin_L1_170_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_L1_170_1,45,frame,sleeve_L1_170_1,estimated,0.8490865591398764,0.8490865591398764,,sleeve_L1_170_1,shape,Al,density,LR5/build5.py:7-8
+pin_L2_170_0,46,frame,pin_L2_170_0,estimated,3.6684929745655586,3.6684929745655586,,pin_L2_170_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_L2_170_0,47,frame,sleeve_L2_170_0,estimated,0.8490865591398774,0.8490865591398774,,sleeve_L2_170_0,shape,Al,density,LR5/build5.py:7-8
+pin_L2_170_1,48,frame,pin_L2_170_1,estimated,3.668492974565557,3.668492974565557,,pin_L2_170_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_L2_170_1,49,frame,sleeve_L2_170_1,estimated,0.8490865591398763,0.8490865591398763,,sleeve_L2_170_1,shape,Al,density,LR5/build5.py:7-8
+pin_L3_170_0,50,frame,pin_L3_170_0,estimated,3.668492974565564,3.668492974565564,,pin_L3_170_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_L3_170_0,51,frame,sleeve_L3_170_0,estimated,0.8490865591398772,0.8490865591398772,,sleeve_L3_170_0,shape,Al,density,LR5/build5.py:7-8
+pin_L3_170_1,52,frame,pin_L3_170_1,estimated,3.6684929745655612,3.6684929745655612,,pin_L3_170_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_L3_170_1,53,frame,sleeve_L3_170_1,estimated,0.8490865591398765,0.8490865591398765,,sleeve_L3_170_1,shape,Al,density,LR5/build5.py:7-8
+pin_L4_170_0,54,frame,pin_L4_170_0,estimated,2.722107822625722,2.722107822625722,,pin_L4_170_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_L4_170_0,55,frame,sleeve_L4_170_0,estimated,0.8490865591398767,0.8490865591398767,,sleeve_L4_170_0,shape,Al,density,LR5/build5.py:7-8
+pin_L4_170_1,56,frame,pin_L4_170_1,estimated,2.7221078226257194,2.7221078226257194,,pin_L4_170_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_L4_170_1,57,frame,sleeve_L4_170_1,estimated,0.849086559139876,0.849086559139876,,sleeve_L4_170_1,shape,Al,density,LR5/build5.py:7-8
+pin_R1_170_0,58,frame,pin_R1_170_0,estimated,2.722107822625723,2.722107822625723,,pin_R1_170_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_R1_170_0,59,frame,sleeve_R1_170_0,estimated,0.849086559139877,0.849086559139877,,sleeve_R1_170_0,shape,Al,density,LR5/build5.py:7-8
+pin_R1_170_1,60,frame,pin_R1_170_1,estimated,2.7221078226257194,2.7221078226257194,,pin_R1_170_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_R1_170_1,61,frame,sleeve_R1_170_1,estimated,0.849086559139876,0.849086559139876,,sleeve_R1_170_1,shape,Al,density,LR5/build5.py:7-8
+pin_R2_170_0,62,frame,pin_R2_170_0,estimated,3.668492974565563,3.668492974565563,,pin_R2_170_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_R2_170_0,63,frame,sleeve_R2_170_0,estimated,0.8490865591398776,0.8490865591398776,,sleeve_R2_170_0,shape,Al,density,LR5/build5.py:7-8
+pin_R2_170_1,64,frame,pin_R2_170_1,estimated,3.6684929745655612,3.6684929745655612,,pin_R2_170_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_R2_170_1,65,frame,sleeve_R2_170_1,estimated,0.8490865591398765,0.8490865591398765,,sleeve_R2_170_1,shape,Al,density,LR5/build5.py:7-8
+pin_R3_170_0,66,frame,pin_R3_170_0,estimated,3.6684929745655595,3.6684929745655595,,pin_R3_170_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_R3_170_0,67,frame,sleeve_R3_170_0,estimated,0.8490865591398769,0.8490865591398769,,sleeve_R3_170_0,shape,Al,density,LR5/build5.py:7-8
+pin_R3_170_1,68,frame,pin_R3_170_1,estimated,3.668492974565557,3.668492974565557,,pin_R3_170_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_R3_170_1,69,frame,sleeve_R3_170_1,estimated,0.8490865591398763,0.8490865591398763,,sleeve_R3_170_1,shape,Al,density,LR5/build5.py:7-8
+pin_R4_170_0,70,frame,pin_R4_170_0,estimated,2.722107822625723,2.722107822625723,,pin_R4_170_0,shape,steel,density,LR5/build5.py:7-8
+sleeve_R4_170_0,71,frame,sleeve_R4_170_0,estimated,0.8490865591398772,0.8490865591398772,,sleeve_R4_170_0,shape,Al,density,LR5/build5.py:7-8
+pin_R4_170_1,72,frame,pin_R4_170_1,estimated,2.722107822625723,2.722107822625723,,pin_R4_170_1,shape,steel,density,LR5/build5.py:7-8
+sleeve_R4_170_1,73,frame,sleeve_R4_170_1,estimated,0.8490865591398763,0.8490865591398763,,sleeve_R4_170_1,shape,Al,density,LR5/build5.py:7-8
+key_L1_110,74,frame,key_L1_110,estimated,0.36953549749707015,0.36953549749707015,,key_L1_110,shape,steel,density,LR5/build5.py:7-8
+shoe_L1_110,75,frame,shoe_L1_110,estimated,0.17354018003971736,0.17354018003971736,,shoe_L1_110,shape,steel,density,LR5/build5.py:7-8
+key_L2_110,76,frame,key_L2_110,estimated,0.369535497497069,0.369535497497069,,key_L2_110,shape,steel,density,LR5/build5.py:7-8
+shoe_L2_110,77,frame,shoe_L2_110,estimated,0.1735401800397175,0.1735401800397175,,shoe_L2_110,shape,steel,density,LR5/build5.py:7-8
+key_L3_110,78,frame,key_L3_110,estimated,0.3695354974970699,0.3695354974970699,,key_L3_110,shape,steel,density,LR5/build5.py:7-8
+shoe_L3_110,79,frame,shoe_L3_110,estimated,0.17354018003971736,0.17354018003971736,,shoe_L3_110,shape,steel,density,LR5/build5.py:7-8
+key_L4_110,80,frame,key_L4_110,estimated,0.36953549749706904,0.36953549749706904,,key_L4_110,shape,steel,density,LR5/build5.py:7-8
+shoe_L4_110,81,frame,shoe_L4_110,estimated,0.1735401800397175,0.1735401800397175,,shoe_L4_110,shape,steel,density,LR5/build5.py:7-8
+key_R1_110,82,frame,key_R1_110,estimated,0.3695354974970691,0.3695354974970691,,key_R1_110,shape,steel,density,LR5/build5.py:7-8
+shoe_R1_110,83,frame,shoe_R1_110,estimated,0.17354018003971655,0.17354018003971655,,shoe_R1_110,shape,steel,density,LR5/build5.py:7-8
+key_R2_110,84,frame,key_R2_110,estimated,0.36953549749707015,0.36953549749707015,,key_R2_110,shape,steel,density,LR5/build5.py:7-8
+shoe_R2_110,85,frame,shoe_R2_110,estimated,0.1735401800397165,0.1735401800397165,,shoe_R2_110,shape,steel,density,LR5/build5.py:7-8
+key_R3_110,86,frame,key_R3_110,estimated,0.36953549749706915,0.36953549749706915,,key_R3_110,shape,steel,density,LR5/build5.py:7-8
+shoe_R3_110,87,frame,shoe_R3_110,estimated,0.1735401800397166,0.1735401800397166,,shoe_R3_110,shape,steel,density,LR5/build5.py:7-8
+key_R4_110,88,frame,key_R4_110,estimated,0.36953549749707,0.36953549749707,,key_R4_110,shape,steel,density,LR5/build5.py:7-8
+shoe_R4_110,89,frame,shoe_R4_110,estimated,0.17354018003971655,0.17354018003971655,,shoe_R4_110,shape,steel,density,LR5/build5.py:7-8
+key_L1_170,90,frame,key_L1_170,estimated,0.36953549749706943,0.36953549749706943,,key_L1_170,shape,steel,density,LR5/build5.py:7-8
+shoe_L1_170,91,frame,shoe_L1_170,estimated,0.17354018003971708,0.17354018003971708,,shoe_L1_170,shape,steel,density,LR5/build5.py:7-8
+key_L2_170,92,frame,key_L2_170,estimated,0.3695354974970685,0.3695354974970685,,key_L2_170,shape,steel,density,LR5/build5.py:7-8
+shoe_L2_170,93,frame,shoe_L2_170,estimated,0.17354018003971722,0.17354018003971722,,shoe_L2_170,shape,steel,density,LR5/build5.py:7-8
+key_L3_170,94,frame,key_L3_170,estimated,0.3695354974970693,0.3695354974970693,,key_L3_170,shape,steel,density,LR5/build5.py:7-8
+shoe_L3_170,95,frame,shoe_L3_170,estimated,0.17354018003971713,0.17354018003971713,,shoe_L3_170,shape,steel,density,LR5/build5.py:7-8
+key_L4_170,96,frame,key_L4_170,estimated,0.36953549749706827,0.36953549749706827,,key_L4_170,shape,steel,density,LR5/build5.py:7-8
+shoe_L4_170,97,frame,shoe_L4_170,estimated,0.1735401800397172,0.1735401800397172,,shoe_L4_170,shape,steel,density,LR5/build5.py:7-8
+key_R1_170,98,frame,key_R1_170,estimated,0.36953549749706904,0.36953549749706904,,key_R1_170,shape,steel,density,LR5/build5.py:7-8
+shoe_R1_170,99,frame,shoe_R1_170,estimated,0.1735401800397176,0.1735401800397176,,shoe_R1_170,shape,steel,density,LR5/build5.py:7-8
+key_R2_170,100,frame,key_R2_170,estimated,0.36953549749707004,0.36953549749707004,,key_R2_170,shape,steel,density,LR5/build5.py:7-8
+shoe_R2_170,101,frame,shoe_R2_170,estimated,0.17354018003971744,0.17354018003971744,,shoe_R2_170,shape,steel,density,LR5/build5.py:7-8
+key_R3_170,102,frame,key_R3_170,estimated,0.369535497497069,0.369535497497069,,key_R3_170,shape,steel,density,LR5/build5.py:7-8
+shoe_R3_170,103,frame,shoe_R3_170,estimated,0.17354018003971747,0.17354018003971747,,shoe_R3_170,shape,steel,density,LR5/build5.py:7-8
+key_R4_170,104,frame,key_R4_170,estimated,0.3695354974970698,0.3695354974970698,,key_R4_170,shape,steel,density,LR5/build5.py:7-8
+shoe_R4_170,105,frame,shoe_R4_170,estimated,0.17354018003971752,0.17354018003971752,,shoe_R4_170,shape,steel,density,LR5/build5.py:7-8
+LBC2,106,arms,LBC2,estimated,50.99810912573059,50.99810912573059,,LBC2,shape,Al,density,M4L/mass/parts.csv
+LAC2,107,arms,LAC2,estimated,48.19917511102278,48.19917511102278,,LAC2,shape,Al,density,M4L/mass/parts.csv
+LBC3,108,arms,LBC3,estimated,50.998109124215446,50.998109124215446,,LBC3,shape,Al,density,M4L/mass/parts.csv
+LAC3,109,arms,LAC3,estimated,47.46442701062047,47.46442701062047,,LAC3,shape,Al,density,M4L/mass/parts.csv
+LBD2,110,arms,LBD2,estimated,49.83309705257317,49.83309705257317,,LBD2,shape,Al,density,M4L/mass/parts.csv
+LAD2,111,arms,LAD2,estimated,42.22279214578991,42.22279214578991,,LAD2,shape,Al,density,M4L/mass/parts.csv
+LBD3,112,arms,LBD3,estimated,49.83309704928486,49.83309704928486,,LBD3,shape,Al,density,M4L/mass/parts.csv
+LAD3,113,arms,LAD3,estimated,41.733385940788146,41.733385940788146,,LAD3,shape,Al,density,M4L/mass/parts.csv
+LHC2pin,114,hinges,LHC2pin,estimated,16.09143297874997,16.09143297874997,,LHC2pin,shape,steel,density,M4L/mass/parts.csv
+LHC2mid,115,hinges,LHC2mid,estimated,2.7259398393268826,2.7259398393268826,,LHC2mid,shape,Al,density,M4L/mass/parts.csv
+LHC2b0,116,hinges,LHC2b0,estimated,1.5980061634224625,1.5980061634224625,,LHC2b0,shape,steel,density,M4L/mass/parts.csv
+LHC2b1,117,hinges,LHC2b1,estimated,1.598006163422465,1.598006163422465,,LHC2b1,shape,steel,density,M4L/mass/parts.csv
+LHC2b2,118,hinges,LHC2b2,estimated,1.5980061634224634,1.5980061634224634,,LHC2b2,shape,steel,density,M4L/mass/parts.csv
+LHC2b3,119,hinges,LHC2b3,estimated,1.5980061634224612,1.5980061634224612,,LHC2b3,shape,steel,density,M4L/mass/parts.csv
+LHC2w0,120,hinges,LHC2w0,estimated,0.2850869669426582,0.2850869669426582,,LHC2w0,shape,steel,density,M4L/mass/parts.csv
+LHC2w1,121,hinges,LHC2w1,estimated,0.2850869669426581,0.2850869669426581,,LHC2w1,shape,steel,density,M4L/mass/parts.csv
+LHC2w2,122,hinges,LHC2w2,estimated,0.2850869669426583,0.2850869669426583,,LHC2w2,shape,steel,density,M4L/mass/parts.csv
+LHC2w3,123,hinges,LHC2w3,estimated,0.28508696694266594,0.28508696694266594,,LHC2w3,shape,steel,density,M4L/mass/parts.csv
+LHC3pin,124,hinges,LHC3pin,estimated,16.091432978749975,16.091432978749975,,LHC3pin,shape,steel,density,M4L/mass/parts.csv
+LHC3mid,125,hinges,LHC3mid,estimated,2.725939839326882,2.725939839326882,,LHC3mid,shape,Al,density,M4L/mass/parts.csv
+LHC3b0,126,hinges,LHC3b0,estimated,1.5980061634224625,1.5980061634224625,,LHC3b0,shape,steel,density,M4L/mass/parts.csv
+LHC3b1,127,hinges,LHC3b1,estimated,1.5980061634224625,1.5980061634224625,,LHC3b1,shape,steel,density,M4L/mass/parts.csv
+LHC3b2,128,hinges,LHC3b2,estimated,1.5980061634224594,1.5980061634224594,,LHC3b2,shape,steel,density,M4L/mass/parts.csv
+LHC3b3,129,hinges,LHC3b3,estimated,1.5980061634224607,1.5980061634224607,,LHC3b3,shape,steel,density,M4L/mass/parts.csv
+LHC3w0,130,hinges,LHC3w0,estimated,0.2850869669426581,0.2850869669426581,,LHC3w0,shape,steel,density,M4L/mass/parts.csv
+LHC3w1,131,hinges,LHC3w1,estimated,0.28508696694265817,0.28508696694265817,,LHC3w1,shape,steel,density,M4L/mass/parts.csv
+LHC3w2,132,hinges,LHC3w2,estimated,0.2850869669426581,0.2850869669426581,,LHC3w2,shape,steel,density,M4L/mass/parts.csv
+LHC3w3,133,hinges,LHC3w3,estimated,0.28508696694266716,0.28508696694266716,,LHC3w3,shape,steel,density,M4L/mass/parts.csv
+LHD2pin,134,hinges,LHD2pin,estimated,16.09143297874999,16.09143297874999,,LHD2pin,shape,steel,density,M4L/mass/parts.csv
+LHD2mid,135,hinges,LHD2mid,estimated,2.725939839326881,2.725939839326881,,LHD2mid,shape,Al,density,M4L/mass/parts.csv
+LHD2b0,136,hinges,LHD2b0,estimated,1.5980061634224607,1.5980061634224607,,LHD2b0,shape,steel,density,M4L/mass/parts.csv
+LHD2b1,137,hinges,LHD2b1,estimated,1.5980061634224625,1.5980061634224625,,LHD2b1,shape,steel,density,M4L/mass/parts.csv
+LHD2b2,138,hinges,LHD2b2,estimated,1.5980061634224616,1.5980061634224616,,LHD2b2,shape,steel,density,M4L/mass/parts.csv
+LHD2b3,139,hinges,LHD2b3,estimated,1.598006163422464,1.598006163422464,,LHD2b3,shape,steel,density,M4L/mass/parts.csv
+LHD2w0,140,hinges,LHD2w0,estimated,0.2850869669426613,0.2850869669426613,,LHD2w0,shape,steel,density,M4L/mass/parts.csv
+LHD2w1,141,hinges,LHD2w1,estimated,0.2850869669426613,0.2850869669426613,,LHD2w1,shape,steel,density,M4L/mass/parts.csv
+LHD2w2,142,hinges,LHD2w2,estimated,0.28508696694266117,0.28508696694266117,,LHD2w2,shape,steel,density,M4L/mass/parts.csv
+LHD2w3,143,hinges,LHD2w3,estimated,0.2850869669426572,0.2850869669426572,,LHD2w3,shape,steel,density,M4L/mass/parts.csv
+LHD3pin,144,hinges,LHD3pin,estimated,16.091432978749985,16.091432978749985,,LHD3pin,shape,steel,density,M4L/mass/parts.csv
+LHD3mid,145,hinges,LHD3mid,estimated,2.725939839326883,2.725939839326883,,LHD3mid,shape,Al,density,M4L/mass/parts.csv
+LHD3b0,146,hinges,LHD3b0,estimated,1.598006163422464,1.598006163422464,,LHD3b0,shape,steel,density,M4L/mass/parts.csv
+LHD3b1,147,hinges,LHD3b1,estimated,1.5980061634224634,1.5980061634224634,,LHD3b1,shape,steel,density,M4L/mass/parts.csv
+LHD3b2,148,hinges,LHD3b2,estimated,1.5980061634224616,1.5980061634224616,,LHD3b2,shape,steel,density,M4L/mass/parts.csv
+LHD3b3,149,hinges,LHD3b3,estimated,1.5980061634224616,1.5980061634224616,,LHD3b3,shape,steel,density,M4L/mass/parts.csv
+LHD3w0,150,hinges,LHD3w0,estimated,0.28508696694265967,0.28508696694265967,,LHD3w0,shape,steel,density,M4L/mass/parts.csv
+LHD3w1,151,hinges,LHD3w1,estimated,0.28508696694265784,0.28508696694265784,,LHD3w1,shape,steel,density,M4L/mass/parts.csv
+LHD3w2,152,hinges,LHD3w2,estimated,0.28508696694266017,0.28508696694266017,,LHD3w2,shape,steel,density,M4L/mass/parts.csv
+LHD3w3,153,hinges,LHD3w3,estimated,0.28508696694265895,0.28508696694265895,,LHD3w3,shape,steel,density,M4L/mass/parts.csv
+LM1_1,154,backplate,LM1_1,estimated,89.78003230510052,89.78003230510052,,LM1_1,shape,Al,density,M4L/mass/parts.csv
+LM2_1,155,backplate,LM2_1,estimated,89.7800323051005,89.7800323051005,,LM2_1,shape,Al,density,M4L/mass/parts.csv
+LM3_1,156,backplate,LM3_1,estimated,89.78003230510053,89.78003230510053,,LM3_1,shape,Al,density,M4L/mass/parts.csv
+LM4_1,157,backplate,LM4_1,estimated,89.78003230510065,89.78003230510065,,LM4_1,shape,Al,density,M4L/mass/parts.csv
+LC_beam,158,OC_OD,LC_beam,estimated,51.095409034113764,51.095409034113764,,LC_beam,shape,Al,density,M4L/mass/parts.csv
+LC_rivet,159,OC_OD,LC_rivet,estimated,1.4306137502027405,1.4306137502027405,,LC_rivet,shape,steel,density,M4L/mass/parts.csv
+LC_b2,160,OC_OD,LC_b2,estimated,10.951541850595271,10.951541850595271,,LC_b2,shape,steel,density,M4L/mass/parts.csv
+LC_b3,161,OC_OD,LC_b3,estimated,10.951541850595273,10.951541850595273,,LC_b3,shape,steel,density,M4L/mass/parts.csv
+LD_b2,162,OC_OD,LD_b2,estimated,10.951541850595271,10.951541850595271,,LD_b2,shape,steel,density,M4L/mass/parts.csv
+LD_b3,163,OC_OD,LD_b3,estimated,10.951541850595271,10.951541850595271,,LD_b3,shape,steel,density,M4L/mass/parts.csv
+LS10,164,output_head,LS10,estimated,1.4041642889530854,1.4041642889530854,,LS10,shape,steel,density,M4L/mass/parts.csv
+LS11,165,output_head,LS11,estimated,1.4041642889530856,1.4041642889530856,,LS11,shape,steel,density,M4L/mass/parts.csv
+LS12,166,output_head,LS12,estimated,1.4041642889530854,1.4041642889530854,,LS12,shape,steel,density,M4L/mass/parts.csv
+LS13,167,output_head,LS13,estimated,1.4041642889530854,1.4041642889530854,,LS13,shape,steel,density,M4L/mass/parts.csv
+LS14,168,output_head,LS14,estimated,1.4041642889530856,1.4041642889530856,,LS14,shape,steel,density,M4L/mass/parts.csv
+LS15,169,output_head,LS15,estimated,1.4041642889530854,1.4041642889530854,,LS15,shape,steel,density,M4L/mass/parts.csv
+LS20,170,output_head,LS20,estimated,1.4041642889530843,1.4041642889530843,,LS20,shape,steel,density,M4L/mass/parts.csv
+LS21,171,output_head,LS21,estimated,1.404164288953084,1.404164288953084,,LS21,shape,steel,density,M4L/mass/parts.csv
+LS22,172,output_head,LS22,estimated,1.4041642889530843,1.4041642889530843,,LS22,shape,steel,density,M4L/mass/parts.csv
+LS23,173,output_head,LS23,estimated,1.4041642889530837,1.4041642889530837,,LS23,shape,steel,density,M4L/mass/parts.csv
+LS24,174,output_head,LS24,estimated,1.4041642889530865,1.4041642889530865,,LS24,shape,steel,density,M4L/mass/parts.csv
+LS25,175,output_head,LS25,estimated,1.404164288953084,1.404164288953084,,LS25,shape,steel,density,M4L/mass/parts.csv
+LS30,176,output_head,LS30,estimated,1.4041642889530854,1.4041642889530854,,LS30,shape,steel,density,M4L/mass/parts.csv
+LS31,177,output_head,LS31,estimated,1.4041642889530854,1.4041642889530854,,LS31,shape,steel,density,M4L/mass/parts.csv
+LS32,178,output_head,LS32,estimated,1.4041642889530854,1.4041642889530854,,LS32,shape,steel,density,M4L/mass/parts.csv
+LS33,179,output_head,LS33,estimated,1.4041642889530856,1.4041642889530856,,LS33,shape,steel,density,M4L/mass/parts.csv
+LS34,180,output_head,LS34,estimated,1.4041642889530852,1.4041642889530852,,LS34,shape,steel,density,M4L/mass/parts.csv
+LS35,181,output_head,LS35,estimated,1.4041642889530852,1.4041642889530852,,LS35,shape,steel,density,M4L/mass/parts.csv
+LS40,182,output_head,LS40,estimated,1.4041642889530837,1.4041642889530837,,LS40,shape,steel,density,M4L/mass/parts.csv
+LS41,183,output_head,LS41,estimated,1.404164288953084,1.404164288953084,,LS41,shape,steel,density,M4L/mass/parts.csv
+LS42,184,output_head,LS42,estimated,1.4041642889530832,1.4041642889530832,,LS42,shape,steel,density,M4L/mass/parts.csv
+LS43,185,output_head,LS43,estimated,1.4041642889530837,1.4041642889530837,,LS43,shape,steel,density,M4L/mass/parts.csv
+LS44,186,output_head,LS44,estimated,1.4041642889530837,1.4041642889530837,,LS44,shape,steel,density,M4L/mass/parts.csv
+LS45,187,output_head,LS45,estimated,1.4041642889530837,1.4041642889530837,,LS45,shape,steel,density,M4L/mass/parts.csv
+LF1_1,188,frame_head,LF1_1,estimated,0.5548838024402973,0.5548838024402973,,LF1_1,shape,steel,density,M4L/mass/parts.csv
+LF1_2,189,frame_head,LF1_2,estimated,0.5548838024402972,0.5548838024402972,,LF1_2,shape,steel,density,M4L/mass/parts.csv
+LF1_3,190,frame_head,LF1_3,estimated,0.5548838024402973,0.5548838024402973,,LF1_3,shape,steel,density,M4L/mass/parts.csv
+LF1_4,191,frame_head,LF1_4,estimated,0.5548838024402973,0.5548838024402973,,LF1_4,shape,steel,density,M4L/mass/parts.csv
+LF1_5,192,frame_head,LF1_5,estimated,0.5548838024402973,0.5548838024402973,,LF1_5,shape,steel,density,M4L/mass/parts.csv
+LF1_6,193,frame_head,LF1_6,estimated,0.5548838024402973,0.5548838024402973,,LF1_6,shape,steel,density,M4L/mass/parts.csv
+LF2_1,194,frame_head,LF2_1,estimated,0.5548838024402971,0.5548838024402971,,LF2_1,shape,steel,density,M4L/mass/parts.csv
+LF2_2,195,frame_head,LF2_2,estimated,0.5548838024402973,0.5548838024402973,,LF2_2,shape,steel,density,M4L/mass/parts.csv
+LF2_3,196,frame_head,LF2_3,estimated,0.5548838024402972,0.5548838024402972,,LF2_3,shape,steel,density,M4L/mass/parts.csv
+LF2_4,197,frame_head,LF2_4,estimated,0.5548838024402973,0.5548838024402973,,LF2_4,shape,steel,density,M4L/mass/parts.csv
+LF2_5,198,frame_head,LF2_5,estimated,0.5548838024402973,0.5548838024402973,,LF2_5,shape,steel,density,M4L/mass/parts.csv
+LF2_6,199,frame_head,LF2_6,estimated,0.5548838024402972,0.5548838024402972,,LF2_6,shape,steel,density,M4L/mass/parts.csv
+LF3_1,200,frame_head,LF3_1,estimated,0.554883802440297,0.554883802440297,,LF3_1,shape,steel,density,M4L/mass/parts.csv
+LF3_2,201,frame_head,LF3_2,estimated,0.5548838024402971,0.5548838024402971,,LF3_2,shape,steel,density,M4L/mass/parts.csv
+LF3_3,202,frame_head,LF3_3,estimated,0.554883802440297,0.554883802440297,,LF3_3,shape,steel,density,M4L/mass/parts.csv
+LF3_4,203,frame_head,LF3_4,estimated,0.554883802440297,0.554883802440297,,LF3_4,shape,steel,density,M4L/mass/parts.csv
+LF3_5,204,frame_head,LF3_5,estimated,0.5548838024402971,0.5548838024402971,,LF3_5,shape,steel,density,M4L/mass/parts.csv
+LF3_6,205,frame_head,LF3_6,estimated,0.5548838024402971,0.5548838024402971,,LF3_6,shape,steel,density,M4L/mass/parts.csv
+LF4_1,206,frame_head,LF4_1,estimated,0.5548838024402971,0.5548838024402971,,LF4_1,shape,steel,density,M4L/mass/parts.csv
+LF4_2,207,frame_head,LF4_2,estimated,0.5548838024402972,0.5548838024402972,,LF4_2,shape,steel,density,M4L/mass/parts.csv
+LF4_3,208,frame_head,LF4_3,estimated,0.5548838024402971,0.5548838024402971,,LF4_3,shape,steel,density,M4L/mass/parts.csv
+LF4_4,209,frame_head,LF4_4,estimated,0.5548838024402971,0.5548838024402971,,LF4_4,shape,steel,density,M4L/mass/parts.csv
+LF4_5,210,frame_head,LF4_5,estimated,0.5548838024402972,0.5548838024402972,,LF4_5,shape,steel,density,M4L/mass/parts.csv
+LF4_6,211,frame_head,LF4_6,estimated,0.5548838024402971,0.5548838024402971,,LF4_6,shape,steel,density,M4L/mass/parts.csv
+LM1_0,212,new_flange,LM1_0,estimated,27.730466943432592,27.730466943432592,,LM1_0,shape,Al,density,M4L/mass/parts.csv
+LM1_3,213,encoder,LM1_3,included,,,residual_L1,LM1_3,shape,,in_drive_residual,M4L/mass/REPORT.md
+LW1,214,loom,LW1,unknown,,,,LW1,shape,,unknown,LR18/L18C_E0.csv
+LM2_0,215,new_flange,LM2_0,estimated,27.730466943432575,27.730466943432575,,LM2_0,shape,Al,density,M4L/mass/parts.csv
+LM2_3,216,encoder,LM2_3,included,,,residual_L2,LM2_3,shape,,in_drive_residual,M4L/mass/REPORT.md
+LW2,217,loom,LW2,unknown,,,,LW2,shape,,unknown,LR18/L18C_E0.csv
+LM3_0,218,new_flange,LM3_0,estimated,27.73046694343259,27.73046694343259,,LM3_0,shape,Al,density,M4L/mass/parts.csv
+LM3_3,219,encoder,LM3_3,included,,,residual_L3,LM3_3,shape,,in_drive_residual,M4L/mass/REPORT.md
+LW3,220,loom,LW3,unknown,,,,LW3,shape,,unknown,LR18/L18C_E0.csv
+LM4_0,221,new_flange,LM4_0,estimated,27.730466943432567,27.730466943432567,,LM4_0,shape,Al,density,M4L/mass/parts.csv
+LM4_3,222,encoder,LM4_3,included,,,residual_L4,LM4_3,shape,,in_drive_residual,M4L/mass/REPORT.md
+LW4,223,loom,LW4,unknown,,,,LW4,shape,,unknown,LR18/L18C_E0.csv
+LX1_0,224,front,LX1_0,estimated,56.44739615500255,56.44739615500255,,LX1_0,shape,Al,density,M4L/mass/parts.csv
+LX1_1,225,shell,LX1_1,estimated,68.03274975187783,68.03274975187783,,LX1_1,shape,print,density,M4L/mass/parts.csv
+LX1_2,226,ties,LX1_2,estimated,1.4820389013227664,1.4820389013227664,,LX1_2,shape,steel,density,M4L/mass/parts.csv
+LX1_3,227,ties,LX1_3,estimated,2.4059571140501417,2.4059571140501417,,LX1_3,shape,steel,density,M4L/mass/parts.csv
+LX1_4,228,ties,LX1_4,estimated,1.482038901322766,1.482038901322766,,LX1_4,shape,steel,density,M4L/mass/parts.csv
+LX1_5,229,ties,LX1_5,estimated,2.405957114050141,2.405957114050141,,LX1_5,shape,steel,density,M4L/mass/parts.csv
+LX1_6,230,ties,LX1_6,estimated,1.482038901322767,1.482038901322767,,LX1_6,shape,steel,density,M4L/mass/parts.csv
+LX1_7,231,ties,LX1_7,estimated,2.405957114050142,2.405957114050142,,LX1_7,shape,steel,density,M4L/mass/parts.csv
+LX1_8,232,ties,LX1_8,estimated,1.4820389013227664,1.4820389013227664,,LX1_8,shape,steel,density,M4L/mass/parts.csv
+LX1_9,233,ties,LX1_9,estimated,2.4059571140501417,2.4059571140501417,,LX1_9,shape,steel,density,M4L/mass/parts.csv
+LX1_10,234,ties,LX1_10,estimated,1.482038901322766,1.482038901322766,,LX1_10,shape,steel,density,M4L/mass/parts.csv
+LX1_11,235,ties,LX1_11,estimated,2.405957114050141,2.405957114050141,,LX1_11,shape,steel,density,M4L/mass/parts.csv
+LX1_12,236,ties,LX1_12,estimated,1.482038901322767,1.482038901322767,,LX1_12,shape,steel,density,M4L/mass/parts.csv
+LX1_13,237,ties,LX1_13,estimated,2.405957114050142,2.405957114050142,,LX1_13,shape,steel,density,M4L/mass/parts.csv
+LX2_0,238,front,LX2_0,estimated,56.447396155002444,56.447396155002444,,LX2_0,shape,Al,density,M4L/mass/parts.csv
+LX2_1,239,shell,LX2_1,estimated,68.03274975187774,68.03274975187774,,LX2_1,shape,print,density,M4L/mass/parts.csv
+LX2_2,240,ties,LX2_2,estimated,1.4820389013227673,1.4820389013227673,,LX2_2,shape,steel,density,M4L/mass/parts.csv
+LX2_3,241,ties,LX2_3,estimated,2.4059571140501412,2.4059571140501412,,LX2_3,shape,steel,density,M4L/mass/parts.csv
+LX2_4,242,ties,LX2_4,estimated,1.4820389013227666,1.4820389013227666,,LX2_4,shape,steel,density,M4L/mass/parts.csv
+LX2_5,243,ties,LX2_5,estimated,2.4059571140501412,2.4059571140501412,,LX2_5,shape,steel,density,M4L/mass/parts.csv
+LX2_6,244,ties,LX2_6,estimated,1.4820389013227664,1.4820389013227664,,LX2_6,shape,steel,density,M4L/mass/parts.csv
+LX2_7,245,ties,LX2_7,estimated,2.4059571140501412,2.4059571140501412,,LX2_7,shape,steel,density,M4L/mass/parts.csv
+LX2_8,246,ties,LX2_8,estimated,1.4820389013227673,1.4820389013227673,,LX2_8,shape,steel,density,M4L/mass/parts.csv
+LX2_9,247,ties,LX2_9,estimated,2.4059571140501412,2.4059571140501412,,LX2_9,shape,steel,density,M4L/mass/parts.csv
+LX2_10,248,ties,LX2_10,estimated,1.4820389013227666,1.4820389013227666,,LX2_10,shape,steel,density,M4L/mass/parts.csv
+LX2_11,249,ties,LX2_11,estimated,2.4059571140501412,2.4059571140501412,,LX2_11,shape,steel,density,M4L/mass/parts.csv
+LX2_12,250,ties,LX2_12,estimated,1.4820389013227664,1.4820389013227664,,LX2_12,shape,steel,density,M4L/mass/parts.csv
+LX2_13,251,ties,LX2_13,estimated,2.4059571140501412,2.4059571140501412,,LX2_13,shape,steel,density,M4L/mass/parts.csv
+LX3_0,252,front,LX3_0,estimated,56.44739615500252,56.44739615500252,,LX3_0,shape,Al,density,M4L/mass/parts.csv
+LX3_1,253,shell,LX3_1,estimated,68.03274975187789,68.03274975187789,,LX3_1,shape,print,density,M4L/mass/parts.csv
+LX3_2,254,ties,LX3_2,estimated,1.4820389013227664,1.4820389013227664,,LX3_2,shape,steel,density,M4L/mass/parts.csv
+LX3_3,255,ties,LX3_3,estimated,2.4059571140501403,2.4059571140501403,,LX3_3,shape,steel,density,M4L/mass/parts.csv
+LX3_4,256,ties,LX3_4,estimated,1.482038901322766,1.482038901322766,,LX3_4,shape,steel,density,M4L/mass/parts.csv
+LX3_5,257,ties,LX3_5,estimated,2.405957114050141,2.405957114050141,,LX3_5,shape,steel,density,M4L/mass/parts.csv
+LX3_6,258,ties,LX3_6,estimated,1.482038901322766,1.482038901322766,,LX3_6,shape,steel,density,M4L/mass/parts.csv
+LX3_7,259,ties,LX3_7,estimated,2.4059571140501412,2.4059571140501412,,LX3_7,shape,steel,density,M4L/mass/parts.csv
+LX3_8,260,ties,LX3_8,estimated,1.4820389013227664,1.4820389013227664,,LX3_8,shape,steel,density,M4L/mass/parts.csv
+LX3_9,261,ties,LX3_9,estimated,2.4059571140501403,2.4059571140501403,,LX3_9,shape,steel,density,M4L/mass/parts.csv
+LX3_10,262,ties,LX3_10,estimated,1.482038901322766,1.482038901322766,,LX3_10,shape,steel,density,M4L/mass/parts.csv
+LX3_11,263,ties,LX3_11,estimated,2.405957114050141,2.405957114050141,,LX3_11,shape,steel,density,M4L/mass/parts.csv
+LX3_12,264,ties,LX3_12,estimated,1.482038901322766,1.482038901322766,,LX3_12,shape,steel,density,M4L/mass/parts.csv
+LX3_13,265,ties,LX3_13,estimated,2.4059571140501412,2.4059571140501412,,LX3_13,shape,steel,density,M4L/mass/parts.csv
+LX4_0,266,front,LX4_0,estimated,56.44739615500241,56.44739615500241,,LX4_0,shape,Al,density,M4L/mass/parts.csv
+LX4_1,267,shell,LX4_1,estimated,68.03274975187784,68.03274975187784,,LX4_1,shape,print,density,M4L/mass/parts.csv
+LX4_2,268,ties,LX4_2,estimated,1.482038901322766,1.482038901322766,,LX4_2,shape,steel,density,M4L/mass/parts.csv
+LX4_3,269,ties,LX4_3,estimated,2.4059571140501412,2.4059571140501412,,LX4_3,shape,steel,density,M4L/mass/parts.csv
+LX4_4,270,ties,LX4_4,estimated,1.482038901322766,1.482038901322766,,LX4_4,shape,steel,density,M4L/mass/parts.csv
+LX4_5,271,ties,LX4_5,estimated,2.4059571140501417,2.4059571140501417,,LX4_5,shape,steel,density,M4L/mass/parts.csv
+LX4_6,272,ties,LX4_6,estimated,1.4820389013227664,1.4820389013227664,,LX4_6,shape,steel,density,M4L/mass/parts.csv
+LX4_7,273,ties,LX4_7,estimated,2.4059571140501417,2.4059571140501417,,LX4_7,shape,steel,density,M4L/mass/parts.csv
+LX4_8,274,ties,LX4_8,estimated,1.482038901322766,1.482038901322766,,LX4_8,shape,steel,density,M4L/mass/parts.csv
+LX4_9,275,ties,LX4_9,estimated,2.4059571140501412,2.4059571140501412,,LX4_9,shape,steel,density,M4L/mass/parts.csv
+LX4_10,276,ties,LX4_10,estimated,1.482038901322766,1.482038901322766,,LX4_10,shape,steel,density,M4L/mass/parts.csv
+LX4_11,277,ties,LX4_11,estimated,2.4059571140501417,2.4059571140501417,,LX4_11,shape,steel,density,M4L/mass/parts.csv
+LX4_12,278,ties,LX4_12,estimated,1.4820389013227664,1.4820389013227664,,LX4_12,shape,steel,density,M4L/mass/parts.csv
+LX4_13,279,ties,LX4_13,estimated,2.4059571140501417,2.4059571140501417,,LX4_13,shape,steel,density,M4L/mass/parts.csv
+RBC2,280,arms,RBC2,estimated,50.998109125730565,50.998109125730565,,RBC2,shape,Al,density,M4L/mass/parts.csv
+RAC2,281,arms,RAC2,estimated,48.199175111022775,48.199175111022775,,RAC2,shape,Al,density,M4L/mass/parts.csv
+RBC3,282,arms,RBC3,estimated,50.998109124215446,50.998109124215446,,RBC3,shape,Al,density,M4L/mass/parts.csv
+RAC3,283,arms,RAC3,estimated,47.464427010620454,47.464427010620454,,RAC3,shape,Al,density,M4L/mass/parts.csv
+RBD2,284,arms,RBD2,estimated,49.833097052573166,49.833097052573166,,RBD2,shape,Al,density,M4L/mass/parts.csv
+RAD2,285,arms,RAD2,estimated,42.22279214578992,42.22279214578992,,RAD2,shape,Al,density,M4L/mass/parts.csv
+RBD3,286,arms,RBD3,estimated,49.83309704928484,49.83309704928484,,RBD3,shape,Al,density,M4L/mass/parts.csv
+RAD3,287,arms,RAD3,estimated,41.73338594078816,41.73338594078816,,RAD3,shape,Al,density,M4L/mass/parts.csv
+RHC2pin,288,hinges,RHC2pin,estimated,16.091432978749975,16.091432978749975,,RHC2pin,shape,steel,density,M4L/mass/parts.csv
+RHC2mid,289,hinges,RHC2mid,estimated,2.725939839326881,2.725939839326881,,RHC2mid,shape,Al,density,M4L/mass/parts.csv
+RHC2b0,290,hinges,RHC2b0,estimated,1.5980061634224625,1.5980061634224625,,RHC2b0,shape,steel,density,M4L/mass/parts.csv
+RHC2b1,291,hinges,RHC2b1,estimated,1.5980061634224616,1.5980061634224616,,RHC2b1,shape,steel,density,M4L/mass/parts.csv
+RHC2b2,292,hinges,RHC2b2,estimated,1.5980061634224603,1.5980061634224603,,RHC2b2,shape,steel,density,M4L/mass/parts.csv
+RHC2b3,293,hinges,RHC2b3,estimated,1.598006163422462,1.598006163422462,,RHC2b3,shape,steel,density,M4L/mass/parts.csv
+RHC2w0,294,hinges,RHC2w0,estimated,0.2850869669426582,0.2850869669426582,,RHC2w0,shape,steel,density,M4L/mass/parts.csv
+RHC2w1,295,hinges,RHC2w1,estimated,0.2850869669426582,0.2850869669426582,,RHC2w1,shape,steel,density,M4L/mass/parts.csv
+RHC2w2,296,hinges,RHC2w2,estimated,0.2850869669426582,0.2850869669426582,,RHC2w2,shape,steel,density,M4L/mass/parts.csv
+RHC2w3,297,hinges,RHC2w3,estimated,0.28508696694266716,0.28508696694266716,,RHC2w3,shape,steel,density,M4L/mass/parts.csv
+RHC3pin,298,hinges,RHC3pin,estimated,16.09143297874998,16.09143297874998,,RHC3pin,shape,steel,density,M4L/mass/parts.csv
+RHC3mid,299,hinges,RHC3mid,estimated,2.7259398393268808,2.7259398393268808,,RHC3mid,shape,Al,density,M4L/mass/parts.csv
+RHC3b0,300,hinges,RHC3b0,estimated,1.598006163422462,1.598006163422462,,RHC3b0,shape,steel,density,M4L/mass/parts.csv
+RHC3b1,301,hinges,RHC3b1,estimated,1.5980061634224634,1.5980061634224634,,RHC3b1,shape,steel,density,M4L/mass/parts.csv
+RHC3b2,302,hinges,RHC3b2,estimated,1.5980061634224634,1.5980061634224634,,RHC3b2,shape,steel,density,M4L/mass/parts.csv
+RHC3b3,303,hinges,RHC3b3,estimated,1.5980061634224645,1.5980061634224645,,RHC3b3,shape,steel,density,M4L/mass/parts.csv
+RHC3w0,304,hinges,RHC3w0,estimated,0.2850869669426581,0.2850869669426581,,RHC3w0,shape,steel,density,M4L/mass/parts.csv
+RHC3w1,305,hinges,RHC3w1,estimated,0.285086966942658,0.285086966942658,,RHC3w1,shape,steel,density,M4L/mass/parts.csv
+RHC3w2,306,hinges,RHC3w2,estimated,0.2850869669426581,0.2850869669426581,,RHC3w2,shape,steel,density,M4L/mass/parts.csv
+RHC3w3,307,hinges,RHC3w3,estimated,0.2850869669426656,0.2850869669426656,,RHC3w3,shape,steel,density,M4L/mass/parts.csv
+RHD2pin,308,hinges,RHD2pin,estimated,16.091432978749975,16.091432978749975,,RHD2pin,shape,steel,density,M4L/mass/parts.csv
+RHD2mid,309,hinges,RHD2mid,estimated,2.725939839326882,2.725939839326882,,RHD2mid,shape,Al,density,M4L/mass/parts.csv
+RHD2b0,310,hinges,RHD2b0,estimated,1.5980061634224625,1.5980061634224625,,RHD2b0,shape,steel,density,M4L/mass/parts.csv
+RHD2b1,311,hinges,RHD2b1,estimated,1.598006163422465,1.598006163422465,,RHD2b1,shape,steel,density,M4L/mass/parts.csv
+RHD2b2,312,hinges,RHD2b2,estimated,1.5980061634224616,1.5980061634224616,,RHD2b2,shape,steel,density,M4L/mass/parts.csv
+RHD2b3,313,hinges,RHD2b3,estimated,1.5980061634224616,1.5980061634224616,,RHD2b3,shape,steel,density,M4L/mass/parts.csv
+RHD2w0,314,hinges,RHD2w0,estimated,0.2850869669426599,0.2850869669426599,,RHD2w0,shape,steel,density,M4L/mass/parts.csv
+RHD2w1,315,hinges,RHD2w1,estimated,0.28508696694265784,0.28508696694265784,,RHD2w1,shape,steel,density,M4L/mass/parts.csv
+RHD2w2,316,hinges,RHD2w2,estimated,0.2850869669426601,0.2850869669426601,,RHD2w2,shape,steel,density,M4L/mass/parts.csv
+RHD2w3,317,hinges,RHD2w3,estimated,0.28508696694265884,0.28508696694265884,,RHD2w3,shape,steel,density,M4L/mass/parts.csv
+RHD3pin,318,hinges,RHD3pin,estimated,16.09143297874999,16.09143297874999,,RHD3pin,shape,steel,density,M4L/mass/parts.csv
+RHD3mid,319,hinges,RHD3mid,estimated,2.725939839326882,2.725939839326882,,RHD3mid,shape,Al,density,M4L/mass/parts.csv
+RHD3b0,320,hinges,RHD3b0,estimated,1.598006163422464,1.598006163422464,,RHD3b0,shape,steel,density,M4L/mass/parts.csv
+RHD3b1,321,hinges,RHD3b1,estimated,1.5980061634224612,1.5980061634224612,,RHD3b1,shape,steel,density,M4L/mass/parts.csv
+RHD3b2,322,hinges,RHD3b2,estimated,1.5980061634224607,1.5980061634224607,,RHD3b2,shape,steel,density,M4L/mass/parts.csv
+RHD3b3,323,hinges,RHD3b3,estimated,1.5980061634224625,1.5980061634224625,,RHD3b3,shape,steel,density,M4L/mass/parts.csv
+RHD3w0,324,hinges,RHD3w0,estimated,0.28508696694266117,0.28508696694266117,,RHD3w0,shape,steel,density,M4L/mass/parts.csv
+RHD3w1,325,hinges,RHD3w1,estimated,0.2850869669426613,0.2850869669426613,,RHD3w1,shape,steel,density,M4L/mass/parts.csv
+RHD3w2,326,hinges,RHD3w2,estimated,0.28508696694266095,0.28508696694266095,,RHD3w2,shape,steel,density,M4L/mass/parts.csv
+RHD3w3,327,hinges,RHD3w3,estimated,0.2850869669426573,0.2850869669426573,,RHD3w3,shape,steel,density,M4L/mass/parts.csv
+RM1_1,328,backplate,RM1_1,estimated,89.78003230510052,89.78003230510052,,RM1_1,shape,Al,density,M4L/mass/parts.csv
+RM2_1,329,backplate,RM2_1,estimated,89.78003230510053,89.78003230510053,,RM2_1,shape,Al,density,M4L/mass/parts.csv
+RM3_1,330,backplate,RM3_1,estimated,89.78003230510066,89.78003230510066,,RM3_1,shape,Al,density,M4L/mass/parts.csv
+RM4_1,331,backplate,RM4_1,estimated,89.78003230510052,89.78003230510052,,RM4_1,shape,Al,density,M4L/mass/parts.csv
+RC_beam,332,OC_OD,RC_beam,estimated,51.095409034113764,51.095409034113764,,RC_beam,shape,Al,density,M4L/mass/parts.csv
+RC_rivet,333,OC_OD,RC_rivet,estimated,1.4306137502027416,1.4306137502027416,,RC_rivet,shape,steel,density,M4L/mass/parts.csv
+RC_b2,334,OC_OD,RC_b2,estimated,10.95154185059526,10.95154185059526,,RC_b2,shape,steel,density,M4L/mass/parts.csv
+RC_b3,335,OC_OD,RC_b3,estimated,10.95154185059526,10.95154185059526,,RC_b3,shape,steel,density,M4L/mass/parts.csv
+RD_b2,336,OC_OD,RD_b2,estimated,10.951541850595266,10.951541850595266,,RD_b2,shape,steel,density,M4L/mass/parts.csv
+RD_b3,337,OC_OD,RD_b3,estimated,10.951541850595266,10.951541850595266,,RD_b3,shape,steel,density,M4L/mass/parts.csv
+RS10,338,output_head,RS10,estimated,1.4041642889530837,1.4041642889530837,,RS10,shape,steel,density,M4L/mass/parts.csv
+RS11,339,output_head,RS11,estimated,1.4041642889530839,1.4041642889530839,,RS11,shape,steel,density,M4L/mass/parts.csv
+RS12,340,output_head,RS12,estimated,1.4041642889530837,1.4041642889530837,,RS12,shape,steel,density,M4L/mass/parts.csv
+RS13,341,output_head,RS13,estimated,1.4041642889530839,1.4041642889530839,,RS13,shape,steel,density,M4L/mass/parts.csv
+RS14,342,output_head,RS14,estimated,1.404164288953084,1.404164288953084,,RS14,shape,steel,density,M4L/mass/parts.csv
+RS15,343,output_head,RS15,estimated,1.4041642889530839,1.4041642889530839,,RS15,shape,steel,density,M4L/mass/parts.csv
+RS20,344,output_head,RS20,estimated,1.404164288953085,1.404164288953085,,RS20,shape,steel,density,M4L/mass/parts.csv
+RS21,345,output_head,RS21,estimated,1.404164288953085,1.404164288953085,,RS21,shape,steel,density,M4L/mass/parts.csv
+RS22,346,output_head,RS22,estimated,1.404164288953085,1.404164288953085,,RS22,shape,steel,density,M4L/mass/parts.csv
+RS23,347,output_head,RS23,estimated,1.4041642889530854,1.4041642889530854,,RS23,shape,steel,density,M4L/mass/parts.csv
+RS24,348,output_head,RS24,estimated,1.4041642889530854,1.4041642889530854,,RS24,shape,steel,density,M4L/mass/parts.csv
+RS25,349,output_head,RS25,estimated,1.4041642889530854,1.4041642889530854,,RS25,shape,steel,density,M4L/mass/parts.csv
+RS30,350,output_head,RS30,estimated,1.4041642889530837,1.4041642889530837,,RS30,shape,steel,density,M4L/mass/parts.csv
+RS31,351,output_head,RS31,estimated,1.4041642889530837,1.4041642889530837,,RS31,shape,steel,density,M4L/mass/parts.csv
+RS32,352,output_head,RS32,estimated,1.4041642889530839,1.4041642889530839,,RS32,shape,steel,density,M4L/mass/parts.csv
+RS33,353,output_head,RS33,estimated,1.404164288953084,1.404164288953084,,RS33,shape,steel,density,M4L/mass/parts.csv
+RS34,354,output_head,RS34,estimated,1.4041642889530837,1.4041642889530837,,RS34,shape,steel,density,M4L/mass/parts.csv
+RS35,355,output_head,RS35,estimated,1.4041642889530837,1.4041642889530837,,RS35,shape,steel,density,M4L/mass/parts.csv
+RS40,356,output_head,RS40,estimated,1.4041642889530852,1.4041642889530852,,RS40,shape,steel,density,M4L/mass/parts.csv
+RS41,357,output_head,RS41,estimated,1.4041642889530856,1.4041642889530856,,RS41,shape,steel,density,M4L/mass/parts.csv
+RS42,358,output_head,RS42,estimated,1.4041642889530852,1.4041642889530852,,RS42,shape,steel,density,M4L/mass/parts.csv
+RS43,359,output_head,RS43,estimated,1.4041642889530854,1.4041642889530854,,RS43,shape,steel,density,M4L/mass/parts.csv
+RS44,360,output_head,RS44,estimated,1.4041642889530854,1.4041642889530854,,RS44,shape,steel,density,M4L/mass/parts.csv
+RS45,361,output_head,RS45,estimated,1.4041642889530852,1.4041642889530852,,RS45,shape,steel,density,M4L/mass/parts.csv
+RF1_1,362,frame_head,RF1_1,estimated,0.5548838024402973,0.5548838024402973,,RF1_1,shape,steel,density,M4L/mass/parts.csv
+RF1_2,363,frame_head,RF1_2,estimated,0.5548838024402972,0.5548838024402972,,RF1_2,shape,steel,density,M4L/mass/parts.csv
+RF1_3,364,frame_head,RF1_3,estimated,0.5548838024402972,0.5548838024402972,,RF1_3,shape,steel,density,M4L/mass/parts.csv
+RF1_4,365,frame_head,RF1_4,estimated,0.5548838024402973,0.5548838024402973,,RF1_4,shape,steel,density,M4L/mass/parts.csv
+RF1_5,366,frame_head,RF1_5,estimated,0.5548838024402973,0.5548838024402973,,RF1_5,shape,steel,density,M4L/mass/parts.csv
+RF1_6,367,frame_head,RF1_6,estimated,0.5548838024402973,0.5548838024402973,,RF1_6,shape,steel,density,M4L/mass/parts.csv
+RF2_1,368,frame_head,RF2_1,estimated,0.5548838024402972,0.5548838024402972,,RF2_1,shape,steel,density,M4L/mass/parts.csv
+RF2_2,369,frame_head,RF2_2,estimated,0.5548838024402973,0.5548838024402973,,RF2_2,shape,steel,density,M4L/mass/parts.csv
+RF2_3,370,frame_head,RF2_3,estimated,0.5548838024402973,0.5548838024402973,,RF2_3,shape,steel,density,M4L/mass/parts.csv
+RF2_4,371,frame_head,RF2_4,estimated,0.5548838024402973,0.5548838024402973,,RF2_4,shape,steel,density,M4L/mass/parts.csv
+RF2_5,372,frame_head,RF2_5,estimated,0.5548838024402973,0.5548838024402973,,RF2_5,shape,steel,density,M4L/mass/parts.csv
+RF2_6,373,frame_head,RF2_6,estimated,0.5548838024402972,0.5548838024402972,,RF2_6,shape,steel,density,M4L/mass/parts.csv
+RF3_1,374,frame_head,RF3_1,estimated,0.5548838024402971,0.5548838024402971,,RF3_1,shape,steel,density,M4L/mass/parts.csv
+RF3_2,375,frame_head,RF3_2,estimated,0.5548838024402972,0.5548838024402972,,RF3_2,shape,steel,density,M4L/mass/parts.csv
+RF3_3,376,frame_head,RF3_3,estimated,0.5548838024402971,0.5548838024402971,,RF3_3,shape,steel,density,M4L/mass/parts.csv
+RF3_4,377,frame_head,RF3_4,estimated,0.5548838024402971,0.5548838024402971,,RF3_4,shape,steel,density,M4L/mass/parts.csv
+RF3_5,378,frame_head,RF3_5,estimated,0.5548838024402971,0.5548838024402971,,RF3_5,shape,steel,density,M4L/mass/parts.csv
+RF3_6,379,frame_head,RF3_6,estimated,0.5548838024402972,0.5548838024402972,,RF3_6,shape,steel,density,M4L/mass/parts.csv
+RF4_1,380,frame_head,RF4_1,estimated,0.5548838024402971,0.5548838024402971,,RF4_1,shape,steel,density,M4L/mass/parts.csv
+RF4_2,381,frame_head,RF4_2,estimated,0.5548838024402971,0.5548838024402971,,RF4_2,shape,steel,density,M4L/mass/parts.csv
+RF4_3,382,frame_head,RF4_3,estimated,0.554883802440297,0.554883802440297,,RF4_3,shape,steel,density,M4L/mass/parts.csv
+RF4_4,383,frame_head,RF4_4,estimated,0.554883802440297,0.554883802440297,,RF4_4,shape,steel,density,M4L/mass/parts.csv
+RF4_5,384,frame_head,RF4_5,estimated,0.5548838024402971,0.5548838024402971,,RF4_5,shape,steel,density,M4L/mass/parts.csv
+RF4_6,385,frame_head,RF4_6,estimated,0.5548838024402969,0.5548838024402969,,RF4_6,shape,steel,density,M4L/mass/parts.csv
+RM1_0,386,new_flange,RM1_0,estimated,27.730466943432575,27.730466943432575,,RM1_0,shape,Al,density,M4L/mass/parts.csv
+RM1_3,387,encoder,RM1_3,included,,,residual_R1,RM1_3,shape,,in_drive_residual,M4L/mass/REPORT.md
+RW1,388,loom,RW1,unknown,,,,RW1,shape,,unknown,LR18/L18C_E0.csv
+RM2_0,389,new_flange,RM2_0,estimated,27.730466943432592,27.730466943432592,,RM2_0,shape,Al,density,M4L/mass/parts.csv
+RM2_3,390,encoder,RM2_3,included,,,residual_R2,RM2_3,shape,,in_drive_residual,M4L/mass/REPORT.md
+RW2,391,loom,RW2,unknown,,,,RW2,shape,,unknown,LR18/L18C_E0.csv
+RM3_0,392,new_flange,RM3_0,estimated,27.730466943432567,27.730466943432567,,RM3_0,shape,Al,density,M4L/mass/parts.csv
+RM3_3,393,encoder,RM3_3,included,,,residual_R3,RM3_3,shape,,in_drive_residual,M4L/mass/REPORT.md
+RW3,394,loom,RW3,unknown,,,,RW3,shape,,unknown,LR18/L18C_E0.csv
+RM4_0,395,new_flange,RM4_0,estimated,27.73046694343259,27.73046694343259,,RM4_0,shape,Al,density,M4L/mass/parts.csv
+RM4_3,396,encoder,RM4_3,included,,,residual_R4,RM4_3,shape,,in_drive_residual,M4L/mass/REPORT.md
+RW4,397,loom,RW4,unknown,,,,RW4,shape,,unknown,LR18/L18C_E0.csv
+RX1_0,398,front,RX1_0,estimated,56.447396155002494,56.447396155002494,,RX1_0,shape,Al,density,M4L/mass/parts.csv
+RX1_1,399,shell,RX1_1,estimated,68.03274975187783,68.03274975187783,,RX1_1,shape,print,density,M4L/mass/parts.csv
+RX1_2,400,ties,RX1_2,estimated,1.4820389013227666,1.4820389013227666,,RX1_2,shape,steel,density,M4L/mass/parts.csv
+RX1_3,401,ties,RX1_3,estimated,2.4059571140501412,2.4059571140501412,,RX1_3,shape,steel,density,M4L/mass/parts.csv
+RX1_4,402,ties,RX1_4,estimated,1.482038901322766,1.482038901322766,,RX1_4,shape,steel,density,M4L/mass/parts.csv
+RX1_5,403,ties,RX1_5,estimated,2.405957114050141,2.405957114050141,,RX1_5,shape,steel,density,M4L/mass/parts.csv
+RX1_6,404,ties,RX1_6,estimated,1.4820389013227673,1.4820389013227673,,RX1_6,shape,steel,density,M4L/mass/parts.csv
+RX1_7,405,ties,RX1_7,estimated,2.4059571140501412,2.4059571140501412,,RX1_7,shape,steel,density,M4L/mass/parts.csv
+RX1_8,406,ties,RX1_8,estimated,1.4820389013227666,1.4820389013227666,,RX1_8,shape,steel,density,M4L/mass/parts.csv
+RX1_9,407,ties,RX1_9,estimated,2.4059571140501412,2.4059571140501412,,RX1_9,shape,steel,density,M4L/mass/parts.csv
+RX1_10,408,ties,RX1_10,estimated,1.482038901322766,1.482038901322766,,RX1_10,shape,steel,density,M4L/mass/parts.csv
+RX1_11,409,ties,RX1_11,estimated,2.405957114050141,2.405957114050141,,RX1_11,shape,steel,density,M4L/mass/parts.csv
+RX1_12,410,ties,RX1_12,estimated,1.4820389013227673,1.4820389013227673,,RX1_12,shape,steel,density,M4L/mass/parts.csv
+RX1_13,411,ties,RX1_13,estimated,2.4059571140501412,2.4059571140501412,,RX1_13,shape,steel,density,M4L/mass/parts.csv
+RX2_0,412,front,RX2_0,estimated,56.447396155002544,56.447396155002544,,RX2_0,shape,Al,density,M4L/mass/parts.csv
+RX2_1,413,shell,RX2_1,estimated,68.03274975187779,68.03274975187779,,RX2_1,shape,print,density,M4L/mass/parts.csv
+RX2_2,414,ties,RX2_2,estimated,1.482038901322767,1.482038901322767,,RX2_2,shape,steel,density,M4L/mass/parts.csv
+RX2_3,415,ties,RX2_3,estimated,2.405957114050142,2.405957114050142,,RX2_3,shape,steel,density,M4L/mass/parts.csv
+RX2_4,416,ties,RX2_4,estimated,1.4820389013227664,1.4820389013227664,,RX2_4,shape,steel,density,M4L/mass/parts.csv
+RX2_5,417,ties,RX2_5,estimated,2.4059571140501417,2.4059571140501417,,RX2_5,shape,steel,density,M4L/mass/parts.csv
+RX2_6,418,ties,RX2_6,estimated,1.4820389013227668,1.4820389013227668,,RX2_6,shape,steel,density,M4L/mass/parts.csv
+RX2_7,419,ties,RX2_7,estimated,2.4059571140501417,2.4059571140501417,,RX2_7,shape,steel,density,M4L/mass/parts.csv
+RX2_8,420,ties,RX2_8,estimated,1.482038901322767,1.482038901322767,,RX2_8,shape,steel,density,M4L/mass/parts.csv
+RX2_9,421,ties,RX2_9,estimated,2.405957114050142,2.405957114050142,,RX2_9,shape,steel,density,M4L/mass/parts.csv
+RX2_10,422,ties,RX2_10,estimated,1.4820389013227664,1.4820389013227664,,RX2_10,shape,steel,density,M4L/mass/parts.csv
+RX2_11,423,ties,RX2_11,estimated,2.4059571140501417,2.4059571140501417,,RX2_11,shape,steel,density,M4L/mass/parts.csv
+RX2_12,424,ties,RX2_12,estimated,1.4820389013227668,1.4820389013227668,,RX2_12,shape,steel,density,M4L/mass/parts.csv
+RX2_13,425,ties,RX2_13,estimated,2.4059571140501417,2.4059571140501417,,RX2_13,shape,steel,density,M4L/mass/parts.csv
+RX3_0,426,front,RX3_0,estimated,56.44739615500243,56.44739615500243,,RX3_0,shape,Al,density,M4L/mass/parts.csv
+RX3_1,427,shell,RX3_1,estimated,68.03274975187786,68.03274975187786,,RX3_1,shape,print,density,M4L/mass/parts.csv
+RX3_2,428,ties,RX3_2,estimated,1.4820389013227664,1.4820389013227664,,RX3_2,shape,steel,density,M4L/mass/parts.csv
+RX3_3,429,ties,RX3_3,estimated,2.405957114050141,2.405957114050141,,RX3_3,shape,steel,density,M4L/mass/parts.csv
+RX3_4,430,ties,RX3_4,estimated,1.4820389013227664,1.4820389013227664,,RX3_4,shape,steel,density,M4L/mass/parts.csv
+RX3_5,431,ties,RX3_5,estimated,2.4059571140501417,2.4059571140501417,,RX3_5,shape,steel,density,M4L/mass/parts.csv
+RX3_6,432,ties,RX3_6,estimated,1.482038901322766,1.482038901322766,,RX3_6,shape,steel,density,M4L/mass/parts.csv
+RX3_7,433,ties,RX3_7,estimated,2.4059571140501417,2.4059571140501417,,RX3_7,shape,steel,density,M4L/mass/parts.csv
+RX3_8,434,ties,RX3_8,estimated,1.4820389013227664,1.4820389013227664,,RX3_8,shape,steel,density,M4L/mass/parts.csv
+RX3_9,435,ties,RX3_9,estimated,2.405957114050141,2.405957114050141,,RX3_9,shape,steel,density,M4L/mass/parts.csv
+RX3_10,436,ties,RX3_10,estimated,1.4820389013227664,1.4820389013227664,,RX3_10,shape,steel,density,M4L/mass/parts.csv
+RX3_11,437,ties,RX3_11,estimated,2.4059571140501417,2.4059571140501417,,RX3_11,shape,steel,density,M4L/mass/parts.csv
+RX3_12,438,ties,RX3_12,estimated,1.482038901322766,1.482038901322766,,RX3_12,shape,steel,density,M4L/mass/parts.csv
+RX3_13,439,ties,RX3_13,estimated,2.4059571140501417,2.4059571140501417,,RX3_13,shape,steel,density,M4L/mass/parts.csv
+RX4_0,440,front,RX4_0,estimated,56.4473961550025,56.4473961550025,,RX4_0,shape,Al,density,M4L/mass/parts.csv
+RX4_1,441,shell,RX4_1,estimated,68.0327497518779,68.0327497518779,,RX4_1,shape,print,density,M4L/mass/parts.csv
+RX4_2,442,ties,RX4_2,estimated,1.482038901322766,1.482038901322766,,RX4_2,shape,steel,density,M4L/mass/parts.csv
+RX4_3,443,ties,RX4_3,estimated,2.4059571140501403,2.4059571140501403,,RX4_3,shape,steel,density,M4L/mass/parts.csv
+RX4_4,444,ties,RX4_4,estimated,1.482038901322766,1.482038901322766,,RX4_4,shape,steel,density,M4L/mass/parts.csv
+RX4_5,445,ties,RX4_5,estimated,2.405957114050141,2.405957114050141,,RX4_5,shape,steel,density,M4L/mass/parts.csv
+RX4_6,446,ties,RX4_6,estimated,1.4820389013227662,1.4820389013227662,,RX4_6,shape,steel,density,M4L/mass/parts.csv
+RX4_7,447,ties,RX4_7,estimated,2.405957114050141,2.405957114050141,,RX4_7,shape,steel,density,M4L/mass/parts.csv
+RX4_8,448,ties,RX4_8,estimated,1.482038901322766,1.482038901322766,,RX4_8,shape,steel,density,M4L/mass/parts.csv
+RX4_9,449,ties,RX4_9,estimated,2.4059571140501403,2.4059571140501403,,RX4_9,shape,steel,density,M4L/mass/parts.csv
+RX4_10,450,ties,RX4_10,estimated,1.482038901322766,1.482038901322766,,RX4_10,shape,steel,density,M4L/mass/parts.csv
+RX4_11,451,ties,RX4_11,estimated,2.405957114050141,2.405957114050141,,RX4_11,shape,steel,density,M4L/mass/parts.csv
+RX4_12,452,ties,RX4_12,estimated,1.4820389013227662,1.4820389013227662,,RX4_12,shape,steel,density,M4L/mass/parts.csv
+RX4_13,453,ties,RX4_13,estimated,2.405957114050141,2.405957114050141,,RX4_13,shape,steel,density,M4L/mass/parts.csv
+bay_BAT,454,battery,bay_BAT,estimated,650.0,650.0,,bay_BAT,shape,,budget_proxy,M4L/mass/REPORT.md
+bay_CPU,455,electronics,bay_CPU,unknown,,,,bay_CPU,shape,,unknown,LR18/L18C_E0.csv
+bay_PWR,456,electronics,bay_PWR,unknown,,,,bay_PWR,shape,,unknown,LR18/L18C_E0.csv
+bay_trunk-1,457,loom,bay_trunk-1,unknown,,,,bay_trunk-1,shape,,unknown,LR18/L18C_E0.csv
+bay_trunk1,458,loom,bay_trunk1,unknown,,,,bay_trunk1,shape,,unknown,LR18/L18C_E0.csv
+bay_runner-1,459,tray,bay_runner-1,estimated,10.951200000000002,10.951200000000002,,bay_runner-1,shape,Al,density,LR5/build5.py:7-8
+bay_bar-1,460,tray,bay_bar-1,estimated,6.563699999999995,6.563699999999995,,bay_bar-1,shape,Al,density,LR5/build5.py:7-8
+bay_under-1_110a,461,tray,bay_under-1_110a,estimated,0.5259033495893379,0.5259033495893379,,bay_under-1_110a,shape,Al,density,LR5/build5.py:7-8
+bay_under-1_110b,462,tray,bay_under-1_110b,estimated,0.525903349588865,0.525903349588865,,bay_under-1_110b,shape,Al,density,LR5/build5.py:7-8
+bay_cap-1_110,463,tray,bay_cap-1_110,estimated,2.0228004335970393,2.0228004335970393,,bay_cap-1_110,shape,Al,density,LR5/build5.py:7-8
+bay_stand-1_110,464,tray,bay_stand-1_110,estimated,0.8351607369539474,0.8351607369539474,,bay_stand-1_110,shape,Al,density,LR5/build5.py:7-8
+bay_under-1_170,465,tray,bay_under-1_170,estimated,1.5642126991792584,1.5642126991792584,,bay_under-1_170,shape,Al,density,LR5/build5.py:7-8
+bay_cap-1_170,466,tray,bay_cap-1_170,estimated,1.5457824504039341,1.5457824504039341,,bay_cap-1_170,shape,Al,density,LR5/build5.py:7-8
+bay_stand-1_170,467,tray,bay_stand-1_170,estimated,3.5492930964309575,3.5492930964309575,,bay_stand-1_170,shape,Al,density,LR5/build5.py:7-8
+bay_runner1,468,tray,bay_runner1,estimated,10.951200000000002,10.951200000000002,,bay_runner1,shape,Al,density,LR5/build5.py:7-8
+bay_bar1,469,tray,bay_bar1,estimated,6.563699999999995,6.563699999999995,,bay_bar1,shape,Al,density,LR5/build5.py:7-8
+bay_under1_110a,470,tray,bay_under1_110a,estimated,0.5153382495893938,0.5153382495893938,,bay_under1_110a,shape,Al,density,LR5/build5.py:7-8
+bay_under1_110b,471,tray,bay_under1_110b,estimated,0.51533824958818,0.51533824958818,,bay_under1_110b,shape,Al,density,LR5/build5.py:7-8
+bay_cap1_110,472,tray,bay_cap1_110,estimated,1.4575608335979735,1.4575608335979735,,bay_cap1_110,shape,Al,density,LR5/build5.py:7-8
+bay_stand1_110,473,tray,bay_stand1_110,estimated,0.8351607369539474,0.8351607369539474,,bay_stand1_110,shape,Al,density,LR5/build5.py:7-8
+bay_under1_170,474,tray,bay_under1_170,estimated,1.008401499176252,1.008401499176252,,bay_under1_170,shape,Al,density,LR5/build5.py:7-8
+bay_cap1_170,475,tray,bay_cap1_170,estimated,1.5246522504037507,1.5246522504037507,,bay_cap1_170,shape,Al,density,LR5/build5.py:7-8
+bay_stand1_170,476,tray,bay_stand1_170,estimated,3.5492930964309575,3.5492930964309575,,bay_stand1_170,shape,Al,density,LR5/build5.py:7-8
+bay_bolt-1_110_-1,477,tray,bay_bolt-1_110_-1,estimated,0.23218804444332491,0.23218804444332491,,bay_bolt-1_110_-1,shape,steel,density,LR5/build5.py:7-8
+bay_bolt-1_110_1,478,tray,bay_bolt-1_110_1,estimated,0.23218804444337937,0.23218804444337937,,bay_bolt-1_110_1,shape,steel,density,LR5/build5.py:7-8
+bay_bolt-1_170_-1,479,tray,bay_bolt-1_170_-1,estimated,0.23218804444341928,0.23218804444341928,,bay_bolt-1_170_-1,shape,steel,density,LR5/build5.py:7-8
+bay_bolt-1_170_1,480,tray,bay_bolt-1_170_1,estimated,0.23218804444333813,0.23218804444333813,,bay_bolt-1_170_1,shape,steel,density,LR5/build5.py:7-8
+bay_bolt1_110_-1,481,tray,bay_bolt1_110_-1,estimated,0.23218804444332491,0.23218804444332491,,bay_bolt1_110_-1,shape,steel,density,LR5/build5.py:7-8
+bay_bolt1_110_1,482,tray,bay_bolt1_110_1,estimated,0.23218804444337937,0.23218804444337937,,bay_bolt1_110_1,shape,steel,density,LR5/build5.py:7-8
+bay_bolt1_170_-1,483,tray,bay_bolt1_170_-1,estimated,0.23218804444341928,0.23218804444341928,,bay_bolt1_170_-1,shape,steel,density,LR5/build5.py:7-8
+bay_bolt1_170_1,484,tray,bay_bolt1_170_1,estimated,0.23218804444333813,0.23218804444333813,,bay_bolt1_170_1,shape,steel,density,LR5/build5.py:7-8
+LC_monobloc,485,OC_OD,LC_monobloc,estimated,70.44400829902364,70.44400829902364,,LC_monobloc,shape,steel,density,M4L/mass/parts.csv
+LC_sleeve,486,OC_OD,LC_sleeve,estimated,6.973650082197914,6.973650082197914,,LC_sleeve,shape,steel,density,LR18/audit18.py
+LC_cap,487,OC_OD,LC_cap,estimated,3.5044229732864607,3.5044229732864607,,LC_cap,shape,steel,density,LR18/audit18.py
+LD_monobloc,488,OC_OD,LD_monobloc,estimated,88.17736936642801,88.17736936642801,,LD_monobloc,shape,steel,density,M4L/mass/parts.csv
+LD_sleeve,489,OC_OD,LD_sleeve,estimated,6.973650082197907,6.973650082197907,,LD_sleeve,shape,steel,density,LR18/audit18.py
+LD_cap,490,OC_OD,LD_cap,estimated,3.50442297328646,3.50442297328646,,LD_cap,shape,steel,density,LR18/audit18.py
+RC_monobloc,491,OC_OD,RC_monobloc,estimated,69.68591371735687,69.68591371735687,,RC_monobloc,shape,steel,density,M4L/mass/parts.csv
+RC_sleeve,492,OC_OD,RC_sleeve,estimated,6.636954137296856,6.636954137296856,,RC_sleeve,shape,steel,density,LR18/audit18.py
+RC_cap,493,OC_OD,RC_cap,estimated,3.504422973286466,3.504422973286466,,RC_cap,shape,steel,density,LR18/audit18.py
+RD_monobloc,494,OC_OD,RD_monobloc,estimated,87.41927478471406,87.41927478471406,,RD_monobloc,shape,steel,density,M4L/mass/parts.csv
+RD_sleeve,495,OC_OD,RD_sleeve,estimated,6.636954137296855,6.636954137296855,,RD_sleeve,shape,steel,density,LR18/audit18.py
+RD_cap,496,OC_OD,RD_cap,estimated,3.504422973286454,3.504422973286454,,RD_cap,shape,steel,density,LR18/audit18.py
+LC_washer,497,OC_OD,LC_washer,estimated,0.46769275319716025,0.46769275319716025,,LC_washer,shape,steel,density,M4L/mass/parts.csv
+LC_clip,498,OC_OD,LC_clip,estimated,0.3,0.3,,LC_clip,shape,steel,DSH9_nominal,LR18/audit18.py
+LD_washer,499,OC_OD,LD_washer,estimated,0.46769275319716075,0.46769275319716075,,LD_washer,shape,steel,density,M4L/mass/parts.csv
+LD_clip,500,OC_OD,LD_clip,estimated,0.3,0.3,,LD_clip,shape,steel,DSH9_nominal,LR18/audit18.py
+RC_washer,501,OC_OD,RC_washer,estimated,0.4676927531971602,0.4676927531971602,,RC_washer,shape,steel,density,M4L/mass/parts.csv
+RC_clip,502,OC_OD,RC_clip,estimated,0.3,0.3,,RC_clip,shape,steel,DSH9_nominal,LR18/audit18.py
+RD_washer,503,OC_OD,RD_washer,estimated,0.46769275319716025,0.46769275319716025,,RD_washer,shape,steel,density,M4L/mass/parts.csv
+RD_clip,504,OC_OD,RD_clip,estimated,0.3,0.3,,RD_clip,shape,steel,DSH9_nominal,LR18/audit18.py
+Llow000,508,CP09,C_pin,estimated,4.882529149890769,4.882529149890769,,Llow000,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow001,509,CP09,C_clip,estimated,0.18560293686383697,0.18560293686383697,,Llow001,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow002,510,CP09,P_dowel22,estimated,1.3392058918140746,1.3392058918140746,,Llow002,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow003,511,CP09,P_dowel32,estimated,1.3392058918140746,1.3392058918140746,,Llow003,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow004,512,DP05,P_pin,estimated,5.104482670866887,5.104482670866887,,Llow004,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow005,513,DP05,P_clip,estimated,0.18560293686383697,0.18560293686383697,,Llow005,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow006,514,F3S,case_left,estimated,24.962692746440194,24.962692746440194,,Llow006,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow007,515,F3S,case_right,estimated,25.11454174090462,25.11454174090462,,Llow007,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow008,516,F3S,tie,estimated,12.394162403906623,12.394162403906623,,Llow008,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow009,517,F3S,tie_nut,estimated,2.4074498578437327,2.4074498578437327,,Llow009,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow010,518,W0,W0_carrier,estimated,78.3266250235719,78.3266250235719,,Llow010,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow011,519,W0,W0_key,estimated,0.4833654456813256,0.4833654456813256,,Llow011,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow012,520,W0,W0_rotor,unknown,,,,Llow012,shape,,轮体材料未知，禁用默认SW质量,M4I2_20261216/BOM.csv
+Llow013,521,W0,stub,estimated,45.96320355866167,45.96320355866167,,Llow013,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow014,522,W0,cap,estimated,2.389699575842879,2.389699575842879,,Llow014,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow015,523,W0,m6,estimated,6.19003708500065,6.19003708500065,,Llow015,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow016,524,W0,s1,estimated,0.6974581127895405,0.6974581127895405,,Llow016,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow017,525,W0,s2,estimated,0.6974581127895405,0.6974581127895405,,Llow017,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow018,526,plate,footplate,estimated,202.90858343575448,202.90858343575448,,Llow018,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow019,527,ankle,carrier,estimated,12.778456643800695,12.778456643800695,,Llow019,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow020,528,F3S,N1_near,estimated,2.900899725804393,2.900899725804393,,Llow020,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow021,529,F3S,N1_near_bolt-1,estimated,1.0215026274619017,1.0215026274619017,,Llow021,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow022,530,F3S,N1_near_bolt1,estimated,1.0215026274619017,1.0215026274619017,,Llow022,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow023,531,F3S,N1_far,estimated,2.900899725804393,2.900899725804393,,Llow023,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow024,532,F3S,N1_far_bolt-1,estimated,1.0215026274619017,1.0215026274619017,,Llow024,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow025,533,F3S,N1_far_bolt1,estimated,1.0215026274619017,1.0215026274619017,,Llow025,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow026,534,F3S,N1_Tube,estimated,8.77810485567104,8.77810485567104,,Llow026,shape,碳管,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow027,535,F3S,N1_U_fork,estimated,8.732942532426351,8.732942532426351,,Llow027,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow028,536,F3S,N1_shaft,estimated,19.14625367085316,19.14625367085316,,Llow028,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow029,537,F3S,N1_retain,estimated,2.4388964903323056,2.4388964903323056,,Llow029,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow030,538,F3S,N1_washer,estimated,1.1678235434552768,1.1678235434552768,,Llow030,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow031,539,F3S,N1_U_Pin,estimated,1.2929532441928844,1.2929532441928844,,Llow031,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow032,540,F3S,N1_U_Ball,estimated,1.3358522692575325,1.3358522692575325,,Llow032,shape,球头,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow033,541,F3S,N1_U_Clip-1,estimated,0.08533676055414736,0.08533676055414736,,Llow033,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow034,542,F3S,N1_U_Collar-1,estimated,0.048695188785466394,0.048695188785466394,,Llow034,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow035,543,F3S,N1_U_Clip1,estimated,0.08533676055414736,0.08533676055414736,,Llow035,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow036,544,F3S,N1_U_Collar1,estimated,0.048695188785466394,0.048695188785466394,,Llow036,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow037,545,F3S,N1_U_Race,estimated,1.66414773074247,1.66414773074247,,Llow037,shape,座圈,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow038,546,F3S,N1_U_Bond,estimated,0.09816848723937378,0.09816848723937378,,Llow038,shape,胶,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow039,547,F3S,N1_U_Seat,estimated,3.0125825701883566,3.0125825701883566,,Llow039,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow040,548,F3S,N1_U_Keeper,estimated,0.1238160962577888,0.1238160962577888,,Llow040,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow041,549,F3S,N1_V_Pin,estimated,1.2929532441928844,1.2929532441928844,,Llow041,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow042,550,F3S,N1_V_Ball,estimated,1.3358522692575325,1.3358522692575325,,Llow042,shape,球头,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow043,551,F3S,N1_V_Clip-1,estimated,0.08533676055414736,0.08533676055414736,,Llow043,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow044,552,F3S,N1_V_Collar-1,estimated,0.048695188785466394,0.048695188785466394,,Llow044,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow045,553,F3S,N1_V_Clip1,estimated,0.08533676055414736,0.08533676055414736,,Llow045,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow046,554,F3S,N1_V_Collar1,estimated,0.048695188785466394,0.048695188785466394,,Llow046,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow047,555,F3S,N1_V_Race,estimated,1.66414773074247,1.66414773074247,,Llow047,shape,座圈,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow048,556,F3S,N1_V_Bond,estimated,0.09816848723937378,0.09816848723937378,,Llow048,shape,胶,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow049,557,F3S,N1_V_Seat,estimated,3.0125825701883566,3.0125825701883566,,Llow049,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow050,558,F3S,N1_V_Keeper,estimated,0.1238160962577888,0.1238160962577888,,Llow050,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow051,559,F3S,N2_near,estimated,2.900899725804393,2.900899725804393,,Llow051,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow052,560,F3S,N2_near_bolt-1,estimated,1.0215026274619017,1.0215026274619017,,Llow052,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow053,561,F3S,N2_near_bolt1,estimated,1.0215026274619017,1.0215026274619017,,Llow053,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow054,562,F3S,N2_far,estimated,2.900899725804393,2.900899725804393,,Llow054,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow055,563,F3S,N2_far_bolt-1,estimated,1.0215026274619017,1.0215026274619017,,Llow055,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow056,564,F3S,N2_far_bolt1,estimated,1.0215026274619017,1.0215026274619017,,Llow056,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow057,565,F3S,N2_Tube,estimated,8.77810485567104,8.77810485567104,,Llow057,shape,碳管,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow058,566,F3S,N2_U_fork,estimated,8.732942532426351,8.732942532426351,,Llow058,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow059,567,F3S,N2_shaft,estimated,19.14625367085316,19.14625367085316,,Llow059,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow060,568,F3S,N2_retain,estimated,2.4388964903323056,2.4388964903323056,,Llow060,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow061,569,F3S,N2_washer,estimated,1.1678235434552768,1.1678235434552768,,Llow061,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow062,570,F3S,N2_U_Pin,estimated,1.2929532441928844,1.2929532441928844,,Llow062,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow063,571,F3S,N2_U_Ball,estimated,1.3358522692575325,1.3358522692575325,,Llow063,shape,球头,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow064,572,F3S,N2_U_Clip-1,estimated,0.08533676055414736,0.08533676055414736,,Llow064,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow065,573,F3S,N2_U_Collar-1,estimated,0.048695188785466394,0.048695188785466394,,Llow065,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow066,574,F3S,N2_U_Clip1,estimated,0.08533676055414736,0.08533676055414736,,Llow066,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow067,575,F3S,N2_U_Collar1,estimated,0.048695188785466394,0.048695188785466394,,Llow067,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow068,576,F3S,N2_U_Race,estimated,1.66414773074247,1.66414773074247,,Llow068,shape,座圈,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow069,577,F3S,N2_U_Bond,estimated,0.09816848723937378,0.09816848723937378,,Llow069,shape,胶,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow070,578,F3S,N2_U_Seat,estimated,3.0125825701883566,3.0125825701883566,,Llow070,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow071,579,F3S,N2_U_Keeper,estimated,0.1238160962577888,0.1238160962577888,,Llow071,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow072,580,F3S,N2_V_Pin,estimated,1.2929532441928844,1.2929532441928844,,Llow072,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow073,581,F3S,N2_V_Ball,estimated,1.3358522692575325,1.3358522692575325,,Llow073,shape,球头,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow074,582,F3S,N2_V_Clip-1,estimated,0.08533676055414736,0.08533676055414736,,Llow074,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow075,583,F3S,N2_V_Collar-1,estimated,0.048695188785466394,0.048695188785466394,,Llow075,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow076,584,F3S,N2_V_Clip1,estimated,0.08533676055414736,0.08533676055414736,,Llow076,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow077,585,F3S,N2_V_Collar1,estimated,0.048695188785466394,0.048695188785466394,,Llow077,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow078,586,F3S,N2_V_Race,estimated,1.66414773074247,1.66414773074247,,Llow078,shape,座圈,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow079,587,F3S,N2_V_Bond,estimated,0.09816848723937378,0.09816848723937378,,Llow079,shape,胶,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow080,588,F3S,N2_V_Seat,estimated,3.0125825701883566,3.0125825701883566,,Llow080,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Llow081,589,F3S,N2_V_Keeper,estimated,0.1238160962577888,0.1238160962577888,,Llow081,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow082,590,ankle,pitch,estimated,21.98622255784773,21.98622255784773,,Llow082,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow083,591,ankle,pcap,estimated,3.9241382508577796,3.9241382508577796,,Llow083,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow084,592,ankle,flange-1,estimated,0.7017506200577919,0.7017506200577919,,Llow084,shape,待定,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow085,593,ankle,rollb-1,estimated,0.5090929306117549,0.5090929306117549,,Llow085,shape,待定,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow086,594,ankle,flange1,estimated,0.7017506200577919,0.7017506200577919,,Llow086,shape,待定,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow087,595,ankle,rollb1,estimated,0.5090929306117549,0.5090929306117549,,Llow087,shape,待定,历史覆盖试算,M4I2_20261216/BOM.csv
+Llow088,596,ankle,roll,estimated,13.950518638418997,13.950518638418997,,Llow088,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow089,597,ankle,rcap,estimated,2.3497479420671805,2.3497479420671805,,Llow089,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Llow090,598,wheel,Drive,included,,,Llow091,Llow090,shape,,电驱随主轮电机整套计,M4I2R6_20261216/solids.csv
+Llow091,599,wheel,J6006,estimated,335.0,335.0,,Llow091,shape,,主轮电机含电驱整套规格，质心仅代理,M4I2R6_20261216/REPORT.md
+Llow092,600,wheel,StatorBolt0,estimated,0.8305130832391417,0.8305130832391417,,Llow092,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow093,601,wheel,OutputBolt0,estimated,0.5771778005472324,0.5771778005472324,,Llow093,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow094,602,wheel,StatorBolt1,estimated,0.7725832142643743,0.7725832142643743,,Llow094,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow095,603,wheel,OutputBolt1,estimated,0.5292358400163902,0.5292358400163902,,Llow095,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow096,604,wheel,StatorBolt2,estimated,0.7725832142643743,0.7725832142643743,,Llow096,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow097,605,wheel,OutputBolt2,estimated,0.5292358400163902,0.5292358400163902,,Llow097,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow098,606,wheel,StatorBolt3,estimated,0.8305130832391417,0.8305130832391417,,Llow098,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow099,607,wheel,OutputBolt3,estimated,0.5771778005472324,0.5771778005472324,,Llow099,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow100,608,wheel,StatorBolt4,estimated,0.49017202032459334,0.49017202032459334,,Llow100,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow101,609,wheel,OutputBolt4,estimated,0.5292358400163902,0.5292358400163902,,Llow101,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow102,610,wheel,StatorBolt5,estimated,0.772583214264374,0.772583214264374,,Llow102,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow103,611,wheel,OutputBolt5,estimated,0.5292358400163902,0.5292358400163902,,Llow103,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow104,612,wheel,Cup,estimated,65.46032646207262,65.46032646207262,,Llow104,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Llow105,613,wheel,Tyre,unknown,,,,Llow105,shape,,Ø24开孔胎密度未知,M4I2R6_20261216/solids.csv
+Llow106,614,PE07,Beam-1,estimated,32.893414984018115,32.893414984018115,,Llow106,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Llow107,615,PE07,Beam1,estimated,51.22200956890759,51.22200956890759,,Llow107,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Llow108,616,PE07,SeatP,estimated,98.38540571080422,98.38540571080422,,Llow108,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Llow109,617,PE07,Yoke,estimated,56.097387546559,56.097387546559,,Llow109,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Llow110,618,PE07,Socket,estimated,40.53199542896702,40.53199542896702,,Llow110,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Llow111,619,PE07,Pin0,estimated,3.308662655478093,3.308662655478093,,Llow111,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow112,620,PE07,Washer0,estimated,0.11339358771646589,0.11339358771646589,,Llow112,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow113,621,PE07,KeeperProxy0,estimated,0.06165375582670016,0.06165375582670016,,Llow113,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Llow114,622,PE07,Pin1,estimated,2.744998730336687,2.744998730336687,,Llow114,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow115,623,PE07,Washer1,estimated,0.13731524497722533,0.13731524497722533,,Llow115,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow116,624,PE07,KeeperProxy1,estimated,0.06165375582670016,0.06165375582670016,,Llow116,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Llow117,625,PE07,Pin2,estimated,2.495301014293451,2.495301014293451,,Llow117,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow118,626,PE07,Washer2,estimated,0.13731524497722541,0.13731524497722541,,Llow118,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow119,627,PE07,KeeperProxy2,estimated,0.06165375582670016,0.06165375582670016,,Llow119,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Llow120,628,PE07,Pin3,estimated,2.495301014293451,2.495301014293451,,Llow120,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow121,629,PE07,Washer3,estimated,0.13731524497722541,0.13731524497722541,,Llow121,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow122,630,PE07,KeeperProxy3,estimated,0.06165375582670016,0.06165375582670016,,Llow122,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Llow123,631,PE07,Pin4,estimated,5.582631767883007,5.582631767883007,,Llow123,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow124,632,PE07,Washer4,estimated,0.2699817967651181,0.2699817967651181,,Llow124,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Llow125,633,PE07,KeeperProxy4,estimated,0.14500963370439646,0.14500963370439646,,Llow125,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Llow126,505,DP05,P_NewFork,estimated,31.574152578955854,31.574152578955854,,Llow126,shape,铝 2.70,材料试算,M4K2_20261216/dogs/DP05.step
+Llow127,506,DP05,D_NewFork,estimated,31.57415257895585,31.57415257895585,,Llow127,shape,铝 2.70,材料试算,M4K2_20261216/dogs/DP05.step
+Llow128,507,DP05,Tube,estimated,55.33358062524308,55.33358062524308,,Llow128,shape,铝 2.70,材料试算,M4K2_20261216/dogs/DP05.step
+Llow129,634,DP05,P_Stop,estimated,1.1132710063643525,1.1132710063643525,,Llow129,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow130,635,DP05,D_Stop,estimated,1.1132710063643534,1.1132710063643534,,Llow130,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow131,636,DP05,P_Washer,estimated,0.10180268162104876,0.10180268162104876,,Llow131,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow132,637,DP05,D_Washer,estimated,0.10180268162104854,0.10180268162104854,,Llow132,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow133,638,DP05,P_Wire,estimated,0.03460530884627105,0.03460530884627105,,Llow133,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow134,639,DP05,D_Wire,estimated,0.03460530884627103,0.03460530884627103,,Llow134,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow135,640,DP05,D_pin,estimated,5.104482670867114,5.104482670867114,,Llow135,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow136,641,DP05,D_clip,estimated,0.1856029368638336,0.1856029368638336,,Llow136,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow137,642,DP05,D_liner1,estimated,1.1747990647515851,1.1747990647515851,,Llow137,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow138,643,DP05,D_liner-1,estimated,1.1747990647515834,1.1747990647515834,,Llow138,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Llow140,644,CP09,C_fork,estimated,30.404145747276377,30.404145747276377,,Llow140,shape,铝 2.70,材料试算,M4J2R3_20261216/updates_c.csv
+Llow141,645,CP09,C_boss,estimated,13.518797740538254,13.518797740538254,,Llow141,shape,铝 2.70,材料试算,M4J2R3_20261216/updates_c.csv
+Llow142,646,CP09,CP_tube,estimated,29.338924922353115,29.338924922353115,,Llow142,shape,铝 2.70,材料试算,M4J2R3_20261216/updates_c.csv
+Llow143,647,CP09,C_dowel,estimated,0.45988769546251823,0.45988769546251823,,Llow143,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Llow144,648,CP09,C_liner1,estimated,1.1747990647515694,1.1747990647515694,,Llow144,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Llow145,649,CP09,C_liner-1,estimated,1.1747990647515694,1.1747990647515694,,Llow145,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Llow146,650,DP05,P_liner1,estimated,1.174799064751568,1.174799064751568,,Llow146,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Llow147,651,DP05,P_liner-1,estimated,1.174799064751568,1.174799064751568,,Llow147,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Llow158,652,OC_insert,C_pilot,estimated,17.528160959406986,17.528160959406986,,Llow158,shape,铝 2.70,材料试算,M4K_20261216/weight.csv
+Rlow000,656,CP09,C_pin,estimated,4.882529149890769,4.882529149890769,,Rlow000,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow001,657,CP09,C_clip,estimated,0.18560293686383697,0.18560293686383697,,Rlow001,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow002,658,CP09,P_dowel22,estimated,1.3392058918140746,1.3392058918140746,,Rlow002,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow003,659,CP09,P_dowel32,estimated,1.3392058918140746,1.3392058918140746,,Rlow003,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow004,660,DP05,P_pin,estimated,5.104482670866887,5.104482670866887,,Rlow004,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow005,661,DP05,P_clip,estimated,0.18560293686383697,0.18560293686383697,,Rlow005,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow006,662,F3S,case_left,estimated,24.962692746440194,24.962692746440194,,Rlow006,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow007,663,F3S,case_right,estimated,25.11454174090462,25.11454174090462,,Rlow007,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow008,664,F3S,tie,estimated,12.394162403906623,12.394162403906623,,Rlow008,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow009,665,F3S,tie_nut,estimated,2.4074498578437327,2.4074498578437327,,Rlow009,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow010,666,W0,W0_carrier,estimated,78.3266250235719,78.3266250235719,,Rlow010,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow011,667,W0,W0_key,estimated,0.4833654456813256,0.4833654456813256,,Rlow011,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow012,668,W0,W0_rotor,unknown,,,,Rlow012,shape,,轮体材料未知，禁用默认SW质量,M4I2_20261216/BOM.csv
+Rlow013,669,W0,stub,estimated,45.96320355866167,45.96320355866167,,Rlow013,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow014,670,W0,cap,estimated,2.389699575842879,2.389699575842879,,Rlow014,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow015,671,W0,m6,estimated,6.19003708500065,6.19003708500065,,Rlow015,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow016,672,W0,s1,estimated,0.6974581127895405,0.6974581127895405,,Rlow016,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow017,673,W0,s2,estimated,0.6974581127895405,0.6974581127895405,,Rlow017,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow018,674,plate,footplate,estimated,202.90858343575448,202.90858343575448,,Rlow018,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow019,675,ankle,carrier,estimated,12.778456643800695,12.778456643800695,,Rlow019,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow020,676,F3S,N1_near,estimated,2.900899725804393,2.900899725804393,,Rlow020,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow021,677,F3S,N1_near_bolt-1,estimated,1.0215026274619017,1.0215026274619017,,Rlow021,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow022,678,F3S,N1_near_bolt1,estimated,1.0215026274619017,1.0215026274619017,,Rlow022,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow023,679,F3S,N1_far,estimated,2.900899725804393,2.900899725804393,,Rlow023,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow024,680,F3S,N1_far_bolt-1,estimated,1.0215026274619017,1.0215026274619017,,Rlow024,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow025,681,F3S,N1_far_bolt1,estimated,1.0215026274619017,1.0215026274619017,,Rlow025,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow026,682,F3S,N1_Tube,estimated,8.77810485567104,8.77810485567104,,Rlow026,shape,碳管,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow027,683,F3S,N1_U_fork,estimated,8.732942532426351,8.732942532426351,,Rlow027,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow028,684,F3S,N1_shaft,estimated,19.14625367085316,19.14625367085316,,Rlow028,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow029,685,F3S,N1_retain,estimated,2.4388964903323056,2.4388964903323056,,Rlow029,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow030,686,F3S,N1_washer,estimated,1.1678235434552768,1.1678235434552768,,Rlow030,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow031,687,F3S,N1_U_Pin,estimated,1.2929532441928844,1.2929532441928844,,Rlow031,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow032,688,F3S,N1_U_Ball,estimated,1.3358522692575325,1.3358522692575325,,Rlow032,shape,球头,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow033,689,F3S,N1_U_Clip-1,estimated,0.08533676055414736,0.08533676055414736,,Rlow033,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow034,690,F3S,N1_U_Collar-1,estimated,0.048695188785466394,0.048695188785466394,,Rlow034,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow035,691,F3S,N1_U_Clip1,estimated,0.08533676055414736,0.08533676055414736,,Rlow035,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow036,692,F3S,N1_U_Collar1,estimated,0.048695188785466394,0.048695188785466394,,Rlow036,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow037,693,F3S,N1_U_Race,estimated,1.66414773074247,1.66414773074247,,Rlow037,shape,座圈,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow038,694,F3S,N1_U_Bond,estimated,0.09816848723937378,0.09816848723937378,,Rlow038,shape,胶,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow039,695,F3S,N1_U_Seat,estimated,3.0125825701883566,3.0125825701883566,,Rlow039,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow040,696,F3S,N1_U_Keeper,estimated,0.1238160962577888,0.1238160962577888,,Rlow040,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow041,697,F3S,N1_V_Pin,estimated,1.2929532441928844,1.2929532441928844,,Rlow041,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow042,698,F3S,N1_V_Ball,estimated,1.3358522692575325,1.3358522692575325,,Rlow042,shape,球头,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow043,699,F3S,N1_V_Clip-1,estimated,0.08533676055414736,0.08533676055414736,,Rlow043,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow044,700,F3S,N1_V_Collar-1,estimated,0.048695188785466394,0.048695188785466394,,Rlow044,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow045,701,F3S,N1_V_Clip1,estimated,0.08533676055414736,0.08533676055414736,,Rlow045,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow046,702,F3S,N1_V_Collar1,estimated,0.048695188785466394,0.048695188785466394,,Rlow046,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow047,703,F3S,N1_V_Race,estimated,1.66414773074247,1.66414773074247,,Rlow047,shape,座圈,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow048,704,F3S,N1_V_Bond,estimated,0.09816848723937378,0.09816848723937378,,Rlow048,shape,胶,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow049,705,F3S,N1_V_Seat,estimated,3.0125825701883566,3.0125825701883566,,Rlow049,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow050,706,F3S,N1_V_Keeper,estimated,0.1238160962577888,0.1238160962577888,,Rlow050,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow051,707,F3S,N2_near,estimated,2.900899725804393,2.900899725804393,,Rlow051,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow052,708,F3S,N2_near_bolt-1,estimated,1.0215026274619017,1.0215026274619017,,Rlow052,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow053,709,F3S,N2_near_bolt1,estimated,1.0215026274619017,1.0215026274619017,,Rlow053,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow054,710,F3S,N2_far,estimated,2.900899725804393,2.900899725804393,,Rlow054,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow055,711,F3S,N2_far_bolt-1,estimated,1.0215026274619017,1.0215026274619017,,Rlow055,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow056,712,F3S,N2_far_bolt1,estimated,1.0215026274619017,1.0215026274619017,,Rlow056,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow057,713,F3S,N2_Tube,estimated,8.77810485567104,8.77810485567104,,Rlow057,shape,碳管,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow058,714,F3S,N2_U_fork,estimated,8.732942532426351,8.732942532426351,,Rlow058,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow059,715,F3S,N2_shaft,estimated,19.14625367085316,19.14625367085316,,Rlow059,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow060,716,F3S,N2_retain,estimated,2.4388964903323056,2.4388964903323056,,Rlow060,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow061,717,F3S,N2_washer,estimated,1.1678235434552768,1.1678235434552768,,Rlow061,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow062,718,F3S,N2_U_Pin,estimated,1.2929532441928844,1.2929532441928844,,Rlow062,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow063,719,F3S,N2_U_Ball,estimated,1.3358522692575325,1.3358522692575325,,Rlow063,shape,球头,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow064,720,F3S,N2_U_Clip-1,estimated,0.08533676055414736,0.08533676055414736,,Rlow064,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow065,721,F3S,N2_U_Collar-1,estimated,0.048695188785466394,0.048695188785466394,,Rlow065,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow066,722,F3S,N2_U_Clip1,estimated,0.08533676055414736,0.08533676055414736,,Rlow066,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow067,723,F3S,N2_U_Collar1,estimated,0.048695188785466394,0.048695188785466394,,Rlow067,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow068,724,F3S,N2_U_Race,estimated,1.66414773074247,1.66414773074247,,Rlow068,shape,座圈,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow069,725,F3S,N2_U_Bond,estimated,0.09816848723937378,0.09816848723937378,,Rlow069,shape,胶,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow070,726,F3S,N2_U_Seat,estimated,3.0125825701883566,3.0125825701883566,,Rlow070,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow071,727,F3S,N2_U_Keeper,estimated,0.1238160962577888,0.1238160962577888,,Rlow071,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow072,728,F3S,N2_V_Pin,estimated,1.2929532441928844,1.2929532441928844,,Rlow072,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow073,729,F3S,N2_V_Ball,estimated,1.3358522692575325,1.3358522692575325,,Rlow073,shape,球头,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow074,730,F3S,N2_V_Clip-1,estimated,0.08533676055414736,0.08533676055414736,,Rlow074,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow075,731,F3S,N2_V_Collar-1,estimated,0.048695188785466394,0.048695188785466394,,Rlow075,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow076,732,F3S,N2_V_Clip1,estimated,0.08533676055414736,0.08533676055414736,,Rlow076,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow077,733,F3S,N2_V_Collar1,estimated,0.048695188785466394,0.048695188785466394,,Rlow077,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow078,734,F3S,N2_V_Race,estimated,1.66414773074247,1.66414773074247,,Rlow078,shape,座圈,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow079,735,F3S,N2_V_Bond,estimated,0.09816848723937378,0.09816848723937378,,Rlow079,shape,胶,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow080,736,F3S,N2_V_Seat,estimated,3.0125825701883566,3.0125825701883566,,Rlow080,shape,6061-T6 (SS),材料试算,M4I2_20261216/BOM.csv
+Rlow081,737,F3S,N2_V_Keeper,estimated,0.1238160962577888,0.1238160962577888,,Rlow081,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow082,738,ankle,pitch,estimated,21.98622255784773,21.98622255784773,,Rlow082,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow083,739,ankle,pcap,estimated,3.9241382508577796,3.9241382508577796,,Rlow083,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow084,740,ankle,flange-1,estimated,0.7017506200577919,0.7017506200577919,,Rlow084,shape,待定,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow085,741,ankle,rollb-1,estimated,0.5090929306117549,0.5090929306117549,,Rlow085,shape,待定,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow086,742,ankle,flange1,estimated,0.7017506200577919,0.7017506200577919,,Rlow086,shape,待定,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow087,743,ankle,rollb1,estimated,0.5090929306117549,0.5090929306117549,,Rlow087,shape,待定,历史覆盖试算,M4I2_20261216/BOM.csv
+Rlow088,744,ankle,roll,estimated,13.950518638418997,13.950518638418997,,Rlow088,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow089,745,ankle,rcap,estimated,2.3497479420671805,2.3497479420671805,,Rlow089,shape,"AISI 1045 Steel, cold drawn",材料试算,M4I2_20261216/BOM.csv
+Rlow090,746,wheel,Drive,included,,,Rlow091,Rlow090,shape,,电驱随主轮电机整套计,M4I2R6_20261216/solids.csv
+Rlow091,747,wheel,J6006,estimated,335.0,335.0,,Rlow091,shape,,主轮电机含电驱整套规格，质心仅代理,M4I2R6_20261216/REPORT.md
+Rlow092,748,wheel,StatorBolt0,estimated,0.8305130832391417,0.8305130832391417,,Rlow092,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow093,749,wheel,OutputBolt0,estimated,0.5771778005472324,0.5771778005472324,,Rlow093,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow094,750,wheel,StatorBolt1,estimated,0.7725832142643743,0.7725832142643743,,Rlow094,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow095,751,wheel,OutputBolt1,estimated,0.5292358400163902,0.5292358400163902,,Rlow095,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow096,752,wheel,StatorBolt2,estimated,0.7725832142643743,0.7725832142643743,,Rlow096,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow097,753,wheel,OutputBolt2,estimated,0.5292358400163902,0.5292358400163902,,Rlow097,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow098,754,wheel,StatorBolt3,estimated,0.8305130832391417,0.8305130832391417,,Rlow098,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow099,755,wheel,OutputBolt3,estimated,0.5771778005472324,0.5771778005472324,,Rlow099,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow100,756,wheel,StatorBolt4,estimated,0.49017202032459334,0.49017202032459334,,Rlow100,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow101,757,wheel,OutputBolt4,estimated,0.5292358400163902,0.5292358400163902,,Rlow101,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow102,758,wheel,StatorBolt5,estimated,0.772583214264374,0.772583214264374,,Rlow102,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow103,759,wheel,OutputBolt5,estimated,0.5292358400163902,0.5292358400163902,,Rlow103,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow104,760,wheel,Cup,estimated,65.46032646207262,65.46032646207262,,Rlow104,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Rlow105,761,wheel,Tyre,unknown,,,,Rlow105,shape,,Ø24开孔胎密度未知,M4I2R6_20261216/solids.csv
+Rlow106,762,PE07,Beam-1,estimated,32.893414984018115,32.893414984018115,,Rlow106,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Rlow107,763,PE07,Beam1,estimated,51.22200956890759,51.22200956890759,,Rlow107,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Rlow108,764,PE07,SeatP,estimated,98.38540571080422,98.38540571080422,,Rlow108,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Rlow109,765,PE07,Yoke,estimated,56.097387546559,56.097387546559,,Rlow109,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Rlow110,766,PE07,Socket,estimated,40.53199542896702,40.53199542896702,,Rlow110,shape,铝 2.70,材料试算,M4I2R6_20261216/solids.csv
+Rlow111,767,PE07,Pin0,estimated,3.308662655478093,3.308662655478093,,Rlow111,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow112,768,PE07,Washer0,estimated,0.11339358771646589,0.11339358771646589,,Rlow112,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow113,769,PE07,KeeperProxy0,estimated,0.06165375582670016,0.06165375582670016,,Rlow113,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Rlow114,770,PE07,Pin1,estimated,2.744998730336687,2.744998730336687,,Rlow114,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow115,771,PE07,Washer1,estimated,0.13731524497722533,0.13731524497722533,,Rlow115,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow116,772,PE07,KeeperProxy1,estimated,0.06165375582670016,0.06165375582670016,,Rlow116,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Rlow117,773,PE07,Pin2,estimated,2.495301014293451,2.495301014293451,,Rlow117,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow118,774,PE07,Washer2,estimated,0.13731524497722541,0.13731524497722541,,Rlow118,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow119,775,PE07,KeeperProxy2,estimated,0.06165375582670016,0.06165375582670016,,Rlow119,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Rlow120,776,PE07,Pin3,estimated,2.495301014293451,2.495301014293451,,Rlow120,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow121,777,PE07,Washer3,estimated,0.13731524497722541,0.13731524497722541,,Rlow121,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow122,778,PE07,KeeperProxy3,estimated,0.06165375582670016,0.06165375582670016,,Rlow122,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Rlow123,779,PE07,Pin4,estimated,5.582631767883007,5.582631767883007,,Rlow123,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow124,780,PE07,Washer4,estimated,0.2699817967651181,0.2699817967651181,,Rlow124,shape,钢 7.85,材料试算,M4I2R6_20261216/solids.csv
+Rlow125,781,PE07,KeeperProxy4,estimated,0.14500963370439646,0.14500963370439646,,Rlow125,shape,钢 7.85,止退代理试算,M4I2R6_20261216/solids.csv
+Rlow126,653,DP05,P_NewFork,estimated,31.574152578955854,31.574152578955854,,Rlow126,shape,铝 2.70,材料试算,M4K2_20261216/dogs/DP05.step
+Rlow127,654,DP05,D_NewFork,estimated,31.57415257895585,31.57415257895585,,Rlow127,shape,铝 2.70,材料试算,M4K2_20261216/dogs/DP05.step
+Rlow128,655,DP05,Tube,estimated,55.33358062524308,55.33358062524308,,Rlow128,shape,铝 2.70,材料试算,M4K2_20261216/dogs/DP05.step
+Rlow129,782,DP05,P_Stop,estimated,1.1132710063643525,1.1132710063643525,,Rlow129,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow130,783,DP05,D_Stop,estimated,1.1132710063643534,1.1132710063643534,,Rlow130,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow131,784,DP05,P_Washer,estimated,0.10180268162104876,0.10180268162104876,,Rlow131,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow132,785,DP05,D_Washer,estimated,0.10180268162104854,0.10180268162104854,,Rlow132,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow133,786,DP05,P_Wire,estimated,0.03460530884627105,0.03460530884627105,,Rlow133,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow134,787,DP05,D_Wire,estimated,0.03460530884627103,0.03460530884627103,,Rlow134,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow135,788,DP05,D_pin,estimated,5.104482670867114,5.104482670867114,,Rlow135,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow136,789,DP05,D_clip,estimated,0.1856029368638336,0.1856029368638336,,Rlow136,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow137,790,DP05,D_liner1,estimated,1.1747990647515851,1.1747990647515851,,Rlow137,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow138,791,DP05,D_liner-1,estimated,1.1747990647515834,1.1747990647515834,,Rlow138,shape,钢 7.85,材料试算,M4J2R3_20261216/dp.csv
+Rlow140,792,CP09,C_fork,estimated,30.404145747276377,30.404145747276377,,Rlow140,shape,铝 2.70,材料试算,M4J2R3_20261216/updates_c.csv
+Rlow141,793,CP09,C_boss,estimated,13.518797740538254,13.518797740538254,,Rlow141,shape,铝 2.70,材料试算,M4J2R3_20261216/updates_c.csv
+Rlow142,794,CP09,CP_tube,estimated,29.338924922353115,29.338924922353115,,Rlow142,shape,铝 2.70,材料试算,M4J2R3_20261216/updates_c.csv
+Rlow143,795,CP09,C_dowel,estimated,0.45988769546251823,0.45988769546251823,,Rlow143,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Rlow144,796,CP09,C_liner1,estimated,1.1747990647515694,1.1747990647515694,,Rlow144,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Rlow145,797,CP09,C_liner-1,estimated,1.1747990647515694,1.1747990647515694,,Rlow145,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Rlow146,798,DP05,P_liner1,estimated,1.174799064751568,1.174799064751568,,Rlow146,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Rlow147,799,DP05,P_liner-1,estimated,1.174799064751568,1.174799064751568,,Rlow147,shape,钢 7.85,材料试算,M4J2R3_20261216/updates_c.csv
+Rlow158,800,OC_insert,C_pilot,estimated,17.528160959406986,17.528160959406986,,Rlow158,shape,铝 2.70,材料试算,M4K_20261216/weight.csv
+residual_L1,,drive_residual,residual_L1,estimated,560.2097042548174,560.2097042548174,,body_point,point,,point_proxy,M4L/mass/parts.csv
+residual_L2,,drive_residual,residual_L2,estimated,560.2097042548174,560.2097042548174,,body_point,point,,point_proxy,M4L/mass/parts.csv
+residual_L3,,drive_residual,residual_L3,estimated,560.2097042548174,560.2097042548174,,body_point,point,,point_proxy,M4L/mass/parts.csv
+residual_L4,,drive_residual,residual_L4,estimated,560.2097042548174,560.2097042548174,,body_point,point,,point_proxy,M4L/mass/parts.csv
+residual_R1,,drive_residual,residual_R1,estimated,560.2097042548174,560.2097042548174,,body_point,point,,point_proxy,M4L/mass/parts.csv
+residual_R2,,drive_residual,residual_R2,estimated,560.2097042548174,560.2097042548174,,body_point,point,,point_proxy,M4L/mass/parts.csv
+residual_R3,,drive_residual,residual_R3,estimated,560.2097042548174,560.2097042548174,,body_point,point,,point_proxy,M4L/mass/parts.csv
+residual_R4,,drive_residual,residual_R4,estimated,560.2097042548174,560.2097042548174,,body_point,point,,point_proxy,M4L/mass/parts.csv
+LN1_drive_remaining,,N16,LN1_drive_remaining,estimated,175.73920458824222,185.73920458824222,,Llow007,point,,无独立实体，含轴驱动扣现壳与轴,M4G_20261215/data/mass.csv
+LN2_drive_remaining,,N16,LN2_drive_remaining,estimated,175.89105358270666,185.89105358270666,,Llow006,point,,无独立实体，含轴驱动扣现壳与轴,M4G_20261215/data/mass.csv
+RN1_drive_remaining,,N16,RN1_drive_remaining,estimated,175.89105358270666,185.89105358270666,,Rlow006,point,,无独立实体，含轴驱动扣现壳与轴,M4G_20261215/data/mass.csv
+RN2_drive_remaining,,N16,RN2_drive_remaining,estimated,175.73920458824222,185.73920458824222,,Rlow007,point,,无独立实体，含轴驱动扣现壳与轴,M4G_20261215/data/mass.csv

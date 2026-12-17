@@ -1,0 +1,22 @@
+E0 1056
+I_L_064 2112
+I_L_080 3168
+I_R_064 4224
+I_R_080 5280
+II_L_064 6336
+II_L_080 7392
+II_R_064 8448
+II_R_080 9504
+Q1_K012 10560
+Wheel_450 11616
+BAT {'scene': 'Q1_K012', 'host': 'RHD3', 'bay': 'BAT', 'gap': np.float64(19.337041)}
+CPU {'scene': 'Q1_K012', 'host': 'RAD3', 'bay': 'CPU', 'gap': np.float64(24.61905)}
+PWR {'scene': 'Wheel_450', 'host': 'LAD2', 'bay': 'PWR', 'gap': np.float64(24.722389000000007)}
+trunk-1 {'scene': 'Q1_K012', 'host': 'LBD2', 'bay': 'trunk-1', 'gap': np.float64(31.0)}
+trunk1 {'scene': 'Q1_K012', 'host': 'LBD2', 'bay': 'trunk1', 'gap': np.float64(15.772052000000002)}
+runner-1 {'scene': 'Q1_K012', 'host': 'RBD3', 'bay': 'runner-1', 'gap': np.float64(14.312839999999994)}
+runner1 {'scene': 'Q1_K012', 'host': 'RHD3', 'bay': 'runner1', 'gap': np.float64(13.337041)}
+bar-1 {'scene': 'Q1_K012', 'host': 'LHD2', 'bay': 'bar-1', 'gap': np.float64(13.922095999999996)}
+shoe-1 {'scene': 'E0', 'host': 'LM1_1', 'bay': 'shoe-1', 'gap': np.float64(18.380217000000002)}
+bar1 {'scene': 'Q1_K012', 'host': 'RHD3', 'bay': 'bar1', 'gap': np.float64(13.922095999999996)}
+shoe1 {'scene': 'E0', 'host': 'RM2_1', 'bay': 'shoe1', 'gap': np.float64(16.775967)}

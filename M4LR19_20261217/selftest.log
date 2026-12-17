@@ -1,0 +1,9 @@
+set_N 2620 20 IN_WINDOW
+set_N 2560 15 UNCERTAIN
+set_N 2500 20 OUTSIDE
+stop_deg 1.0 0.04 UNCERTAIN
+rest_N   MISSING
+rest_N nan 5 INVALID
+rest_N 2001 0 INVALID
+entry_radial_um 2 2 UNCERTAIN
+shoulder_gap_um 1 0.3 REVIEW

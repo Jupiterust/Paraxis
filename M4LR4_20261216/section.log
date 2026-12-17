@@ -1,0 +1,7 @@
+pin pair T 80.64573619986041
+neck 61 79.67806603338343 (np.int64(2), np.int64(0), np.int64(0), np.int64(760))
+neck 62.5 120.63256972479175 (np.int64(2), np.int64(0), np.int64(0), np.int64(760))
+{'deg': 170, 'y': np.float64(-7.9), 'section': 'net', 'area': 66.68, 'It': 5597.097062666669, 'In': 6111.7366666666685, 'normal': np.float64(42.16344684443736), 'ctrl': np.int64(760), 'torsion': np.float64(2612.7230207939506)}
+{'deg': 170, 'y': np.float64(-15.9), 'section': 'land', 'area': np.float64(102.80000000000001), 'It': np.float64(6798.810666666669), 'In': np.float64(11538.766666666668), 'normal': np.float64(26.45635062024282), 'ctrl': np.int64(760), 'torsion': np.float64(2612.7230207939506)}
+{'deg': 170, 'y': np.float64(-19.9), 'section': 'lean', 'area': np.float64(71.99999999999994), 'It': np.float64(5556.544000000002), 'In': np.float64(6608.815999999992), 'normal': np.float64(35.63672712838727), 'ctrl': np.int64(760), 'torsion': np.float64(2612.723020793948)}
+{'deg': 170, 'y': np.float64(-18.9), 'section': 'ramp', 'area': np.float64(75.18828124999999), 'It': np.float64(5685.138010416667), 'In': np.float64(7094.018268364201), 'normal': np.float64(34.46322928052218), 'ctrl': np.int64(760), 'torsion': np.float64(2612.723020793948)}

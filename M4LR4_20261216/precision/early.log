@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4LR4_20261216\precision\estimate.py", line 62, in <module>
+    assert abs(abs(u[1])-np.cos(np.deg2rad(50 if z else 45)))<1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

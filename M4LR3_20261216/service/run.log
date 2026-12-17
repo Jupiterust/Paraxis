@@ -1,0 +1,11 @@
+rejected [{'version': 'old', 'motor': 'L3', 'beam': 170, 'to': 'R4', 'dy': 15.799999999999997, 'exit_sign': 1, 'heel_land': 0.5, 'ear_y_clear': -0.7000000000000028, 'ear_t_clear': -0.47999999999999865, 'pin_y_clear': 1.7999999999999972, 'expanded_y_clear': -1.400000000000003}]
+revised neighbor Y 10.600000000000012
+clip motion corner 2.507579882470524
+ring lever, approx strain 1.2615863030328127 0.03229453317593541
+ring lever, approx strain 2.2809866286324434 0.02272247687457002
+area0 area1 ratio draw_length elongation mass diff per 32 12.086021097625293 13.41460063082841 1.1099269579683393 26.01985391593668 0.125163142954006 0.020732098770533596
+equal volume ID 5.5544216620634765
+annular shoulder land area nominal,offset-limited trial 7.853667474709124 6.7092638108227
+sweep [{'side': 'L', 'beam': 110, 'parts': 180, 'xz_sep': 4.805931206686331, 'axis_after_255': 1.8000000000000114, 'seat_after_255': 2.8999999999999773, 'cross_ear': 29.15447341949382}, {'side': 'L', 'beam': 170, 'parts': 180, 'xz_sep': 4.80593120668145, 'axis_after_255': 1.8000000000000114, 'seat_after_255': 2.8999999999999773, 'cross_ear': 29.154473419494778}, {'side': 'R', 'beam': 110, 'parts': 180, 'xz_sep': 4.805931206686331, 'axis_after_255': 1.8000000000000114, 'seat_after_255': 2.8999999999999773, 'cross_ear': 29.15447341949382}, {'side': 'R', 'beam': 170, 'parts': 180, 'xz_sep': 4.80593120668145, 'axis_after_255': 1.8000000000000114, 'seat_after_255': 2.8999999999999773, 'cross_ear': 29.154473419494778}]
+{'d': 0.11, 'alpha': 0.004, 'gn': 0.09526279441628825, 'gt': 0.095, 'total_error': 0.06780235839926435, 'margin_n': 0.0274604360170239, 'margin_t': 0.02719764160073565, 'beta_max': 0.010111019809114668}
+pin stack at 0.020deg, 0.005 location, 0.004 form 0.0053625862870910574

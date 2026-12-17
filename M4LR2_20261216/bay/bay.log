@@ -1,0 +1,30 @@
+bay 11 11 1.7462298274040222e-09
+bay 11 8.858478395268321e-10
+touch [{'host': 'rail110', 'bay': 'shoe-1', 'd': 2.1926921712915127e-12, 'kind': 'dist', 'overlap': 0}, {'host': 'rail110', 'bay': 'shoe1', 'd': 2.1926921712915127e-12, 'kind': 'dist', 'overlap': 0}]
+BAT {'scene': 'Q1_K012', 'host': 'RHD3', 'bay': 'BAT', 'mode': 'fixed', 'gap': np.float64(19.3416463069713)}
+CPU {'scene': 'Q1_K012', 'host': 'RAD3', 'bay': 'CPU', 'mode': 'fixed', 'gap': np.float64(24.628115101655396)}
+PWR {'scene': 'Wheel_450', 'host': 'LAD2', 'bay': 'PWR', 'mode': 'fixed', 'gap': np.float64(24.727601987510468)}
+trunk-1 {'scene': 'Q1_K012', 'host': 'LBD2', 'bay': 'trunk-1', 'mode': 'fixed', 'gap': np.float64(31.00010289800616)}
+trunk1 {'scene': 'Q1_K012', 'host': 'LHD2', 'bay': 'trunk1', 'mode': 'fixed', 'gap': np.float64(15.779812851471007)}
+runner-1 {'scene': 'Q1_K012', 'host': 'RBD3', 'bay': 'runner-1', 'mode': 'fixed', 'gap': np.float64(14.313097323269929)}
+runner1 {'scene': 'Q1_K012', 'host': 'RHD3', 'bay': 'runner1', 'mode': 'fixed', 'gap': np.float64(13.341646306971299)}
+bar-1 {'scene': 'Q1_K012', 'host': 'LHD2', 'bay': 'bar-1', 'mode': 'fixed', 'gap': np.float64(13.927540607732169)}
+shoe-1 {'scene': 'II_L_064', 'host': 'LM1_1', 'bay': 'shoe-1', 'mode': 'fixed', 'gap': np.float64(18.394897036532996)}
+bar1 {'scene': 'Q1_K012', 'host': 'RHD3', 'bay': 'bar1', 'mode': 'fixed', 'gap': np.float64(13.927540607731999)}
+shoe1 {'scene': 'II_R_064', 'host': 'RM2_1', 'bay': 'shoe1', 'mode': 'fixed', 'gap': np.float64(16.792807476601006)}
+upper base minimum 13.341646306971299
+fixture volume 60565.64049079533
+joint min {'host': 'joint110L1', 'bay': 'shoe-1', 'd': 11.099999999999994, 'kind': 'box', 'overlap': 0}
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+ Step File Name : bay.step(3903 ents)  Write  Done
+

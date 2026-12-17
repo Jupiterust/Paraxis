@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4LR18_20261217\spring\check18.py", line 5, in <module>
+    assert len(a)==31*576 and len(n)==264 and len(free)==31*48
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,16 @@
+D6  {'wall_N': 662.21, 'ear_N': 633.31, 'wall_P': 110.37, 'wall_edge': 17.91, 'wall_y': 33.58, 'ear_P': 46.91, 'ear_edge_y': 28.09, 'ear_edge_n': 4.75, 'sleeve_P': 147.16, 'sleeve_web': 453.57, 'pin_M': 1361.61, 'pin_bending': 189.66, 'pin_shear': 71.68, 'root': 115.41}
+D6 lost {'wall_N': 1289.17, 'ear_N': 1168.27, 'wall_P': 214.86, 'wall_edge': 35.81, 'wall_y': 65.77, 'ear_P': 86.54, 'ear_edge_y': 52.09, 'ear_edge_n': 9.45, 'sleeve_P': 286.48, 'sleeve_web': 882.99, 'pin_M': 2511.77, 'pin_bending': 349.88, 'pin_shear': 132.22, 'root': 201.04}
+D6 face {'wall_N': 670.91, 'ear_N': 640.69, 'wall_P': 111.82, 'wall_edge': 19.54, 'wall_y': 33.97, 'ear_P': 47.46, 'ear_edge_y': 28.38, 'ear_edge_n': 5.15, 'sleeve_P': 149.09, 'sleeve_web': 459.53, 'pin_M': 1377.49, 'pin_bending': 191.88, 'pin_shear': 72.51, 'root': 117.81}
+D7  {'wall_N': 593.43, 'ear_N': 564.47, 'wall_P': 84.78, 'wall_edge': 45.04, 'wall_y': 33.46, 'ear_P': 41.81, 'ear_edge_y': 24.99, 'ear_edge_n': 7.21, 'sleeve_P': 131.87, 'sleeve_web': 241.23, 'pin_M': 1213.62, 'pin_bending': 169.05, 'pin_shear': 63.89, 'root': 115.41}
+D7 lost {'wall_N': 1150.7, 'ear_N': 1039.95, 'wall_P': 164.39, 'wall_edge': 90.07, 'wall_y': 65.36, 'ear_P': 77.03, 'ear_edge_y': 46.35, 'ear_edge_n': 14.35, 'sleeve_P': 255.71, 'sleeve_web': 467.76, 'pin_M': 2235.89, 'pin_bending': 311.45, 'pin_shear': 117.7, 'root': 205.92}
+D7 face {'wall_N': 602.49, 'ear_N': 572.15, 'wall_P': 86.07, 'wall_edge': 49.9, 'wall_y': 33.89, 'ear_P': 42.38, 'ear_edge_y': 25.28, 'ear_edge_n': 7.92, 'sleeve_P': 133.89, 'sleeve_web': 244.91, 'pin_M': 1230.12, 'pin_bending': 171.35, 'pin_shear': 64.75, 'root': 117.88}
+D6x2  {'wall_N': 670.42, 'ear_N': 633.31, 'wall_P': 55.87, 'wall_edge': 9.11, 'wall_y': 17.0, 'ear_P': 46.91, 'ear_edge_y': 28.09, 'ear_edge_n': 4.75, 'sleeve_P': 74.49, 'sleeve_web': 229.6, 'pin_M': 1678.26, 'pin_bending': 233.77, 'pin_shear': 71.68, 'root': 115.41}
+D6x2 lost {'wall_N': 1305.28, 'ear_N': 1153.34, 'wall_P': 108.77, 'wall_edge': 18.23, 'wall_y': 33.29, 'ear_P': 85.43, 'ear_edge_y': 51.43, 'ear_edge_n': 9.45, 'sleeve_P': 145.03, 'sleeve_web': 447.02, 'pin_M': 3056.34, 'pin_bending': 425.73, 'pin_shear': 130.53, 'root': 198.62}
+D6x2 face {'wall_N': 679.5, 'ear_N': 640.69, 'wall_P': 56.62, 'wall_edge': 9.97, 'wall_y': 17.2, 'ear_P': 47.46, 'ear_edge_y': 28.38, 'ear_edge_n': 5.15, 'sleeve_P': 75.5, 'sleeve_web': 232.71, 'pin_M': 1697.84, 'pin_bending': 236.5, 'pin_shear': 72.51, 'root': 117.81}
+max thrust 76.65567878497808
+clip shoulder mm2, nominal and 1/2 MPa 2.8661460828930974 26.745209967665563 53.490419935331126
+groove net axial MPa, lip full circumferential shear MPa 15.71675387400167 7.724045707308524
+clip axial travel mm 0.490000000000002
+gap spread mm radial install / axial install 0.8999999999999999 1.5
+pad thickness, grams x32, min groove offset, float, clip-side rest gap, mean pad contact MPa 0 0.0 -0.12 0.49 0.32 None
+pad thickness, grams x32, min groove offset, float, clip-side rest gap, mean pad contact MPa 0.2 1.1129795189441423 0.08000000000000002 0.29 0.12 4.19058246693529

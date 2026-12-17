@@ -1,0 +1,29 @@
+from kit import *
+d=Path('E:/Paraxis/M4LR5_20261216')
+orig=dict(zip([r['id']for r in readcsv(d/'L05I_E0.csv')],get(d/'L05I_E0.step'),strict=True))
+rows=[]
+for tag in ['J6','J6R']:
+ v={**orig,**dict(zip([r['id']for r in readcsv(tag+'.csv')],get(tag+'.step'),strict=True))}
+ for side in ('LR'if tag=='J6'else 'R'):
+  o=np.array([0,-125 if side=='L' else 125,0])
+  for group in 'CD':
+   key=side+group+'_'
+   a=ref[side+'.'+('C'if group=='C'else'DP')][9:12]-ref[side+'.OD'][9:12];a=a/np.linalg.norm(a)
+   arm=side+'A'+group
+   names=[key+j for j in ['half1','half2','monobloc','b2','b3','thrust','washer']]+[arm+'2',arm+'3']
+   mesh={k:fmodel(g.mesh(v[k]))for k in names}
+   def scan(part,fixed,b,stroke):
+    for f in fixed:
+     p=obj(mesh[f],np.eye(4));ds=[]
+     for u in np.linspace(0,stroke,101):ds.append(gap(obj(mesh[part],xf(np.eye(3),u*b)),p)[0])
+     rows.append(dict(tag=tag,part=part,fixed=f,step=stroke/100,minimum=min(ds),s0=stroke*np.argmin(ds)/100))
+   for j,f in [(1,-1),(2,1)]:
+    scan(key+'half'+str(j),[arm+'2',key+'b2',key+'monobloc'],np.array([0,f,0]),14)
+   scan(key+'thrust',[arm+'2',key+'b2',key+'half1',key+'monobloc'],-a,21)
+   for k in [arm+'3',key+'b3']:
+    scan(k,[arm+'2',key+'thrust',key+'monobloc'],-a,20)
+   out10('paths.csv',rows)
+print(len(rows),min(rows,key=lambda x:x['minimum']))
+for t in rows:
+ if t['minimum']<0:print(t)
+

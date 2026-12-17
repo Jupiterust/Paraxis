@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\�ĵ�\ChatGPT\Paraxis\M4LR5_20261216\stop5.py", line 25, in <module>
+    assert abs(slide).max()<gap+1e-7 and abs(C@v2).max()<1e-7
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

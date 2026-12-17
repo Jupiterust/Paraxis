@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><title>Paraxis · 整机装配 M01</title>
+<style>
+*{box-sizing:border-box}body{background:#f1f5f6;color:#163447;max-width:1500px;margin:auto;padding:2.4vw;font:15px/1.6 "Segoe UI","Microsoft Yahei",sans-serif}
+header,nav,footer{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;letter-spacing:2px}a{color:#086d75}h1{font-size:clamp(21px,3vw,36px);margin:10px 0}button,select{font:inherit;padding:6px 11px;border:1px solid #cfdee2;background:white;border-radius:7px;cursor:pointer;color:inherit}.on{background:#115c6a;color:white}section{display:grid;grid-template-columns:1fr 260px;background:white;border:1px solid #d5e1e4;border-radius:14px;overflow:hidden;margin:15px 0}
+canvas{display:block;width:100%;height:69vh;min-height:440px;touch-action:none;cursor:grab;background:#f9fbfc}aside{padding:18px}#list button{width:100%;text-align:left;font-size:14px;margin-top:3px;border:none;background:#f3f6f7}i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:10px}.off{opacity:.38;text-decoration:line-through}#note{color:#9c371e}footer{justify-content:space-between}@media(max-width:760px){section{grid-template-columns:1fr}#list{display:grid;grid-template-columns:1fr 1fr}}
+</style><header><b>PARAXIS　 /　 M4-M　 /　 01</b>工程候选 · 待消除干涉</header>
+<h1>整机装配与轮式干涉复核</h1>
+<nav><select id=pose></select><button id=all>整机</button><button id=leg>左腿</button><button id=tire>足板 × 轮胎</button><button id=cap>端盖 × 插口</button><button id=foot>足板 × 插口</button><button id=reset>复位</button></nav>
+<section><div style="min-width:0"><canvas id=cv></canvas></div><aside><b id=title></b><p id=note></p><div id=list></div><p>拖动旋转 · 滚轮缩放<br>点击分组切换可见性</p></aside></section>
+<footer><span>11 个离散构型 · 机身坐标 · 局部视图取左腿</span><a href="REPORT.md">独立审核</a><a href="BOM.csv">实例 BOM</a></footer>
+<script>
+const $=k=>document.getElementById(k),cv=$('cv'),ctx=cv.getContext('2d')
+let labels=['机架与支承','电池、电控与线束','八台驱动','球面臂与关节','OC / OD','CP / DP','PE 双梁及叉座','N16 与足踝','足板','主轮','辅轮','中央插口','Roll 端盖'],colors=[0x40586a,0xebb150,0x536377,0x21888c,0x1c5367,0x439493,0x337594,0xb7723f,0x307583,0x434b59,0x536270,0xcc6b39,0x994535]
+let mode='all',scene='E0',hide=new Set(),buttons=[],drag,scale,yaw,pitch,wait=false
+const decode=(s,T)=>new T(Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer)
+const mesh=DATASET,poses=SCENES,parts=PARTS
+for(let k in mesh){let [v,j]=mesh[k];mesh[k]=[decode(v,Int32Array),decode(j,Uint32Array)]}
+for(let k in poses){let e=document.createElement('option');e.value=e.textContent=k;$('pose').appendChild(e)}
+$('pose').onchange=()=>{scene=$('pose').value;mode='all';show()}
+labels.forEach((x,i)=>{let b=document.createElement('button');buttons.push(b);b.innerHTML='<i style="background:#'+colors[i].toString(16).padStart(6,'0')+'"></i>'+x;b.onclick=()=>{if(hide.has(i))hide.delete(i);else hide.add(i);update()};$('list').appendChild(b)})
+function update(){if(!wait){wait=true;requestAnimationFrame(draw)}}
+function draw(){wait=false
+const w=cv.width=Math.round(cv.clientWidth*1.5),h=cv.height=Math.round(cv.clientHeight*1.5),im=ctx.createImageData(w,h),data=im.data,depth=new Float32Array(w*h).fill(-1e9)
+let A=Math.cos(yaw),B=Math.sin(yaw),C=Math.cos(pitch),D=Math.sin(pitch)
+const focus=['cap','tire','foot'].includes(mode),M=poses[scene],half=['Wheel_450','Q1_K012'].includes(scene)
+let size=focus?(mode=='tire'?112:40):half?760:1030,zoom=scale*Math.min(w,h)/size
+let [ox,oy,oz]=focus?(mode=='tire'?[394,-55,0]:[511,16,0]):[0,mode=='leg'?-125:0,half?-145:-340]
+buttons.forEach((b,i)=>b.classList.toggle('off',hide.has(i)))
+for(let [name,k,i] of parts){
+if(hide.has(i)||mode=='leg'&&!name.startsWith('L'))continue
+let a=['Llow105','Llow110','Llow110'][['tire','cap','foot'].indexOf(mode)],b=mode=='cap'?'Llow089':'Llow018'
+if(focus&&name!==a&&name!==b)continue
+let [v,idx]=mesh[k],vv=new Float32Array(v.length),p=M[name],col=focus?(name===a?0xee7634:0x228598):colors[i]
+for(let l=0;l<v.length;l+=3){
+let x=v[l]*.001,y=v[l+1]*.001,z=v[l+2]*.001
+let u=(focus?x:p[0]*x+p[1]*y+p[2]*z+p[3])-ox,r=(focus?y:p[4]*x+p[5]*y+p[6]*z+p[7])-oy,f=(focus?z:p[8]*x+p[9]*y+p[10]*z+p[11])-oz
+if(focus){let T=M['local'+name];u=T[0]*x+T[1]*y+T[2]*z+T[3]-ox;r=T[4]*x+T[5]*y+T[6]*z+T[7]-oy;f=T[8]*x+T[9]*y+T[10]*z+T[11]-oz;if(f>0)continue;[r,f]=[-f,r]}
+let q=B*u+A*r;vv[l]=w*.5+(A*u-B*r)*zoom;vv[l+1]=h*.5-(D*q+C*f)*zoom;vv[l+2]=(D*f-C*q)*zoom}
+for(let m=0;m<idx.length;m+=3){
+let X=[],Y=[],Z=[]
+for(let k=m;k<m+3;k++){let l=3*idx[k];X.push(vv[l]);Y.push(vv[l+1]);Z.push(vv[l+2])}
+if(focus&&X.some(x=>x===0))continue
+RASTER
+ctx.putImageData(im,0,0);cv.dataset.ready='ok'}
+cv.onpointerdown=e=>{drag=e;cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(drag){yaw+=(e.clientX-drag.clientX)*.008;pitch+=(e.clientY-drag.clientY)*.008;drag=e;update()}};cv.onpointerup=cv.onpointercancel=()=>drag=null;cv.onwheel=e=>{e.preventDefault();scale*=Math.exp(-e.deltaY*.001);update()}
+function show(){let f=!['all','leg'].includes(mode);hide.clear();scale=1;yaw=f?0:1.02;pitch=f?0:.24
+if(f)scene=mode=='tire'?'Wheel_450':'Q1_K012'
+$('pose').value=scene;$('title').textContent=scene+'　/　'+(f?'局部':'801 体')
+$('note').textContent=({tire:'交叠 643.43 mm³',cap:'交叠 35.26 mm³',foot:'交叠 9.54 mm³'})[mode]||(['Wheel_450','Q1_K012'].includes(scene)?'存在已确认交叠':'有限构型筛查，圆柱配合待核')
+if(f)$('note').textContent+='。隐藏跨中面和近侧三角片，仅作定位。'
+for(let k of ['all','leg','tire','cap','foot'])$(k).classList.toggle('on',mode===k)
+update()}
+for(let k of ['all','leg','tire','cap','foot'])$(k).onclick=()=>{mode=k;show()}
+$('reset').onclick=show;window.onresize=update;show()
+</script></html>

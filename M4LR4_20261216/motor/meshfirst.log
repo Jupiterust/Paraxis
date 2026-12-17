@@ -1,0 +1,10 @@
+bolt 132.68546213052974
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\�ĵ�\ChatGPT\Paraxis\M4LR4_20261216\motor\flexrear.py", line 51, in <module>
+    out.append(run(n,h));print(out[-1],flush=True);wr('flexrear',out)
+               ^^^^^^^^
+  File "C:\Users\TX\OneDrive\�ĵ�\ChatGPT\Paraxis\M4LR4_20261216\motor\flexrear.py", line 20, in run
+    g.mesh.generate(3)
+  File "C:\Users\TX\AppData\Local\Temp\Paraxis_L01_1612\gmsh.py", line 2189, in generate
+    raise Exception(logger.getLastError())
+Exception: Invalid boundary mesh (overlapping facets) on surface 86 surface 86

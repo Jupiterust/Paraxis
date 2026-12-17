@@ -1,0 +1,11 @@
+Warning: could not find Gmsh shared library gmsh-4.15.dll with ctypes.util.find_library() or in the following locations: ['C:\\Users\\TX\\AppData\\Local\\Temp\\Paraxis_L05_deps\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\Temp\\Paraxis_L05_deps\\lib\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\Temp\\Paraxis_L05_deps\\Lib\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\Temp\\Paraxis_L05_deps\\bin\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\Temp\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\Temp\\lib\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\Temp\\Lib\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\Temp\\bin\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\lib\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\Lib\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\bin\\gmsh-4.15.dll', 'C:\\Users\\TX\\AppData\\Local\\Library\\bin\\gmsh.dll']
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4LR5_20261216\motor\recover.py", line 2, in <module>
+    import gmsh,skfem as sk
+  File "C:\Users\TX\AppData\Local\Temp\Paraxis_L05_deps\gmsh.py", line 92, in <module>
+    lib = CDLL(libpath)
+          ^^^^^^^^^^^^^
+  File "D:\python_exe_doc\Lib\ctypes\__init__.py", line 369, in __init__
+    if '/' in name or '\\' in name:
+       ^^^^^^^^^^^
+TypeError: argument of type 'NoneType' is not iterable

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\�ĵ�\ChatGPT\Paraxis\M4LR5_20261216\parts5.py", line 7, in <module>
+    asm=rd('L05'+tag+'_E0');assert len(asm)==497
+        ^^^^^^^^^^^^^^^^^^^
+  File "E:\Paraxis\M4LR2_20261216\solver.py", line 4, in rd
+    with open(f+'.csv',encoding='utf-8-sig')as h:return list(csv.DictReader(h))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'L05I_E0.csv'

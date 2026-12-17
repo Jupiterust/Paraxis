@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('E:/Paraxis/M4K2R11_20261216')
+s=(p/'K12R.html').read_text(encoding='utf8')
+t=s[s.index('let ax=X[1]'):s.index('ctx.putImageData(im')]
+d=Path('template.html').read_text(encoding='utf-8-sig')
+Path('L07.html').write_text(d.replace('RASTER',t).replace('(DATA)','('+Path('Lmesh.txt').read_text()+')'),encoding='utf8')
+a=(p/'compare.js').read_text(encoding='utf-8-sig').split("for(let k of ['s'")[0]
+Path('test.js').write_text(a.replace('compare.html','L07.html').replace('devicePixelRatio:1','atob:s=>Buffer.from(s,"base64").toString("binary"),devicePixelRatio:1').replace('720','900').replace('460','550')+"""
+for(let k of ['whole','frame','drive','side','joint','core','arm','slide','a','b','it']){els[k].onclick();cb();console.log(k,im.data.length,els.mass.textContent);fs.writeFileSync('L07'+k+'.rgba',im.data)}""")
+Path('png.js').write_text((p/'render.js').read_text().replace('1080,h=690','1260,h=770'))

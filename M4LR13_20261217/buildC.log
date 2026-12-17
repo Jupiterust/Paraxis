@@ -1,0 +1,50 @@
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+ Step File Name : changesC.step(18980 ents)  Write  Done
+
+changesC 8 8 9.458744898438454e-11
+changesC 8 3.808509063674137e-11
+valid changesC 8 3.83124643121846e-11
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+ Step File Name : J13C_fitted.step(46084 ents)  Write  Done
+
+J13C_fitted 36 36 1.4551915228366852e-10
+J13C_fitted 36 4.729372449219227e-11
+valid J13C_fitted 36 4.729372449219227e-11
+jointPairsC 58 []
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+ Step File Name : L13C_E0.step(575811 ents)  Write  Done
+
+L13C_E0 505 505 -2.7939677238464355e-08
+L13C_E0 505 2.561137080192566e-09
+valid L13C_E0 505 5.413312464952469e-09
+pairsC 708 []

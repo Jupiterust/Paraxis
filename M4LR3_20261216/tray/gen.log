@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4LR3_20261216\tray\tray.py", line 33, in <module>
+    if __name__=='__main__':make()
+                            ^^^^^^
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4LR3_20261216\tray\tray.py", line 24, in make
+    d=build()
+      ^^^^^^^
+  File "C:\Users\TX\OneDrive\文档\ChatGPT\Paraxis\M4LR3_20261216\tray\tray.py", line 17, in build
+    d['cap'+k]=simple(g.common(band,cut))
+                      ^^^^^^^^
+AttributeError: module 'geom' has no attribute 'common'

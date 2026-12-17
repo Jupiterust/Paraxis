@@ -1,0 +1,41 @@
+﻿station,tag,count,worst,near,gap
+LC,withdraw_shank,10,0,LC_monobloc,0.01499998792430898
+LC,withdraw_head,9,0,LC_cap,0.20000000000001172
+LC,straight_strip,7,0,LC_pull,0.05592751858128558
+LC,"plier(-1, 0.5)",7,0,LC_cap,0.2790164360827774
+LC,"plier(-1, 1.0)",7,0.07048959520070405,LC_cap,0.0
+LC,"plier(-1, 1.5)",7,1.3250836588211579,LC_cap,0.0
+LC,"plier(1, 0.5)",8,0,LC_cap,0.2790164360748397
+LC,"plier(1, 1.0)",8,0.07048959520883118,LC_cap,0.0
+LC,"plier(1, 1.5)",8,1.3250836589033104,LC_cap,0.0
+LC,cap_slide,12,0,LC_monobloc,0.0
+LD,withdraw_shank,10,0,LD_monobloc,0.014999987922215637
+LD,withdraw_head,9,0,LD_cap,0.20000000000001172
+LD,straight_strip,8,0,LD_pull,0.055927518581483926
+LD,"plier(-1, 0.5)",7,0,LD_cap,0.2790164360786216
+LD,"plier(-1, 1.0)",7,0.07048959520492572,LD_cap,0.0
+LD,"plier(-1, 1.5)",7,1.3250836588448038,LD_cap,0.0
+LD,"plier(1, 0.5)",8,0,LD_cap,0.2790164360789955
+LD,"plier(1, 1.0)",8,0.07048959520460625,LD_cap,0.0
+LD,"plier(1, 1.5)",8,1.325083658841517,LD_cap,0.0
+LD,cap_slide,9,0,LD_monobloc,1.0048591735576161e-14
+RC,withdraw_shank,10,0,RC_monobloc,0.014999987924324788
+RC,withdraw_head,9,0,RC_cap,0.1999999999999975
+RC,straight_strip,7,0,RC_pull,0.05592751858127217
+RC,"plier(-1, 0.5)",7,0,RC_cap,0.2790164360828111
+RC,"plier(-1, 1.0)",7,0.07048959520077688,RC_cap,0.0
+RC,"plier(-1, 1.5)",7,1.32508365882725,RC_cap,0.0
+RC,"plier(1, 0.5)",8,0,RC_cap,0.27901643607480775
+RC,"plier(1, 1.0)",8,0.07048959520888001,RC_cap,0.0
+RC,"plier(1, 1.5)",8,1.3250836588716417,RC_cap,0.0
+RC,cap_slide,12,0,RC_monobloc,0.0
+RD,withdraw_shank,10,0,RD_monobloc,0.014999987922217349
+RD,withdraw_head,9,0,RD_cap,0.1999999999999975
+RD,straight_strip,8,0,RD_pull,0.05592751858147549
+RD,"plier(-1, 0.5)",7,0,RD_cap,0.2790164360786198
+RD,"plier(-1, 1.0)",7,0.07048959520499859,RD_cap,0.0
+RD,"plier(-1, 1.5)",7,1.3250836588190837,RD_cap,0.0
+RD,"plier(1, 0.5)",8,0,RD_cap,0.2790164360789973
+RD,"plier(1, 1.0)",8,0.0704895952045175,RD_cap,0.0
+RD,"plier(1, 1.5)",8,1.3250836588671868,RD_cap,0.0
+RD,cap_slide,9,0,RD_monobloc,1.5888218580782548e-14

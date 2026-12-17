@@ -1,0 +1,54 @@
+Traceback (most recent call last):
+  File "C:\Users\TX\OneDrive\�ĵ�\ChatGPT\Paraxis\M4LR5_20261216\build5.py", line 1, in <module>
+    from kit import *
+  File "C:\Users\TX\OneDrive\�ĵ�\ChatGPT\Paraxis\M4LR5_20261216\kit.py", line 1, in <module>
+    from seat5 import *
+  File "C:\Users\TX\OneDrive\�ĵ�\ChatGPT\Paraxis\M4LR5_20261216\seat5.py", line 1, in <module>
+    from form import *
+  File "E:\Paraxis\M4LR2_20261216\form.py", line 1, in <module>
+    from makeL import *
+  File "E:\Paraxis\M4L_20261216\makeL.py", line 1, in <module>
+    from baseL import *
+  File "E:\Paraxis\M4L_20261216\baseL.py", line 1, in <module>
+    from loc import *
+  File "E:\Paraxis\M4L_20261216\loc.py", line 1, in <module>
+    from merge12 import *
+  File "E:\Paraxis\M4K2R11_20261216\merge12.py", line 1, in <module>
+    from prep12 import *
+  File "E:\Paraxis\M4K2R11_20261216\prep12.py", line 1, in <module>
+    from prep11 import *
+  File "E:\Paraxis\M4K2R10_20261216\prep11.py", line 1, in <module>
+    from core10 import *
+  File "E:\Paraxis\M4K2R9_20261216\core10.py", line 1, in <module>
+    from core9 import *
+  File "E:\Paraxis\M4K2R8_20261216\core9.py", line 1, in <module>
+    from common8 import *
+  File "E:\Paraxis\M4K2R7_20261216\common8.py", line 1, in <module>
+    from load7 import *
+  File "E:\Paraxis\M4K2R6_20261216\load7.py", line 1, in <module>
+    from common7 import *
+  File "E:\Paraxis\M4K2R6_20261216\common7.py", line 1, in <module>
+    from merge6 import *
+  File "E:\Paraxis\M4K2R5_20261216\merge6.py", line 1, in <module>
+    from core6 import *
+  File "E:\Paraxis\M4K2R5_20261216\core6.py", line 1, in <module>
+    from five import *
+  File "E:\Paraxis\M4K2R4_20261216\five.py", line 1, in <module>
+    from datum import *
+  File "E:\Paraxis\M4K2R4_20261216\datum.py", line 2, in <module>
+    from common4 import *
+  File "E:\Paraxis\M4K2R3_20261216\common4.py", line 5, in <module>
+    from integrate import *
+  File "E:\Paraxis\M4K2R2_20261216\integrate.py", line 1, in <module>
+    from testfit import *
+  File "E:\Paraxis\M4K2R2_20261216\testfit.py", line 1, in <module>
+    from design import *
+  File "E:\Paraxis\M4K2R2_20261216\design.py", line 1, in <module>
+    from real import *
+  File "E:\Paraxis\M4K2R2_20261216\real.py", line 1, in <module>
+    from armE import *
+  File "E:\Paraxis\M4K2R2_20261216\armE.py", line 1, in <module>
+    import geom as g
+  File "E:\Paraxis\M4K2R2_20261216\geom.py", line 3, in <module>
+    from OCP.STEPControl import STEPControl_Reader
+ImportError: cannot import name 'STEPControl_Reader' from 'OCP.STEPControl' (unknown location)

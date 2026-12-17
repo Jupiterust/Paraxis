@@ -1,0 +1,12 @@
+E0 {'scene': 'E0', 'a': 'LAD2', 'b': 'LD_sleeve', 'gap': 0.049904107718812256, 'common': 0}
+I_L_064 {'scene': 'I_L_064', 'a': 'LC_cap', 'b': 'LM1_1', 'gap': 0.0, 'common': 1.4260424248178807}
+I_L_080 {'scene': 'I_L_080', 'a': 'LC_cap', 'b': 'LM1_1', 'gap': 0.0, 'common': 1.4913024302041382}
+I_R_064 {'scene': 'I_R_064', 'a': 'LAD2', 'b': 'LD_monobloc', 'gap': 0.04989677049361427, 'common': 0}
+I_R_080 {'scene': 'I_R_080', 'a': 'LAD2', 'b': 'LD_monobloc', 'gap': 0.04989677096494168, 'common': 0}
+II_L_064 {'scene': 'II_L_064', 'a': 'LC_cap', 'b': 'LM1_1', 'gap': 0.0, 'common': 1.678256195491551}
+II_L_080 {'scene': 'II_L_080', 'a': 'LC_cap', 'b': 'LM1_1', 'gap': 0.0, 'common': 1.4939971575152797}
+II_R_064 {'scene': 'II_R_064', 'a': 'LAD2', 'b': 'LD_monobloc', 'gap': 0.04989677025043581, 'common': 0}
+II_R_080 {'scene': 'II_R_080', 'a': 'LAD2', 'b': 'LD_monobloc', 'gap': 0.04989677081778922, 'common': 0}
+Q1_K012 {'scene': 'Q1_K012', 'a': 'LAD2', 'b': 'LD_sleeve', 'gap': 0.04990391991851764, 'common': 0}
+Wheel_450 {'scene': 'Wheel_450', 'a': 'LAD2', 'b': 'LD_sleeve', 'gap': 0.04990410771884778, 'common': 0}
+overlaps [{'scene': 'I_L_064', 'a': 'LC_cap', 'b': 'LM1_1', 'gap': 0.0, 'common': 1.4260424248178807}, {'scene': 'I_L_080', 'a': 'LC_cap', 'b': 'LM1_1', 'gap': 0.0, 'common': 1.4913024302041382}, {'scene': 'II_L_064', 'a': 'LC_cap', 'b': 'LM1_1', 'gap': 0.0, 'common': 1.678256195491551}, {'scene': 'II_L_064', 'a': 'LC_pull', 'b': 'LM1_1', 'gap': 0.010643576725361838, 'common': 3.4814549123778156e-06}, {'scene': 'II_L_080', 'a': 'LC_cap', 'b': 'LM1_1', 'gap': 0.0, 'common': 1.4939971575152797}]
