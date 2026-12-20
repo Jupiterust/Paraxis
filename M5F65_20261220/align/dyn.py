@@ -1,0 +1,11 @@
+from pathlib import Path
+s=Path("E:/Paraxis/M5F63_20261220/dyn/run63.py").read_text(encoding='utf-8-sig')
+exec(s[:s.index("if mode=='cal'")].replace(";sp=list(csv.reader(open('seeds.csv')))",""))
+given=dict(np.load(mode+'_in.npz'))
+for j in given['ids'][batch::batches]:
+ if (project/mode/f'{j}.npz').exists():continue
+ y=given['input'][j];print('START',j,flush=True)
+ try:
+  solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+ except Exception:
+  print('FAILED',j,flush=True);traceback.print_exc();os.chdir(project);b55.drop(j)

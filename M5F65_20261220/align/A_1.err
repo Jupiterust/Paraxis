@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\align\run.py", line 9, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 60, in solve
+AssertionError: (9, 49, np.float64(2.2393714217823755e-05))

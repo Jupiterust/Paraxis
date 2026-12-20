@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\full.py", line 6, in <module>
+    assert "if (it<7)" in fn
+           ^^^^^^^^^^^^^^^^^
+AssertionError

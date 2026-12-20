@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\run.py", line 9, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 60, in solve
+AssertionError: (13, 49, np.float64(0.007814012921290713))
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\run.py", line 9, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 60, in solve
+AssertionError: (22, 49, np.float64(0.01735539554114203))
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\run.py", line 9, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 60, in solve
+AssertionError: (58, 49, np.float64(5.481755996054))
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\run.py", line 9, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 58, in solve
+  File "<string>", line 27, in elastic58
+  File "<string>", line 48, in fields
+  File "<string>", line 7, in fields
+  File "E:\Paraxis\M5F39_20261219\weak\weak.py", line 11, in fields
+    a=MovingStep.fields(s,x,b,True);a['fix'][[2,6]]-=a['dz'];a['dz']=0
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 13, in fields
+  File "E:\Paraxis\M5F8_20261218\ankle\centers.py", line 29, in frames
+    assert u*u+v*v>z*z
+           ^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\run.py", line 9, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 58, in solve
+  File "<string>", line 27, in elastic58
+  File "<string>", line 48, in fields
+  File "<string>", line 7, in fields
+  File "E:\Paraxis\M5F39_20261219\weak\weak.py", line 11, in fields
+    a=MovingStep.fields(s,x,b,True);a['fix'][[2,6]]-=a['dz'];a['dz']=0
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 13, in fields
+  File "E:\Paraxis\M5F8_20261218\ankle\centers.py", line 29, in frames
+    assert u*u+v*v>z*z
+           ^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\run.py", line 9, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 60, in solve
+AssertionError: (235, 49, np.float64(17.058762012069835))

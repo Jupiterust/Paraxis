@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\continue65.py", line 13, in <module>
+    try:solve(j,label,x,b,y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 60, in solve
+AssertionError: (np.int64(244), 49, np.float64(0.03341222312310953))

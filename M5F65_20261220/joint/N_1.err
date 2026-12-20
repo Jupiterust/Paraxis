@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\full.py", line 13, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 60, in solve
+AssertionError: (np.int64(1), 49, np.float64(1.7388016235774533))
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\full.py", line 13, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 60, in solve
+AssertionError: (np.int64(5), 49, np.float64(1.738867968303402))
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\full.py", line 13, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 60, in solve
+AssertionError: (np.int64(9), 49, np.float64(1.738859453307207))
+Traceback (most recent call last):
+  File "E:\Paraxis_Work\M5F65_20261220\joint\full.py", line 13, in <module>
+    solve(j,mode,given['x'][j],given['b'][j],y[:135].reshape(45,3),y[135:270].reshape(45,3),y[270:])
+  File "<string>", line 60, in solve
+AssertionError: (np.int64(13), 49, np.float64(1.7389179932117256))
