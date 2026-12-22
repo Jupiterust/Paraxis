@@ -1,0 +1,814 @@
+﻿id,index0,name,family,M17_state,accounted_by,model,N06_route,N06_batch,review,action,delta_source,sha256,release
+seatL1,0,seatL1,电机安装座,estimated,,shape,mill,B032,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatL1.step,c1f6b9401076d70bef4586e464bc50b57c92984c817760458f10c5410d6527b5,HOLD
+seatR1,1,seatR1,电机安装座,estimated,,shape,mill,B032,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatR1.step,d1f7f948aabbd2d792ff7c9c24ee8f449da3e406f8c2efb407cb5b55cd25628e,HOLD
+seatL2,2,seatL2,电机安装座,estimated,,shape,mill,B033,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatL2.step,bc56b959eda30d0a0d3fc3ca8c65202ae74f66006c974541a0155f0d1792f252,HOLD
+seatR2,3,seatR2,电机安装座,estimated,,shape,mill,B033,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatR2.step,994bc92a4970a59b8d3540bcae57ea0e883e076ffbf2f993727fa42f91986904,HOLD
+seatL3,4,seatL3,电机安装座,estimated,,shape,mill,B034,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatL3.step,4bd70043c5da890a32a8acee4ee2c0ca4293f0d15f3ede50aa06342fbf034f3d,HOLD
+seatR3,5,seatR3,电机安装座,estimated,,shape,mill,B034,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatR3.step,0181904de6265863c703def79889fc0b34021e72b6bb6c2018f90abf963b5711,HOLD
+seatL4,6,seatL4,电机安装座,estimated,,shape,mill,B035,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatL4.step,033eecb0b90bb8253be1f8e80758d7553d8fd1301984718e9b1213a564432ba7,HOLD
+seatR4,7,seatR4,电机安装座,estimated,,shape,mill,B035,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatR4.step,26042906b1fd4ed79eac03d3273fae6941356d52955b2753d52171670314d5e3,HOLD
+rail110,8,rail110,阶梯闭口梁,estimated,,shape,mixed,B036,继承索引,待核同版装配,,,HOLD
+pin_L1_110_0,9,pin_L1_110_0,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_L1_110_0,10,sleeve_L1_110_0,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_L1_110_1,11,pin_L1_110_1,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_L1_110_1,12,sleeve_L1_110_1,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_L2_110_0,13,pin_L2_110_0,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_L2_110_0,14,sleeve_L2_110_0,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_L2_110_1,15,pin_L2_110_1,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_L2_110_1,16,sleeve_L2_110_1,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_L3_110_0,17,pin_L3_110_0,骨架空心销,estimated,,shape,turn,B007,实心销对照,仅质量承载对照，无换件签图,M5F7_20261218/REPORT.md,f251b45b5273b43cd2ebc7786bffaf5d76be8d877e27bf51caa58389cc5c2132,HOLD
+sleeve_L3_110_0,18,sleeve_L3_110_0,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_L3_110_1,19,pin_L3_110_1,骨架空心销,estimated,,shape,turn,B007,实心销对照,仅质量承载对照，无换件签图,M5F7_20261218/REPORT.md,f251b45b5273b43cd2ebc7786bffaf5d76be8d877e27bf51caa58389cc5c2132,HOLD
+sleeve_L3_110_1,20,sleeve_L3_110_1,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_L4_110_0,21,pin_L4_110_0,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_L4_110_0,22,sleeve_L4_110_0,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_L4_110_1,23,pin_L4_110_1,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_L4_110_1,24,sleeve_L4_110_1,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_R1_110_0,25,pin_R1_110_0,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_R1_110_0,26,sleeve_R1_110_0,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_R1_110_1,27,pin_R1_110_1,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_R1_110_1,28,sleeve_R1_110_1,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_R2_110_0,29,pin_R2_110_0,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_R2_110_0,30,sleeve_R2_110_0,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_R2_110_1,31,pin_R2_110_1,骨架空心销,estimated,,shape,turn,B005,继承索引,待核同版装配,,,HOLD
+sleeve_R2_110_1,32,sleeve_R2_110_1,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_R3_110_0,33,pin_R3_110_0,骨架空心销,estimated,,shape,turn,B007,继承索引,待核同版装配,,,HOLD
+sleeve_R3_110_0,34,sleeve_R3_110_0,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_R3_110_1,35,pin_R3_110_1,骨架空心销,estimated,,shape,turn,B007,继承索引,待核同版装配,,,HOLD
+sleeve_R3_110_1,36,sleeve_R3_110_1,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_R4_110_0,37,pin_R4_110_0,骨架空心销,estimated,,shape,turn,B005,实心销对照,仅质量承载对照，无换件签图,M5F7_20261218/REPORT.md,f251b45b5273b43cd2ebc7786bffaf5d76be8d877e27bf51caa58389cc5c2132,HOLD
+sleeve_R4_110_0,38,sleeve_R4_110_0,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+pin_R4_110_1,39,pin_R4_110_1,骨架空心销,estimated,,shape,turn,B005,实心销对照,仅质量承载对照，无换件签图,M5F7_20261218/REPORT.md,f251b45b5273b43cd2ebc7786bffaf5d76be8d877e27bf51caa58389cc5c2132,HOLD
+sleeve_R4_110_1,40,sleeve_R4_110_1,梁内衬管,estimated,,shape,mixed,B003,继承索引,待核同版装配,,,HOLD
+rail170,41,rail170,阶梯闭口梁,estimated,,shape,mixed,B036,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L1_170_0,42,pin_L1_170_0,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L1_170_0,43,sleeve_L1_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L1_170_1,44,pin_L1_170_1,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L1_170_1,45,sleeve_L1_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L2_170_0,46,pin_L2_170_0,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L2_170_0,47,sleeve_L2_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L2_170_1,48,pin_L2_170_1,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L2_170_1,49,sleeve_L2_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L3_170_0,50,pin_L3_170_0,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L3_170_0,51,sleeve_L3_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L3_170_1,52,pin_L3_170_1,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L3_170_1,53,sleeve_L3_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L4_170_0,54,pin_L4_170_0,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L4_170_0,55,sleeve_L4_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L4_170_1,56,pin_L4_170_1,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L4_170_1,57,sleeve_L4_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R1_170_0,58,pin_R1_170_0,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R1_170_0,59,sleeve_R1_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R1_170_1,60,pin_R1_170_1,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R1_170_1,61,sleeve_R1_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R2_170_0,62,pin_R2_170_0,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R2_170_0,63,sleeve_R2_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R2_170_1,64,pin_R2_170_1,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R2_170_1,65,sleeve_R2_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R3_170_0,66,pin_R3_170_0,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R3_170_0,67,sleeve_R3_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R3_170_1,68,pin_R3_170_1,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R3_170_1,69,sleeve_R3_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R4_170_0,70,pin_R4_170_0,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R4_170_0,71,sleeve_R4_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R4_170_1,72,pin_R4_170_1,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R4_170_1,73,sleeve_R4_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_L1_110,74,key_L1_110,双销叉片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+shoe_L1_110,75,shoe_L1_110,折耳垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+key_L2_110,76,key_L2_110,双销叉片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+shoe_L2_110,77,shoe_L2_110,折耳垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+key_L3_110,78,key_L3_110,双销叉片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+shoe_L3_110,79,shoe_L3_110,折耳垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+key_L4_110,80,key_L4_110,双销叉片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+shoe_L4_110,81,shoe_L4_110,折耳垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+key_R1_110,82,key_R1_110,双销叉片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+shoe_R1_110,83,shoe_R1_110,折耳垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+key_R2_110,84,key_R2_110,双销叉片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+shoe_R2_110,85,shoe_R2_110,折耳垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+key_R3_110,86,key_R3_110,双销叉片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+shoe_R3_110,87,shoe_R3_110,折耳垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+key_R4_110,88,key_R4_110,双销叉片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+shoe_R4_110,89,shoe_R4_110,折耳垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+key_L1_170,90,key_L1_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_L1_170,91,shoe_L1_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_L2_170,92,key_L2_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_L2_170,93,shoe_L2_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_L3_170,94,key_L3_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_L3_170,95,shoe_L3_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_L4_170,96,key_L4_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_L4_170,97,shoe_L4_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_R1_170,98,key_R1_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_R1_170,99,shoe_R1_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_R2_170,100,key_R2_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_R2_170,101,shoe_R2_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_R3_170,102,key_R3_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_R3_170,103,shoe_R3_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_R4_170,104,key_R4_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_R4_170,105,shoe_R4_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+LBC2,106,LBC2,球面输入与输出臂,estimated,,shape,mill,B018,继承索引,待核同版装配,,,HOLD
+LAC2,107,LAC2,球面输入与输出臂,estimated,,shape,mill,B037,继承索引,待核同版装配,,,HOLD
+LBC3,108,LBC3,球面输入与输出臂,estimated,,shape,mill,B018,继承索引,待核同版装配,,,HOLD
+LAC3,109,LAC3,球面输入与输出臂,estimated,,shape,mill,B038,继承索引,待核同版装配,,,HOLD
+LBD2,110,LBD2,球面输入与输出臂,estimated,,shape,mill,B019,A85,不使用 F4 B8 对照,M5F3_20261218/A85/LBD2.step,aae721b19c8237f24453481cbba304746b04994c00fff8c281d7f0f4cabc2212,HOLD
+LAD2,111,LAD2,球面输入与输出臂,estimated,,shape,mill,B039,继承索引,待核同版装配,,,HOLD
+LBD3,112,LBD3,球面输入与输出臂,estimated,,shape,mill,B019,A85,不使用 F4 B8 对照,M5F3_20261218/A85/LBD3.step,0bc6c2a3a7dd23c9875a3b82f58ce5efa5e78d8388a5963950786a418d0d6468,HOLD
+LAD3,113,LAD3,球面输入与输出臂,estimated,,shape,mill,B040,继承索引,待核同版装配,,,HOLD
+LHC2pin,114,LHC2pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,C2 F4,销、前件和让位组,M5F4_20261218/c2/LHC2pin.step,49bd8f08044dcfe04b1e02aa0a2c3e10977da6adb4dce6898e3f36963f896c27,HOLD
+LHC2mid,115,LHC2mid,J2/J4中隔筒,estimated,,shape,turn,B010,继承索引,待核同版装配,,,HOLD
+LHC2b0,116,LHC2b0,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHC2b1,117,LHC2b1,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHC2b2,118,LHC2b2,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHC2b3,119,LHC2b3,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHC2w0,120,LHC2w0,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHC2w1,121,LHC2w1,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHC2w2,122,LHC2w2,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHC2w3,123,LHC2w3,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHC3pin,124,LHC3pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,C3 P37/A15,试装替换,M5E3_20261218/LHC3pin_P37.step,34ee173f86010701869900426cbd44b161d6e1de4c14a67f764a71c1e07891fe,HOLD
+LHC3mid,125,LHC3mid,J2/J4中隔筒,estimated,,shape,turn,B010,继承索引,待核同版装配,,,HOLD
+LHC3b0,126,LHC3b0,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHC3b1,127,LHC3b1,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHC3b2,128,LHC3b2,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHC3b3,129,LHC3b3,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHC3w0,130,LHC3w0,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHC3w1,131,LHC3w1,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHC3w2,132,LHC3w2,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHC3w3,133,LHC3w3,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHD2pin,134,LHD2pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,继承索引,待核同版装配,,,HOLD
+LHD2mid,135,LHD2mid,J2/J4中隔筒,estimated,,shape,turn,B010,继承索引,待核同版装配,,,HOLD
+LHD2b0,136,LHD2b0,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHD2b1,137,LHD2b1,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHD2b2,138,LHD2b2,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHD2b3,139,LHD2b3,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHD2w0,140,LHD2w0,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHD2w1,141,LHD2w1,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHD2w2,142,LHD2w2,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHD2w3,143,LHD2w3,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHD3pin,144,LHD3pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,继承索引,待核同版装配,,,HOLD
+LHD3mid,145,LHD3mid,J2/J4中隔筒,estimated,,shape,turn,B010,继承索引,待核同版装配,,,HOLD
+LHD3b0,146,LHD3b0,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHD3b1,147,LHD3b1,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHD3b2,148,LHD3b2,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHD3b3,149,LHD3b3,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+LHD3w0,150,LHD3w0,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHD3w1,151,LHD3w1,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHD3w2,152,LHD3w2,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LHD3w3,153,LHD3w3,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+LM1_1,154,LM1_1,电机后板,estimated,,shape,mill,B011,继承索引,待核同版装配,,,HOLD
+LM2_1,155,LM2_1,电机后板,estimated,,shape,mill,B011,继承索引,待核同版装配,,,HOLD
+LM3_1,156,LM3_1,电机后板,estimated,,shape,mill,B011,继承索引,待核同版装配,,,HOLD
+LM4_1,157,LM4_1,电机后板,estimated,,shape,mill,B011,继承索引,待核同版装配,,,HOLD
+LC_beam,158,LC_beam,OC管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+LC_rivet,159,LC_rivet,OC铆销,estimated,,shape,turn,B041,继承索引,待核同版装配,,,HOLD
+LC_b2,160,LC_b2,J3眼衬套,estimated,,shape,turn,B012,继承索引,待核同版装配,,,HOLD
+LC_b3,161,LC_b3,J3眼衬套,estimated,,shape,turn,B012,继承索引,待核同版装配,,,HOLD
+LD_b2,162,LD_b2,J3眼衬套,estimated,,shape,turn,B012,继承索引,待核同版装配,,,HOLD
+LD_b3,163,LD_b3,J3眼衬套,estimated,,shape,turn,B012,继承索引,待核同版装配,,,HOLD
+LS10,164,LS10,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS11,165,LS11,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS12,166,LS12,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS13,167,LS13,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS14,168,LS14,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS15,169,LS15,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS20,170,LS20,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS21,171,LS21,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS22,172,LS22,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS23,173,LS23,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS24,174,LS24,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS25,175,LS25,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS30,176,LS30,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS31,177,LS31,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS32,178,LS32,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS33,179,LS33,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS34,180,LS34,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS35,181,LS35,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS40,182,LS40,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS41,183,LS41,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS42,184,LS42,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS43,185,LS43,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS44,186,LS44,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LS45,187,LS45,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF1_1,188,LF1_1,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF1_2,189,LF1_2,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF1_3,190,LF1_3,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF1_4,191,LF1_4,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF1_5,192,LF1_5,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF1_6,193,LF1_6,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF2_1,194,LF2_1,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF2_2,195,LF2_2,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF2_3,196,LF2_3,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF2_4,197,LF2_4,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF2_5,198,LF2_5,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF2_6,199,LF2_6,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF3_1,200,LF3_1,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF3_2,201,LF3_2,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF3_3,202,LF3_3,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF3_4,203,LF3_4,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF3_5,204,LF3_5,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF3_6,205,LF3_6,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF4_1,206,LF4_1,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF4_2,207,LF4_2,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF4_3,208,LF4_3,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF4_4,209,LF4_4,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF4_5,210,LF4_5,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LF4_6,211,LF4_6,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+LM1_0,212,LM1_0,输出法兰,estimated,,shape,mixed,B013,继承索引,待核同版装配,,,HOLD
+LM1_3,213,LM1_3,编码板,included,residual_L1,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+LW1,214,LW1,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+LM2_0,215,LM2_0,输出法兰,estimated,,shape,mixed,B013,继承索引,待核同版装配,,,HOLD
+LM2_3,216,LM2_3,编码板,included,residual_L2,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+LW2,217,LW2,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+LM3_0,218,LM3_0,输出法兰,estimated,,shape,mixed,B013,继承索引,待核同版装配,,,HOLD
+LM3_3,219,LM3_3,编码板,included,residual_L3,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+LW3,220,LW3,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+LM4_0,221,LM4_0,输出法兰,estimated,,shape,mixed,B013,继承索引,待核同版装配,,,HOLD
+LM4_3,222,LM4_3,编码板,included,residual_L4,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+LW4,223,LW4,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+LX1_0,224,LX1_0,一体六管前件,estimated,,shape,mill,B014,C2 F4,销、前件和让位组,M5F4_20261218/c2/LX1_0.step,bbb359cccf59d196f092777d5102cdb4b0a287ec308900a2bc0f4797e09de708,HOLD
+LX1_1,225,LX1_1,打印余壳,estimated,,shape,print,,C2 F4,销、前件和让位组,M5F4_20261218/c2/LX1_1.step,26f4db108e262f88601e0277e4687766b4567b862ce4a71d7e9d02fa4673ec22,HOLD
+LX1_2,226,LX1_2,前套,estimated,,shape,mixed,B001,C2 F4,销、前件和让位组,M5F4_20261218/c2/LX1_2.step,126d2469d1a6536ce8cb843bc1f3355948f3888af291cfb9207546df8fab190e,HOLD
+LX1_3,227,LX1_3,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX1_4,228,LX1_4,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX1_5,229,LX1_5,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX1_6,230,LX1_6,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX1_7,231,LX1_7,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX1_8,232,LX1_8,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX1_9,233,LX1_9,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX1_10,234,LX1_10,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX1_11,235,LX1_11,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX1_12,236,LX1_12,前套,estimated,,shape,mixed,B001,C2 F4,销、前件和让位组,M5F4_20261218/c2/LX1_12.step,37f7ffa2ce84d1366dd9cbd96a13dda552dfd84e6bd00ecf955095012b9c0e0d,HOLD
+LX1_13,237,LX1_13,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX2_0,238,LX2_0,一体六管前件,estimated,,shape,mill,B014,C3 E2,C3 前件让位,M5E2_20261218/c3/LX2_0.step,8f2ab3cbc032d20b29190e1dc7232d849170784e9ca0d168e72c8644df668518,HOLD
+LX2_1,239,LX2_1,打印余壳,estimated,,shape,print,,继承索引,待核同版装配,,,HOLD
+LX2_2,240,LX2_2,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX2_3,241,LX2_3,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX2_4,242,LX2_4,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX2_5,243,LX2_5,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX2_6,244,LX2_6,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX2_7,245,LX2_7,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX2_8,246,LX2_8,前套,estimated,,shape,mixed,B001,C3 P37/A15,试装替换,M5E3_20261218/sleeve/LX2_8.step,68b9eff6acbee6e30a50481f77a475505544019e1af0a66a62c73e02191f9025,HOLD
+LX2_9,247,LX2_9,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX2_10,248,LX2_10,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX2_11,249,LX2_11,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX2_12,250,LX2_12,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX2_13,251,LX2_13,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX3_0,252,LX3_0,一体六管前件,estimated,,shape,mill,B014,继承索引,待核同版装配,,,HOLD
+LX3_1,253,LX3_1,打印余壳,estimated,,shape,print,,继承索引,待核同版装配,,,HOLD
+LX3_2,254,LX3_2,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX3_3,255,LX3_3,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX3_4,256,LX3_4,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX3_5,257,LX3_5,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX3_6,258,LX3_6,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX3_7,259,LX3_7,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX3_8,260,LX3_8,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX3_9,261,LX3_9,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX3_10,262,LX3_10,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX3_11,263,LX3_11,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX3_12,264,LX3_12,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX3_13,265,LX3_13,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX4_0,266,LX4_0,一体六管前件,estimated,,shape,mill,B014,继承索引,待核同版装配,,,HOLD
+LX4_1,267,LX4_1,打印余壳,estimated,,shape,print,,继承索引,待核同版装配,,,HOLD
+LX4_2,268,LX4_2,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX4_3,269,LX4_3,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX4_4,270,LX4_4,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX4_5,271,LX4_5,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX4_6,272,LX4_6,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX4_7,273,LX4_7,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX4_8,274,LX4_8,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX4_9,275,LX4_9,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX4_10,276,LX4_10,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX4_11,277,LX4_11,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+LX4_12,278,LX4_12,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+LX4_13,279,LX4_13,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RBC2,280,RBC2,球面输入与输出臂,estimated,,shape,mill,B018,继承索引,待核同版装配,,,HOLD
+RAC2,281,RAC2,球面输入与输出臂,estimated,,shape,mill,B037,继承索引,待核同版装配,,,HOLD
+RBC3,282,RBC3,球面输入与输出臂,estimated,,shape,mill,B018,继承索引,待核同版装配,,,HOLD
+RAC3,283,RAC3,球面输入与输出臂,estimated,,shape,mill,B038,继承索引,待核同版装配,,,HOLD
+RBD2,284,RBD2,球面输入与输出臂,estimated,,shape,mill,B019,A85,不使用 F4 B8 对照,M5F3_20261218/A85/RBD2.step,e8d38143227fca6e303e9db6c26c92da2bdd4f733d6fd387a82a461f008ff2cf,HOLD
+RAD2,285,RAD2,球面输入与输出臂,estimated,,shape,mill,B039,继承索引,待核同版装配,,,HOLD
+RBD3,286,RBD3,球面输入与输出臂,estimated,,shape,mill,B019,A85,不使用 F4 B8 对照,M5F3_20261218/A85/RBD3.step,1c0f4f4d33126058f2ebe89b92411ba07aa60070d545374ced49f360cf7f2cca,HOLD
+RAD3,287,RAD3,球面输入与输出臂,estimated,,shape,mill,B040,继承索引,待核同版装配,,,HOLD
+RHC2pin,288,RHC2pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,C2 F4,销、前件和让位组,M5F4_20261218/c2/RHC2pin.step,df8ca989761b8bbdf8d8e62ad2d56fd7cdc5daa09d27e5e8f2bca3d12315c70b,HOLD
+RHC2mid,289,RHC2mid,J2/J4中隔筒,estimated,,shape,turn,B010,继承索引,待核同版装配,,,HOLD
+RHC2b0,290,RHC2b0,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHC2b1,291,RHC2b1,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHC2b2,292,RHC2b2,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHC2b3,293,RHC2b3,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHC2w0,294,RHC2w0,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHC2w1,295,RHC2w1,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHC2w2,296,RHC2w2,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHC2w3,297,RHC2w3,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHC3pin,298,RHC3pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,C3 P37/A15,试装替换,M5E3_20261218/RHC3pin_P37.step,b765470c16c0ee7964146a9c009c8dde7783e5f7c9baab790eedc81edd3ec91c,HOLD
+RHC3mid,299,RHC3mid,J2/J4中隔筒,estimated,,shape,turn,B010,继承索引,待核同版装配,,,HOLD
+RHC3b0,300,RHC3b0,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHC3b1,301,RHC3b1,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHC3b2,302,RHC3b2,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHC3b3,303,RHC3b3,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHC3w0,304,RHC3w0,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHC3w1,305,RHC3w1,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHC3w2,306,RHC3w2,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHC3w3,307,RHC3w3,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHD2pin,308,RHD2pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,继承索引,待核同版装配,,,HOLD
+RHD2mid,309,RHD2mid,J2/J4中隔筒,estimated,,shape,turn,B010,继承索引,待核同版装配,,,HOLD
+RHD2b0,310,RHD2b0,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHD2b1,311,RHD2b1,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHD2b2,312,RHD2b2,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHD2b3,313,RHD2b3,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHD2w0,314,RHD2w0,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHD2w1,315,RHD2w1,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHD2w2,316,RHD2w2,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHD2w3,317,RHD2w3,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHD3pin,318,RHD3pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,继承索引,待核同版装配,,,HOLD
+RHD3mid,319,RHD3mid,J2/J4中隔筒,estimated,,shape,turn,B010,继承索引,待核同版装配,,,HOLD
+RHD3b0,320,RHD3b0,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHD3b1,321,RHD3b1,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHD3b2,322,RHD3b2,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHD3b3,323,RHD3b3,J2/J4衬套,estimated,,shape,turn,B004,继承索引,待核同版装配,,,HOLD
+RHD3w0,324,RHD3w0,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHD3w1,325,RHD3w1,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHD3w2,326,RHD3w2,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RHD3w3,327,RHD3w3,J2/J4薄垫,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+RM1_1,328,RM1_1,电机后板,estimated,,shape,mill,B011,继承索引,待核同版装配,,,HOLD
+RM2_1,329,RM2_1,电机后板,estimated,,shape,mill,B011,继承索引,待核同版装配,,,HOLD
+RM3_1,330,RM3_1,电机后板,estimated,,shape,mill,B011,继承索引,待核同版装配,,,HOLD
+RM4_1,331,RM4_1,电机后板,estimated,,shape,mill,B011,继承索引,待核同版装配,,,HOLD
+RC_beam,332,RC_beam,OC管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+RC_rivet,333,RC_rivet,OC铆销,estimated,,shape,turn,B041,继承索引,待核同版装配,,,HOLD
+RC_b2,334,RC_b2,J3眼衬套,estimated,,shape,turn,B012,继承索引,待核同版装配,,,HOLD
+RC_b3,335,RC_b3,J3眼衬套,estimated,,shape,turn,B012,继承索引,待核同版装配,,,HOLD
+RD_b2,336,RD_b2,J3眼衬套,estimated,,shape,turn,B012,继承索引,待核同版装配,,,HOLD
+RD_b3,337,RD_b3,J3眼衬套,estimated,,shape,turn,B012,继承索引,待核同版装配,,,HOLD
+RS10,338,RS10,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS11,339,RS11,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS12,340,RS12,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS13,341,RS13,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS14,342,RS14,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS15,343,RS15,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS20,344,RS20,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS21,345,RS21,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS22,346,RS22,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS23,347,RS23,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS24,348,RS24,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS25,349,RS25,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS30,350,RS30,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS31,351,RS31,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS32,352,RS32,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS33,353,RS33,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS34,354,RS34,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS35,355,RS35,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS40,356,RS40,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS41,357,RS41,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS42,358,RS42,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS43,359,RS43,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS44,360,RS44,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RS45,361,RS45,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF1_1,362,RF1_1,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF1_2,363,RF1_2,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF1_3,364,RF1_3,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF1_4,365,RF1_4,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF1_5,366,RF1_5,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF1_6,367,RF1_6,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF2_1,368,RF2_1,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF2_2,369,RF2_2,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF2_3,370,RF2_3,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF2_4,371,RF2_4,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF2_5,372,RF2_5,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF2_6,373,RF2_6,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF3_1,374,RF3_1,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF3_2,375,RF3_2,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF3_3,376,RF3_3,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF3_4,377,RF3_4,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF3_5,378,RF3_5,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF3_6,379,RF3_6,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF4_1,380,RF4_1,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF4_2,381,RF4_2,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF4_3,382,RF4_3,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF4_4,383,RF4_4,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF4_5,384,RF4_5,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RF4_6,385,RF4_6,紧固外露段,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+RM1_0,386,RM1_0,输出法兰,estimated,,shape,mixed,B013,继承索引,待核同版装配,,,HOLD
+RM1_3,387,RM1_3,编码板,included,residual_R1,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+RW1,388,RW1,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+RM2_0,389,RM2_0,输出法兰,estimated,,shape,mixed,B013,继承索引,待核同版装配,,,HOLD
+RM2_3,390,RM2_3,编码板,included,residual_R2,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+RW2,391,RW2,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+RM3_0,392,RM3_0,输出法兰,estimated,,shape,mixed,B013,继承索引,待核同版装配,,,HOLD
+RM3_3,393,RM3_3,编码板,included,residual_R3,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+RW3,394,RW3,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+RM4_0,395,RM4_0,输出法兰,estimated,,shape,mixed,B013,继承索引,待核同版装配,,,HOLD
+RM4_3,396,RM4_3,编码板,included,residual_R4,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+RW4,397,RW4,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+RX1_0,398,RX1_0,一体六管前件,estimated,,shape,mill,B014,C2 F4,销、前件和让位组,M5F4_20261218/c2/RX1_0.step,2cf47e32b968de1674aba94f494ff78a8c5fec5f7f5a926c2e9c47004d3393f2,HOLD
+RX1_1,399,RX1_1,打印余壳,estimated,,shape,print,,C2 F4,销、前件和让位组,M5F4_20261218/c2/RX1_1.step,4f0e24ac7d20aeefe4f9208e4eaad3d49217b3d5a0add0affc22ceb447e236a1,HOLD
+RX1_2,400,RX1_2,前套,estimated,,shape,mixed,B001,C2 F4,销、前件和让位组,M5F4_20261218/c2/RX1_2.step,384e5b4be18c3ab1875bf62187db4418f26fdaf61315c12be48862dd07c72152,HOLD
+RX1_3,401,RX1_3,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX1_4,402,RX1_4,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX1_5,403,RX1_5,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX1_6,404,RX1_6,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX1_7,405,RX1_7,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX1_8,406,RX1_8,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX1_9,407,RX1_9,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX1_10,408,RX1_10,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX1_11,409,RX1_11,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX1_12,410,RX1_12,前套,estimated,,shape,mixed,B001,C2 F4,销、前件和让位组,M5F4_20261218/c2/RX1_12.step,585fd7eb453b3c1c4deeafc0eb7a06159f2c7dbc64d4e1c6b8cd6b8d1f5117bb,HOLD
+RX1_13,411,RX1_13,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX2_0,412,RX2_0,一体六管前件,estimated,,shape,mill,B014,C3 E2,C3 前件让位,M5E2_20261218/c3/RX2_0.step,d54779469ac8cfa5d420198c5f0c993699362ac5cdc9676da9fc29bef3820c29,HOLD
+RX2_1,413,RX2_1,打印余壳,estimated,,shape,print,,继承索引,待核同版装配,,,HOLD
+RX2_2,414,RX2_2,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX2_3,415,RX2_3,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX2_4,416,RX2_4,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX2_5,417,RX2_5,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX2_6,418,RX2_6,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX2_7,419,RX2_7,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX2_8,420,RX2_8,前套,estimated,,shape,mixed,B001,C3 P37/A15,试装替换,M5E3_20261218/sleeve/RX2_8.step,8a8e8c640d62791256a0845588e6f7f2d8721dad0465bf6172ece187af2a7939,HOLD
+RX2_9,421,RX2_9,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX2_10,422,RX2_10,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX2_11,423,RX2_11,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX2_12,424,RX2_12,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX2_13,425,RX2_13,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX3_0,426,RX3_0,一体六管前件,estimated,,shape,mill,B014,继承索引,待核同版装配,,,HOLD
+RX3_1,427,RX3_1,打印余壳,estimated,,shape,print,,继承索引,待核同版装配,,,HOLD
+RX3_2,428,RX3_2,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX3_3,429,RX3_3,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX3_4,430,RX3_4,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX3_5,431,RX3_5,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX3_6,432,RX3_6,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX3_7,433,RX3_7,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX3_8,434,RX3_8,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX3_9,435,RX3_9,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX3_10,436,RX3_10,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX3_11,437,RX3_11,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX3_12,438,RX3_12,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX3_13,439,RX3_13,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX4_0,440,RX4_0,一体六管前件,estimated,,shape,mill,B014,继承索引,待核同版装配,,,HOLD
+RX4_1,441,RX4_1,打印余壳,estimated,,shape,print,,继承索引,待核同版装配,,,HOLD
+RX4_2,442,RX4_2,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX4_3,443,RX4_3,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX4_4,444,RX4_4,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX4_5,445,RX4_5,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX4_6,446,RX4_6,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX4_7,447,RX4_7,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX4_8,448,RX4_8,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX4_9,449,RX4_9,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX4_10,450,RX4_10,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX4_11,451,RX4_11,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+RX4_12,452,RX4_12,前套,estimated,,shape,mixed,B001,继承索引,待核同版装配,,,HOLD
+RX4_13,453,RX4_13,后头拉件,estimated,,shape,mixed,B002,继承索引,待核同版装配,,,HOLD
+bay_BAT,454,bay_BAT,舱内占位及线束,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+bay_CPU,455,bay_CPU,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+bay_PWR,456,bay_PWR,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+bay_trunk-1,457,bay_trunk-1,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+bay_trunk1,458,bay_trunk1,舱内占位及线束,unknown,,shape,proxy,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+bay_runner-1,459,bay_runner-1,托架矩形管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+bay_bar-1,460,bay_bar-1,托架矩形管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+bay_under-1_110a,461,bay_under-1_110a,托架分体箍,estimated,,shape,mill,B042,继承索引,待核同版装配,,,HOLD
+bay_under-1_110b,462,bay_under-1_110b,托架分体箍,estimated,,shape,mill,B042,继承索引,待核同版装配,,,HOLD
+bay_cap-1_110,463,bay_cap-1_110,托架分体箍,estimated,,shape,mill,B078,继承索引,待核同版装配,,,HOLD
+bay_stand-1_110,464,bay_stand-1_110,托架立柱,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+bay_under-1_170,465,bay_under-1_170,托架分体箍,estimated,,shape,mill,B079,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_cap-1_170,466,bay_cap-1_170,托架分体箍,estimated,,shape,mill,B080,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_stand-1_170,467,bay_stand-1_170,托架立柱,estimated,,shape,stock,,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/bay_stand-1_170.step,9dad2e3b70c6dcd12061604a4b5e8a452c706c59f7914a37aa911e1d198368cc,HOLD
+bay_runner1,468,bay_runner1,托架矩形管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+bay_bar1,469,bay_bar1,托架矩形管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+bay_under1_110a,470,bay_under1_110a,托架分体箍,estimated,,shape,mill,B043,继承索引,待核同版装配,,,HOLD
+bay_under1_110b,471,bay_under1_110b,托架分体箍,estimated,,shape,mill,B043,继承索引,待核同版装配,,,HOLD
+bay_cap1_110,472,bay_cap1_110,托架分体箍,estimated,,shape,mill,B081,继承索引,待核同版装配,,,HOLD
+bay_stand1_110,473,bay_stand1_110,托架立柱,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+bay_under1_170,474,bay_under1_170,托架分体箍,estimated,,shape,mill,B082,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_cap1_170,475,bay_cap1_170,托架分体箍,estimated,,shape,mill,B083,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_stand1_170,476,bay_stand1_170,托架立柱,estimated,,shape,stock,,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/bay_stand1_170.step,554dc9f4843d502dd1259b6e88088bacf2a0998da8a91225e8dd319ca6a994f7,HOLD
+bay_bolt-1_110_-1,477,bay_bolt-1_110_-1,托架紧固占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+bay_bolt-1_110_1,478,bay_bolt-1_110_1,托架紧固占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+bay_bolt-1_170_-1,479,bay_bolt-1_170_-1,托架紧固占位,estimated,,shape,proxy,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_bolt-1_170_1,480,bay_bolt-1_170_1,托架紧固占位,estimated,,shape,proxy,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_bolt1_110_-1,481,bay_bolt1_110_-1,托架紧固占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+bay_bolt1_110_1,482,bay_bolt1_110_1,托架紧固占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+bay_bolt1_170_-1,483,bay_bolt1_170_-1,托架紧固占位,estimated,,shape,proxy,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_bolt1_170_1,484,bay_bolt1_170_1,托架紧固占位,estimated,,shape,proxy,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+LC_monobloc,485,LC_monobloc,J3一体轴座,estimated,,shape,mixed,B084,继承索引,待核同版装配,,,HOLD
+LC_sleeve,486,LC_sleeve,J3轴套,estimated,,shape,turn,B044,继承索引,待核同版装配,,,HOLD
+LC_cap,487,LC_cap,J3端盖,estimated,,shape,mixed,B020,继承索引,待核同版装配,,,HOLD
+LD_monobloc,488,LD_monobloc,J3一体轴座,estimated,,shape,mixed,B085,继承索引,待核同版装配,,,HOLD
+LD_sleeve,489,LD_sleeve,J3轴套,estimated,,shape,turn,B044,继承索引,待核同版装配,,,HOLD
+LD_cap,490,LD_cap,J3端盖,estimated,,shape,mixed,B020,继承索引,待核同版装配,,,HOLD
+RC_monobloc,491,RC_monobloc,J3一体轴座,estimated,,shape,mixed,B086,继承索引,待核同版装配,,,HOLD
+RC_sleeve,492,RC_sleeve,J3轴套,estimated,,shape,turn,B045,继承索引,待核同版装配,,,HOLD
+RC_cap,493,RC_cap,J3端盖,estimated,,shape,mixed,B020,继承索引,待核同版装配,,,HOLD
+RD_monobloc,494,RD_monobloc,J3一体轴座,estimated,,shape,mixed,B087,继承索引,待核同版装配,,,HOLD
+RD_sleeve,495,RD_sleeve,J3轴套,estimated,,shape,turn,B045,继承索引,待核同版装配,,,HOLD
+RD_cap,496,RD_cap,J3端盖,estimated,,shape,mixed,B020,继承索引,待核同版装配,,,HOLD
+LC_washer,497,LC_washer,J3背环键片,estimated,,shape,mixed,B021,继承索引,待核同版装配,,,HOLD
+LC_clip,498,LC_clip,J3挡圈,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+LD_washer,499,LD_washer,J3背环键片,estimated,,shape,mixed,B021,继承索引,待核同版装配,,,HOLD
+LD_clip,500,LD_clip,J3挡圈,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+RC_washer,501,RC_washer,J3背环键片,estimated,,shape,mixed,B021,继承索引,待核同版装配,,,HOLD
+RC_clip,502,RC_clip,J3挡圈,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+RD_washer,503,RD_washer,J3背环键片,estimated,,shape,mixed,B021,继承索引,待核同版装配,,,HOLD
+RD_clip,504,RD_clip,J3挡圈,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow000,508,C_pin,平面铰销,estimated,,shape,turn,B046,继承索引,待核同版装配,,,HOLD
+Llow001,509,C_clip,平面铰卡圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow002,510,P_dowel22,平面定位销,estimated,,shape,turn,B022,继承索引,待核同版装配,,,HOLD
+Llow003,511,P_dowel32,平面定位销,estimated,,shape,turn,B022,继承索引,待核同版装配,,,HOLD
+Llow004,512,P_pin,平面铰销,estimated,,shape,turn,B047,继承索引,待核同版装配,,,HOLD
+Llow005,513,P_clip,平面铰卡圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow006,514,case_left,F3S端壳,estimated,,shape,mill,B048,继承索引,待核同版装配,,,HOLD
+Llow007,515,case_right,F3S端壳,estimated,,shape,mill,B049,继承索引,待核同版装配,,,HOLD
+Llow008,516,tie,F3S连续肩拉杆,estimated,,shape,turn,B050,继承索引,待核同版装配,,,HOLD
+Llow009,517,tie_nut,F3S槽螺母,estimated,,shape,mixed,B051,继承索引,待核同版装配,,,HOLD
+Llow010,518,W0_carrier,辅轮圆管支架,estimated,,shape,mixed,B052,继承索引,待核同版装配,,,HOLD
+Llow011,519,W0_key,辅轮锚销,estimated,,shape,turn,B053,继承索引,待核同版装配,,,HOLD
+Llow012,520,W0_rotor,辅轮转子,unknown,,shape,unknown,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+Llow013,521,stub,辅轮阶梯轴,estimated,,shape,turn,B054,继承索引,待核同版装配,,,HOLD
+Llow014,522,cap,辅轮端盖,estimated,,shape,mixed,B055,继承索引,待核同版装配,,,HOLD
+Llow015,523,m6,辅轮螺钉,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow016,524,s1,辅轮螺钉,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow017,525,s2,辅轮螺钉,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow018,526,footplate,J2足板,estimated,,shape,mill,B056,继承索引,待核同版装配,,,HOLD
+Llow019,527,carrier,交叉载架,estimated,,shape,mill,B057,继承索引,待核同版装配,,,HOLD
+Llow020,528,N1_near,F3S双面支座,estimated,,shape,mill,B015,继承索引,待核同版装配,,,HOLD
+Llow021,529,N1_near_bolt-1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow022,530,N1_near_bolt1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow023,531,N1_far,F3S双面支座,estimated,,shape,mill,B015,继承索引,待核同版装配,,,HOLD
+Llow024,532,N1_far_bolt-1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow025,533,N1_far_bolt1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow026,534,N1_Tube,N16碳管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+Llow027,535,N1_U_fork,N16曲柄叉,estimated,,shape,mill,B023,继承索引,待核同版装配,,,HOLD
+Llow028,536,N1_shaft,N16双平面轴,estimated,,shape,mixed,B024,继承索引,待核同版装配,,,HOLD
+Llow029,537,N1_retain,N16轴端限位盖,estimated,,shape,mixed,B025,继承索引,待核同版装配,,,HOLD
+Llow030,538,N1_washer,N16轴向隔垫,estimated,,shape,turn,B026,继承索引,待核同版装配,,,HOLD
+Llow031,539,N1_U_Pin,杆端眼销,estimated,,shape,turn,B016,继承索引,待核同版装配,,,HOLD
+Llow032,540,N1_U_Ball,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow033,541,N1_U_Clip-1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow034,542,N1_U_Collar-1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Llow035,543,N1_U_Clip1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow036,544,N1_U_Collar1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Llow037,545,N1_U_Race,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow038,546,N1_U_Bond,胶层,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow039,547,N1_U_Seat,杆端眼座,estimated,,shape,mixed,B017,继承索引,待核同版装配,,,HOLD
+Llow040,548,N1_U_Keeper,轴承挡环占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow041,549,N1_V_Pin,杆端眼销,estimated,,shape,turn,B016,继承索引,待核同版装配,,,HOLD
+Llow042,550,N1_V_Ball,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow043,551,N1_V_Clip-1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow044,552,N1_V_Collar-1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Llow045,553,N1_V_Clip1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow046,554,N1_V_Collar1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Llow047,555,N1_V_Race,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow048,556,N1_V_Bond,胶层,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow049,557,N1_V_Seat,杆端眼座,estimated,,shape,mixed,B017,继承索引,待核同版装配,,,HOLD
+Llow050,558,N1_V_Keeper,轴承挡环占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow051,559,N2_near,F3S双面支座,estimated,,shape,mill,B015,继承索引,待核同版装配,,,HOLD
+Llow052,560,N2_near_bolt-1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow053,561,N2_near_bolt1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow054,562,N2_far,F3S双面支座,estimated,,shape,mill,B015,继承索引,待核同版装配,,,HOLD
+Llow055,563,N2_far_bolt-1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow056,564,N2_far_bolt1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow057,565,N2_Tube,N16碳管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+Llow058,566,N2_U_fork,N16曲柄叉,estimated,,shape,mill,B023,继承索引,待核同版装配,,,HOLD
+Llow059,567,N2_shaft,N16双平面轴,estimated,,shape,mixed,B024,继承索引,待核同版装配,,,HOLD
+Llow060,568,N2_retain,N16轴端限位盖,estimated,,shape,mixed,B025,继承索引,待核同版装配,,,HOLD
+Llow061,569,N2_washer,N16轴向隔垫,estimated,,shape,turn,B026,继承索引,待核同版装配,,,HOLD
+Llow062,570,N2_U_Pin,杆端眼销,estimated,,shape,turn,B016,继承索引,待核同版装配,,,HOLD
+Llow063,571,N2_U_Ball,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow064,572,N2_U_Clip-1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow065,573,N2_U_Collar-1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Llow066,574,N2_U_Clip1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow067,575,N2_U_Collar1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Llow068,576,N2_U_Race,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow069,577,N2_U_Bond,胶层,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow070,578,N2_U_Seat,杆端眼座,estimated,,shape,mixed,B017,继承索引,待核同版装配,,,HOLD
+Llow071,579,N2_U_Keeper,轴承挡环占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow072,580,N2_V_Pin,杆端眼销,estimated,,shape,turn,B016,继承索引,待核同版装配,,,HOLD
+Llow073,581,N2_V_Ball,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow074,582,N2_V_Clip-1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow075,583,N2_V_Collar-1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Llow076,584,N2_V_Clip1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow077,585,N2_V_Collar1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Llow078,586,N2_V_Race,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow079,587,N2_V_Bond,胶层,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow080,588,N2_V_Seat,杆端眼座,estimated,,shape,mixed,B017,继承索引,待核同版装配,,,HOLD
+Llow081,589,N2_V_Keeper,轴承挡环占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow082,590,pitch,原踝轴及端盖,estimated,,shape,turn,B058,继承索引,待核同版装配,,,HOLD
+Llow083,591,pcap,原踝轴及端盖,estimated,,shape,turn,B059,继承索引,待核同版装配,,,HOLD
+Llow084,592,flange-1,原踝法兰衬套,estimated,,shape,turn,B027,继承索引,待核同版装配,,,HOLD
+Llow085,593,rollb-1,原踝法兰衬套,estimated,,shape,turn,B028,继承索引,待核同版装配,,,HOLD
+Llow086,594,flange1,原踝法兰衬套,estimated,,shape,turn,B027,继承索引,待核同版装配,,,HOLD
+Llow087,595,rollb1,原踝法兰衬套,estimated,,shape,turn,B028,继承索引,待核同版装配,,,HOLD
+Llow088,596,roll,原踝轴及端盖,estimated,,shape,turn,B060,继承索引,待核同版装配,,,HOLD
+Llow089,597,rcap,原踝轴及端盖,estimated,,shape,turn,B061,继承索引,待核同版装配,,,HOLD
+Llow090,598,Drive,主轮驱动,included,Llow091,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+Llow091,599,J6006,主轮驱动,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Llow092,600,StatorBolt0,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow093,601,OutputBolt0,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow094,602,StatorBolt1,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow095,603,OutputBolt1,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow096,604,StatorBolt2,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow097,605,OutputBolt2,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow098,606,StatorBolt3,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow099,607,OutputBolt3,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow100,608,StatorBolt4,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow101,609,OutputBolt4,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow102,610,StatorBolt5,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow103,611,OutputBolt5,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow104,612,Cup,轮杯,estimated,,shape,mixed,B062,继承索引,待核同版装配,,,HOLD
+Llow105,613,Tyre,轮胎,unknown,,shape,unknown,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+Llow106,614,Beam-1,PE负侧梁,estimated,,shape,mixed,B063,继承索引,待核同版装配,,,HOLD
+Llow107,615,Beam1,PE正侧梁,estimated,,shape,mixed,B064,继承索引,待核同版装配,,,HOLD
+Llow108,616,SeatP,PE双插头座,estimated,,shape,mill,B065,继承索引,待核同版装配,,,HOLD
+Llow109,617,Yoke,PE双插头座,estimated,,shape,mill,B066,继承索引,待核同版装配,,,HOLD
+Llow110,618,Socket,H6插口,estimated,,shape,mill,B067,N14,局部文件，按 combined.py 映射，H6 留档,M5F3_20261218/ankle/N14.step,be8ebaa06e28f81777f3b2b06fbcc7ae1158e3bb6fddf5b553548b402e416a49,HOLD
+Llow111,619,Pin0,PE横销,estimated,,shape,mixed,B068,继承索引,待核同版装配,,,HOLD
+Llow112,620,Washer0,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow113,621,KeeperProxy0,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow114,622,Pin1,PE横销,estimated,,shape,mixed,B069,继承索引,待核同版装配,,,HOLD
+Llow115,623,Washer1,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow116,624,KeeperProxy1,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow117,625,Pin2,PE横销,estimated,,shape,mixed,B029,继承索引,待核同版装配,,,HOLD
+Llow118,626,Washer2,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow119,627,KeeperProxy2,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow120,628,Pin3,PE横销,estimated,,shape,mixed,B029,继承索引,待核同版装配,,,HOLD
+Llow121,629,Washer3,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow122,630,KeeperProxy3,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow123,631,Pin4,PE横销,estimated,,shape,mixed,B070,继承索引,待核同版装配,,,HOLD
+Llow124,632,Washer4,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow125,633,KeeperProxy4,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Llow126,505,P_NewFork,DP双舌叉,estimated,,shape,mixed,B030,继承索引,待核同版装配,,,HOLD
+Llow127,506,D_NewFork,DP双舌叉,estimated,,shape,mixed,B030,D15,共用定义，按侧定位,M5F4_20261218/dp/low127.step,a0d9526237f0ea535e9376ab0339a972176f1e0be98a3122158308dea8c84029,HOLD
+Llow128,507,Tube,DP05变截面管,estimated,,shape,mixed,B071,继承索引,待核同版装配,,,HOLD
+Llow129,634,P_Stop,DP防退销,estimated,,shape,mixed,B031,继承索引,待核同版装配,,,HOLD
+Llow130,635,D_Stop,DP防退销,estimated,,shape,mixed,B031,继承索引,待核同版装配,,,HOLD
+Llow131,636,P_Washer,DP垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow132,637,D_Washer,DP垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow133,638,P_Wire,DP防退丝,estimated,,shape,unknown,,继承索引,待核同版装配,,,HOLD
+Llow134,639,D_Wire,DP防退丝,estimated,,shape,unknown,,继承索引,待核同版装配,,,HOLD
+Llow135,640,D_pin,平面铰销,estimated,,shape,turn,B072,继承索引,待核同版装配,,,HOLD
+Llow136,641,D_clip,平面铰卡圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Llow137,642,D_liner1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Llow138,643,D_liner-1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Llow140,644,C_fork,CP叉耳,estimated,,shape,mill,B073,继承索引,待核同版装配,,,HOLD
+Llow141,645,C_boss,CP接头及管,estimated,,shape,mixed,B074,继承索引,待核同版装配,,,HOLD
+Llow142,646,CP_tube,CP接头及管,estimated,,shape,mixed,B075,继承索引,待核同版装配,,,HOLD
+Llow143,647,C_dowel,平面定位销,estimated,,shape,turn,B076,继承索引,待核同版装配,,,HOLD
+Llow144,648,C_liner1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Llow145,649,C_liner-1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Llow146,650,P_liner1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Llow147,651,P_liner-1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Llow158,652,C_pilot,OC导头,estimated,,shape,turn,B077,继承索引,待核同版装配,,,HOLD
+Rlow000,656,C_pin,平面铰销,estimated,,shape,turn,B046,继承索引,待核同版装配,,,HOLD
+Rlow001,657,C_clip,平面铰卡圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow002,658,P_dowel22,平面定位销,estimated,,shape,turn,B022,继承索引,待核同版装配,,,HOLD
+Rlow003,659,P_dowel32,平面定位销,estimated,,shape,turn,B022,继承索引,待核同版装配,,,HOLD
+Rlow004,660,P_pin,平面铰销,estimated,,shape,turn,B047,继承索引,待核同版装配,,,HOLD
+Rlow005,661,P_clip,平面铰卡圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow006,662,case_left,F3S端壳,estimated,,shape,mill,B048,继承索引,待核同版装配,,,HOLD
+Rlow007,663,case_right,F3S端壳,estimated,,shape,mill,B049,继承索引,待核同版装配,,,HOLD
+Rlow008,664,tie,F3S连续肩拉杆,estimated,,shape,turn,B050,继承索引,待核同版装配,,,HOLD
+Rlow009,665,tie_nut,F3S槽螺母,estimated,,shape,mixed,B051,继承索引,待核同版装配,,,HOLD
+Rlow010,666,W0_carrier,辅轮圆管支架,estimated,,shape,mixed,B052,继承索引,待核同版装配,,,HOLD
+Rlow011,667,W0_key,辅轮锚销,estimated,,shape,turn,B053,继承索引,待核同版装配,,,HOLD
+Rlow012,668,W0_rotor,辅轮转子,unknown,,shape,unknown,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+Rlow013,669,stub,辅轮阶梯轴,estimated,,shape,turn,B054,继承索引,待核同版装配,,,HOLD
+Rlow014,670,cap,辅轮端盖,estimated,,shape,mixed,B055,继承索引,待核同版装配,,,HOLD
+Rlow015,671,m6,辅轮螺钉,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow016,672,s1,辅轮螺钉,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow017,673,s2,辅轮螺钉,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow018,674,footplate,J2足板,estimated,,shape,mill,B056,继承索引,待核同版装配,,,HOLD
+Rlow019,675,carrier,交叉载架,estimated,,shape,mill,B057,继承索引,待核同版装配,,,HOLD
+Rlow020,676,N1_near,F3S双面支座,estimated,,shape,mill,B015,继承索引,待核同版装配,,,HOLD
+Rlow021,677,N1_near_bolt-1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow022,678,N1_near_bolt1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow023,679,N1_far,F3S双面支座,estimated,,shape,mill,B015,继承索引,待核同版装配,,,HOLD
+Rlow024,680,N1_far_bolt-1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow025,681,N1_far_bolt1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow026,682,N1_Tube,N16碳管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+Rlow027,683,N1_U_fork,N16曲柄叉,estimated,,shape,mill,B023,继承索引,待核同版装配,,,HOLD
+Rlow028,684,N1_shaft,N16双平面轴,estimated,,shape,mixed,B024,继承索引,待核同版装配,,,HOLD
+Rlow029,685,N1_retain,N16轴端限位盖,estimated,,shape,mixed,B025,继承索引,待核同版装配,,,HOLD
+Rlow030,686,N1_washer,N16轴向隔垫,estimated,,shape,turn,B026,继承索引,待核同版装配,,,HOLD
+Rlow031,687,N1_U_Pin,杆端眼销,estimated,,shape,turn,B016,继承索引,待核同版装配,,,HOLD
+Rlow032,688,N1_U_Ball,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow033,689,N1_U_Clip-1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow034,690,N1_U_Collar-1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Rlow035,691,N1_U_Clip1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow036,692,N1_U_Collar1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Rlow037,693,N1_U_Race,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow038,694,N1_U_Bond,胶层,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow039,695,N1_U_Seat,杆端眼座,estimated,,shape,mixed,B017,继承索引,待核同版装配,,,HOLD
+Rlow040,696,N1_U_Keeper,轴承挡环占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow041,697,N1_V_Pin,杆端眼销,estimated,,shape,turn,B016,继承索引,待核同版装配,,,HOLD
+Rlow042,698,N1_V_Ball,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow043,699,N1_V_Clip-1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow044,700,N1_V_Collar-1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Rlow045,701,N1_V_Clip1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow046,702,N1_V_Collar1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Rlow047,703,N1_V_Race,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow048,704,N1_V_Bond,胶层,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow049,705,N1_V_Seat,杆端眼座,estimated,,shape,mixed,B017,继承索引,待核同版装配,,,HOLD
+Rlow050,706,N1_V_Keeper,轴承挡环占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow051,707,N2_near,F3S双面支座,estimated,,shape,mill,B015,继承索引,待核同版装配,,,HOLD
+Rlow052,708,N2_near_bolt-1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow053,709,N2_near_bolt1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow054,710,N2_far,F3S双面支座,estimated,,shape,mill,B015,继承索引,待核同版装配,,,HOLD
+Rlow055,711,N2_far_bolt-1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow056,712,N2_far_bolt1,支座螺钉包络,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow057,713,N2_Tube,N16碳管,estimated,,shape,stock,,继承索引,待核同版装配,,,HOLD
+Rlow058,714,N2_U_fork,N16曲柄叉,estimated,,shape,mill,B023,继承索引,待核同版装配,,,HOLD
+Rlow059,715,N2_shaft,N16双平面轴,estimated,,shape,mixed,B024,继承索引,待核同版装配,,,HOLD
+Rlow060,716,N2_retain,N16轴端限位盖,estimated,,shape,mixed,B025,继承索引,待核同版装配,,,HOLD
+Rlow061,717,N2_washer,N16轴向隔垫,estimated,,shape,turn,B026,继承索引,待核同版装配,,,HOLD
+Rlow062,718,N2_U_Pin,杆端眼销,estimated,,shape,turn,B016,继承索引,待核同版装配,,,HOLD
+Rlow063,719,N2_U_Ball,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow064,720,N2_U_Clip-1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow065,721,N2_U_Collar-1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Rlow066,722,N2_U_Clip1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow067,723,N2_U_Collar1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Rlow068,724,N2_U_Race,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow069,725,N2_U_Bond,胶层,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow070,726,N2_U_Seat,杆端眼座,estimated,,shape,mixed,B017,继承索引,待核同版装配,,,HOLD
+Rlow071,727,N2_U_Keeper,轴承挡环占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow072,728,N2_V_Pin,杆端眼销,estimated,,shape,turn,B016,继承索引,待核同版装配,,,HOLD
+Rlow073,729,N2_V_Ball,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow074,730,N2_V_Clip-1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow075,731,N2_V_Collar-1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Rlow076,732,N2_V_Clip1,眼销卡片,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow077,733,N2_V_Collar1,N16轴向隔垫,estimated,,shape,turn,B006,继承索引,待核同版装配,,,HOLD
+Rlow078,734,N2_V_Race,杆端关节轴承,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow079,735,N2_V_Bond,胶层,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow080,736,N2_V_Seat,杆端眼座,estimated,,shape,mixed,B017,继承索引,待核同版装配,,,HOLD
+Rlow081,737,N2_V_Keeper,轴承挡环占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow082,738,pitch,原踝轴及端盖,estimated,,shape,turn,B058,继承索引,待核同版装配,,,HOLD
+Rlow083,739,pcap,原踝轴及端盖,estimated,,shape,turn,B059,继承索引,待核同版装配,,,HOLD
+Rlow084,740,flange-1,原踝法兰衬套,estimated,,shape,turn,B027,继承索引,待核同版装配,,,HOLD
+Rlow085,741,rollb-1,原踝法兰衬套,estimated,,shape,turn,B028,继承索引,待核同版装配,,,HOLD
+Rlow086,742,flange1,原踝法兰衬套,estimated,,shape,turn,B027,继承索引,待核同版装配,,,HOLD
+Rlow087,743,rollb1,原踝法兰衬套,estimated,,shape,turn,B028,继承索引,待核同版装配,,,HOLD
+Rlow088,744,roll,原踝轴及端盖,estimated,,shape,turn,B060,继承索引,待核同版装配,,,HOLD
+Rlow089,745,rcap,原踝轴及端盖,estimated,,shape,turn,B061,继承索引,待核同版装配,,,HOLD
+Rlow090,746,Drive,主轮驱动,included,Rlow091,shape,buy,,继承索引,待核同版装配，随套核销,,,HOLD
+Rlow091,747,J6006,主轮驱动,estimated,,shape,buy,,继承索引,待核同版装配,,,HOLD
+Rlow092,748,StatorBolt0,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow093,749,OutputBolt0,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow094,750,StatorBolt1,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow095,751,OutputBolt1,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow096,752,StatorBolt2,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow097,753,OutputBolt2,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow098,754,StatorBolt3,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow099,755,OutputBolt3,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow100,756,StatorBolt4,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow101,757,OutputBolt4,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow102,758,StatorBolt5,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow103,759,OutputBolt5,主轮安装钉,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow104,760,Cup,轮杯,estimated,,shape,mixed,B062,继承索引,待核同版装配,,,HOLD
+Rlow105,761,Tyre,轮胎,unknown,,shape,unknown,,继承索引,待核同版装配，缺实际物料或质量,,,HOLD
+Rlow106,762,Beam-1,PE负侧梁,estimated,,shape,mixed,B063,继承索引,待核同版装配,,,HOLD
+Rlow107,763,Beam1,PE正侧梁,estimated,,shape,mixed,B064,继承索引,待核同版装配,,,HOLD
+Rlow108,764,SeatP,PE双插头座,estimated,,shape,mill,B065,继承索引,待核同版装配,,,HOLD
+Rlow109,765,Yoke,PE双插头座,estimated,,shape,mill,B066,继承索引,待核同版装配,,,HOLD
+Rlow110,766,Socket,H6插口,estimated,,shape,mill,B067,N14,局部文件，按 combined.py 映射，H6 留档,M5F3_20261218/ankle/N14.step,be8ebaa06e28f81777f3b2b06fbcc7ae1158e3bb6fddf5b553548b402e416a49,HOLD
+Rlow111,767,Pin0,PE横销,estimated,,shape,mixed,B068,继承索引,待核同版装配,,,HOLD
+Rlow112,768,Washer0,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow113,769,KeeperProxy0,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow114,770,Pin1,PE横销,estimated,,shape,mixed,B069,继承索引,待核同版装配,,,HOLD
+Rlow115,771,Washer1,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow116,772,KeeperProxy1,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow117,773,Pin2,PE横销,estimated,,shape,mixed,B029,继承索引,待核同版装配,,,HOLD
+Rlow118,774,Washer2,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow119,775,KeeperProxy2,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow120,776,Pin3,PE横销,estimated,,shape,mixed,B029,继承索引,待核同版装配,,,HOLD
+Rlow121,777,Washer3,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow122,778,KeeperProxy3,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow123,779,Pin4,PE横销,estimated,,shape,mixed,B070,继承索引,待核同版装配,,,HOLD
+Rlow124,780,Washer4,PE垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow125,781,KeeperProxy4,PE止退占位,estimated,,shape,proxy,,继承索引,待核同版装配,,,HOLD
+Rlow126,653,P_NewFork,DP双舌叉,estimated,,shape,mixed,B030,继承索引,待核同版装配,,,HOLD
+Rlow127,654,D_NewFork,DP双舌叉,estimated,,shape,mixed,B030,D15,共用定义，按侧定位,M5F4_20261218/dp/low127.step,a0d9526237f0ea535e9376ab0339a972176f1e0be98a3122158308dea8c84029,HOLD
+Rlow128,655,Tube,DP05变截面管,estimated,,shape,mixed,B071,继承索引,待核同版装配,,,HOLD
+Rlow129,782,P_Stop,DP防退销,estimated,,shape,mixed,B031,继承索引,待核同版装配,,,HOLD
+Rlow130,783,D_Stop,DP防退销,estimated,,shape,mixed,B031,继承索引,待核同版装配,,,HOLD
+Rlow131,784,P_Washer,DP垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow132,785,D_Washer,DP垫圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow133,786,P_Wire,DP防退丝,estimated,,shape,unknown,,继承索引,待核同版装配,,,HOLD
+Rlow134,787,D_Wire,DP防退丝,estimated,,shape,unknown,,继承索引,待核同版装配,,,HOLD
+Rlow135,788,D_pin,平面铰销,estimated,,shape,turn,B072,继承索引,待核同版装配,,,HOLD
+Rlow136,789,D_clip,平面铰卡圈,estimated,,shape,sheet,,继承索引,待核同版装配,,,HOLD
+Rlow137,790,D_liner1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Rlow138,791,D_liner-1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Rlow140,792,C_fork,CP叉耳,estimated,,shape,mill,B073,继承索引,待核同版装配,,,HOLD
+Rlow141,793,C_boss,CP接头及管,estimated,,shape,mixed,B074,继承索引,待核同版装配,,,HOLD
+Rlow142,794,CP_tube,CP接头及管,estimated,,shape,mixed,B075,继承索引,待核同版装配,,,HOLD
+Rlow143,795,C_dowel,平面定位销,estimated,,shape,turn,B076,继承索引,待核同版装配,,,HOLD
+Rlow144,796,C_liner1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Rlow145,797,C_liner-1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Rlow146,798,P_liner1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Rlow147,799,P_liner-1,平面铰衬套,estimated,,shape,turn,B008,继承索引,待核同版装配,,,HOLD
+Rlow158,800,C_pilot,OC导头,estimated,,shape,turn,B077,继承索引,待核同版装配,,,HOLD
+residual_L1,,residual_L1,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+residual_L2,,residual_L2,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+residual_L3,,residual_L3,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+residual_L4,,residual_L4,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+residual_R1,,residual_R1,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+residual_R2,,residual_R2,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+residual_R3,,residual_R3,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+residual_R4,,residual_R4,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+LN1_drive_remaining,,LN1_drive_remaining,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+LN2_drive_remaining,,LN2_drive_remaining,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+RN1_drive_remaining,,RN1_drive_remaining,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD
+RN2_drive_remaining,,RN2_drive_remaining,电机剩余质量,estimated,,point,proxy,,继承索引,待核同版装配，残量点须用真实无重复分项替代,,,HOLD

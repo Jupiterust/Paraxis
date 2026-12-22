@@ -1,0 +1,96 @@
+﻿id,index0,name,family,M17_state,accounted_by,model,N06_route,N06_batch,review,action,delta_source,sha256,release
+seatL1,0,seatL1,电机安装座,estimated,,shape,mill,B032,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatL1.step,c1f6b9401076d70bef4586e464bc50b57c92984c817760458f10c5410d6527b5,HOLD
+seatR1,1,seatR1,电机安装座,estimated,,shape,mill,B032,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatR1.step,d1f7f948aabbd2d792ff7c9c24ee8f449da3e406f8c2efb407cb5b55cd25628e,HOLD
+seatL2,2,seatL2,电机安装座,estimated,,shape,mill,B033,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatL2.step,bc56b959eda30d0a0d3fc3ca8c65202ae74f66006c974541a0155f0d1792f252,HOLD
+seatR2,3,seatR2,电机安装座,estimated,,shape,mill,B033,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatR2.step,994bc92a4970a59b8d3540bcae57ea0e883e076ffbf2f993727fa42f91986904,HOLD
+seatL3,4,seatL3,电机安装座,estimated,,shape,mill,B034,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatL3.step,4bd70043c5da890a32a8acee4ee2c0ca4293f0d15f3ede50aa06342fbf034f3d,HOLD
+seatR3,5,seatR3,电机安装座,estimated,,shape,mill,B034,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatR3.step,0181904de6265863c703def79889fc0b34021e72b6bb6c2018f90abf963b5711,HOLD
+seatL4,6,seatL4,电机安装座,estimated,,shape,mill,B035,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatL4.step,033eecb0b90bb8253be1f8e80758d7553d8fd1301984718e9b1213a564432ba7,HOLD
+seatR4,7,seatR4,电机安装座,estimated,,shape,mill,B035,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/seatR4.step,26042906b1fd4ed79eac03d3273fae6941356d52955b2753d52171670314d5e3,HOLD
+pin_L3_110_0,17,pin_L3_110_0,骨架空心销,estimated,,shape,turn,B007,实心销对照,仅质量承载对照，无换件签图,M5F7_20261218/REPORT.md,f251b45b5273b43cd2ebc7786bffaf5d76be8d877e27bf51caa58389cc5c2132,HOLD
+pin_L3_110_1,19,pin_L3_110_1,骨架空心销,estimated,,shape,turn,B007,实心销对照,仅质量承载对照，无换件签图,M5F7_20261218/REPORT.md,f251b45b5273b43cd2ebc7786bffaf5d76be8d877e27bf51caa58389cc5c2132,HOLD
+pin_R4_110_0,37,pin_R4_110_0,骨架空心销,estimated,,shape,turn,B005,实心销对照,仅质量承载对照，无换件签图,M5F7_20261218/REPORT.md,f251b45b5273b43cd2ebc7786bffaf5d76be8d877e27bf51caa58389cc5c2132,HOLD
+pin_R4_110_1,39,pin_R4_110_1,骨架空心销,estimated,,shape,turn,B005,实心销对照,仅质量承载对照，无换件签图,M5F7_20261218/REPORT.md,f251b45b5273b43cd2ebc7786bffaf5d76be8d877e27bf51caa58389cc5c2132,HOLD
+rail170,41,rail170,阶梯闭口梁,estimated,,shape,mixed,B036,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L1_170_0,42,pin_L1_170_0,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L1_170_0,43,sleeve_L1_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L1_170_1,44,pin_L1_170_1,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L1_170_1,45,sleeve_L1_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L2_170_0,46,pin_L2_170_0,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L2_170_0,47,sleeve_L2_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L2_170_1,48,pin_L2_170_1,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L2_170_1,49,sleeve_L2_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L3_170_0,50,pin_L3_170_0,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L3_170_0,51,sleeve_L3_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L3_170_1,52,pin_L3_170_1,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L3_170_1,53,sleeve_L3_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L4_170_0,54,pin_L4_170_0,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L4_170_0,55,sleeve_L4_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_L4_170_1,56,pin_L4_170_1,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_L4_170_1,57,sleeve_L4_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R1_170_0,58,pin_R1_170_0,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R1_170_0,59,sleeve_R1_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R1_170_1,60,pin_R1_170_1,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R1_170_1,61,sleeve_R1_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R2_170_0,62,pin_R2_170_0,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R2_170_0,63,sleeve_R2_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R2_170_1,64,pin_R2_170_1,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R2_170_1,65,sleeve_R2_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R3_170_0,66,pin_R3_170_0,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R3_170_0,67,sleeve_R3_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R3_170_1,68,pin_R3_170_1,骨架空心销,estimated,,shape,turn,B007,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R3_170_1,69,sleeve_R3_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R4_170_0,70,pin_R4_170_0,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R4_170_0,71,sleeve_R4_170_0,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+pin_R4_170_1,72,pin_R4_170_1,骨架空心销,estimated,,shape,turn,B005,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+sleeve_R4_170_1,73,sleeve_R4_170_1,梁内衬管,estimated,,shape,mixed,B003,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_L1_170,90,key_L1_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_L1_170,91,shoe_L1_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_L2_170,92,key_L2_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_L2_170,93,shoe_L2_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_L3_170,94,key_L3_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_L3_170,95,shoe_L3_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_L4_170,96,key_L4_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_L4_170,97,shoe_L4_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_R1_170,98,key_R1_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_R1_170,99,shoe_R1_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_R2_170,100,key_R2_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_R2_170,101,shoe_R2_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_R3_170,102,key_R3_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_R3_170,103,shoe_R3_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+key_R4_170,104,key_R4_170,双销叉片,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+shoe_R4_170,105,shoe_R4_170,折耳垫,estimated,,shape,sheet,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+LBD2,110,LBD2,球面输入与输出臂,estimated,,shape,mill,B019,A85,不使用 F4 B8 对照,M5F3_20261218/A85/LBD2.step,aae721b19c8237f24453481cbba304746b04994c00fff8c281d7f0f4cabc2212,HOLD
+LBD3,112,LBD3,球面输入与输出臂,estimated,,shape,mill,B019,A85,不使用 F4 B8 对照,M5F3_20261218/A85/LBD3.step,0bc6c2a3a7dd23c9875a3b82f58ce5efa5e78d8388a5963950786a418d0d6468,HOLD
+LHC2pin,114,LHC2pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,C2 F4,销、前件和让位组,M5F4_20261218/c2/LHC2pin.step,49bd8f08044dcfe04b1e02aa0a2c3e10977da6adb4dce6898e3f36963f896c27,HOLD
+LHC3pin,124,LHC3pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,C3 P37/A15,试装替换,M5E3_20261218/LHC3pin_P37.step,34ee173f86010701869900426cbd44b161d6e1de4c14a67f764a71c1e07891fe,HOLD
+LX1_0,224,LX1_0,一体六管前件,estimated,,shape,mill,B014,C2 F4,销、前件和让位组,M5F4_20261218/c2/LX1_0.step,bbb359cccf59d196f092777d5102cdb4b0a287ec308900a2bc0f4797e09de708,HOLD
+LX1_1,225,LX1_1,打印余壳,estimated,,shape,print,,C2 F4,销、前件和让位组,M5F4_20261218/c2/LX1_1.step,26f4db108e262f88601e0277e4687766b4567b862ce4a71d7e9d02fa4673ec22,HOLD
+LX1_2,226,LX1_2,前套,estimated,,shape,mixed,B001,C2 F4,销、前件和让位组,M5F4_20261218/c2/LX1_2.step,126d2469d1a6536ce8cb843bc1f3355948f3888af291cfb9207546df8fab190e,HOLD
+LX1_12,236,LX1_12,前套,estimated,,shape,mixed,B001,C2 F4,销、前件和让位组,M5F4_20261218/c2/LX1_12.step,37f7ffa2ce84d1366dd9cbd96a13dda552dfd84e6bd00ecf955095012b9c0e0d,HOLD
+LX2_0,238,LX2_0,一体六管前件,estimated,,shape,mill,B014,C3 E2,C3 前件让位,M5E2_20261218/c3/LX2_0.step,8f2ab3cbc032d20b29190e1dc7232d849170784e9ca0d168e72c8644df668518,HOLD
+LX2_8,246,LX2_8,前套,estimated,,shape,mixed,B001,C3 P37/A15,试装替换,M5E3_20261218/sleeve/LX2_8.step,68b9eff6acbee6e30a50481f77a475505544019e1af0a66a62c73e02191f9025,HOLD
+RBD2,284,RBD2,球面输入与输出臂,estimated,,shape,mill,B019,A85,不使用 F4 B8 对照,M5F3_20261218/A85/RBD2.step,e8d38143227fca6e303e9db6c26c92da2bdd4f733d6fd387a82a461f008ff2cf,HOLD
+RBD3,286,RBD3,球面输入与输出臂,estimated,,shape,mill,B019,A85,不使用 F4 B8 对照,M5F3_20261218/A85/RBD3.step,1c0f4f4d33126058f2ebe89b92411ba07aa60070d545374ced49f360cf7f2cca,HOLD
+RHC2pin,288,RHC2pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,C2 F4,销、前件和让位组,M5F4_20261218/c2/RHC2pin.step,df8ca989761b8bbdf8d8e62ad2d56fd7cdc5daa09d27e5e8f2bca3d12315c70b,HOLD
+RHC3pin,298,RHC3pin,J2/J4翻铆空心销,estimated,,shape,turn,B009,C3 P37/A15,试装替换,M5E3_20261218/RHC3pin_P37.step,b765470c16c0ee7964146a9c009c8dde7783e5f7c9baab790eedc81edd3ec91c,HOLD
+RX1_0,398,RX1_0,一体六管前件,estimated,,shape,mill,B014,C2 F4,销、前件和让位组,M5F4_20261218/c2/RX1_0.step,2cf47e32b968de1674aba94f494ff78a8c5fec5f7f5a926c2e9c47004d3393f2,HOLD
+RX1_1,399,RX1_1,打印余壳,estimated,,shape,print,,C2 F4,销、前件和让位组,M5F4_20261218/c2/RX1_1.step,4f0e24ac7d20aeefe4f9208e4eaad3d49217b3d5a0add0affc22ceb447e236a1,HOLD
+RX1_2,400,RX1_2,前套,estimated,,shape,mixed,B001,C2 F4,销、前件和让位组,M5F4_20261218/c2/RX1_2.step,384e5b4be18c3ab1875bf62187db4418f26fdaf61315c12be48862dd07c72152,HOLD
+RX1_12,410,RX1_12,前套,estimated,,shape,mixed,B001,C2 F4,销、前件和让位组,M5F4_20261218/c2/RX1_12.step,585fd7eb453b3c1c4deeafc0eb7a06159f2c7dbc64d4e1c6b8cd6b8d1f5117bb,HOLD
+RX2_0,412,RX2_0,一体六管前件,estimated,,shape,mill,B014,C3 E2,C3 前件让位,M5E2_20261218/c3/RX2_0.step,d54779469ac8cfa5d420198c5f0c993699362ac5cdc9676da9fc29bef3820c29,HOLD
+RX2_8,420,RX2_8,前套,estimated,,shape,mixed,B001,C3 P37/A15,试装替换,M5E3_20261218/sleeve/RX2_8.step,8a8e8c640d62791256a0845588e6f7f2d8721dad0465bf6172ece187af2a7939,HOLD
+bay_under-1_170,465,bay_under-1_170,托架分体箍,estimated,,shape,mill,B079,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_cap-1_170,466,bay_cap-1_170,托架分体箍,estimated,,shape,mill,B080,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_stand-1_170,467,bay_stand-1_170,托架立柱,estimated,,shape,stock,,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/bay_stand-1_170.step,9dad2e3b70c6dcd12061604a4b5e8a452c706c59f7914a37aa911e1d198368cc,HOLD
+bay_under1_170,474,bay_under1_170,托架分体箍,estimated,,shape,mill,B082,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_cap1_170,475,bay_cap1_170,托架分体箍,estimated,,shape,mill,B083,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_stand1_170,476,bay_stand1_170,托架立柱,estimated,,shape,stock,,145° v2,需换件，配对接触及受载另核,M5F3_20261218/rail/v2/bay_stand1_170.step,554dc9f4843d502dd1259b6e88088bacf2a0998da8a91225e8dd319ca6a994f7,HOLD
+bay_bolt-1_170_-1,479,bay_bolt-1_170_-1,托架紧固占位,estimated,,shape,proxy,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_bolt-1_170_1,480,bay_bolt-1_170_1,托架紧固占位,estimated,,shape,proxy,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_bolt1_170_-1,483,bay_bolt1_170_-1,托架紧固占位,estimated,,shape,proxy,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+bay_bolt1_170_1,484,bay_bolt1_170_1,托架紧固占位,estimated,,shape,proxy,,145°,按 combined.py 的装配局部坐标转位，保留旧编号170,M5F3_20261218/rail/reassign.csv,a49f3c48d782ec34fec6ee14be2c3ccbf95d693b3603c007dd404c92f478a0f6,HOLD
+Llow110,618,Socket,H6插口,estimated,,shape,mill,B067,N14,局部文件，按 combined.py 映射，H6 留档,M5F3_20261218/ankle/N14.step,be8ebaa06e28f81777f3b2b06fbcc7ae1158e3bb6fddf5b553548b402e416a49,HOLD
+Llow127,506,D_NewFork,DP双舌叉,estimated,,shape,mixed,B030,D15,共用定义，按侧定位,M5F4_20261218/dp/low127.step,a0d9526237f0ea535e9376ab0339a972176f1e0be98a3122158308dea8c84029,HOLD
+Rlow110,766,Socket,H6插口,estimated,,shape,mill,B067,N14,局部文件，按 combined.py 映射，H6 留档,M5F3_20261218/ankle/N14.step,be8ebaa06e28f81777f3b2b06fbcc7ae1158e3bb6fddf5b553548b402e416a49,HOLD
+Rlow127,654,D_NewFork,DP双舌叉,estimated,,shape,mixed,B030,D15,共用定义，按侧定位,M5F4_20261218/dp/low127.step,a0d9526237f0ea535e9376ab0339a972176f1e0be98a3122158308dea8c84029,HOLD
