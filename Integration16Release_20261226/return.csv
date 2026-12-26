@@ -1,0 +1,5 @@
+owner,case,run,profile,hardware_version,manifest_sha256,board,logical,physical,clock_origin,sample_us,apply_us,receipt_us,phase_error_us,obs_age_us,current_basis,limit_A,peak_request_ratio,measured_current_A,pk_kPa,terminal_evidence,source,reviewer,status,valid,enable
+Motion,reverse2,16404,23298068,,,R3,A,B,,,,,,,Arms,,,,,,,,OPEN,0,0
+Drive,reverse2,16404,23298068,,,R3,A,B,,,,,,,Arms,,,,,,,,OPEN,0,0
+Supply,FX19,,,,,F1,,,,,,,,,,,,,,,,,OPEN,0,0
+MCU,stale_restart,,,,,,,,,,,,,,,,,,,,,,OPEN,0,0

@@ -1,0 +1,23 @@
+{
+  "sil_only": true,
+  "session_ticks": 367295,
+  "session_frames": 5142130,
+  "shuffled_receive_frames": 2056852,
+  "receive_negative_runs": 2688,
+  "fault_injections": 1693,
+  "mj19_closed_loop_cases": 6,
+  "mj19_strict": 2,
+  "mj19_steps_per_case": 293836,
+  "virtual_M7_snapshots": 66,
+  "physical_runs": 0,
+  "open_items": 24,
+  "math_used": 12530,
+  "math_cap": 24000,
+  "new_historical_math_calls": 0,
+  "system_promotions": 0,
+  "hardware_enable": 0,
+  "historical_math_added": 0,
+  "release": 0,
+  "measured_waveforms": 0,
+  "hardware_tests": 0
+}

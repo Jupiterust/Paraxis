@@ -1,0 +1,10 @@
+owner,topic,instance,needed,edition,endpoint_A,endpoint_B,polarity_or_key,readback_and_timeout,evidence,reviewer,valid,enable
+供电,FX19,F1 F2 F3 R2,同版四支路独立图和熔断及热试验,,,,,,,,0,0
+供电,J/W,J W,各自STOP控制对端和失效独立性,,,,,,,,0,0
+供电,断流,J W,两向电流及回生和残能实测,,,,,,,,0,0
+供电,POWER,123,端头键位和配对版次,,,,,,,,0,0
+驱动,许可,H20四路,双许可开路与反馈时序和回读,,,,,,,,0,0
+驱动,EF,H20四路,高读断线区分及电流交叉见证,,,,,,,,0,0
+驱动,踝部,R1,独立双通道撤权及双向断流证据,,,,,,,,0,0
+驱动,踝部,R3,独立双通道撤权及双向断流证据,,,,,,,,0,0
+驱动,板内,H20四路,JFS和ZBJ3禁外接及FDC无旁路,,,,,,,,0,0

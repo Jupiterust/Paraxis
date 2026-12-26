@@ -1,0 +1,105 @@
+{
+  "revision": "I16-C",
+  "scope": "SIL_ONLY",
+  "valid": 0,
+  "enable": 0,
+  "hardware_output": false,
+  "axis_file": "axes15.csv",
+  "motion_tested": [
+    "Pair"
+  ],
+  "transport": [
+    "Pair",
+    "U27 map only"
+  ],
+  "period_us": 1000,
+  "wire_order": [
+    "F1",
+    "F2",
+    "R1",
+    "F3",
+    "R3",
+    "R2"
+  ],
+  "guard_order": [
+    "F1",
+    "F2",
+    "F3",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "wire_axis_index": [
+    3,
+    0,
+    2,
+    1,
+    4,
+    5,
+    7,
+    6,
+    11,
+    10,
+    9,
+    8
+  ],
+  "ids_hex": [
+    "100 301 302 303 401 402 403",
+    "110 311 312 313 411 412 413"
+  ],
+  "payload_bytes": [
+    32,
+    24,
+    12
+  ],
+  "dlc": [
+    13,
+    12,
+    9
+  ],
+  "byteorder": "LE",
+  "crc": "CRC16 1021 init FFFF direct, no reflection or xor. uint16 LE ID + data except last two, LE result.",
+  "horizon": 73459,
+  "profile": "prevalidated registry entry unique to run, rate, axis table, calibration and trajectory",
+  "boot_mask": 63,
+  "remote_delay_ms": 3,
+  "force_delay_ms": 5,
+  "local_age_ms": 1,
+  "initial": 7,
+  "depth": 7,
+  "last_real_issue": 73451,
+  "drain_start": 73452,
+  "Kp": 450,
+  "Kd": [
+    12,
+    12
+  ],
+  "cmd_mNm": [
+    10,
+    1
+  ],
+  "local_ref_rad_s": 1e-06,
+  "local_speed_rad_s": 0.00025,
+  "max_delta_Nm": 0.16,
+  "times_us": {
+    "validation_max": 445,
+    "feedback_max": 750,
+    "commit_max": 980,
+    "phase_tolerance": 5
+  },
+  "modes": {
+    "1": "SIM",
+    "2": "DRAINED",
+    "3": "REVOKED"
+  },
+  "reasons": {
+    "1": "boot",
+    "2": "seed",
+    "3": "identity_health_clock",
+    "4": "code",
+    "5": "preflight",
+    "6": "late_or_evidence",
+    "7": "tail"
+  },
+  "trace_epoch": "synthetic volatile, no hardware continuity"
+}
