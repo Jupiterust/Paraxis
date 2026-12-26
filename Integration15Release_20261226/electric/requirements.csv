@@ -1,0 +1,19 @@
+﻿interface,item,source_level,version,status,valid,enable
+JDC,板端电压,OPEN,N.01 · verification/inputs/C17_rails.csv,OPEN,0,0
+JDC,每板电容和启动,OPEN,N.01 · checks/N_pre.csv,OPEN,0,0
+JDC,双轴同时取电,OPEN,N.01 · 04_双向功率时序.csv,OPEN,0,0
+JDC,回生,OPEN,N.01 · checks/N_ride.csv,OPEN,0,0
+JDC,连接件,OPEN,N.01 · checks/N_harness.csv,OPEN,0,0
+BIAS,门驱与逻辑偏置,OPEN,N.01 · checks/N_match.csv,OPEN,0,0
+GUARD,双路许可与回读,OPEN,N.01 · checks/N_permission.csv,OPEN,0,0
+CAN,通信与时间同步,OPEN,N.01 · 04_双向功率时序.csv,OPEN,0,0
+LOAD,保护协调,OPEN,N.01 · checks/N_block_coord.csv,OPEN,0,0
+WHEEL,双主轮供电,OPEN,N.01 · checks/N_ride.csv,OPEN,0,0
+AUX,计算、控制和监督,OPEN,N.01 · verification/inputs/C17_hot_points.csv,OPEN,0,0
+THERM,散热及失冷,OPEN,N.01 · checks/N_loss.csv,OPEN,0,0
+PX19,星点 F5 与 FX,TBD,checks/P_select.csv,OPEN,0,0
+FX19,辅助抽头,TBD,External19/map.csv,OPEN,0,0
+CELL19,热单元,TBD,checks/P_firstEdge.csv,OPEN,0,0
+BANK19,初值,TBD,checks/P_pre.csv,OPEN,0,0
+FILM19,并联组,TBD,checks/P_discharge.csv,OPEN,0,0
+RPC19,辅助限能,TBD,checks/P_aux.csv,OPEN,0,0

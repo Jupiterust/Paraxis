@@ -1,0 +1,5 @@
+prior,ack_rise,synthetic,model_run,precautionary_latch,hardware_permits,valid,enable
+0,0,4096,4,4092,0,0,0
+0,1,4096,1,4095,0,0,0
+1,0,4096,0,4096,0,0,0
+1,1,4096,1,4096,0,0,0

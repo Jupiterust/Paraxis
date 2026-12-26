@@ -1,0 +1,240 @@
+{
+ "F_ack": {
+  "final": {
+   "next": "8630",
+   "open": "0",
+   "mode": "2",
+   "history": "1",
+   "first": "1",
+   "first_at": "4410",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "4e5ce4d78186433bc89375b23406db49ed3a0c269000a1620b878da4e1a48eb5",
+  "table_id": "97e5d24691e71ff6394baea997ccfdd490d07c732f22fb69b634273f3b6ca9b7",
+  "run": "HighBlindLive_FPair1",
+  "supply": "revf"
+ },
+ "F_band": {
+  "final": {
+   "next": "8640",
+   "open": "0",
+   "mode": "2",
+   "history": "4",
+   "first": "4",
+   "first_at": "4397",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "4e5ce4d78186433bc89375b23406db49ed3a0c269000a1620b878da4e1a48eb5",
+  "table_id": "97e5d24691e71ff6394baea997ccfdd490d07c732f22fb69b634273f3b6ca9b7",
+  "run": "HighBlindLive_FPair1",
+  "supply": "revf"
+ },
+ "F_black": {
+  "final": {
+   "next": "4411",
+   "open": "0",
+   "mode": "5",
+   "history": "133",
+   "first": "4",
+   "first_at": "4397",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "4e5ce4d78186433bc89375b23406db49ed3a0c269000a1620b878da4e1a48eb5",
+  "table_id": "97e5d24691e71ff6394baea997ccfdd490d07c732f22fb69b634273f3b6ca9b7",
+  "run": "HighBlindLive_FPair1",
+  "supply": "revf"
+ },
+ "F_combined": {
+  "final": {
+   "next": "8640",
+   "open": "0",
+   "mode": "2",
+   "history": "7",
+   "first": "4",
+   "first_at": "4397",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "4e5ce4d78186433bc89375b23406db49ed3a0c269000a1620b878da4e1a48eb5",
+  "table_id": "97e5d24691e71ff6394baea997ccfdd490d07c732f22fb69b634273f3b6ca9b7",
+  "run": "HighBlindLive_FPair1",
+  "supply": "revf"
+ },
+ "F_deep": {
+  "final": {
+   "next": "4415",
+   "open": "0",
+   "mode": "4",
+   "history": "69",
+   "first": "4",
+   "first_at": "4394",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "4e5ce4d78186433bc89375b23406db49ed3a0c269000a1620b878da4e1a48eb5",
+  "table_id": "97e5d24691e71ff6394baea997ccfdd490d07c732f22fb69b634273f3b6ca9b7",
+  "run": "HighBlindLive_FPair1",
+  "supply": "revf"
+ },
+ "F_drop": {
+  "final": {
+   "next": "3370",
+   "open": "0",
+   "mode": "4",
+   "history": "40",
+   "first": "40",
+   "first_at": "3369",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "4e5ce4d78186433bc89375b23406db49ed3a0c269000a1620b878da4e1a48eb5",
+  "table_id": "97e5d24691e71ff6394baea997ccfdd490d07c732f22fb69b634273f3b6ca9b7",
+  "run": "HighBlindLive_FPair1",
+  "supply": "revf"
+ },
+ "F_miss": {
+  "final": {
+   "next": "3370",
+   "open": "0",
+   "mode": "4",
+   "history": "32",
+   "first": "32",
+   "first_at": "3369",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "4e5ce4d78186433bc89375b23406db49ed3a0c269000a1620b878da4e1a48eb5",
+  "table_id": "97e5d24691e71ff6394baea997ccfdd490d07c732f22fb69b634273f3b6ca9b7",
+  "run": "HighBlindLive_FPair1",
+  "supply": "revf"
+ },
+ "R_ack": {
+  "final": {
+   "next": "11470",
+   "open": "0",
+   "mode": "2",
+   "history": "3",
+   "first": "1",
+   "first_at": "4840",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "c1c1a2474aeeddda227fccac998d16886295f82a2175b5b4e55756d5c110c084",
+  "table_id": "6e3ba392670d926d31c5293a75d113ee47c60917ba84fd2178ed735b656975c1",
+  "run": "HighBlindLiveNoDrop_RU270",
+  "supply": "revf"
+ },
+ "R_band": {
+  "final": {
+   "next": "11470",
+   "open": "0",
+   "mode": "2",
+   "history": "6",
+   "first": "4",
+   "first_at": "4825",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "c1c1a2474aeeddda227fccac998d16886295f82a2175b5b4e55756d5c110c084",
+  "table_id": "6e3ba392670d926d31c5293a75d113ee47c60917ba84fd2178ed735b656975c1",
+  "run": "HighBlindLiveNoDrop_RU270",
+  "supply": "revf"
+ },
+ "R_black": {
+  "final": {
+   "next": "4841",
+   "open": "0",
+   "mode": "5",
+   "history": "133",
+   "first": "4",
+   "first_at": "4825",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "c1c1a2474aeeddda227fccac998d16886295f82a2175b5b4e55756d5c110c084",
+  "table_id": "6e3ba392670d926d31c5293a75d113ee47c60917ba84fd2178ed735b656975c1",
+  "run": "HighBlindLiveNoDrop_RU270",
+  "supply": "revf"
+ },
+ "R_combined": {
+  "final": {
+   "next": "11470",
+   "open": "0",
+   "mode": "2",
+   "history": "7",
+   "first": "4",
+   "first_at": "4825",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "c1c1a2474aeeddda227fccac998d16886295f82a2175b5b4e55756d5c110c084",
+  "table_id": "6e3ba392670d926d31c5293a75d113ee47c60917ba84fd2178ed735b656975c1",
+  "run": "HighBlindLiveNoDrop_RU270",
+  "supply": "revf"
+ },
+ "R_deep": {
+  "final": {
+   "next": "4837",
+   "open": "0",
+   "mode": "4",
+   "history": "68",
+   "first": "4",
+   "first_at": "4819",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "c1c1a2474aeeddda227fccac998d16886295f82a2175b5b4e55756d5c110c084",
+  "table_id": "6e3ba392670d926d31c5293a75d113ee47c60917ba84fd2178ed735b656975c1",
+  "run": "HighBlindLiveNoDrop_RU270",
+  "supply": "revf"
+ },
+ "R_miss": {
+  "final": {
+   "next": "10129",
+   "open": "0",
+   "mode": "4",
+   "history": "39",
+   "first": "4",
+   "first_at": "4825",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "c1c1a2474aeeddda227fccac998d16886295f82a2175b5b4e55756d5c110c084",
+  "table_id": "6e3ba392670d926d31c5293a75d113ee47c60917ba84fd2178ed735b656975c1",
+  "run": "HighBlindLiveNoDrop_RU270",
+  "supply": "revf"
+ },
+ "R_stale": {
+  "final": {
+   "next": "10129",
+   "open": "0",
+   "mode": "4",
+   "history": "47",
+   "first": "4",
+   "first_at": "4825",
+   "valid": "0",
+   "enable": "0"
+  },
+  "session": "17",
+  "trajectory_id": "c1c1a2474aeeddda227fccac998d16886295f82a2175b5b4e55756d5c110c084",
+  "table_id": "6e3ba392670d926d31c5293a75d113ee47c60917ba84fd2178ed735b656975c1",
+  "run": "HighBlindLiveNoDrop_RU270",
+  "supply": "revf"
+ }
+}

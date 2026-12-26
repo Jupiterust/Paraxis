@@ -1,0 +1,24 @@
+﻿id,item,verdict,status,valid,enable
+COMM,VDS、实际Coss、回路自感互感、Qrr、SOA,TBD,OPEN,0,0
+SENSE,输入钳位、共模、偏移、剩余开断能量,TBD,OPEN,0,0
+DRIVE,电源时序、锁存反馈、硬件失效注入,TBD,OPEN,0,0
+FUSE,最小预弧、最大清除、L/R、底座与线规,TBD,OPEN,0,0
+LINK,波形热态额定、焊盘、重复冷却,TBD,OPEN,0,0
+RPC,有效电容、切断时间、寿命,TBD,OPEN,0,0
+HOLD,C、ESR、首过冲及母线功率,TBD,OPEN,0,0
+HOLD-SC,回路电阻、组内短路、并联回灌,TBD,OPEN,0,0
+PRE,压差、漏电、温升和触点反馈,TBD,OPEN,0,0
+BAR,双向压降、低电流、漂移和热像,TBD,OPEN,0,0
+COOL,流量、压差、局部温度和停机时间,TBD,OPEN,0,0
+EM,真实端口返回、介质、校准、网格无关性,TBD,OPEN,0,0
+P01,VDS 与 ID 同步，探头去嵌，Coss、Qrr、封装互感和 dv/dt,未实测,OPEN,0,0
+P02,单路卡死、双路短接、低电压、器件焊死和去饱和,未实测,OPEN,0,0
+P03,全温最大传播、米勒电荷、采样寄生、通道同步,未实测,OPEN,0,0
+P04,ESR 上界、预充残差、READY 去抖和回差,未实测,OPEN,0,0
+P05,罐压、电流、触点拒动与粘连、串阻温度,未实测,OPEN,0,0
+P06,反向峰值、共用 ESL、热态熔断和双阻短路,未实测,OPEN,0,0
+P07,双向各支路 TCC、最小熔化及最大清除积分、L/R,未实测,OPEN,0,0
+P08,RPC 脉冲寿命、RIN 热阻、FA 热态最小熔化,未实测,OPEN,0,0
+P09,局部槽流量、温升、压降、停机后热浸,未实测,OPEN,0,0
+P10,四线端、电流独立性、接触力、振动和膨胀差,未实测,OPEN,0,0
+P11,端口参考、边界、去嵌、全带宽幅相及实测,未实测,OPEN,0,0

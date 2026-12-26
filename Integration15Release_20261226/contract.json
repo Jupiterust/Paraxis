@@ -1,0 +1,170 @@
+{
+  "version": "I15.1",
+  "scope": "SIL_ONLY",
+  "clock_us": 1000,
+  "plans": [
+    "Pair",
+    "U27"
+  ],
+  "axis_order": [
+    "LM1",
+    "LM2",
+    "LM3",
+    "LM4",
+    "LN1",
+    "LN2",
+    "RM1",
+    "RM2",
+    "RM3",
+    "RM4",
+    "RN1",
+    "RN2"
+  ],
+  "wire": [
+    "F1",
+    "F2",
+    "R1",
+    "F3",
+    "R3",
+    "R2"
+  ],
+  "observer_bits": [
+    "F1",
+    "F2",
+    "F3",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "feedback": {
+    "fields": [
+      "q_rad",
+      "dq_rad_s",
+      "tau_proxy_Nm"
+    ],
+    "scale": [
+      40000,
+      4000,
+      100
+    ],
+    "signed_bits": [
+      18,
+      16,
+      14
+    ],
+    "age_us": {
+      "I11": 50,
+      "MJ18": 250
+    },
+    "has_phase_current": false,
+    "has_measured_torque": false
+  },
+  "timing": {
+    "legacy_session": 17,
+    "last_tick": 59999,
+    "seq_wrap": false,
+    "schedule": "trial_split10",
+    "tick_unit_us": 0.1,
+    "feedback_deadline": 7500,
+    "commit_deadline": 9800,
+    "phase_window_us": 5,
+    "clock_bound_us": 5
+  },
+  "variants": [
+    "I12_RevF_archive",
+    "C19_PX19_unmatched",
+    "SYS20_H20_External18_review",
+    "RevQ_PX20_model",
+    "I15-L_MJ18_shadow"
+  ],
+  "allow_mix": false,
+  "shadow": {
+    "run": 15,
+    "abs_bits": 32,
+    "queue": 7,
+    "profile": "Pair",
+    "damping_remote": 12,
+    "damping_local": 12,
+    "safety": "discard+sticky on mismatch, loss or revoke",
+    "wire_defined": false
+  },
+  "events": {
+    "1": "host",
+    "2": "sensor",
+    "4": "band",
+    "8": "link",
+    "32": "proof",
+    "64": "power",
+    "128": "blackout"
+  },
+  "observer": {
+    "1": "time",
+    "2": "config",
+    "4": "link",
+    "8": "power",
+    "16": "health",
+    "32": "lost_quiet",
+    "64": "upstream",
+    "128": "support",
+    "4096": "api_input"
+  },
+  "health": [
+    "localA",
+    "witnessA",
+    "localB",
+    "witnessB",
+    "timestamp",
+    "rail",
+    "map",
+    "stopLoop",
+    "EF_high",
+    "continuity",
+    "independent_test",
+    "EF_fresh"
+  ],
+  "witness": [
+    "same_event",
+    "gateA",
+    "gateB",
+    "sourceF",
+    "sourceR",
+    "coreF",
+    "coreR",
+    "phaseA",
+    "phaseB",
+    "zeroA",
+    "zeroB",
+    "support"
+  ],
+  "img_sha256": "04bd0033554633f679590440d953b34b05fb6c2684156795288e74c12c7ad96d",
+  "evidence": {
+    "guard14.c": "e4f453823525211c0786f46748193f07f1fcaea26ff92dc03d9fe189be091186",
+    "bridge15.c": "2d3d9e44c9364d77b0aa877c955a732384c88fb5576e1bbe4fdb109f31027874",
+    "control/adapter15.c": "1832091589b0d98549cb16897eca58f3b5e8bd7cd156cba64f55227d00210914",
+    "axes15.csv": "23042f3fcd184ab234d4a647e6bd3bacedffda21b6a8e4c7d487451a6cb437c9",
+    "control/schedule.csv": "1a905b20d500b847ba57583dac0d46e151da4d5b940dd8ab5debaf236901230a",
+    "update_e/sys_package.csv": "e073c9144ccaf99727aa4dcb2c5e8503eefa09e0514810285f2c51bc616980b5",
+    "update_e/sys_delta.csv": "9791f3d490592c12025cdc9471d70ec75a5b35464ba8efc78d3a7a073375a842",
+    "electric/packages.csv": "ed102d5c453b93f73356856963810169e0f39be3697838ae8aad48604451bf16",
+    "update_m/sources.csv": "9e4e2652991b0f937937543e5af8ac447c4f5c4d5ad0fb1318ac9d4d4cc66542",
+    "queue.json": "0d4a1e3ff015580708933328dac8df8632e51c90b2691bb3a1788ca2f71a47ca",
+    "receipt.json": "0b699e681368a0bcf60947a1b1b41e7e464503a39c86241458a58b3228f9f3c0",
+    "electric/return.csv": "19c62d336e6e0a5108d524fd6b177a7aa0beaa59d963abaa1abfe74890bc58a2",
+    "wave14.csv": "010e6b496260b3794cd2c4fe59a2fc6520268ca17d88be8610abf9e409f2975c",
+    "joint_return.csv": "dee4c16c1f8675abe09136be489ed5bb6a28ce6ed15f5e0c27bf448219215256",
+    "recorder15.c": "6ea7137ccfe101ec212d131d1b486f110f600f10f39b370d57dbf9ee447c6c60",
+    "mj18_seal.json": "a3c704b75d1e73d396cf834c2dc1d37d92ffb44f82b8accfc8409f379faf215c",
+    "mj_return.csv": "acaeb68d17dc1057fb11880c015e92e65867bc084e894649ef875347de24f91c",
+    "mj_clock.csv": "eae687d9892e5d764e840c8b616f75428481bcd321b9490f69475a7d941a449c",
+    "terminal_windows.csv": "d16d998d19fe915fee0ab6bcf92e74a1c27f0cc6509e7a1c4440037a0d227a94",
+    "q_seal.json": "69c548c832c92cd1575f4945ecb540613462dbfc319f523e36bcaa8152db3ad3",
+    "q_limits.csv": "e3f8ed252b56887bca6d926139aa2b55c646ee6062176451ae4d00af3476fc7a",
+    "q_timing.csv": "f057283466b22a04de46d7772f61bf01dc809621f9b0ff9877fc2140f525fe97",
+    "supply_join.csv": "57448b9c377a5e2adb14aea76dcd604347e26e32b55ce00603ac06002b218f89"
+  },
+  "active_low_unknown_veto": true,
+  "reset": "NO_AUTO_REARM",
+  "physical_receipt": "OPEN",
+  "valid": 0,
+  "enable": 0
+}

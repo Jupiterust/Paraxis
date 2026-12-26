@@ -1,0 +1,21 @@
+{
+  "historical_math_added": 0,
+  "release": 0,
+  "measured_waveforms": 0,
+  "hardware_tests": 0,
+  "mu_cases": 15,
+  "mu_steps": 174655,
+  "independent_repeat_steps": 174655,
+  "mj18_existing_command_ticks": 73459,
+  "serial_cases": 14,
+  "serial_ticks": 105822,
+  "rejected_snapshots": 4,
+  "observer_fixture_steps": 908,
+  "transport_challenges": 372,
+  "power_model_input_pairs": 16384,
+  "fault_transitions": 75,
+  "long_queue_faults": 154,
+  "firmware_reference_ticks": 20110,
+  "arm_probe_phases": 64,
+  "open_validation_groups": 18
+}
