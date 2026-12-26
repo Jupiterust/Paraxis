@@ -1,0 +1,123 @@
+﻿test_id,board,physical_A,physical_B,case,origin,challenge,required_evidence,status,valid,enable
+F1-POWER_LOSS,F1,LM4,LM1,POWER_LOSS,I13,断源及偏置跌落,源端及本地双向电流、储能电压、锁存、轴矩分别定时,OPEN,0,0
+F1-REVERSE_FEED,F1,LM4,LM1,REVERSE_FEED,I13,下游回生及上游失去接收,反向电流与回流路径单独计量，隔离两侧及余能有去向,OPEN,0,0
+F1-AB_PERMIT_LOSS,F1,LM4,LM1,AB_PERMIT_LOSS,I13,两个许可均丢失,双许可、两侧接收与独立闭锁各有见证，恢复后无自动重合,OPEN,0,0
+F1-STATUS_OPEN,F1,LM4,LM1,STATUS_OPEN,I13,回传断线,断线可检出，健康状态与线路连续性独立判定,OPEN,0,0
+F1-EF_LOW,F1,LM4,LM1,EF_LOW,I13,驱动否决为低,独立回证撤权至双向电流全过程,OPEN,0,0
+F1-EF_OPEN_HIGH,F1,LM4,LM1,EF_OPEN_HIGH,I13,驱动回传断开仍高,独立连通性证据与断流见证,OPEN,0,0
+F1-EF_STALE,F1,LM4,LM1,EF_STALE,I13,驱动回传失鲜,时标和失鲜判据可复核，保持闭锁,OPEN,0,0
+F1-EF_WITNESS_LOST,F1,LM4,LM1,EF_WITNESS_LOST,I13,独立诊断缺失,失证保持闭锁，禁以 CAN 恢复代替,OPEN,0,0
+F2-POWER_LOSS,F2,LM3,LM2,POWER_LOSS,I13,断源及偏置跌落,源端及本地双向电流、储能电压、锁存、轴矩分别定时,OPEN,0,0
+F2-REVERSE_FEED,F2,LM3,LM2,REVERSE_FEED,I13,下游回生及上游失去接收,反向电流与回流路径单独计量，隔离两侧及余能有去向,OPEN,0,0
+F2-AB_PERMIT_LOSS,F2,LM3,LM2,AB_PERMIT_LOSS,I13,两个许可均丢失,双许可、两侧接收与独立闭锁各有见证，恢复后无自动重合,OPEN,0,0
+F2-STATUS_OPEN,F2,LM3,LM2,STATUS_OPEN,I13,回传断线,断线可检出，健康状态与线路连续性独立判定,OPEN,0,0
+F2-EF_LOW,F2,LM3,LM2,EF_LOW,I13,驱动否决为低,独立回证撤权至双向电流全过程,OPEN,0,0
+F2-EF_OPEN_HIGH,F2,LM3,LM2,EF_OPEN_HIGH,I13,驱动回传断开仍高,独立连通性证据与断流见证,OPEN,0,0
+F2-EF_STALE,F2,LM3,LM2,EF_STALE,I13,驱动回传失鲜,时标和失鲜判据可复核，保持闭锁,OPEN,0,0
+F2-EF_WITNESS_LOST,F2,LM3,LM2,EF_WITNESS_LOST,I13,独立诊断缺失,失证保持闭锁，禁以 CAN 恢复代替,OPEN,0,0
+F3-POWER_LOSS,F3,RM2,RM1,POWER_LOSS,I13,断源及偏置跌落,源端及本地双向电流、储能电压、锁存、轴矩分别定时,OPEN,0,0
+F3-REVERSE_FEED,F3,RM2,RM1,REVERSE_FEED,I13,下游回生及上游失去接收,反向电流与回流路径单独计量，隔离两侧及余能有去向,OPEN,0,0
+F3-AB_PERMIT_LOSS,F3,RM2,RM1,AB_PERMIT_LOSS,I13,两个许可均丢失,双许可、两侧接收与独立闭锁各有见证，恢复后无自动重合,OPEN,0,0
+F3-STATUS_OPEN,F3,RM2,RM1,STATUS_OPEN,I13,回传断线,断线可检出，健康状态与线路连续性独立判定,OPEN,0,0
+F3-EF_LOW,F3,RM2,RM1,EF_LOW,I13,驱动否决为低,独立回证撤权至双向电流全过程,OPEN,0,0
+F3-EF_OPEN_HIGH,F3,RM2,RM1,EF_OPEN_HIGH,I13,驱动回传断开仍高,独立连通性证据与断流见证,OPEN,0,0
+F3-EF_STALE,F3,RM2,RM1,EF_STALE,I13,驱动回传失鲜,时标和失鲜判据可复核，保持闭锁,OPEN,0,0
+F3-EF_WITNESS_LOST,F3,RM2,RM1,EF_WITNESS_LOST,I13,独立诊断缺失,失证保持闭锁，禁以 CAN 恢复代替,OPEN,0,0
+R1-POWER_LOSS,R1,LN2,LN1,POWER_LOSS,I13,断源及偏置跌落,源端及本地双向电流、储能电压、锁存、轴矩分别定时,OPEN,0,0
+R1-REVERSE_FEED,R1,LN2,LN1,REVERSE_FEED,I13,下游回生及上游失去接收,反向电流与回流路径单独计量，隔离两侧及余能有去向,OPEN,0,0
+R1-AB_PERMIT_LOSS,R1,LN2,LN1,AB_PERMIT_LOSS,I13,两个许可均丢失,双许可、两侧接收与独立闭锁各有见证，恢复后无自动重合,OPEN,0,0
+R1-STATUS_OPEN,R1,LN2,LN1,STATUS_OPEN,I13,回传断线,断线可检出，健康状态与线路连续性独立判定,OPEN,0,0
+R1-ANKLE_DRV_UNPROVED,R1,LN2,LN1,ANKLE_DRV_UNPROVED,I13,CORE 与控制端对端不明,驱动图、实装件、极性、防错、独立否决和双轴映射逐项见证,OPEN,0,0
+R2-POWER_LOSS,R2,RM3,RM4,POWER_LOSS,I13,断源及偏置跌落,源端及本地双向电流、储能电压、锁存、轴矩分别定时,OPEN,0,0
+R2-REVERSE_FEED,R2,RM3,RM4,REVERSE_FEED,I13,下游回生及上游失去接收,反向电流与回流路径单独计量，隔离两侧及余能有去向,OPEN,0,0
+R2-AB_PERMIT_LOSS,R2,RM3,RM4,AB_PERMIT_LOSS,I13,两个许可均丢失,双许可、两侧接收与独立闭锁各有见证，恢复后无自动重合,OPEN,0,0
+R2-STATUS_OPEN,R2,RM3,RM4,STATUS_OPEN,I13,回传断线,断线可检出，健康状态与线路连续性独立判定,OPEN,0,0
+R2-EF_LOW,R2,RM3,RM4,EF_LOW,I13,驱动否决为低,独立回证撤权至双向电流全过程,OPEN,0,0
+R2-EF_OPEN_HIGH,R2,RM3,RM4,EF_OPEN_HIGH,I13,驱动回传断开仍高,独立连通性证据与断流见证,OPEN,0,0
+R2-EF_STALE,R2,RM3,RM4,EF_STALE,I13,驱动回传失鲜,时标和失鲜判据可复核，保持闭锁,OPEN,0,0
+R2-EF_WITNESS_LOST,R2,RM3,RM4,EF_WITNESS_LOST,I13,独立诊断缺失,失证保持闭锁，禁以 CAN 恢复代替,OPEN,0,0
+R3-POWER_LOSS,R3,RN1,RN2,POWER_LOSS,I13,断源及偏置跌落,源端及本地双向电流、储能电压、锁存、轴矩分别定时,OPEN,0,0
+R3-REVERSE_FEED,R3,RN1,RN2,REVERSE_FEED,I13,下游回生及上游失去接收,反向电流与回流路径单独计量，隔离两侧及余能有去向,OPEN,0,0
+R3-AB_PERMIT_LOSS,R3,RN1,RN2,AB_PERMIT_LOSS,I13,两个许可均丢失,双许可、两侧接收与独立闭锁各有见证，恢复后无自动重合,OPEN,0,0
+R3-STATUS_OPEN,R3,RN1,RN2,STATUS_OPEN,I13,回传断线,断线可检出，健康状态与线路连续性独立判定,OPEN,0,0
+R3-ANKLE_DRV_UNPROVED,R3,RN1,RN2,ANKLE_DRV_UNPROVED,I13,CORE 与控制端对端不明,驱动图、实装件、极性、防错、独立否决和双轴映射逐项见证,OPEN,0,0
+SYSTEM-BLACKOUT,F1,LM4,LM1,BLACKOUT,I13,全失电,六板同一事件，十二路相电流和净矩分别记录，独立支承曲线同钟,OPEN,0,0
+SYSTEM-BLACKOUT,F2,LM3,LM2,BLACKOUT,I13,全失电,六板同一事件，十二路相电流和净矩分别记录，独立支承曲线同钟,OPEN,0,0
+SYSTEM-BLACKOUT,F3,RM2,RM1,BLACKOUT,I13,全失电,六板同一事件，十二路相电流和净矩分别记录，独立支承曲线同钟,OPEN,0,0
+SYSTEM-BLACKOUT,R1,LN2,LN1,BLACKOUT,I13,全失电,六板同一事件，十二路相电流和净矩分别记录，独立支承曲线同钟,OPEN,0,0
+SYSTEM-BLACKOUT,R2,RM3,RM4,BLACKOUT,I13,全失电,六板同一事件，十二路相电流和净矩分别记录，独立支承曲线同钟,OPEN,0,0
+SYSTEM-BLACKOUT,R3,RN1,RN2,BLACKOUT,I13,全失电,六板同一事件，十二路相电流和净矩分别记录，独立支承曲线同钟,OPEN,0,0
+SYSTEM-CAN_RECOVERY,F1,LM4,LM1,CAN_RECOVERY,I13,通信恢复,既有锁存不消失，复归与重新许可分开记录,OPEN,0,0
+SYSTEM-CAN_RECOVERY,F2,LM3,LM2,CAN_RECOVERY,I13,通信恢复,既有锁存不消失，复归与重新许可分开记录,OPEN,0,0
+SYSTEM-CAN_RECOVERY,F3,RM2,RM1,CAN_RECOVERY,I13,通信恢复,既有锁存不消失，复归与重新许可分开记录,OPEN,0,0
+SYSTEM-CAN_RECOVERY,R1,LN2,LN1,CAN_RECOVERY,I13,通信恢复,既有锁存不消失，复归与重新许可分开记录,OPEN,0,0
+SYSTEM-CAN_RECOVERY,R2,RM3,RM4,CAN_RECOVERY,I13,通信恢复,既有锁存不消失，复归与重新许可分开记录,OPEN,0,0
+SYSTEM-CAN_RECOVERY,R3,RN1,RN2,CAN_RECOVERY,I13,通信恢复,既有锁存不消失，复归与重新许可分开记录,OPEN,0,0
+SYSTEM-TAIL_REGEN,F1,LM4,LM1,TAIL_REGEN,I13,断流后持续回生及再越阈,长记录至能量收支可解释，未证明的吸收和回充不计信用,OPEN,0,0
+SYSTEM-TAIL_REGEN,F2,LM3,LM2,TAIL_REGEN,I13,断流后持续回生及再越阈,长记录至能量收支可解释，未证明的吸收和回充不计信用,OPEN,0,0
+SYSTEM-TAIL_REGEN,F3,RM2,RM1,TAIL_REGEN,I13,断流后持续回生及再越阈,长记录至能量收支可解释，未证明的吸收和回充不计信用,OPEN,0,0
+SYSTEM-TAIL_REGEN,R1,LN2,LN1,TAIL_REGEN,I13,断流后持续回生及再越阈,长记录至能量收支可解释，未证明的吸收和回充不计信用,OPEN,0,0
+SYSTEM-TAIL_REGEN,R2,RM3,RM4,TAIL_REGEN,I13,断流后持续回生及再越阈,长记录至能量收支可解释，未证明的吸收和回充不计信用,OPEN,0,0
+SYSTEM-TAIL_REGEN,R3,RN1,RN2,TAIL_REGEN,I13,断流后持续回生及再越阈,长记录至能量收支可解释，未证明的吸收和回充不计信用,OPEN,0,0
+SYSTEM-SOURCE_WELD,F1,LM4,LM1,SOURCE_WELD,I13,源侧触点粘连,另一路有独立物理阻断见证，监视跨断口压差和双向电流,OPEN,0,0
+SYSTEM-SOURCE_WELD,F2,LM3,LM2,SOURCE_WELD,I13,源侧触点粘连,另一路有独立物理阻断见证，监视跨断口压差和双向电流,OPEN,0,0
+SYSTEM-SOURCE_WELD,F3,RM2,RM1,SOURCE_WELD,I13,源侧触点粘连,另一路有独立物理阻断见证，监视跨断口压差和双向电流,OPEN,0,0
+SYSTEM-SOURCE_WELD,R1,LN2,LN1,SOURCE_WELD,I13,源侧触点粘连,另一路有独立物理阻断见证，监视跨断口压差和双向电流,OPEN,0,0
+SYSTEM-SOURCE_WELD,R2,RM3,RM4,SOURCE_WELD,I13,源侧触点粘连,另一路有独立物理阻断见证，监视跨断口压差和双向电流,OPEN,0,0
+SYSTEM-SOURCE_WELD,R3,RN1,RN2,SOURCE_WELD,I13,源侧触点粘连,另一路有独立物理阻断见证，监视跨断口压差和双向电流,OPEN,0,0
+R1-I14-A_LOSS,R1,LN2,LN1,A_LOSS,I14,仅 A 许可丢失，B 仍有效,见证 A 对端独立撤权和锁存，记录 B、GO、实际电流及双轴响应,OPEN,0,0
+R1-I14-B_LOSS,R1,LN2,LN1,B_LOSS,I14,仅 B 许可丢失，A 仍有效,见证 B 对端独立撤权和锁存，记录 A、GO、实际电流及双轴响应,OPEN,0,0
+R1-I14-A_FB,R1,LN2,LN1,A_FB,I14,A 反馈开路或卡高,区分 V33 上拉、短路及实际健康，独立诊断和终端执行分证,OPEN,0,0
+R1-I14-B_FB,R1,LN2,LN1,B_FB,I14,B 反馈开路或卡高,区分 V33 上拉、短路及实际健康，独立诊断和终端执行分证,OPEN,0,0
+R1-I14-SHARED,R1,LN2,LN1,SHARED,I14,共用 RTN、V5、P12、RUN_OK 或 QUAL_EDGE 异常,各异常另分 run，独立通道不随共因失效，跨板传播范围有证据,OPEN,0,0
+R1-I14-SENSE,R1,LN2,LN1,SENSE,I14,分流器旁路、比较基准异常或选择线失效,每一失效独立取证，复用采样不可作为唯一回读,OPEN,0,0
+R1-I14-GATE,R1,LN2,LN1,GATE,I14,共栅卡住或单管短路,每一管分别核正反两个方向，另有独立隔离状态见证,OPEN,0,0
+R1-I14-FUSE,R1,LN2,LN1,FUSE,I14,上游与本地熔体间或 CORE 后短路,逐故障位置核热态 DC 清除与上游预弧边界，含反灌及回路耐受,OPEN,0,0
+R1-I14-POST,R1,LN2,LN1,POST,I14,本地电容与 CORE 同侧放电,独立观测 CORE 和本地储能支路，未流过上游分流器的电流单列,OPEN,0,0
+R1-I14-RESTART,R1,LN2,LN1,RESTART,I14,重新供电或状态回归,无自行复归，长记录含反复越阈与接点状态,OPEN,0,0
+R3-I14-A_LOSS,R3,RN1,RN2,A_LOSS,I14,仅 A 许可丢失，B 仍有效,见证 A 对端独立撤权和锁存，记录 B、GO、实际电流及双轴响应,OPEN,0,0
+R3-I14-B_LOSS,R3,RN1,RN2,B_LOSS,I14,仅 B 许可丢失，A 仍有效,见证 B 对端独立撤权和锁存，记录 A、GO、实际电流及双轴响应,OPEN,0,0
+R3-I14-A_FB,R3,RN1,RN2,A_FB,I14,A 反馈开路或卡高,区分 V33 上拉、短路及实际健康，独立诊断和终端执行分证,OPEN,0,0
+R3-I14-B_FB,R3,RN1,RN2,B_FB,I14,B 反馈开路或卡高,区分 V33 上拉、短路及实际健康，独立诊断和终端执行分证,OPEN,0,0
+R3-I14-SHARED,R3,RN1,RN2,SHARED,I14,共用 RTN、V5、P12、RUN_OK 或 QUAL_EDGE 异常,各异常另分 run，独立通道不随共因失效，跨板传播范围有证据,OPEN,0,0
+R3-I14-SENSE,R3,RN1,RN2,SENSE,I14,分流器旁路、比较基准异常或选择线失效,每一失效独立取证，复用采样不可作为唯一回读,OPEN,0,0
+R3-I14-GATE,R3,RN1,RN2,GATE,I14,共栅卡住或单管短路,每一管分别核正反两个方向，另有独立隔离状态见证,OPEN,0,0
+R3-I14-FUSE,R3,RN1,RN2,FUSE,I14,上游与本地熔体间或 CORE 后短路,逐故障位置核热态 DC 清除与上游预弧边界，含反灌及回路耐受,OPEN,0,0
+R3-I14-POST,R3,RN1,RN2,POST,I14,本地电容与 CORE 同侧放电,独立观测 CORE 和本地储能支路，未流过上游分流器的电流单列,OPEN,0,0
+R3-I14-RESTART,R3,RN1,RN2,RESTART,I14,重新供电或状态回归,无自行复归，长记录含反复越阈与接点状态,OPEN,0,0
+F1-RETURN_OPEN,F1,LM4,LM1,RETURN_OPEN,I14_DRIVE,驱动诊断异常 RETURN_OPEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F1-SHORT_G,F1,LM4,LM1,SHORT_G,I14_DRIVE,驱动诊断异常 SHORT_G,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F1-SHORT_V5,F1,LM4,LM1,SHORT_V5,I14_DRIVE,驱动诊断异常 SHORT_V5,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F1-FLT_DIE_OPEN,F1,LM4,LM1,FLT_DIE_OPEN,I14_DRIVE,驱动诊断异常 FLT_DIE_OPEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F1-ADC_FROZEN,F1,LM4,LM1,ADC_FROZEN,I14_DRIVE,驱动诊断异常 ADC_FROZEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F2-RETURN_OPEN,F2,LM3,LM2,RETURN_OPEN,I14_DRIVE,驱动诊断异常 RETURN_OPEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F2-SHORT_G,F2,LM3,LM2,SHORT_G,I14_DRIVE,驱动诊断异常 SHORT_G,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F2-SHORT_V5,F2,LM3,LM2,SHORT_V5,I14_DRIVE,驱动诊断异常 SHORT_V5,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F2-FLT_DIE_OPEN,F2,LM3,LM2,FLT_DIE_OPEN,I14_DRIVE,驱动诊断异常 FLT_DIE_OPEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F2-ADC_FROZEN,F2,LM3,LM2,ADC_FROZEN,I14_DRIVE,驱动诊断异常 ADC_FROZEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F3-RETURN_OPEN,F3,RM2,RM1,RETURN_OPEN,I14_DRIVE,驱动诊断异常 RETURN_OPEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F3-SHORT_G,F3,RM2,RM1,SHORT_G,I14_DRIVE,驱动诊断异常 SHORT_G,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F3-SHORT_V5,F3,RM2,RM1,SHORT_V5,I14_DRIVE,驱动诊断异常 SHORT_V5,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F3-FLT_DIE_OPEN,F3,RM2,RM1,FLT_DIE_OPEN,I14_DRIVE,驱动诊断异常 FLT_DIE_OPEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+F3-ADC_FROZEN,F3,RM2,RM1,ADC_FROZEN,I14_DRIVE,驱动诊断异常 ADC_FROZEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+R2-RETURN_OPEN,R2,RM3,RM4,RETURN_OPEN,I14_DRIVE,驱动诊断异常 RETURN_OPEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+R2-SHORT_G,R2,RM3,RM4,SHORT_G,I14_DRIVE,驱动诊断异常 SHORT_G,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+R2-SHORT_V5,R2,RM3,RM4,SHORT_V5,I14_DRIVE,驱动诊断异常 SHORT_V5,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+R2-FLT_DIE_OPEN,R2,RM3,RM4,FLT_DIE_OPEN,I14_DRIVE,驱动诊断异常 FLT_DIE_OPEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+R2-ADC_FROZEN,R2,RM3,RM4,ADC_FROZEN,I14_DRIVE,驱动诊断异常 ADC_FROZEN,经独立停机链同步见证双向隔离、供电与轴端响应，不复用驱动反馈,OPEN,0,0
+R1-A_ONLY,R1,LN2,LN1,A_ONLY,I14_DRIVE,驱动双轴异常 A_ONLY,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R1-B_ONLY,R1,LN2,LN1,B_ONLY,I14_DRIVE,驱动双轴异常 B_ONLY,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R1-A_THEN_B,R1,LN2,LN1,A_THEN_B,I14_DRIVE,驱动双轴异常 A_THEN_B,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R1-B_THEN_A,R1,LN2,LN1,B_THEN_A,I14_DRIVE,驱动双轴异常 B_THEN_A,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R1-AB_SIMULTANEOUS,R1,LN2,LN1,AB_SIMULTANEOUS,I14_DRIVE,驱动双轴异常 AB_SIMULTANEOUS,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R1-UNKNOWN_PAIR,R1,LN2,LN1,UNKNOWN_PAIR,I14_DRIVE,驱动双轴异常 UNKNOWN_PAIR,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R1-SHARED_GATE,R1,LN2,LN1,SHARED_GATE,I14_DRIVE,驱动双轴异常 SHARED_GATE,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R1-SHARED_SENSOR,R1,LN2,LN1,SHARED_SENSOR,I14_DRIVE,驱动双轴异常 SHARED_SENSOR,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R3-A_ONLY,R3,RN1,RN2,A_ONLY,I14_DRIVE,驱动双轴异常 A_ONLY,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R3-B_ONLY,R3,RN1,RN2,B_ONLY,I14_DRIVE,驱动双轴异常 B_ONLY,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R3-A_THEN_B,R3,RN1,RN2,A_THEN_B,I14_DRIVE,驱动双轴异常 A_THEN_B,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R3-B_THEN_A,R3,RN1,RN2,B_THEN_A,I14_DRIVE,驱动双轴异常 B_THEN_A,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R3-AB_SIMULTANEOUS,R3,RN1,RN2,AB_SIMULTANEOUS,I14_DRIVE,驱动双轴异常 AB_SIMULTANEOUS,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R3-UNKNOWN_PAIR,R3,RN1,RN2,UNKNOWN_PAIR,I14_DRIVE,驱动双轴异常 UNKNOWN_PAIR,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R3-SHARED_GATE,R3,RN1,RN2,SHARED_GATE,I14_DRIVE,驱动双轴异常 SHARED_GATE,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0
+R3-SHARED_SENSOR,R3,RN1,RN2,SHARED_SENSOR,I14_DRIVE,驱动双轴异常 SHARED_SENSOR,独立标记两物理轴、两许可链和供电撤权，不将许可通道 A/B 等同于轴 A/B,OPEN,0,0

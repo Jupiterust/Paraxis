@@ -1,0 +1,8 @@
+﻿fault,observed_primary,observed_secondary,model_veto,possible_unobserved_failure,reason,missing,status,valid,enable
+FLT_die_open,1,1,0,1,EOL intact but FLT sink cannot assert,independent module state,OPEN,0,0
+open_ADC_frozen,1,1,0,1,stale value with fresh timestamp,independent analog observer and clock,OPEN,0,0
+return_open_parallel,1,1,0,1,other return hides reference loss,return path audit,OPEN,0,0
+shared_sensor_fault,1,1,0,1,A and B repeat the same stale input,diverse position or torque witness,OPEN,0,0
+shared_veto_stuck,0,1,1,1,trip requested but shared gate remains active,each axis gate and phase trace,OPEN,0,0
+shared_monitor_dead,U,U,1,U,no clock or power for evaluation,independent deenergized state proof,OPEN,0,0
+reference_fault,U,U,1,U,V5 outside assumed range,separate supply supervisor,OPEN,0,0
