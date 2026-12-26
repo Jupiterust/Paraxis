@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paraxis | Integration13</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f0f3f6;color:#19324a;font:15px/1.6 'Segoe UI','Microsoft Yahei',sans-serif}header{background:#102d41;color:white;padding:26px 5%}main,header>div{max-width:1130px;margin:auto}main{padding:18px}label,small,footer{color:#516579}h1{font-size:clamp(22px,4vw,30px);margin:.2em 0}h2{font-size:18px;margin:5px 0}section,.metric{background:white;padding:16px 20px;border:1px solid #dfe6e9;border-radius:12px;margin:6px 0}select,button{font:inherit;border-radius:6px;background:#f6fafc;color:#19324a;border:1px solid #bccad5;padding:7px 10px;max-width:100%;margin:4px}button{cursor:pointer}button:hover{background:#dbf4ef}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.metric b{display:block;font-size:26px;font-weight:600}.red{color:#b13a2b}.a{color:#007d76}.b{color:#6d57b8}svg{display:block;width:100%}#status{color:#fed89a}footer{padding:12px}p{margin:6px 0}.scroll{overflow:auto}svg{min-width:540px} @media(max-width:680px){.grid{grid-template-columns:1fr;gap:0}}</style>
+<header><div><span style="letter-spacing:.16em;color:#98d8ce">PARAXIS　/　INTEGRATION 13</span><h1>失矩顺序与双足承载</h1><span id="status">离线仿真 · 344 次回放 · 实测断流记录 0 · 禁止使能</span></div></header>
+<main><section><h2>同一入口，两种故障</h2><div id="presets"></div>
+<label>停发入口 <select id="case"></select></label><label class="a">工况 A <select id="a"></select></label><label class="b">工况 B <select id="b"></select></label>
+<p id="des"></p></section><div class="grid" id="scores"></div>
+<section><h2>足底局部峰压 · kPa</h2><small>同一颜色实线为左足，虚线为右足。红线为 79 kPa 筛查线。时间从首个停发拍起算。</small><div class="scroll" id="pressure"></div>
+<h2>基座下降 · mm</h2><div class="scroll" id="drop"></div><h2>双足法向合力 · N</h2><div class="scroll" id="force"></div></section><footer>R1 左踝，R3 右踝，hips 四块髋部板，all 六板。L、R、H 分别表示左踝、右踝和髋，后缀为组间隔和积分步长，单位均为 µs。LN1 等表示单轴失矩。R1_check 为独立逐轴重建。<br>曲线按步首抽样并保留极值，指标使用原始全分辨率记录。最大观察 250 ms，轴偏差超过 0.1 rad 提前截止。未触线不等于安全保持，两个工况不外推到同一结束时刻。</footer></main>
+<script>
+const rows=/*TRACES*/,get=id=>document.getElementById(id);
+const opts=list=>list.map(v=>'<option value="'+v+'">'+v+'</option>').join('');
+get('case').innerHTML=opts([...new Set(rows.map(r=>r.k))]);
+function select(k,a,b){get('case').value=k;let drop=rows.filter(r=>r.k===k).map(r=>r.m+'_'+r.step);
+for(let id of ['a','b']){get(id).innerHTML=opts(drop);get(id).value=id==='a'?a:b}render()}
+function graph(id,A,B,col,limit){
+let X=Math.max(A.data.at(-1)[0],B.data.at(-1)[0]),val=(r,c)=>c===7?r[4]+r[5]:r[c],Y=Math.max(limit*1.11,...[A,B].flatMap(d=>d.data.flatMap(r=>col.map(c=>val(r,c)*1.09)))),lo=Math.min(0,...[A,B].flatMap(d=>d.data.map(r=>val(r,col[0])))),x=t=>65+875*t/X,y=v=>194-171*(v-lo)/(Y-lo),s='<svg viewBox="0 0 1000 230" role="img" aria-label="'+id+'" font-size="14" fill="#526579">';
+for(let i=0;i<5;i++){let u=lo+(Y-lo)*i/4;s+='<path stroke="#e4eaed" d="M65 '+y(u)+'h875"/><text x="7" y="'+(y(u)+5)+'">'+u.toFixed(1)+'</text><text x="'+x(i*X/4)+'" y="218" text-anchor="middle">'+(i*X/4).toFixed(1)+'</text>'}
+s+='<text x="970" y="218">ms</text><path stroke="#cf4f3a" stroke-dasharray="6,5" d="M65 '+y(limit)+'h875"/><text x="944" y="'+(y(limit)+4)+'" fill="#b13a2b">'+limit.toFixed(1)+'</text>';
+[A,B].forEach((d,n)=>col.forEach((c,j)=>{s+='<polyline fill="none" stroke-width="2.6" stroke="'+(n?'#6d57b8':'#007d76')+'" stroke-dasharray="'+(j?'5,5':'none')+'" points="'+d.data.map(r=>x(r[0]).toFixed(2)+','+y(val(r,c)).toFixed(2)).join(' ')+'"/>'}));get(id).innerHTML=s+'</svg>'}
+function render(){
+let k=get('case').value,[A,B]=['a','b'].map(i=>rows.find(r=>r.id===k+'_'+get(i).value));
+let fmt=x=>x===''?'未达':(Number(x)/1000).toFixed(3),metric=(title,a,b)=>'<div class="metric">'+title+'<b><span class="a">'+a+'</span> / <span class="b">'+b+'</span></b></div>';
+get('scores').innerHTML=metric('最高局部压力 · kPa',A.peak.toFixed(2),B.peak.toFixed(2))+metric('首次达到 79 kPa · ms',fmt(A.t),fmt(B.t))+metric('首次下降 10 mm · ms',fmt(A.d),fmt(B.d));
+get('des').innerHTML='第 '+A.stop+' 拍　'+(k[0]==='F'?'正向 Pair':'反向 U27')+'　各通道失矩时刻 / µs，未列通道维持入口力矩。'+[A,B].map((r,i)=>'<br><span class="'+(i?'b':'a')+'">'+(i?'B　':'A　')+(Object.entries(r.times).map(([n,v])=>n+' '+v).join(' · ')||'全部保持')+'</span>').join('');
+graph('pressure',A,B,[1,2],79);graph('drop',A,B,[3],10);graph('force',A,B,[7],A.w)}
+const presets=[['左踝单轴与整板','R_deep','LN2_5','R1_50'],['失矩先后','R_miss','LRH_2000_5','HRL_2000_5'],['六板时差','R_miss','corner06_5','corner59_5'],['髋部与全失矩','R_deep','hips_5','all_50']];
+presets.forEach(([t,...p])=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>select(...p);get('presets').append(b)});
+get('a').onchange=get('b').onchange=render;get('case').onchange=()=>select(get('case').value,'R1_50','R3_50');select(...presets[0].slice(1))
+</script></html>

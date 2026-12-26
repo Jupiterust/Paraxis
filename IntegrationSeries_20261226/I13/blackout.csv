@@ -1,0 +1,7 @@
+﻿case,board,axis_A,axis_B,stop_us,seed_sha,status,valid,enable,test_id,run_id,event_id,alignment_ref,stop_common_us,stop_uncertainty_us,d_serial,d_version_sha256,d_calibration_ref,d_clock_id,d_offset_us,d_uncertainty_us,d_trigger_us,d_trace_sha256,d_long_trace_sha256,s_serial,s_version_sha256,s_calibration_ref,s_clock_id,s_offset_us,s_uncertainty_us,s_trigger_us,s_trace_sha256,s_long_trace_sha256,supply_command_us,forward_last_us,reverse_last_us,gate_off_us,phase_A_last_us,phase_B_last_us,torque_A_lost_us,torque_B_lost_us,threshold_ref,torque_trace_sha256,no_reclose_witness
+R_miss,F1,LM4,LM1,10129000,fe5c35d86df3e5ad175b7da836570a3646f4cd5b3e7a5d31cf578c5062e77467,OPEN,0,0,SYSTEM-BLACKOUT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R_miss,F2,LM3,LM2,10129000,fe5c35d86df3e5ad175b7da836570a3646f4cd5b3e7a5d31cf578c5062e77467,OPEN,0,0,SYSTEM-BLACKOUT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R_miss,F3,RM2,RM1,10129000,fe5c35d86df3e5ad175b7da836570a3646f4cd5b3e7a5d31cf578c5062e77467,OPEN,0,0,SYSTEM-BLACKOUT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R_miss,R1,LN2,LN1,10129000,fe5c35d86df3e5ad175b7da836570a3646f4cd5b3e7a5d31cf578c5062e77467,OPEN,0,0,SYSTEM-BLACKOUT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R_miss,R2,RM3,RM4,10129000,fe5c35d86df3e5ad175b7da836570a3646f4cd5b3e7a5d31cf578c5062e77467,OPEN,0,0,SYSTEM-BLACKOUT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R_miss,R3,RN1,RN2,10129000,fe5c35d86df3e5ad175b7da836570a3646f4cd5b3e7a5d31cf578c5062e77467,OPEN,0,0,SYSTEM-BLACKOUT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,68 @@
+{
+  "drive": "C18",
+  "supply": "M",
+  "hips": [
+    "F1",
+    "F2",
+    "F3",
+    "R2"
+  ],
+  "ankle": [
+    "R1",
+    "R3"
+  ],
+  "closed_ankle_ports": 0,
+  "CX18_pins": 408,
+  "CX18_BOM": 136,
+  "EF_veto": 4096,
+  "EF_counterexamples": [
+    767,
+    2815
+  ],
+  "logical_checks": 110592,
+  "observer_cases": 32,
+  "undetectable_if_proof_false_positive": 4,
+  "aux_cases": 48,
+  "aux_model_source_us": [
+    13.6,
+    85.0
+  ],
+  "aux_model_tail_end_us": [
+    96.08536157016935,
+    466.7990927111101
+  ],
+  "island_cases": 48,
+  "island_us_to_55": [
+    43.3225,
+    1001.6794400000003
+  ],
+  "reverse_cases": 5184,
+  "M_hold": [
+    {
+      "package": "RevM",
+      "domain": "W",
+      "screen_V": 28.728922,
+      "cases": 2016,
+      "over": 1429,
+      "missed_at_2ms": 20
+    },
+    {
+      "package": "RevM",
+      "domain": "J",
+      "screen_V": 55,
+      "cases": 1440,
+      "over": 562,
+      "missed_at_2ms": 180
+    }
+  ],
+  "planned": 120,
+  "captured": 0,
+  "events_per_team": 46,
+  "source_current_zero_us": null,
+  "torque_lost_us": null,
+  "blackout_credit_ms": 0,
+  "blackout_credit_J": 0,
+  "status": "OPEN",
+  "valid": 0,
+  "enable": 0
+}
